@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Cappella San Giovanni, Germagnano, where CAI path 101B starts": "Cappella San Giovanni, Germagnano, dove parte il sentiero CAI 101B",
   "Route map of Cà d'Sout from Cappella San Giovanni: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cappella San Giovanni a Cà d'Sout: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cappella San Giovanni (Germagnano), at about 659 m. The red and white signs for CAI path 101B start here.": "Parti dalla Cappella San Giovanni (Germagnano), a circa 659 m. Qui partono i segnavia bianco-rossi del sentiero CAI 101B.",
   "Follow the signs for CAI path 101B past Cappella San Giovanni and Pian della Coupa to Cà d'Sout. Come back the same way.": "Segui i segnavia del sentiero CAI 101B passando per Cappella San Giovanni e Pian della Coupa fino a Cà d'Sout. Torna per la stessa via.",
   "CAI path 101B signs at Cappella San Giovanni; Cappella San Giovanni; Pian della Coupa; Cà d'Sout; back the same way.": "Segnavia del sentiero CAI 101B alla Cappella San Giovanni; Cappella San Giovanni; Pian della Coupa; Cà d'Sout; ritorno per la stessa via.",

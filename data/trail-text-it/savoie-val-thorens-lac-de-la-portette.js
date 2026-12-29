@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Val Thorens, Les Belleville, where waymarked path 19bis starts": "Val Thorens, Les Belleville, dove parte il sentiero 19bis",
   "Clear shallow water over stones below a scree slope and a green patch of grass": "Acqua limpida e bassa sopra i sassi sotto un ghiaione e una chiazza d’erba verde",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Val Thorens (Les Belleville), at about 2,323 m. The yellow waymarks for waymarked path 19bis start here.": "Parti dalla Val Thorens (Les Belleville), a circa 2.323 m. Qui partono i segnavia gialli del sentiero 19bis.",
   "Follow the signs for waymarked path 19bis across open slopes and pastures, past Lac des Grenouilles, Lac de la Portette, Lac de Thorens and La Combe de Thorens, and round back to Val Thorens.": "Segui i segnavia del sentiero 19bis su pendii aperti e pascoli, passando per Lac des Grenouilles, Lac de la Portette, Lac de Thorens e La Combe de Thorens, e torna alla Val Thorens.",
   "Waymarked path 19bis signs at Val Thorens; Lac des Grenouilles; Lac de la Portette; Lac de Thorens; La Combe de Thorens; back to Val Thorens.": "Segnavia del sentiero 19bis alla Val Thorens; Lac des Grenouilles; Lac de la Portette; Lac de Thorens; La Combe de Thorens; ritorno alla Val Thorens.",

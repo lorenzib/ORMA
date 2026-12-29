@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Grange Rochas inferiori, Bellino, where waymarked path U30 starts": "Grange Rochas inferiori, Bellino, dove parte il sentiero U30",
   "Route map of Colletto di Traversagn from Grange Rochas inferiori: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange Rochas inferiori al Colletto di Traversagn: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grange Rochas inferiori (Bellino), at about 1,852 m. The red and white signs for waymarked path U30 start here.": "Parti dalle Grange Rochas inferiori (Bellino), a circa 1.852 m. Qui partono i segnavia bianco-rossi del sentiero U30.",
   "Follow the signs for waymarked path U30 to Colletto di Traversagn. Come back the same way.": "Segui i segnavia del sentiero U30 fino al Colletto di Traversagn. Torna per la stessa via.",
   "Waymarked path U30 signs at Grange Rochas inferiori; Colletto di Traversagn; back the same way.": "Segnavia del sentiero U30 alle Grange Rochas inferiori; Colletto di Traversagn; ritorno per la stessa via.",

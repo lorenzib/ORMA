@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-floschwald-from-grutschalp",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 394,
+    "highestPointM": 1772,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.59599,
+    "lng": 7.890673,
+    "label": "Grütschalp, Lauterbrunnen, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.1 km is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Floschwald from Grütschalp": "Da Grütschalp a Floschwald",
+    "Grütschalp, Lauterbrunnen, where the waymarks start": "Grütschalp, Lauterbrunnen, dove partono i segnavia",
+    "About 5.1 km is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 5,1 km sono su sentiero di montagna (T2), ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Trevasco, Nembro, where CAI path 536A starts": "Trevasco, Nembro, dove parte il sentiero CAI 536A",
   "Fields and vineyards above a town on a wide valley floor": "Campi e vigneti sopra una cittadina in un ampio fondovalle",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Trevasco (Nembro), at about 356 m. The red and white signs for CAI path 536A start here.": "Parti da Trevasco (Nembro), a circa 356 m. Qui partono i segnavia bianco-rossi del sentiero CAI 536A.",
   "Follow the signs for CAI path 536A past Piazza Canterina to Monte Cereto. Come back the same way.": "Segui i segnavia del sentiero CAI 536A passando per Piazza Canterina fino al Monte Cereto. Torna per la stessa via.",
   "CAI path 536A signs at Trevasco; Piazza Canterina; Monte Cereto; back the same way.": "Segnavia del sentiero CAI 536A a Trevasco; Piazza Canterina; Monte Cereto; ritorno per la stessa via.",

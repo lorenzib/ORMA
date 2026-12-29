@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Pont de l'Alp, Le Monêtier-les-Bains, where the waymarked path starts": "Pont de l'Alp, Le Monêtier-les-Bains, dove parte il sentiero segnato",
   "A rocky path climbing past a wooden panel, with a sunlit limestone peak and autumn larches beyond": "Un sentiero sassoso che sale accanto a un pannello di legno, con una cima calcarea al sole e larici autunnali",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pont de l'Alp (Le Monêtier-les-Bains), at about 1,712 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont de l'Alp (Le Monêtier-les-Bains), a circa 1.712 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle Notre-Dame du Mont-Carmel to L'Alpe du Lauzet. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Notre-Dame du Mont-Carmel fino a L'Alpe du Lauzet. Torna per la stessa via.",
   "The waymarked path signs at Pont de l'Alp; Chapelle Notre-Dame du Mont-Carmel; L'Alpe du Lauzet; back the same way.": "Segnavia del sentiero segnato al Pont de l'Alp; Chapelle Notre-Dame du Mont-Carmel; L'Alpe du Lauzet; ritorno per la stessa via.",

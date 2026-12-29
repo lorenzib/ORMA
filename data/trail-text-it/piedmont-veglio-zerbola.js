@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Veglio, where waymarked path L10 starts": "Veglio, dove parte il sentiero L10",
   "Route map of Zerbola from Veglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Veglio a Zerbola: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Veglio, at about 741 m; there is a car park. The red and white signs for waymarked path L10 start here.": "Parti da Veglio, a circa 741 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero L10.",
   "Follow the signs for waymarked path L10 past Dazza and Colmetto to Zerbola. Come back the same way.": "Segui i segnavia del sentiero L10 passando per Dazza e Colmetto fino a Zerbola. Torna per la stessa via.",
   "Waymarked path L10 signs at Veglio; Dazza; Colmetto; Zerbola; back the same way.": "Segnavia del sentiero L10 a Veglio; Dazza; Colmetto; Zerbola; ritorno per la stessa via.",

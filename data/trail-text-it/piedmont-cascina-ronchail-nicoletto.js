@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Cascina Ronchail, Susa, where CAI path 535 starts": "Cascina Ronchail, Susa, dove parte il sentiero CAI 535",
   "Route map of Nicoletto from Cascina Ronchail: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cascina Ronchail a Nicoletto: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cascina Ronchail (Susa), at about 493 m. The red and white signs for CAI path 535 start here.": "Parti dalla Cascina Ronchail (Susa), a circa 493 m. Qui partono i segnavia bianco-rossi del sentiero CAI 535.",
   "Follow the signs for CAI path 535 past Mompantero, Chiesa Battista, Urbiano and Braida to Nicoletto. Come back the same way.": "Segui i segnavia del sentiero CAI 535 passando per Mompantero, Chiesa Battista, Urbiano e Braida fino a Nicoletto. Torna per la stessa via.",
   "CAI path 535 signs at Cascina Ronchail; Mompantero; Chiesa Battista; Urbiano; Braida; Nicoletto; back the same way.": "Segnavia del sentiero CAI 535 alla Cascina Ronchail; Mompantero; Chiesa Battista; Urbiano; Braida; Nicoletto; ritorno per la stessa via.",

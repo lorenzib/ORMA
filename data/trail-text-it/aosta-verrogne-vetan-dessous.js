@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Verrogne, Saint-Pierre, where waymarked path 12D starts": "Verrogne, Saint-Pierre, dove parte il sentiero 12D",
   "A white chapel and stone houses at the edge of a larch forest, with a snowy peak behind": "Una cappella bianca e case in pietra ai margini di un bosco di larici, con una cima innevata dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Verrogne (Saint-Pierre), at about 1,584 m; there is a car park. The red and white signs for waymarked path 12D start here.": "Parti da Verrogne (Saint-Pierre), a circa 1.584 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 12D.",
   "Follow the signs for waymarked path 12D past Chiesetta di Verrogne to Vetan Dessous. Come back the same way.": "Segui i segnavia del sentiero 12D passando per Chiesetta di Verrogne fino a Vetan Dessous. Torna per la stessa via.",
   "Waymarked path 12D signs at Verrogne; Chiesetta di Verrogne; Vetan Dessous; back the same way.": "Segnavia del sentiero 12D a Verrogne; Chiesetta di Verrogne; Vetan Dessous; ritorno per la stessa via.",

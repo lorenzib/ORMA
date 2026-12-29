@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Lora, Ailoche, where waymarked path H06 starts": "Lora, Ailoche, dove parte il sentiero H06",
   "Red-tiled village roofs with wooded hills behind": "Tetti di tegole rosse di un paese con colline boscose dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lora (Ailoche), at about 583 m. The red and white signs for waymarked path H06 start here.": "Parti da Lora (Ailoche), a circa 583 m. Qui partono i segnavia bianco-rossi del sentiero H06.",
   "Follow the signs for waymarked path H06 past Oratorio di Sant'Antonio and Cascina Orbauto to Alpe Sparavera. Come back the same way.": "Segui i segnavia del sentiero H06 passando per Oratorio di Sant'Antonio e Cascina Orbauto fino all’Alpe Sparavera. Torna per la stessa via.",
   "Waymarked path H06 signs at Lora; Oratorio di Sant'Antonio; Cascina Orbauto; Alpe Sparavera; back the same way.": "Segnavia del sentiero H06 a Lora; Oratorio di Sant'Antonio; Cascina Orbauto; Alpe Sparavera; ritorno per la stessa via.",

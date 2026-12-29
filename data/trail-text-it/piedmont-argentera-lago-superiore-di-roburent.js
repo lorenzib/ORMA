@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Argentera, where waymarked path P41 starts": "Argentera, dove parte il sentiero P41",
   "A mountain lake among green pastures and rocks, with rocky peaks in the distance": "Un lago di montagna tra pascoli verdi e rocce, con cime rocciose in lontananza",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Argentera, at about 1,697 m; there is a car park. The red and white signs for waymarked path P41 start here.": "Parti da Argentera, a circa 1.697 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero P41.",
   "Follow the signs for waymarked path P41 past San Pietro, La Tinetta, Lago Mediano di Roburent and Le Trune to Lago Superiore di Roburent. Come back the same way.": "Segui i segnavia del sentiero P41 passando per San Pietro, La Tinetta, Lago Mediano di Roburent e Le Trune fino al Lago Superiore di Roburent. Torna per la stessa via.",
   "Waymarked path P41 signs at Argentera; San Pietro; La Tinetta; Lago Mediano di Roburent; Le Trune; Lago Superiore di Roburent; back the same way.": "Segnavia del sentiero P41 ad Argentera; San Pietro; La Tinetta; Lago Mediano di Roburent; Le Trune; Lago Superiore di Roburent; ritorno per la stessa via.",

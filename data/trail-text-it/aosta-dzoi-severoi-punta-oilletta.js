@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Dzoi Severoi, Saint-Nicolas, where waymarked path 29 starts": "Dzoi Severoi, Saint-Nicolas, dove parte il sentiero 29",
   "A green pond reflecting larches, with a chalet and mountains behind": "Un laghetto verde che riflette i larici, con uno chalet e montagne alle spalle",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Dzoi Severoi (Saint-Nicolas), at about 1,909 m. The red and white signs for waymarked path 29 start here.": "Parti da Dzoi Severoi (Saint-Nicolas), a circa 1.909 m. Qui partono i segnavia bianco-rossi del sentiero 29.",
   "Follow the signs for waymarked path 29 past Lago di Joux to Punta Oilletta. Come back the same way.": "Segui i segnavia del sentiero 29 passando per Lago di Joux fino alla Punta Oilletta. Torna per la stessa via.",
   "Waymarked path 29 signs at Dzoi Severoi; Lago di Joux; Punta Oilletta; back the same way.": "Segnavia del sentiero 29 a Dzoi Severoi; Lago di Joux; Punta Oilletta; ritorno per la stessa via.",

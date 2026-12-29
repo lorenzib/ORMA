@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Chionea, Ormea, where waymarked path A20 starts": "Chionea, Ormea, dove parte il sentiero A20",
   "Route map of Chiesa San Giovanni Battista from Chionea: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chionea alla Chiesa San Giovanni Battista: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chionea (Ormea), at about 1,105 m. The red and white signs for waymarked path A20 start here.": "Parti da Chionea (Ormea), a circa 1.105 m. Qui partono i segnavia bianco-rossi del sentiero A20.",
   "Follow the signs for waymarked path A20 past Chiesa di Maria Vergine Assunta, Case Riano, Chiesa dei SS Gioachino e Anna and La Costa to Chiesa San Giovanni Battista. Come back the same way.": "Segui i segnavia del sentiero A20 passando per Chiesa di Maria Vergine Assunta, Case Riano, Chiesa dei SS Gioachino e Anna e La Costa fino alla Chiesa San Giovanni Battista. Torna per la stessa via.",
   "Waymarked path A20 signs at Chionea; Chiesa di Maria Vergine Assunta; Case Riano; Chiesa dei SS Gioachino e Anna; La Costa; Chiesa San Giovanni Battista; back the same way.": "Segnavia del sentiero A20 a Chionea; Chiesa di Maria Vergine Assunta; Case Riano; Chiesa dei SS Gioachino e Anna; La Costa; Chiesa San Giovanni Battista; ritorno per la stessa via.",

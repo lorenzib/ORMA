@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Breuil-Cervinia, Valtournenche, where waymarked path 16 starts": "Breuil-Cervinia, Valtournenche, dove parte il sentiero 16",
   "A white glacier hangs between steep dark rock walls under a deep blue sky.": "Un ghiacciaio bianco tra ripide pareti di roccia scura, sotto un cielo blu intenso.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Breuil-Cervinia (Valtournenche), at about 2,009 m; there is a car park. The red and white signs for waymarked path 16 start here.": "Parti da Breuil-Cervinia (Valtournenche), a circa 2.009 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 past Chiesa della Regina della Valle to Chavannon. Come back the same way.": "Segui i segnavia del sentiero 16 passando per Chiesa della Regina della Valle fino a Chavannon. Torna per la stessa via.",
   "Waymarked path 16 signs at Breuil-Cervinia; Chiesa della Regina della Valle; Chavannon; back the same way.": "Segnavia del sentiero 16 a Breuil-Cervinia; Chiesa della Regina della Valle; Chavannon; ritorno per la stessa via.",

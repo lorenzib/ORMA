@@ -1177,8 +1177,10 @@ describe('the existing-site verification boundary',()=>{
     // Tuscany.
     // Then 5422 and 5420 with 9 walks on waymarked paths in the Tyrol and
     // Carinthia, measured by ORMA on the OpenStreetMap line
-    expect(catalogue).toHaveLength(5422);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5420);
+    // Then 5460 and 5458 with 38 waymarked walks in northern Switzerland
+    // (Swiss batch 2).
+    expect(catalogue).toHaveLength(5460);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5458);
   });
 
   test('requires the artwork the public trail page needs',()=>{

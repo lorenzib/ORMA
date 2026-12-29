@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Riale di sotto, Formazza, where waymarked path G95B starts": "Riale di sotto, Formazza, dove parte il sentiero G95B",
   "A small white chapel with a pointed bell tower on a green mountain meadow in Val Formazza": "Una piccola cappella bianca con un campanile appuntito su un prato verde di montagna in Val Formazza",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Riale di sotto (Formazza), at about 1,731 m. The red and white signs for waymarked path G95B start here.": "Parti da Riale di sotto (Formazza), a circa 1.731 m. Qui partono i segnavia bianco-rossi del sentiero G95B.",
   "Follow the signs for waymarked path G95B past Alpeggi senza confini to Furculti. Come back the same way.": "Segui i segnavia del sentiero G95B passando per Alpeggi senza confini fino a Furculti. Torna per la stessa via.",
   "Waymarked path G95B signs at Riale di sotto; Alpeggi senza confini; Furculti; back the same way.": "Segnavia del sentiero G95B a Riale di sotto; Alpeggi senza confini; Furculti; ritorno per la stessa via.",

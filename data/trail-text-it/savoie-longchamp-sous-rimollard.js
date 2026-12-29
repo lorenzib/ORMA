@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Longchamp, Saint-François-Longchamp, where the waymarked path starts": "Longchamp, Saint-François-Longchamp, dove parte il sentiero segnato",
   "Route map of Sous Rimollard from Longchamp: its line and its climb, drawn by ORMA": "Mappa del percorso Da Longchamp a Sous Rimollard: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Longchamp (Saint-François-Longchamp), at about 1,606 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Longchamp (Saint-François-Longchamp), a circa 1.606 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sous Rimollard. The path climbs about 70 m to Sous Rimollard, at about 1,677 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sous Rimollard. Si sale di circa 70 m fino a Sous Rimollard, a circa 1.677 m. Torna per la stessa via.",
   "The waymarked path signs at Longchamp; Sous Rimollard; back the same way.": "Segnavia del sentiero segnato a Longchamp; Sous Rimollard; ritorno per la stessa via.",

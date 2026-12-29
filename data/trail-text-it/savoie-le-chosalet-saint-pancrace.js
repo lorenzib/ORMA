@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Chosalet, Saint-Jean-de-Maurienne, where the waymarked path starts": "Le Chosalet, Saint-Jean-de-Maurienne, dove parte il sentiero segnato",
   "Route map of Saint-Pancrace from Le Chosalet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Chosalet a Saint-Pancrace: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Chosalet (Saint-Jean-de-Maurienne), at about 666 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Chosalet (Saint-Jean-de-Maurienne), a circa 666 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Église Saint-Pancrace to Saint-Pancrace. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Église Saint-Pancrace fino a Saint-Pancrace. Torna per la stessa via.",
   "The waymarked path signs at Le Chosalet; Église Saint-Pancrace; Saint-Pancrace; back the same way.": "Segnavia del sentiero segnato a Le Chosalet; Église Saint-Pancrace; Saint-Pancrace; ritorno per la stessa via.",

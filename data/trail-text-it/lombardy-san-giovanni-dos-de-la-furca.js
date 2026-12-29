@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Giovanni, Teglio, where waymarked path 391A starts": "San Giovanni, Teglio, dove parte il sentiero 391A",
   "Route map of Dòs de la Furca from San Giovanni: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Giovanni a Dòs de la Furca: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Giovanni (Teglio), at about 670 m. The red and white signs for waymarked path 391A start here.": "Parti da San Giovanni (Teglio), a circa 670 m. Qui partono i segnavia bianco-rossi del sentiero 391A.",
   "Follow the signs for waymarked path 391A past Chiesa di San Giovanni and Cappeletta to Dòs de la Furca. Come back the same way.": "Segui i segnavia del sentiero 391A passando per Chiesa di San Giovanni e Cappeletta fino a Dòs de la Furca. Torna per la stessa via.",
   "Waymarked path 391A signs at San Giovanni; Chiesa di San Giovanni; Cappeletta; Dòs de la Furca; back the same way.": "Segnavia del sentiero 391A a San Giovanni; Chiesa di San Giovanni; Cappeletta; Dòs de la Furca; ritorno per la stessa via.",

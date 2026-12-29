@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-unteres-bortli-from-kies",
+  "distanceKm": 6.6,
+  "ascentM": 650,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1053
+    },
+    {
+      "km": 0.5,
+      "elev": 1176
+    },
+    {
+      "km": 1,
+      "elev": 1264
+    },
+    {
+      "km": 1.5,
+      "elev": 1319
+    },
+    {
+      "km": 2,
+      "elev": 1427
+    },
+    {
+      "km": 2.5,
+      "elev": 1533
+    },
+    {
+      "km": 3,
+      "elev": 1647
+    },
+    {
+      "km": 3.5,
+      "elev": 1665
+    },
+    {
+      "km": 4,
+      "elev": 1543
+    },
+    {
+      "km": 4.6,
+      "elev": 1437
+    },
+    {
+      "km": 5.1,
+      "elev": 1325
+    },
+    {
+      "km": 5.6,
+      "elev": 1273
+    },
+    {
+      "km": 6.1,
+      "elev": 1184
+    },
+    {
+      "km": 6.6,
+      "elev": 1062
+    }
+  ]
+}

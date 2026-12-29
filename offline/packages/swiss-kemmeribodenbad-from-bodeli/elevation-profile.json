@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-kemmeribodenbad-from-bodeli",
+  "distanceKm": 5.5,
+  "ascentM": 75,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 943
+    },
+    {
+      "km": 0.4,
+      "elev": 955
+    },
+    {
+      "km": 0.8,
+      "elev": 955
+    },
+    {
+      "km": 1.3,
+      "elev": 964
+    },
+    {
+      "km": 1.7,
+      "elev": 984
+    },
+    {
+      "km": 2.1,
+      "elev": 982
+    },
+    {
+      "km": 2.5,
+      "elev": 983
+    },
+    {
+      "km": 2.9,
+      "elev": 984
+    },
+    {
+      "km": 3.3,
+      "elev": 986
+    },
+    {
+      "km": 3.7,
+      "elev": 988
+    },
+    {
+      "km": 3.8,
+      "elev": 988
+    },
+    {
+      "km": 4.1,
+      "elev": 972
+    },
+    {
+      "km": 4.6,
+      "elev": 953
+    },
+    {
+      "km": 5,
+      "elev": 962
+    },
+    {
+      "km": 5.3,
+      "elev": 943
+    },
+    {
+      "km": 5.5,
+      "elev": 943
+    }
+  ]
+}

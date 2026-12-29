@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Communal du Croz d'En-Haut, Verchaix, where the waymarked path starts": "Communal du Croz d'En-Haut, Verchaix, dove parte il sentiero segnato",
   "Route map of La Mouille aux Bois from Communal du Croz d'En-Haut: its line and its climb, drawn by ORMA": "Mappa del percorso Da Communal du Croz d'En-Haut a La Mouille aux Bois: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Communal du Croz d'En-Haut (Verchaix), at about 1,619 m. The yellow waymarks for the waymarked path start here.": "Parti da Communal du Croz d'En-Haut (Verchaix), a circa 1.619 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Mouille aux Bois. The path keeps roughly level to La Mouille aux Bois, at about 1,624 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Mouille aux Bois. Il percorso resta più o meno in quota fino a La Mouille aux Bois, a circa 1.624 m. Torna per la stessa via.",
   "The waymarked path signs at Communal du Croz d'En-Haut; La Mouille aux Bois; back the same way.": "Segnavia del sentiero segnato a Communal du Croz d'En-Haut; La Mouille aux Bois; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Jaillets, Revel, where the waymarked path starts": "Les Jaillets, Revel, dove parte il sentiero segnato",
   "Route map of Col du Rousset from Les Jaillets: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Jaillets al Col du Rousset: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Jaillets (Revel), at about 677 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Jaillets (Revel), a circa 677 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Le Genevray and Le Soubon to Col du Rousset. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Le Genevray e Le Soubon fino al Col du Rousset. Torna per la stessa via.",
   "The waymarked path signs at Les Jaillets; Le Genevray; Le Soubon; Col du Rousset; back the same way.": "Segnavia del sentiero segnato a Les Jaillets; Le Genevray; Le Soubon; Col du Rousset; ritorno per la stessa via.",

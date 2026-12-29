@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Les Monts, La Rivière, where the waymarked path starts": "Les Monts, La Rivière, dove parte il sentiero segnato",
-  "Route map of Le Cuchet from Les Monts: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Monts a Le Cuchet: il tracciato e la salita, disegnati da ORMA",
+  "A fast stream between mossy rocks in a green wood": "Un torrente impetuoso tra rocce coperte di muschio in un bosco verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Monts (La Rivière), at about 506 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Monts (La Rivière), a circa 506 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Cabane des bûcherons de Brondelière to Le Cuchet. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Cabane des bûcherons de Brondelière fino a Le Cuchet. Torna per la stessa via.",
   "The waymarked path signs at Les Monts; Cabane des bûcherons de Brondelière; Le Cuchet; back the same way.": "Segnavia del sentiero segnato a Les Monts; Cabane des bûcherons de Brondelière; Le Cuchet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A stream near Le Versoud, near the walk": "Un torrente presso Le Versoud, vicino al percorso"
 });

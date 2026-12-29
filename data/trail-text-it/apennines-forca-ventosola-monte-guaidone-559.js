@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Forca Ventosola, Norcia, where waymarked path 559 starts": "Forca Ventosola, Norcia, dove parte il sentiero 559",
   "A wide green plain between smooth hills, with a large bare mountain behind and white clouds above": "Un’ampia piana verde tra colline lisce, con una grande montagna spoglia dietro e nuvole bianche",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Forca Ventosola (Norcia), at about 1,508 m. The red and white signs for waymarked path 559 start here.": "Parti da Forca Ventosola (Norcia), a circa 1.508 m. Qui partono i segnavia bianco-rossi del sentiero 559.",
   "Follow the signs for waymarked path 559 to Monte Guaidone. Come back the same way.": "Segui i segnavia del sentiero 559 fino al Monte Guaidone. Torna per la stessa via.",
   "Waymarked path 559 signs at Forca Ventosola; Monte Guaidone; back the same way.": "Segnavia del sentiero 559 a Forca Ventosola; Monte Guaidone; ritorno per la stessa via.",

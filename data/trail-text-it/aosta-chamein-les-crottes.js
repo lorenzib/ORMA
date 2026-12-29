@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Chamein, Bionaz, where waymarked path 6 starts": "Chamein, Bionaz, dove parte il sentiero 6",
   "Route map of Les Crottes from Chamein: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chamein a Les Crottes: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chamein (Bionaz), at about 1,720 m; there is a car park. The red and white signs for waymarked path 6 start here.": "Parti da Chamein (Bionaz), a circa 1.720 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 6.",
   "Follow the signs for waymarked path 6 to Les Crottes. Come back the same way.": "Segui i segnavia del sentiero 6 fino a Les Crottes. Torna per la stessa via.",
   "Waymarked path 6 signs at Chamein; Les Crottes; back the same way.": "Segnavia del sentiero 6 a Chamein; Les Crottes; ritorno per la stessa via.",

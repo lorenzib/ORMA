@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Malciaussia, Usseglio, where CAI path 116 starts": "Malciaussia, Usseglio, dove parte il sentiero CAI 116",
   "A blue-green mountain lake below green slopes and snowy peaks": "Un lago di montagna verde-azzurro sotto pendii verdi e cime innevate",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Malciaussia (Usseglio), at about 1,798 m. The red and white signs for CAI path 116 start here.": "Parti da Malciaussia (Usseglio), a circa 1.798 m. Qui partono i segnavia bianco-rossi del sentiero CAI 116.",
   "Follow the signs for CAI path 116 past Lago di Malciaussia to Pian Sulè. Come back the same way.": "Segui i segnavia del sentiero CAI 116 passando per Lago di Malciaussia fino al Pian Sulè. Torna per la stessa via.",
   "CAI path 116 signs at Malciaussia; Lago di Malciaussia; Pian Sulè; back the same way.": "Segnavia del sentiero CAI 116 a Malciaussia; Lago di Malciaussia; Pian Sulè; ritorno per la stessa via.",

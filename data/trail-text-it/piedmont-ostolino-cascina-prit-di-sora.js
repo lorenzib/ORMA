@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Ostolino, Pollone, where waymarked path C28 starts": "Ostolino, Pollone, dove parte il sentiero C28",
   "Route map of Cascina Prit di Sora from Ostolino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ostolino alla Cascina Prit di Sora: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ostolino (Pollone), at about 719 m. The red and white signs for waymarked path C28 start here.": "Parti da Ostolino (Pollone), a circa 719 m. Qui partono i segnavia bianco-rossi del sentiero C28.",
   "Follow the signs for waymarked path C28 to Cascina Prit di Sora. Come back the same way.": "Segui i segnavia del sentiero C28 fino alla Cascina Prit di Sora. Torna per la stessa via.",
   "Waymarked path C28 signs at Ostolino; Cascina Prit di Sora; back the same way.": "Segnavia del sentiero C28 a Ostolino; Cascina Prit di Sora; ritorno per la stessa via.",

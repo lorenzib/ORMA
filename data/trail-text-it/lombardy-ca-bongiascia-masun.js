@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Cà Bongiascia, Montagna in Valtellina, where waymarked path 369 starts": "Cà Bongiascia, Montagna in Valtellina, dove parte il sentiero 369",
   "Route map of Masùn from Cà Bongiascia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cà Bongiascia a Masùn: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cà Bongiascia (Montagna in Valtellina), at about 860 m; there is a car park. The red and white signs for waymarked path 369 start here.": "Parti da Cà Bongiascia (Montagna in Valtellina), a circa 860 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 369.",
   "Follow the signs for waymarked path 369 past Chiesa di San Giovanni and San Giovanni to Masùn. Come back the same way.": "Segui i segnavia del sentiero 369 passando per Chiesa di San Giovanni e San Giovanni fino a Masùn. Torna per la stessa via.",
   "Waymarked path 369 signs at Cà Bongiascia; Chiesa di San Giovanni; San Giovanni; Masùn; back the same way.": "Segnavia del sentiero 369 a Cà Bongiascia; Chiesa di San Giovanni; San Giovanni; Masùn; ritorno per la stessa via.",

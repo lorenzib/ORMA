@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "La Martre, Ceillac, where the waymarked path starts": "La Martre, Ceillac, dove parte il sentiero segnato",
   "Route map of Les Chalmettes from La Martre: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Martre a Les Chalmettes: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Martre (Ceillac), at about 1,845 m. The yellow waymarks for the waymarked path start here.": "Parti da La Martre (Ceillac), a circa 1.845 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Clot la Gene, Plan de Rabinoux, Lozeron and Colombet to Les Chalmettes. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Clot la Gene, Plan de Rabinoux, Lozeron e Colombet fino a Les Chalmettes. Torna per la stessa via.",
   "The waymarked path signs at La Martre; Clot la Gene; Plan de Rabinoux; Lozeron; Colombet; Les Chalmettes; back the same way.": "Segnavia del sentiero segnato a La Martre; Clot la Gene; Plan de Rabinoux; Lozeron; Colombet; Les Chalmettes; ritorno per la stessa via.",

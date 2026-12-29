@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Château d'Ancelle, Ancelle, where the waymarked path starts": "Le Château d'Ancelle, Ancelle, dove parte il sentiero segnato",
   "Route map of Coullon du Château from Le Château d'Ancelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Château d'Ancelle a Coullon du Château: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Château d'Ancelle (Ancelle), at about 1,378 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Château d'Ancelle (Ancelle), a circa 1.378 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Coullon du Château. The path climbs about 270 m to Coullon du Château, at about 1,650 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Coullon du Château. Si sale di circa 270 m fino a Coullon du Château, a circa 1.650 m. Torna per la stessa via.",
   "The waymarked path signs at Le Château d'Ancelle; Coullon du Château; back the same way.": "Segnavia del sentiero segnato a Le Château d'Ancelle; Coullon du Château; ritorno per la stessa via.",

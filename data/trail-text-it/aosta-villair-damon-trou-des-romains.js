@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Villair Damon, Courmayeur, where waymarked path 38 starts": "Villair Damon, Courmayeur, dove parte il sentiero 38",
   "A green meadow in Val Sapin with wooded slopes, a pointed peak and the snowy dome of Mont Blanc behind": "Un prato verde in Val Sapin con versanti boscosi, una cima aguzza e la cupola innevata del Monte Bianco alle spalle",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villair Damon (Courmayeur), at about 1,312 m. The red and white signs for waymarked path 38 start here.": "Parti da Villair Damon (Courmayeur), a circa 1.312 m. Qui partono i segnavia bianco-rossi del sentiero 38.",
   "Follow the signs for waymarked path 38 past Raffort, Trappa, Val Sapin and Tsapy to Trou des Romains. Come back the same way.": "Segui i segnavia del sentiero 38 passando per Raffort, Trappa, Val Sapin e Tsapy fino a Trou des Romains. Torna per la stessa via.",
   "Waymarked path 38 signs at Villair Damon; Raffort; Trappa; Val Sapin; Tsapy; Trou des Romains; back the same way.": "Segnavia del sentiero 38 a Villair Damon; Raffort; Trappa; Val Sapin; Tsapy; Trou des Romains; ritorno per la stessa via.",

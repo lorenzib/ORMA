@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Porcirette soprane, Ormea, where CAI path A17 starts": "Porcirette soprane, Ormea, dove parte il sentiero CAI A17",
   "Route map of Rifugio Valcaira - Ezio Arduino from Porcirette soprane: its line and its climb, drawn by ORMA": "Mappa del percorso Da Porcirette soprane al Rifugio Valcaira - Ezio Arduino: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Porcirette soprane (Ormea), at about 1,203 m. The red and white signs for CAI path A17 start here.": "Parti da Porcirette soprane (Ormea), a circa 1.203 m. Qui partono i segnavia bianco-rossi del sentiero CAI A17.",
   "Follow the signs for CAI path A17 past Colle di Chionea to Rifugio Valcaira - Ezio Arduino. Come back the same way.": "Segui i segnavia del sentiero CAI A17 passando per Colle di Chionea fino al Rifugio Valcaira - Ezio Arduino. Torna per la stessa via.",
   "CAI path A17 signs at Porcirette soprane; Colle di Chionea; Rifugio Valcaira - Ezio Arduino; back the same way.": "Segnavia del sentiero CAI A17 a Porcirette soprane; Colle di Chionea; Rifugio Valcaira - Ezio Arduino; ritorno per la stessa via.",

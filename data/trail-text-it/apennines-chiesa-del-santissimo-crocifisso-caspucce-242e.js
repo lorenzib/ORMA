@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Chiesa del Santissimo Crocifisso, Pioraco, where CAI path 242E starts": "Chiesa del Santissimo Crocifisso, Pioraco, dove parte il sentiero CAI 242E",
   "Route map of Caspucce from Chiesa del Santissimo Crocifisso: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa del Santissimo Crocifisso a Caspucce: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiesa del Santissimo Crocifisso (Pioraco), at about 494 m. The red and white signs for CAI path 242E start here.": "Parti dalla Chiesa del Santissimo Crocifisso (Pioraco), a circa 494 m. Qui partono i segnavia bianco-rossi del sentiero CAI 242E.",
   "Follow the signs for CAI path 242E past Chiesa di San Severo to Caspucce. Come back the same way.": "Segui i segnavia del sentiero CAI 242E passando per Chiesa di San Severo fino a Caspucce. Torna per la stessa via.",
   "CAI path 242E signs at Chiesa del Santissimo Crocifisso; Chiesa di San Severo; Caspucce; back the same way.": "Segnavia del sentiero CAI 242E alla Chiesa del Santissimo Crocifisso; Chiesa di San Severo; Caspucce; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Station de Ski de Réallon, Réallon, where the waymarked path starts": "Station de Ski de Réallon, Réallon, dove parte il sentiero segnato",
   "Rocky pinnacles above a slope of conifers under a blue sky with clouds.": "Guglie di roccia sopra un pendio di conifere, con cielo azzurro e nuvole.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Station de Ski de Réallon (Réallon), at about 1,560 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Station de Ski de Réallon (Réallon), a circa 1.560 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sous Font Guillarde. The path climbs about 180 m to Sous Font Guillarde, at about 1,740 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sous Font Guillarde. Si sale di circa 180 m fino a Sous Font Guillarde, a circa 1.740 m. Torna per la stessa via.",
   "The waymarked path signs at Station de Ski de Réallon; Sous Font Guillarde; back the same way.": "Segnavia del sentiero segnato a Station de Ski de Réallon; Sous Font Guillarde; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Rosets, Saint-Nicolas-la-Chapelle, where the waymarked path starts": "Les Rosets, Saint-Nicolas-la-Chapelle, dove parte il sentiero segnato",
   "Route map of Peloset from Les Rosets: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Rosets a Peloset: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Rosets (Saint-Nicolas-la-Chapelle), at about 1,372 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Rosets (Saint-Nicolas-la-Chapelle), a circa 1.372 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Peloset. The path climbs about 340 m to Peloset, at about 1,711 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Peloset. Si sale di circa 340 m fino a Peloset, a circa 1.711 m. Torna per la stessa via.",
   "The waymarked path signs at Les Rosets; Peloset; back the same way.": "Segnavia del sentiero segnato a Les Rosets; Peloset; ritorno per la stessa via.",

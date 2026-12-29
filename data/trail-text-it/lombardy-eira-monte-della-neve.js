@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Eira, Livigno, where waymarked path 126 starts": "Eira, Livigno, dove parte il sentiero 126",
   "Route map of Monte della Neve from Eira: its line and its climb, drawn by ORMA": "Mappa del percorso Da Eira al Monte della Neve: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Eira (Livigno), at about 2,214 m; there is a car park. The red and white signs for waymarked path 126 start here.": "Parti da Eira (Livigno), a circa 2.214 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 126.",
   "Follow the signs for waymarked path 126 past Passo Eira to Monte della Neve. Come back the same way.": "Segui i segnavia del sentiero 126 passando per Passo Eira fino al Monte della Neve. Torna per la stessa via.",
   "Waymarked path 126 signs at Eira; Passo Eira; Monte della Neve; back the same way.": "Segnavia del sentiero 126 a Eira; Passo Eira; Monte della Neve; ritorno per la stessa via.",

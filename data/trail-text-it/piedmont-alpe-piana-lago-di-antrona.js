@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Piana, Antrona Schieranco, where waymarked path C00G starts": "Alpe Piana, Antrona Schieranco, dove parte il sentiero C00G",
   "The calm green water of Lago di Antrona, edged by forest and mountains under a summer sky": "L'acqua verde e calma del Lago di Antrona, bordata da boschi e montagne sotto un cielo estivo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Piana (Antrona Schieranco), at about 1,090 m. The red and white signs for waymarked path C00G start here.": "Parti dall’Alpe Piana (Antrona Schieranco), a circa 1.090 m. Qui partono i segnavia bianco-rossi del sentiero C00G.",
   "Follow the signs for waymarked path C00G past Cascata del Sajont and Cascata Sajont to Alpe Ronco. Come back the same way.": "Segui i segnavia del sentiero C00G passando per Cascata del Sajont e Cascata Sajont fino all’Alpe Ronco. Torna per la stessa via.",
   "Waymarked path C00G signs at Alpe Piana; Cascata del Sajont; Cascata Sajont; Alpe Ronco; back the same way.": "Segnavia del sentiero C00G all’Alpe Piana; Cascata del Sajont; Cascata Sajont; Alpe Ronco; ritorno per la stessa via.",

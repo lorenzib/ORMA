@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Le Peyssier, La Roche-des-Arnauds, where the waymarked path starts": "Le Peyssier, La Roche-des-Arnauds, dove parte il sentiero segnato",
   "Route map of Serre la Gerle from Le Peyssier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Peyssier a Serre la Gerle: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Peyssier (La Roche-des-Arnauds), at about 1,158 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Peyssier (La Roche-des-Arnauds), a circa 1.158 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Serre la Gerle. The path drops about 70 m to Serre la Gerle, at about 1,092 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Serre la Gerle. Si scende di circa 70 m fino a Serre la Gerle, a circa 1.092 m. Torna per la stessa via.",
   "The waymarked path signs at Le Peyssier; Serre la Gerle; back the same way.": "Segnavia del sentiero segnato a Le Peyssier; Serre la Gerle; ritorno per la stessa via.",

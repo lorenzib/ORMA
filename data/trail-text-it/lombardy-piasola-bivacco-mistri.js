@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Piasöla, Gorno, where CAI path 263 starts": "Piasöla, Gorno, dove parte il sentiero CAI 263",
   "Route map of Bivacco Mistri from Piasöla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piasöla al Bivacco Mistri: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piasöla (Gorno), at about 1,150 m. The red and white signs for CAI path 263 start here.": "Parti da Piasöla (Gorno), a circa 1.150 m. Qui partono i segnavia bianco-rossi del sentiero CAI 263.",
   "Follow the signs for CAI path 263 past Posa Piasöla, Forcella Alta, Preda Balaranda and acqua per abbeverata to Bivacco Mistri. Come back the same way.": "Segui i segnavia del sentiero CAI 263 passando per Posa Piasöla, Forcella Alta, Preda Balaranda e acqua per abbeverata fino al Bivacco Mistri. Torna per la stessa via.",
   "CAI path 263 signs at Piasöla; Posa Piasöla; Forcella Alta; Preda Balaranda; acqua per abbeverata; Bivacco Mistri; back the same way.": "Segnavia del sentiero CAI 263 a Piasöla; Posa Piasöla; Forcella Alta; Preda Balaranda; acqua per abbeverata; Bivacco Mistri; ritorno per la stessa via.",

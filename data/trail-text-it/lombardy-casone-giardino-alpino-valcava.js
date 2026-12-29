@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Casone, Madesimo, where waymarked path N591 starts": "Casone, Madesimo, dove parte il sentiero N591",
   "Route map of Giardino Alpino Valcava from Casone: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Casone a Giardino Alpino Valcava: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Casone (Madesimo), at about 1,639 m. The red and white signs for waymarked path N591 start here.": "Parti dal Casone (Madesimo), a circa 1.639 m. Qui partono i segnavia bianco-rossi del sentiero N591.",
   "Follow the signs for waymarked path N591 to Giardino Alpino Valcava. Come back the same way.": "Segui i segnavia del sentiero N591 fino a Giardino Alpino Valcava. Torna per la stessa via.",
   "Waymarked path N591 signs at Casone; Giardino Alpino Valcava; back the same way.": "Segnavia del sentiero N591 al Casone; Giardino Alpino Valcava; ritorno per la stessa via.",

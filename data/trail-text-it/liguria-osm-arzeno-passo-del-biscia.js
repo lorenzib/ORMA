@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Arzeno, where path 310 starts": "Arzeno, dove parte il sentiero 310",
   "Green meadows and low rocky hills under a clear blue sky": "Prati verdi e basse alture rocciose sotto un cielo sereno",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Arzeno. Path 310 starts here: look for its waymark, a red circle. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Arzeno. Il sentiero 310 parte da qui: cerca il suo segnavia, un cerchio rosso. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 310 to Passo del Biscia. Come back the same way.": "Segui i segnavia del sentiero 310 fino al Passo del Biscia. Torna per la stessa via.",
   "Path 310 waymarks from Arzeno; Passo del Biscia; back the same way.": "Segnavia del sentiero 310 da Arzeno; Passo del Biscia; ritorno per la stessa via.",

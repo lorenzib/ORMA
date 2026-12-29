@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-stopfweidleni-from-reudlenbrucke",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 453,
+    "highestPointM": 1175,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 46.62177,
+    "lng": 7.685884,
+    "label": "Reudlenbrücke, Reichenbach im Kandertal, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.",
+    "About 47% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Stöpfweidleni from Reudlenbrücke": "Da Reudlenbrücke a Stöpfweidleni",
+    "Reudlenbrücke, Reichenbach im Kandertal, where the waymarks start": "Reudlenbrücke, Reichenbach im Kandertal, dove partono i segnavia",
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.": "Una parte del percorso è su sentiero di montagna e può essere ripida o stretta: tu e il cane dovete avere il passo sicuro.",
+    "About 47% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 47% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+  }
+}

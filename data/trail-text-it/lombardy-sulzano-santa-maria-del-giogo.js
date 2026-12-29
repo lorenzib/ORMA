@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Sulzano, where waymarked path 255A starts": "Sulzano, dove parte il sentiero 255A",
   "A steep wooded island with a village on its shore rises from a calm lake.": "Una ripida isola boscosa con un paese sulla riva si alza da un lago calmo.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sulzano, at about 209 m; there is a car park. The red and white signs for waymarked path 255A start here.": "Parti da Sulzano, a circa 209 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 255A.",
   "Follow the signs for waymarked path 255A past Chiesa di San Giorgio, Casogno and Nistisino to Santa Maria del Giogo. Come back the same way.": "Segui i segnavia del sentiero 255A passando per Chiesa di San Giorgio, Casogno e Nistisino fino a Santa Maria del Giogo. Torna per la stessa via.",
   "Waymarked path 255A signs at Sulzano; Chiesa di San Giorgio; Casogno; Nistisino; Santa Maria del Giogo; back the same way.": "Segnavia del sentiero 255A a Sulzano; Chiesa di San Giorgio; Casogno; Nistisino; Santa Maria del Giogo; ritorno per la stessa via.",

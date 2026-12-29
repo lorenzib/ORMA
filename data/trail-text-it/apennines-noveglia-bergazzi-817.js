@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Noveglia, Bardi, where waymarked path 817 starts": "Noveglia, Bardi, dove parte il sentiero 817",
   "Route map of Bergazzi from Noveglia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Noveglia a Bergazzi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Noveglia (Bardi), at about 479 m. The red and white signs for waymarked path 817 start here.": "Parti da Noveglia (Bardi), a circa 479 m. Qui partono i segnavia bianco-rossi del sentiero 817.",
   "Follow the signs for waymarked path 817 to Bergazzi. Come back the same way.": "Segui i segnavia del sentiero 817 fino a Bergazzi. Torna per la stessa via.",
   "Waymarked path 817 signs at Noveglia; Bergazzi; back the same way.": "Segnavia del sentiero 817 a Noveglia; Bergazzi; ritorno per la stessa via.",

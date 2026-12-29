@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpe Fornalei, Antrona Schieranco, where waymarked path C32 starts": "Alpe Fornalei, Antrona Schieranco, dove parte il sentiero C32",
   "A small lake in a deep green valley, with a house on a rocky slope above it": "Un piccolo lago in una profonda valle verde, con una casa su un pendio roccioso sopra",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Fornalei (Antrona Schieranco), at about 1,081 m. The red and white signs for waymarked path C32 start here.": "Parti dall’Alpe Fornalei (Antrona Schieranco), a circa 1.081 m. Qui partono i segnavia bianco-rossi del sentiero C32.",
   "Follow the signs for waymarked path C32 past Alpe Scispul and Alpe Forcola inferiore to Alpe Forcola. Come back the same way.": "Segui i segnavia del sentiero C32 passando per Alpe Scispul e Alpe Forcola inferiore fino all’Alpe Forcola. Torna per la stessa via.",
   "Waymarked path C32 signs at Alpe Fornalei; Alpe Scispul; Alpe Forcola inferiore; Alpe Forcola; back the same way.": "Segnavia del sentiero C32 all’Alpe Fornalei; Alpe Scispul; Alpe Forcola inferiore; Alpe Forcola; ritorno per la stessa via.",

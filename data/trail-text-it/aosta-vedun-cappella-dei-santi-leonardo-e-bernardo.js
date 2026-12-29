@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Vedun, Avise, where waymarked path 21 starts": "Vedun, Avise, dove parte il sentiero 21",
   "A small green lake reflects conifers, with a white house and a little bell tower at the edge of the wood": "Un laghetto verde riflette le conifere, con una casa bianca e un piccolo campanile al margine del bosco",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vedun (Avise), at about 1,527 m. The red and white signs for waymarked path 21 start here.": "Parti da Vedun (Avise), a circa 1.527 m. Qui partono i segnavia bianco-rossi del sentiero 21.",
   "Follow the signs for waymarked path 21 past Vens to Cappella dei santi Leonardo e Bernardo. Come back the same way.": "Segui i segnavia del sentiero 21 passando per Vens fino alla Cappella dei santi Leonardo e Bernardo. Torna per la stessa via.",
   "Waymarked path 21 signs at Vedun; Vens; Cappella dei santi Leonardo e Bernardo; back the same way.": "Segnavia del sentiero 21 a Vedun; Vens; Cappella dei santi Leonardo e Bernardo; ritorno per la stessa via.",

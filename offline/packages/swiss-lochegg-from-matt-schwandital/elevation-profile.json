@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lochegg-from-matt-schwandital",
+  "distanceKm": 8,
+  "ascentM": 331,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1245
+    },
+    {
+      "km": 0.6,
+      "elev": 1285
+    },
+    {
+      "km": 1.2,
+      "elev": 1354
+    },
+    {
+      "km": 1.9,
+      "elev": 1422
+    },
+    {
+      "km": 2.3,
+      "elev": 1453
+    },
+    {
+      "km": 2.9,
+      "elev": 1462
+    },
+    {
+      "km": 3.5,
+      "elev": 1501
+    },
+    {
+      "km": 4.1,
+      "elev": 1532
+    },
+    {
+      "km": 4.8,
+      "elev": 1487
+    },
+    {
+      "km": 5.4,
+      "elev": 1441
+    },
+    {
+      "km": 6,
+      "elev": 1444
+    },
+    {
+      "km": 6.6,
+      "elev": 1366
+    },
+    {
+      "km": 7.2,
+      "elev": 1296
+    },
+    {
+      "km": 7.8,
+      "elev": 1255
+    },
+    {
+      "km": 8,
+      "elev": 1245
+    }
+  ]
+}

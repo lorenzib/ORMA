@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Cleusette, Saillon, where the waymarked path starts": "La Cleusette, Saillon, dove parte il sentiero segnato",
   "A round stone tower with a flag above trees and rows of vines, with a wide valley and mountains behind": "Una torre rotonda di pietra con una bandiera sopra alberi e filari di viti, con un’ampia valle e montagne dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Cleusette (Saillon), at about 465 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da La Cleusette (Saillon), a circa 465 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Saillon. The path climbs about 40 m to Saillon, at about 509 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Saillon. Si sale di circa 40 m fino a Saillon, a circa 509 m. Torna per la stessa via.",
   "The waymarked path signs at La Cleusette; Saillon; back the same way.": "Segnavia del sentiero segnato a La Cleusette; Saillon; ritorno per la stessa via.",

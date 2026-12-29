@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Palud, Valtournenche, where waymarked path 35 starts": "Palud, Valtournenche, dove parte il sentiero 35",
   "A small stone-roofed chapel on a grassy slope above a turquoise lake": "Una piccola cappella con il tetto in pietra su un pendio erboso sopra un lago turchese",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Palud (Valtournenche), at about 2,164 m. The red and white signs for waymarked path 35 start here.": "Parti da Palud (Valtournenche), a circa 2.164 m. Qui partono i segnavia bianco-rossi del sentiero 35.",
   "Follow the signs for waymarked path 35 past Chevalley to Alpe Chevalley. Come back the same way.": "Segui i segnavia del sentiero 35 passando per Chevalley fino all’Alpe Chevalley. Torna per la stessa via.",
   "Waymarked path 35 signs at Palud; Chevalley; Alpe Chevalley; back the same way.": "Segnavia del sentiero 35 a Palud; Chevalley; Alpe Chevalley; ritorno per la stessa via.",

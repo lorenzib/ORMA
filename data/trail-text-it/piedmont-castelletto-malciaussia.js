@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Castelletto, Usseglio, where CAI path 111B starts": "Castelletto, Usseglio, dove parte il sentiero CAI 111B",
   "A green mountain lake below rocky slopes and high peaks": "Un lago di montagna verde sotto pendii rocciosi e alte cime",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Castelletto (Usseglio), at about 1,816 m. The red and white signs for CAI path 111B start here.": "Parti da Castelletto (Usseglio), a circa 1.816 m. Qui partono i segnavia bianco-rossi del sentiero CAI 111B.",
   "Follow the signs for CAI path 111B to the path 118 junction. Come back the same way.": "Segui i segnavia del sentiero CAI 111B fino al bivio col sentiero 118. Torna per la stessa via.",
   "CAI path 111B signs at Castelletto; the path 118 junction; back the same way.": "Segnavia del sentiero CAI 111B a Castelletto; bivio col sentiero 118; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Gera, Sparone, where the waymarked path starts": "Gera, Sparone, dove parte il sentiero segnato",
   "Route map of Alpette from Gera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gera ad Alpette: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gera (Sparone), at about 622 m. The red and white signs for the waymarked path start here.": "Parti da Gera (Sparone), a circa 622 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Moje, Getta and Pian dei Ronchi to Alpette. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Moje, Getta e Pian dei Ronchi fino ad Alpette. Torna per la stessa via.",
   "The waymarked path signs at Gera; Moje; Getta; Pian dei Ronchi; Alpette; back the same way.": "Segnavia del sentiero segnato a Gera; Moje; Getta; Pian dei Ronchi; Alpette; ritorno per la stessa via.",

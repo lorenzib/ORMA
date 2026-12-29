@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ry, Donato, where waymarked path B35 starts": "Ry, Donato, dove parte il sentiero B35",
   "A church and red-roofed houses between green meadows and woods": "Una chiesa e case dai tetti rossi tra prati verdi e boschi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ry (Donato), at about 707 m. The red and white signs for waymarked path B35 start here.": "Parti da Ry (Donato), a circa 707 m. Qui partono i segnavia bianco-rossi del sentiero B35.",
   "Follow the signs for waymarked path B35 past Casale, Gallina - Ceresito, Ramer and Uccello to Uccello. Come back the same way.": "Segui i segnavia del sentiero B35 passando per Casale, Gallina - Ceresito, Ramer e Uccello fino a Uccello. Torna per la stessa via.",
   "Waymarked path B35 signs at Ry; Casale; Gallina - Ceresito; Ramer; Uccello; Uccello; back the same way.": "Segnavia del sentiero B35 a Ry; Casale; Gallina - Ceresito; Ramer; Uccello; Uccello; ritorno per la stessa via.",

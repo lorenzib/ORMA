@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Appecano, Terni, where CAI path 679 starts": "Appecano, Terni, dove parte il sentiero CAI 679",
-  "Route map of Sella di Appecano from Appecano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Appecano alla Sella di Appecano: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses at the foot of a tall wooded hill": "Case di pietra ai piedi di un’alta collina boscosa",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Appecano (Terni), at about 553 m. The red and white signs for CAI path 679 start here.": "Parti da Appecano (Terni), a circa 553 m. Qui partono i segnavia bianco-rossi del sentiero CAI 679.",
   "Follow the signs for CAI path 679 to Sella di Appecano. Come back the same way.": "Segui i segnavia del sentiero CAI 679 fino alla Sella di Appecano. Torna per la stessa via.",
   "CAI path 679 signs at Appecano; Sella di Appecano; back the same way.": "Segnavia del sentiero CAI 679 ad Appecano; Sella di Appecano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Appecano and its wooded hill": "Appecano e la sua collina boscosa"
 });

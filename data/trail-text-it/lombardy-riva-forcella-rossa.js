@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Riva, Mezzoldo, where CAI path 111 starts": "Riva, Mezzoldo, dove parte il sentiero CAI 111",
   "Green mountains seen through a gap between two rocks, one with a painted trail mark": "Montagne verdi viste da un varco tra due rocce, una con un segnavia dipinto",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Riva (Mezzoldo), at about 1,319 m. The red and white signs for CAI path 111 start here.": "Parti da Riva (Mezzoldo), a circa 1.319 m. Qui partono i segnavia bianco-rossi del sentiero CAI 111.",
   "Follow the signs for CAI path 111 past Casera Siltri and Laghetto di Cavizzola to Forcella Rossa. Come back the same way.": "Segui i segnavia del sentiero CAI 111 passando per Casera Siltri e Laghetto di Cavizzola fino alla Forcella Rossa. Torna per la stessa via.",
   "CAI path 111 signs at Riva; Casera Siltri; Laghetto di Cavizzola; Forcella Rossa; back the same way.": "Segnavia del sentiero CAI 111 a Riva; Casera Siltri; Laghetto di Cavizzola; Forcella Rossa; ritorno per la stessa via.",

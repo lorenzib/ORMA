@@ -18088,6 +18088,12 @@
       ],
       "highPoint": 1578
     },
+    "swiss-alpweg-from-grutschalp": {
+      "regions": [
+        "CH-1233"
+      ],
+      "highPoint": 1508
+    },
     "swiss-altstafelruns-from-grund": {
       "regions": [
         "CH-3113"
@@ -18126,6 +18132,12 @@
       ],
       "highPoint": 1661
     },
+    "swiss-beatenberg-from-fischbalme": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 1139
+    },
     "swiss-bemont-from-bovernier": {
       "regions": [
         "CH-4112"
@@ -18151,6 +18163,26 @@
       ],
       "highPoint": 2422
     },
+    "swiss-blaseflue-from-waldhausern": {
+      "regions": [
+        "CH-1212",
+        "CH-9211"
+      ],
+      "highPoint": 1109
+    },
+    "swiss-bodeli-from-buetschli": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 996
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "regions": [
+        "CH-1242",
+        "CH-1243"
+      ],
+      "highPoint": 1645
+    },
     "swiss-bortelhuetten-from-wintrigmatta": {
       "regions": [
         "CH-4231"
@@ -18175,6 +18207,12 @@
         "CH-4122"
       ],
       "highPoint": 2361
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1129
     },
     "swiss-champex-ladray-champex-den-bas": {
       "regions": [
@@ -18295,6 +18333,19 @@
       ],
       "highPoint": 1538
     },
+    "swiss-feli-from-rutiplotsch": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 961
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "regions": [
+        "CH-1233",
+        "CH-1234"
+      ],
+      "highPoint": 1772
+    },
     "swiss-giw-gibidum-lake-loop": {
       "regions": [
         "CH-4221"
@@ -18319,6 +18370,13 @@
       ],
       "highPoint": 2463
     },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "regions": [
+        "CH-1242",
+        "CH-1243"
+      ],
+      "highPoint": 1953
+    },
     "swiss-gstaljini-from-gampel": {
       "regions": [
         "CH-4215"
@@ -18330,6 +18388,19 @@
         "CH-3112"
       ],
       "highPoint": 1330
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 1281
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "regions": [
+        "CH-1233",
+        "CH-1234"
+      ],
+      "highPoint": 1980
     },
     "swiss-habergschwand-from-fronalp": {
       "regions": [
@@ -18344,17 +18415,47 @@
       ],
       "highPoint": 2123
     },
+    "swiss-hasli-from-rickenbach": {
+      "regions": [
+        "CH-2133"
+      ],
+      "highPoint": 1117
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "regions": [
         "CH-3114"
       ],
       "highPoint": 1069
     },
+    "swiss-horbuelpass-from-suftene": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 1650
+    },
     "swiss-huttenberge-from-walenguflen": {
       "regions": [
         "CH-3223"
       ],
       "highPoint": 1031
+    },
+    "swiss-jetzloch-from-nuen": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1372
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 988
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "regions": [
+        "CH-1233"
+      ],
+      "highPoint": 2060
     },
     "swiss-l-affe-from-champex-lac": {
       "regions": [
@@ -18454,6 +18555,13 @@
       ],
       "highPoint": 1578
     },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "regions": [
+        "CH-1241",
+        "CH-1242"
+      ],
+      "highPoint": 2000
+    },
     "swiss-le-chateau-from-lac-des-toules": {
       "regions": [
         "CH-4113"
@@ -18516,6 +18624,18 @@
       ],
       "highPoint": 1310
     },
+    "swiss-lochegg-from-matt-schwandital": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1532
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1595
+    },
     "swiss-marecot-from-van-d-en-bas": {
       "regions": [
         "CH-1312",
@@ -18541,6 +18661,12 @@
       ],
       "highPoint": 2149
     },
+    "swiss-niesen-from-schwandegg": {
+      "regions": [
+        "CH-1226"
+      ],
+      "highPoint": 2310
+    },
     "swiss-ober-murtschen-from-merlen": {
       "regions": [
         "CH-3223"
@@ -18559,11 +18685,24 @@
       ],
       "highPoint": 1468
     },
+    "swiss-obstaldenegg-from-hasle": {
+      "regions": [
+        "CH-2112"
+      ],
+      "highPoint": 1085
+    },
     "swiss-obstock-from-facht": {
       "regions": [
         "CH-3111"
       ],
       "highPoint": 902
+    },
+    "swiss-obstock-from-filzbach": {
+      "regions": [
+        "CH-3111",
+        "CH-3223"
+      ],
+      "highPoint": 992
     },
     "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
       "regions": [
@@ -18608,17 +18747,42 @@
       ],
       "highPoint": 1523
     },
+    "swiss-pufel-from-wilerallmi": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 1307
+    },
     "swiss-quin-from-cabane-brunet": {
       "regions": [
         "CH-4116"
       ],
       "highPoint": 2228
     },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 976
+    },
     "swiss-riom-from-lai-barnagn": {
       "regions": [
         "CH-5232"
       ],
       "highPoint": 1258
+    },
+    "swiss-rolleren-from-mulenen": {
+      "regions": [
+        "CH-1226"
+      ],
+      "highPoint": 1361
+    },
+    "swiss-safierberg-from-turrahus": {
+      "regions": [
+        "CH-5214",
+        "CH-5223"
+      ],
+      "highPoint": 2474
     },
     "swiss-saillon-from-la-cleusette": {
       "regions": [
@@ -18644,11 +18808,24 @@
       ],
       "highPoint": 1785
     },
+    "swiss-saxetwald-from-ried": {
+      "regions": [
+        "CH-1233",
+        "CH-1241"
+      ],
+      "highPoint": 1080
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "regions": [
         "CH-5231"
       ],
       "highPoint": 1254
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "regions": [
+        "CH-1221"
+      ],
+      "highPoint": 1634
     },
     "swiss-schwandi-from-matt": {
       "regions": [
@@ -18681,6 +18858,38 @@
       ],
       "highPoint": 1986
     },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "regions": [
+        "CH-1233"
+      ],
+      "highPoint": 932
+    },
+    "swiss-steinboden-from-schwandi": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1470
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "regions": [
+        "CH-1226",
+        "CH-1231"
+      ],
+      "highPoint": 1175
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "regions": [
+        "CH-1221",
+        "CH-1226"
+      ],
+      "highPoint": 2317
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 972
+    },
     "swiss-tewaldji-from-saas-grund": {
       "regions": [
         "CH-4223"
@@ -18699,6 +18908,18 @@
       ],
       "highPoint": 2352
     },
+    "swiss-ueblenberg-from-frutigen": {
+      "regions": [
+        "CH-1226"
+      ],
+      "highPoint": 1264
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1665
+    },
     "swiss-varneralp-from-colombire": {
       "regions": [
         "CH-4121"
@@ -18716,6 +18937,24 @@
         "CH-4122"
       ],
       "highPoint": 1742
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1062
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1386
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1701
     },
     "swiss-wildspitz-from-halsegg": {
       "regions": [

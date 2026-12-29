@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Glassier, Ollomont, where waymarked path 5 starts": "Glassier, Ollomont, dove parte il sentiero 5",
   "Green pastures and wooded slopes below a jagged rocky ridge, with sun and cloud shadows": "Pascoli verdi e versanti boscosi sotto una cresta rocciosa frastagliata, tra sole e ombre di nuvole",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Glassier (Ollomont), at about 1,567 m; there is a car park. The red and white signs for waymarked path 5 start here.": "Parti da Glassier (Ollomont), a circa 1.567 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 5.",
   "Follow the signs for waymarked path 5 past Crottes, Les Balmes and Lombardin to Lacs des Thoules. Come back the same way.": "Segui i segnavia del sentiero 5 passando per Crottes, Les Balmes e Lombardin fino a Lacs des Thoules. Torna per la stessa via.",
   "Waymarked path 5 signs at Glassier; Crottes; Les Balmes; Lombardin; Lacs des Thoules; back the same way.": "Segnavia del sentiero 5 a Glassier; Crottes; Les Balmes; Lombardin; Lacs des Thoules; ritorno per la stessa via.",

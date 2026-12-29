@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Sondalo, where waymarked path 268 starts": "Sondalo, dove parte il sentiero 268",
   "Route map of Bonàsc from Sondalo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sondalo a Bonàsc: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sondalo, at about 880 m. The red and white signs for waymarked path 268 start here.": "Parti da Sondalo, a circa 880 m. Qui partono i segnavia bianco-rossi del sentiero 268.",
   "Follow the signs for waymarked path 268 past Chiesa di San Francesco, Muscet, Piaz de Fo and Fléscia to Bonàsc. Come back the same way.": "Segui i segnavia del sentiero 268 passando per Chiesa di San Francesco, Muscet, Piaz de Fo e Fléscia fino a Bonàsc. Torna per la stessa via.",
   "Waymarked path 268 signs at Sondalo; Chiesa di San Francesco; Muscet; Piaz de Fo; Fléscia; Bonàsc; back the same way.": "Segnavia del sentiero 268 a Sondalo; Chiesa di San Francesco; Muscet; Piaz de Fo; Fléscia; Bonàsc; ritorno per la stessa via.",

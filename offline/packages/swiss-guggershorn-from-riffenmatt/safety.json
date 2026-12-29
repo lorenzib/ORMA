@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-guggershorn-from-riffenmatt",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.8,
+    "ascentM": 333,
+    "highestPointM": 1281,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 32
+  },
+  "trailhead": {
+    "lat": 46.767161,
+    "lng": 7.351968,
+    "label": "Riffenmatt, Guggisberg, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Take the way down slowly, to spare your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Guggershorn from Riffenmatt": "Da Riffenmatt a Guggershorn",
+    "Riffenmatt, Guggisberg, where the waymarks start": "Riffenmatt, Guggisberg, dove partono i segnavia",
+    "Take the way down slowly, to spare your dog’s paws.": "Scendi con calma, per proteggere le zampe del cane."
+  }
+}

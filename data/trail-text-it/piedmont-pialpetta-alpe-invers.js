@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pialpetta, Groscavallo, where CAI path 321 starts": "Pialpetta, Groscavallo, dove parte il sentiero CAI 321",
   "A small white church on green mountain meadows below dark woods": "Una piccola chiesa bianca tra prati di montagna sotto boschi scuri",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pialpetta (Groscavallo), at about 1,075 m; there is a car park. The red and white signs for CAI path 321 start here.": "Parti da Pialpetta (Groscavallo), a circa 1.075 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 321.",
   "Follow the signs for CAI path 321 past Airetta and Madonna della Visitazione to Alpe Invers. Come back the same way.": "Segui i segnavia del sentiero CAI 321 passando per Airetta e Madonna della Visitazione fino all’Alpe Invers. Torna per la stessa via.",
   "CAI path 321 signs at Pialpetta; Airetta; Madonna della Visitazione; Alpe Invers; back the same way.": "Segnavia del sentiero CAI 321 a Pialpetta; Airetta; Madonna della Visitazione; Alpe Invers; ritorno per la stessa via.",

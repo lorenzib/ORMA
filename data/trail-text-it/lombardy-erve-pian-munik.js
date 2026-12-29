@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Erve, where waymarked path 801D starts": "Erve, dove parte il sentiero 801D",
   "Small waterfall flowing between large dark rocks into a pool": "Piccola cascata che scende tra grandi rocce scure in una pozza",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Erve, at about 573 m; there is a car park. The red and white signs for waymarked path 801D start here.": "Parti da Erve, a circa 573 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 801D.",
   "Follow the signs for waymarked path 801D past Chiesa della Beata Vergine di Lourdes to Pian Munik. Come back the same way.": "Segui i segnavia del sentiero 801D passando per Chiesa della Beata Vergine di Lourdes fino al Pian Munik. Torna per la stessa via.",
   "Waymarked path 801D signs at Erve; Chiesa della Beata Vergine di Lourdes; Pian Munik; back the same way.": "Segnavia del sentiero 801D a Erve; Chiesa della Beata Vergine di Lourdes; Pian Munik; ritorno per la stessa via.",

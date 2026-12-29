@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Genzana, Pontechianale, where waymarked path U55 starts": "Genzana, Pontechianale, dove parte il sentiero U55",
   "Route map of Grange del Rio from Genzana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Genzana alle Grange del Rio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Genzana (Pontechianale), at about 1,670 m. The red and white signs for waymarked path U55 start here.": "Parti da Genzana (Pontechianale), a circa 1.670 m. Qui partono i segnavia bianco-rossi del sentiero U55.",
   "Follow the signs for waymarked path U55 past Cappella dei Santi Rocco e Sebastiano and Rifugio Savigliano to Grange del Rio. Come back the same way.": "Segui i segnavia del sentiero U55 passando per Cappella dei Santi Rocco e Sebastiano e Rifugio Savigliano fino alle Grange del Rio. Torna per la stessa via.",
   "Waymarked path U55 signs at Genzana; Cappella dei Santi Rocco e Sebastiano; Rifugio Savigliano; Grange del Rio; back the same way.": "Segnavia del sentiero U55 a Genzana; Cappella dei Santi Rocco e Sebastiano; Rifugio Savigliano; Grange del Rio; ritorno per la stessa via.",

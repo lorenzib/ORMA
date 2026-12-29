@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Croisée, Sainte-Hélène-sur-Isère, where the waymarked path starts": "La Croisée, Sainte-Hélène-sur-Isère, dove parte il sentiero segnato",
   "Route map of Col de Charvan from La Croisée: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Croisée al Col de Charvan: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Croisée (Sainte-Hélène-sur-Isère), at about 1,825 m. The yellow waymarks for the waymarked path start here.": "Parti da La Croisée (Sainte-Hélène-sur-Isère), a circa 1.825 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de Charvan. The path climbs about 300 m to Col de Charvan, at about 2,129 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de Charvan. Si sale di circa 300 m fino al Col de Charvan, a circa 2.129 m. Torna per la stessa via.",
   "The waymarked path signs at La Croisée; Col de Charvan; back the same way.": "Segnavia del sentiero segnato a La Croisée; Col de Charvan; ritorno per la stessa via.",

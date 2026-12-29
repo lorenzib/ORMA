@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tellario, Pont Canavese, where CAI path 501 starts": "Tellario, Pont Canavese, dove parte il sentiero CAI 501",
   "Route map of Cappella di San Rocco from Tellario: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tellario alla Cappella di San Rocco: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Tellario (Pont Canavese), at about 456 m. The red and white signs for CAI path 501 start here.": "Parti da Tellario (Pont Canavese), a circa 456 m. Qui partono i segnavia bianco-rossi del sentiero CAI 501.",
   "Follow the signs for CAI path 501 to Cappella di San Rocco. Come back the same way.": "Segui i segnavia del sentiero CAI 501 fino alla Cappella di San Rocco. Torna per la stessa via.",
   "CAI path 501 signs at Tellario; Cappella di San Rocco; back the same way.": "Segnavia del sentiero CAI 501 a Tellario; Cappella di San Rocco; ritorno per la stessa via.",

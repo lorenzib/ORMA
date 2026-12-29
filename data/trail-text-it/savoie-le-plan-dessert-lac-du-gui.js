@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Le Plan Dessert, Notre-Dame-de-Bellecombe, where the waymarked path starts": "Le Plan Dessert, Notre-Dame-de-Bellecombe, dove parte il sentiero segnato",
   "Route map of Lac du Guï from Le Plan Dessert: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Plan Dessert al Lac du Guï: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Plan Dessert (Notre-Dame-de-Bellecombe), at about 1,497 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Plan Dessert (Notre-Dame-de-Bellecombe), a circa 1.497 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Lac du Plan Dessert and La ferme de Tournevent to Lac du Guï. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Lac du Plan Dessert e La ferme de Tournevent fino al Lac du Guï. Torna per la stessa via.",
   "The waymarked path signs at Le Plan Dessert; Lac du Plan Dessert; La ferme de Tournevent; Lac du Guï; back the same way.": "Segnavia del sentiero segnato a Le Plan Dessert; Lac du Plan Dessert; La ferme de Tournevent; Lac du Guï; ritorno per la stessa via.",

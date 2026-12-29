@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Bossoneis, Val della Torre, where waymarked path AC starts": "Bossoneis, Val della Torre, dove parte il sentiero AC",
   "A broad, rounded mountain with sparse trees, framed by green woods under a blue sky.": "Una montagna ampia e arrotondata con alberi radi, incorniciata da boschi verdi sotto un cielo blu.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bossoneis (Val della Torre), at about 617 m. The red and white signs for waymarked path AC start here.": "Parti da Bossoneis (Val della Torre), a circa 617 m. Qui partono i segnavia bianco-rossi del sentiero AC.",
   "Follow the signs for waymarked path AC past San Martino, Burlera, Ciaine and Case Fontanabruna to Bassa delle Sette. Come back the same way.": "Segui i segnavia del sentiero AC passando per San Martino, Burlera, Ciaine e Case Fontanabruna fino a Bassa delle Sette. Torna per la stessa via.",
   "Waymarked path AC signs at Bossoneis; San Martino; Burlera; Ciaine; Case Fontanabruna; Bassa delle Sette; back the same way.": "Segnavia del sentiero AC a Bossoneis; San Martino; Burlera; Ciaine; Case Fontanabruna; Bassa delle Sette; ritorno per la stessa via.",

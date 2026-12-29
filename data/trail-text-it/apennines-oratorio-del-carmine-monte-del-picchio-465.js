@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Oratorio del Carmine, Urbania, where waymarked path 465 starts": "Oratorio del Carmine, Urbania, dove parte il sentiero 465",
   "Route map of Monte del Picchio from Oratorio del Carmine: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Oratorio del Carmine al Monte del Picchio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Oratorio del Carmine (Urbania), at about 274 m. The red and white signs for waymarked path 465 start here.": "Parti dall’Oratorio del Carmine (Urbania), a circa 274 m. Qui partono i segnavia bianco-rossi del sentiero 465.",
   "Follow the signs for waymarked path 465 to Monte del Picchio. Come back the same way.": "Segui i segnavia del sentiero 465 fino al Monte del Picchio. Torna per la stessa via.",
   "Waymarked path 465 signs at Oratorio del Carmine; Monte del Picchio; back the same way.": "Segnavia del sentiero 465 all’Oratorio del Carmine; Monte del Picchio; ritorno per la stessa via.",

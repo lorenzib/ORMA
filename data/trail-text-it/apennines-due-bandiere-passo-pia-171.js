@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Due Bandiere, Travo, where waymarked path 171 starts": "Due Bandiere, Travo, dove parte il sentiero 171",
   "Route map of Passo Pia from Due Bandiere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Due Bandiere al Passo Pia: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Due Bandiere (Travo), at about 213 m. The red and white signs for waymarked path 171 start here.": "Parti da Due Bandiere (Travo), a circa 213 m. Qui partono i segnavia bianco-rossi del sentiero 171.",
   "Follow the signs for waymarked path 171 past Monte Martini to Passo Pia. Come back the same way.": "Segui i segnavia del sentiero 171 passando per Monte Martini fino al Passo Pia. Torna per la stessa via.",
   "Waymarked path 171 signs at Due Bandiere; Monte Martini; Passo Pia; back the same way.": "Segnavia del sentiero 171 a Due Bandiere; Monte Martini; Passo Pia; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "La Forcella, Introbio, where waymarked path 52 starts": "La Forcella, Introbio, dove parte il sentiero 52",
   "A narrow path along a steep green grassy ridge, with a signpost and clouds above": "Uno stretto sentiero lungo una ripida cresta erbosa verde, con un cartello e nuvole sopra",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Forcella (Introbio), at about 1,040 m. The red and white signs for waymarked path 52 start here.": "Parti da La Forcella (Introbio), a circa 1.040 m. Qui partono i segnavia bianco-rossi del sentiero 52.",
   "Follow the signs for waymarked path 52 to Alpe Agoredo. Come back the same way.": "Segui i segnavia del sentiero 52 fino all’Alpe Agoredo. Torna per la stessa via.",
   "Waymarked path 52 signs at La Forcella; Alpe Agoredo; back the same way.": "Segnavia del sentiero 52 a La Forcella; Alpe Agoredo; ritorno per la stessa via.",

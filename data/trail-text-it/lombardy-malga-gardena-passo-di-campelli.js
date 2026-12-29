@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Malga Gardena, Paisco Loveno, where waymarked path 162 starts": "Malga Gardena, Paisco Loveno, dove parte il sentiero 162",
   "Route map of Passo di Campelli from Malga Gardena: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Malga Gardena al Passo di Campelli: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Malga Gardena (Paisco Loveno), at about 1,286 m. The red and white signs for waymarked path 162 start here.": "Parti dalla Malga Gardena (Paisco Loveno), a circa 1.286 m. Qui partono i segnavia bianco-rossi del sentiero 162.",
   "Follow the signs for waymarked path 162 past Alpi Orobie Orientali and Passo del Giovetto to Passo di Campelli. Come back the same way.": "Segui i segnavia del sentiero 162 passando per Alpi Orobie Orientali e Passo del Giovetto fino al Passo di Campelli. Torna per la stessa via.",
   "Waymarked path 162 signs at Malga Gardena; Alpi Orobie Orientali; Passo del Giovetto; Passo di Campelli; back the same way.": "Segnavia del sentiero 162 alla Malga Gardena; Alpi Orobie Orientali; Passo del Giovetto; Passo di Campelli; ritorno per la stessa via.",

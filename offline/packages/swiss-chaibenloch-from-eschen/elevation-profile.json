@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-chaibenloch-from-eschen",
+  "distanceKm": 7.7,
+  "ascentM": 594,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 528
+    },
+    {
+      "km": 0.6,
+      "elev": 677
+    },
+    {
+      "km": 1.2,
+      "elev": 801
+    },
+    {
+      "km": 1.8,
+      "elev": 927
+    },
+    {
+      "km": 2.4,
+      "elev": 1007
+    },
+    {
+      "km": 3,
+      "elev": 1063
+    },
+    {
+      "km": 3.5,
+      "elev": 1091
+    },
+    {
+      "km": 3.9,
+      "elev": 1129
+    },
+    {
+      "km": 4,
+      "elev": 1113
+    },
+    {
+      "km": 4.6,
+      "elev": 1064
+    },
+    {
+      "km": 5.2,
+      "elev": 1036
+    },
+    {
+      "km": 5.8,
+      "elev": 969
+    },
+    {
+      "km": 6.4,
+      "elev": 860
+    },
+    {
+      "km": 6.9,
+      "elev": 700
+    },
+    {
+      "km": 7.5,
+      "elev": 592
+    },
+    {
+      "km": 7.7,
+      "elev": 528
+    }
+  ]
+}

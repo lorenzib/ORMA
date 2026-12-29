@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Limone Piemonte, where waymarked path L15 starts": "Limone Piemonte, dove parte il sentiero L15",
   "Route map of I laghetti from Limone Piemonte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Limone Piemonte ai laghetti: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Limone Piemonte, at about 1,014 m. The red and white signs for waymarked path L15 start here.": "Parti da Limone Piemonte, a circa 1.014 m. Qui partono i segnavia bianco-rossi del sentiero L15.",
   "Follow the signs for waymarked path L15 past Casali Brick, Maire Rocca Rossa and Maire della Valletta to I laghetti. Come back the same way.": "Segui i segnavia del sentiero L15 passando per Casali Brick, Maire Rocca Rossa e Maire della Valletta fino ai laghetti. Torna per la stessa via.",
   "Waymarked path L15 signs at Limone Piemonte; Casali Brick; Maire Rocca Rossa; Maire della Valletta; I laghetti; back the same way.": "Segnavia del sentiero L15 a Limone Piemonte; Casali Brick; Maire Rocca Rossa; Maire della Valletta; I laghetti; ritorno per la stessa via.",

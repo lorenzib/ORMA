@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Quarantola, where path 131A starts": "Quarantola, dove parte il sentiero 131A",
   "Route map of Quarantola to Monte Castellaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quarantola al Monte Castellaccio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Quarantola. Path 131A starts here: follow its red and white waymarks.": "Parti da Quarantola. Il sentiero 131A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 131A to Monte Castellaccio. Come back the same way.": "Segui i segnavia del sentiero 131A fino al Monte Castellaccio. Torna per la stessa via.",
   "Path 131A waymarks from Quarantola; Monte Castellaccio; back the same way.": "Segnavia del sentiero 131A da Quarantola; Monte Castellaccio; ritorno per la stessa via.",

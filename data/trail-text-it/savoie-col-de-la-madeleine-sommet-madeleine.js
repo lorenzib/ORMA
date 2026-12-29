@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Col de la Madeleine, La Léchère, where the waymarked path starts": "Col de la Madeleine, La Léchère, dove parte il sentiero segnato",
   "A grassy slope above a deep valley, with jagged rocky mountains on the left": "Un pendio erboso sopra una valle profonda, con montagne rocciose e frastagliate a sinistra",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Col de la Madeleine (La Léchère), at about 1,988 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dal Col de la Madeleine (La Léchère), a circa 1.988 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sommet Madeleine. The path climbs about 180 m to Sommet Madeleine, at about 2,167 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Sommet Madeleine. Si sale di circa 180 m fino al Sommet Madeleine, a circa 2.167 m. Torna per la stessa via.",
   "The waymarked path signs at Col de la Madeleine; Sommet Madeleine; back the same way.": "Segnavia del sentiero segnato al Col de la Madeleine; Sommet Madeleine; ritorno per la stessa via.",

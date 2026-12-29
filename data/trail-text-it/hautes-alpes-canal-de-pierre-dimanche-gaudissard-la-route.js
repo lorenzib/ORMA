@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Canal de Pierre Dimanche, Molines-en-Queyras, where the waymarked path starts": "Canal de Pierre Dimanche, Molines-en-Queyras, dove parte il sentiero segnato",
   "Route map of Gaudissard La Route from Canal de Pierre Dimanche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Canal de Pierre Dimanche a Gaudissard La Route: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Canal de Pierre Dimanche (Molines-en-Queyras), at about 1,859 m. The yellow waymarks for the waymarked path start here.": "Parti da Canal de Pierre Dimanche (Molines-en-Queyras), a circa 1.859 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Gaudissard La Route. The path keeps roughly level to Gaudissard La Route, at about 1,856 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Gaudissard La Route. Il percorso resta più o meno in quota fino a Gaudissard La Route, a circa 1.856 m. Torna per la stessa via.",
   "The waymarked path signs at Canal de Pierre Dimanche; Gaudissard La Route; back the same way.": "Segnavia del sentiero segnato a Canal de Pierre Dimanche; Gaudissard La Route; ritorno per la stessa via.",

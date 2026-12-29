@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Arosa, where the waymarks start": "Arosa, dove partono i segnavia",
   "Green alpine pastures and a few conifers, with a row of grey rocky mountains behind": "Verdi pascoli alpini e qualche abete, con una fila di montagne rocciose grigie sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Arosa, at about 1,738 m; there is a car park nearby. The train stop “Arosa” is about 100 m away. The yellow and white-red-white waymarks start here.": "Parti da Arosa, a circa 1.738 m; c’è un parcheggio vicino. La fermata del treno “Arosa” è a circa 100 m. Qui partono i segnavia gialli e bianco-rosso-bianchi.",
   "Follow the waymarks across open slopes and pastures, past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, and round back to Arosa.": "Segui i segnavia su pendii aperti e pascoli, passando per Maran, Prätschalp, Rot Tritt, Ochsenalp e Scheidegg, e torna ad Arosa.",
   "Waymarks at Arosa; Maran; Prätschalp; Rot Tritt; Ochsenalp; Scheidegg; back to Arosa.": "Segnavia ad Arosa; Maran; Prätschalp; Rot Tritt; Ochsenalp; Scheidegg; ritorno ad Arosa.",

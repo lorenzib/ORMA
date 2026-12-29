@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Staffal, Gressoney-La-Trinité, where waymarked path 8 starts": "Staffal, Gressoney-La-Trinité, dove parte il sentiero 8",
   "Route map of Sitte from Staffal: its line and its climb, drawn by ORMA": "Mappa del percorso Da Staffal a Sitte: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Staffal (Gressoney-La-Trinité), at about 1,823 m; there is a car park. The red and white signs for waymarked path 8 start here.": "Parti da Staffal (Gressoney-La-Trinité), a circa 1.823 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 past Batt to Sitte. Come back the same way.": "Segui i segnavia del sentiero 8 passando per Batt fino a Sitte. Torna per la stessa via.",
   "Waymarked path 8 signs at Staffal; Batt; Sitte; back the same way.": "Segnavia del sentiero 8 a Staffal; Batt; Sitte; ritorno per la stessa via.",

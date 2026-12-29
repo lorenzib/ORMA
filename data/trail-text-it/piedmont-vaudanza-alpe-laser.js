@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Vaudanza, Traversella, where waymarked path 756 starts": "Vaudanza, Traversella, dove parte il sentiero 756",
   "Route map of Alpe Laser from Vaudanza: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vaudanza all’Alpe Laser: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vaudanza (Traversella), at about 1,184 m; there is a car park. The red and white signs for waymarked path 756 start here.": "Parti da Vaudanza (Traversella), a circa 1.184 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 756.",
   "Follow the signs for waymarked path 756 past Contessa Ricardi and Fraschella to Alpe Laser. Come back the same way.": "Segui i segnavia del sentiero 756 passando per Contessa Ricardi e Fraschella fino all’Alpe Laser. Torna per la stessa via.",
   "Waymarked path 756 signs at Vaudanza; Contessa Ricardi; Fraschella; Alpe Laser; back the same way.": "Segnavia del sentiero 756 a Vaudanza; Contessa Ricardi; Fraschella; Alpe Laser; ritorno per la stessa via.",

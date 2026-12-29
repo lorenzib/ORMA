@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Lorentino, Calolziocorte, where waymarked path 812 starts": "Lorentino, Calolziocorte, dove parte il sentiero 812",
   "A pale country chapel on grass below a steep, thickly wooded hill": "Una chiara chiesetta di campagna sull’erba, sotto un ripido monte coperto di boschi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lorentino (Calolziocorte), at about 371 m. The red and white signs for waymarked path 812 start here.": "Parti da Lorentino (Calolziocorte), a circa 371 m. Qui partono i segnavia bianco-rossi del sentiero 812.",
   "Follow the signs for waymarked path 812 past Carenno, Oratorio di San Domenico and Baitello Del Genepì to Passo della Pertulena. Come back the same way.": "Segui i segnavia del sentiero 812 passando per Carenno, Oratorio di San Domenico e Baitello Del Genepì fino al Passo della Pertulena. Torna per la stessa via.",
   "Waymarked path 812 signs at Lorentino; Carenno; Oratorio di San Domenico; Baitello Del Genepì; Passo della Pertulena; back the same way.": "Segnavia del sentiero 812 a Lorentino; Carenno; Oratorio di San Domenico; Baitello Del Genepì; Passo della Pertulena; ritorno per la stessa via.",

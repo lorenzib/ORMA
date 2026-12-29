@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Chiappi, Castelmagno, where waymarked path R05 starts": "Chiappi, Castelmagno, dove parte il sentiero R05",
   "Two clusters of stone houses on a green mountainside with meadows and scattered trees.": "Due gruppi di case in pietra su un versante verde con prati e alberi sparsi.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiappi (Castelmagno), at about 1,633 m. The red and white signs for waymarked path R05 start here.": "Parti da Chiappi (Castelmagno), a circa 1.633 m. Qui partono i segnavia bianco-rossi del sentiero R05.",
   "Follow the signs for waymarked path R05 to Colle Viribianc. Come back the same way.": "Segui i segnavia del sentiero R05 fino al Colle Viribianc. Torna per la stessa via.",
   "Waymarked path R05 signs at Chiappi; Colle Viribianc; back the same way.": "Segnavia del sentiero R05 a Chiappi; Colle Viribianc; ritorno per la stessa via.",

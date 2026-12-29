@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Montroz, Cogne, where waymarked path 9 starts": "Montroz, Cogne, dove parte il sentiero 9",
   "Cogne and the flat Sant'Orso meadow far below, with the Gran Paradiso glaciers on the horizon": "Cogne e il prato di Sant'Orso molto più in basso, con i ghiacciai del Gran Paradiso all'orizzonte",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Montroz (Cogne), at about 1,686 m. The red and white signs for waymarked path 9 start here.": "Parti da Montroz (Cogne), a circa 1.686 m. Qui partono i segnavia bianco-rossi del sentiero 9.",
   "Follow the signs for waymarked path 9 past Cappella di Montroz and Costa del Pino to Colonna. Come back the same way.": "Segui i segnavia del sentiero 9 passando per Cappella di Montroz e Costa del Pino fino a Colonna. Torna per la stessa via.",
   "Waymarked path 9 signs at Montroz; Cappella di Montroz; Costa del Pino; Colonna; back the same way.": "Segnavia del sentiero 9 a Montroz; Cappella di Montroz; Costa del Pino; Colonna; ritorno per la stessa via.",

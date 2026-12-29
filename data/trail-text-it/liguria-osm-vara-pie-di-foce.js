@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Pie’ di Foce, where path 262 starts": "Pie’ di Foce, dove parte il sentiero 262",
   "A village on a green hilltop, with mountains behind": "Un paese in cima a una collina verde, con montagne dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pie’ di Foce. Path 262 starts here. It is not waymarked: follow the line on the map.": "Parti da Pie’ di Foce. Il sentiero 262 parte da qui. Non è segnalato: segui la linea sulla mappa.",
   "Follow path 262 on the map to Vara. Come back the same way.": "Segui sulla mappa il sentiero 262 fino a Vara. Torna per la stessa via.",
   "Path 262 from Pie’ di Foce; Vara; back the same way.": "Sentiero 262 da Pie’ di Foce; Vara; ritorno per la stessa via.",

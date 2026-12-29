@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Moia Rotonda, Colleretto Castelnuovo, where waymarked path 911 starts": "Moia Rotonda, Colleretto Castelnuovo, dove parte il sentiero 911",
   "Route map of Alpe Frera from Moia Rotonda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Moia Rotonda all’Alpe Frera: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Moia Rotonda (Colleretto Castelnuovo), at about 1,298 m. The red and white signs for waymarked path 911 start here.": "Parti da Moia Rotonda (Colleretto Castelnuovo), a circa 1.298 m. Qui partono i segnavia bianco-rossi del sentiero 911.",
   "Follow the signs for waymarked path 911 past Traversata, Vallosssera, Capannone and Frera to Alpe Frera. Come back the same way.": "Segui i segnavia del sentiero 911 passando per Traversata, Vallosssera, Capannone e Frera fino all’Alpe Frera. Torna per la stessa via.",
   "Waymarked path 911 signs at Moia Rotonda; Traversata; Vallosssera; Capannone; Frera; Alpe Frera; back the same way.": "Segnavia del sentiero 911 a Moia Rotonda; Traversata; Vallosssera; Capannone; Frera; Alpe Frera; ritorno per la stessa via.",

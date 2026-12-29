@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Caiasco, Dosso del Liro, where the waymarked path starts": "Caiasco, Dosso del Liro, dove parte il sentiero segnato",
   "Patches of mist drift across green mountain slopes under a cloudy sky.": "Banchi di nebbia attraversano versanti verdi sotto un cielo nuvoloso.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Caiasco (Dosso del Liro), at about 995 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Caiasco (Dosso del Liro), a circa 995 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Sciresa, Cucchetta, Curtvegia and Alpe Madri - Alpe Magiam to Alpe Magiam - Alpe Caurga. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Sciresa, Cucchetta, Curtvegia e Alpe Madri - Alpe Magiam fino all’Alpe Magiam - Alpe Caurga. Torna per la stessa via.",
   "The waymarked path signs at Caiasco; Sciresa; Cucchetta; Curtvegia; Alpe Madri - Alpe Magiam; Alpe Magiam - Alpe Caurga; back the same way.": "Segnavia del sentiero segnato a Caiasco; Sciresa; Cucchetta; Curtvegia; Alpe Madri - Alpe Magiam; Alpe Magiam - Alpe Caurga; ritorno per la stessa via.",

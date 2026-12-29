@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Quarti, Frabosa Sottana, where waymarked path F15 starts": "Quarti, Frabosa Sottana, dove parte il sentiero F15",
   "Route map of Sella del Gavo from Quarti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quarti alla Sella del Gavo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Quarti (Frabosa Sottana), at about 1,386 m. The red and white signs for waymarked path F15 start here.": "Parti da Quarti (Frabosa Sottana), a circa 1.386 m. Qui partono i segnavia bianco-rossi del sentiero F15.",
   "Follow the signs for waymarked path F15 past Sella la Comuna and La Comuna to Sella del Gavo. Come back the same way.": "Segui i segnavia del sentiero F15 passando per Sella la Comuna e La Comuna fino alla Sella del Gavo. Torna per la stessa via.",
   "Waymarked path F15 signs at Quarti; Sella la Comuna; La Comuna; Sella del Gavo; back the same way.": "Segnavia del sentiero F15 a Quarti; Sella la Comuna; La Comuna; Sella del Gavo; ritorno per la stessa via.",

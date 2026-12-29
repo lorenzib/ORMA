@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Resacco, Donato, where waymarked path B30 starts": "Resacco, Donato, dove parte il sentiero B30",
   "Route map of Rifugio Alpe Cavanna from Resacco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Resacco al Rifugio Alpe Cavanna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Resacco (Donato), at about 931 m. The red and white signs for waymarked path B30 start here.": "Parti da Resacco (Donato), a circa 931 m. Qui partono i segnavia bianco-rossi del sentiero B30.",
   "Follow the signs for waymarked path B30 past La Cà and Belvedere to Rifugio Alpe Cavanna. Come back the same way.": "Segui i segnavia del sentiero B30 passando per La Cà e Belvedere fino al Rifugio Alpe Cavanna. Torna per la stessa via.",
   "Waymarked path B30 signs at Resacco; La Cà; Belvedere; Rifugio Alpe Cavanna; back the same way.": "Segnavia del sentiero B30 a Resacco; La Cà; Belvedere; Rifugio Alpe Cavanna; ritorno per la stessa via.",

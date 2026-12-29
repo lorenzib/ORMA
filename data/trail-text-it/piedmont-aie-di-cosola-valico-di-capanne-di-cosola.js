@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Aie di Cosola, Cabella Ligure, where waymarked path 226 starts": "Aie di Cosola, Cabella Ligure, dove parte il sentiero 226",
   "Route map of Valico di Capanne di Cosola from Aie di Cosola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Aie di Cosola a Valico di Capanne di Cosola: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Aie di Cosola (Cabella Ligure), at about 991 m. The red and white signs for waymarked path 226 start here.": "Parti da Aie di Cosola (Cabella Ligure), a circa 991 m. Qui partono i segnavia bianco-rossi del sentiero 226.",
   "Follow the signs for waymarked path 226 to Valico di Capanne di Cosola. Come back the same way.": "Segui i segnavia del sentiero 226 fino a Valico di Capanne di Cosola. Torna per la stessa via.",
   "Waymarked path 226 signs at Aie di Cosola; Valico di Capanne di Cosola; back the same way.": "Segnavia del sentiero 226 ad Aie di Cosola; Valico di Capanne di Cosola; ritorno per la stessa via.",

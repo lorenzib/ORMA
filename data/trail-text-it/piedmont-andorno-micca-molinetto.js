@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Andorno Micca, where waymarked path E09A starts": "Andorno Micca, dove parte il sentiero E09A",
   "Route map of Molinetto from Andorno Micca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Andorno Micca a Molinetto: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Andorno Micca, at about 568 m. The red and white signs for waymarked path E09A start here.": "Parti da Andorno Micca, a circa 568 m. Qui partono i segnavia bianco-rossi del sentiero E09A.",
   "Follow the signs for waymarked path E09A to Molinetto. Come back the same way.": "Segui i segnavia del sentiero E09A fino a Molinetto. Torna per la stessa via.",
   "Waymarked path E09A signs at Andorno Micca; Molinetto; back the same way.": "Segnavia del sentiero E09A ad Andorno Micca; Molinetto; ritorno per la stessa via.",

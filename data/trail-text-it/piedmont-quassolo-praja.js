@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Quassolo, where waymarked path 811 starts": "Quassolo, dove parte il sentiero 811",
   "Red roofs and a church above a river and a wide green plain": "Tetti rossi e una chiesa sopra un fiume e un’ampia pianura verde",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Quassolo, at about 263 m. The red and white signs for waymarked path 811 start here.": "Parti da Quassolo, a circa 263 m. Qui partono i segnavia bianco-rossi del sentiero 811.",
   "Follow the signs for waymarked path 811 past Scarola to Praja. Come back the same way.": "Segui i segnavia del sentiero 811 passando per Scarola fino a Praja. Torna per la stessa via.",
   "Waymarked path 811 signs at Quassolo; Scarola; Praja; back the same way.": "Segnavia del sentiero 811 a Quassolo; Scarola; Praja; ritorno per la stessa via.",

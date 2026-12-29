@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pagnano, Asso, where waymarked path 343 starts": "Pagnano, Asso, dove parte il sentiero 343",
   "A sloping green meadow with trees, village roofs below and wooded mountains behind under a blue sky": "Un prato verde in pendio con alberi, tetti di paese più in basso e monti boscosi sullo sfondo sotto un cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pagnano (Asso), at about 516 m; there is a car park. The red and white signs for waymarked path 343 start here.": "Parti da Pagnano (Asso), a circa 516 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 343.",
   "Follow the signs for waymarked path 343 past Cà Nova, Rezzago and Santa Maria Nascente to Chiesetta della Buona Morte. Come back the same way.": "Segui i segnavia del sentiero 343 passando per Cà Nova, Rezzago e Santa Maria Nascente fino alla Chiesetta della Buona Morte. Torna per la stessa via.",
   "Waymarked path 343 signs at Pagnano; Cà Nova; Rezzago; Santa Maria Nascente; Chiesetta della Buona Morte; back the same way.": "Segnavia del sentiero 343 a Pagnano; Cà Nova; Rezzago; Santa Maria Nascente; Chiesetta della Buona Morte; ritorno per la stessa via.",

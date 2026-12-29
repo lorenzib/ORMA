@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Crosasso, Monterosso Grana, where waymarked path R03 starts": "Crosasso, Monterosso Grana, dove parte il sentiero R03",
   "Route map of Bivacco Rousset from Crosasso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crosasso al Bivacco Rousset: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Crosasso (Monterosso Grana), at about 1,300 m. The red and white signs for waymarked path R03 start here.": "Parti da Crosasso (Monterosso Grana), a circa 1.300 m. Qui partono i segnavia bianco-rossi del sentiero R03.",
   "Follow the signs for waymarked path R03 to Bivacco Rousset. Come back the same way.": "Segui i segnavia del sentiero R03 fino al Bivacco Rousset. Torna per la stessa via.",
   "Waymarked path R03 signs at Crosasso; Bivacco Rousset; back the same way.": "Segnavia del sentiero R03 a Crosasso; Bivacco Rousset; ritorno per la stessa via.",

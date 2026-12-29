@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "L'Arset Damon, Nus, where waymarked path 14 starts": "L'Arset Damon, Nus, dove parte il sentiero 14",
   "Route map of Cappella Champlaisant from L'Arset Damon: its line and its climb, drawn by ORMA": "Mappa del percorso Da L'Arset Damon alla Cappella Champlaisant: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at L'Arset Damon (Nus), at about 1,908 m. The red and white signs for waymarked path 14 start here.": "Parti da L'Arset Damon (Nus), a circa 1.908 m. Qui partono i segnavia bianco-rossi del sentiero 14.",
   "Follow the signs for waymarked path 14 past Porliod, L'Arset Desot, Alpe La Nouva and Champ Combre to Cappella Champlaisant. Come back the same way.": "Segui i segnavia del sentiero 14 passando per Porliod, L'Arset Desot, Alpe La Nouva e Champ Combre fino alla Cappella Champlaisant. Torna per la stessa via.",
   "Waymarked path 14 signs at L'Arset Damon; Porliod; L'Arset Desot; Alpe La Nouva; Champ Combre; Cappella Champlaisant; back the same way.": "Segnavia del sentiero 14 a L'Arset Damon; Porliod; L'Arset Desot; Alpe La Nouva; Champ Combre; Cappella Champlaisant; ritorno per la stessa via.",

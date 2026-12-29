@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Violan, Saint-Vincent, where waymarked path 1 starts": "Violan, Saint-Vincent, dove parte il sentiero 1",
   "Route map of Pradiran from Violan: its line and its climb, drawn by ORMA": "Mappa del percorso Da Violan a Pradiran: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Violan (Saint-Vincent), at about 616 m; there is a car park. The red and white signs for waymarked path 1 start here.": "Parti da Violan (Saint-Vincent), a circa 616 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Clapéon, Diseille, Chapelle de Saint Jacques and Pradiran-Gorris to Pradiran. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Clapéon, Diseille, Chapelle de Saint Jacques e Pradiran-Gorris fino a Pradiran. Torna per la stessa via.",
   "Waymarked path 1 signs at Violan; Clapéon; Diseille; Chapelle de Saint Jacques; Pradiran-Gorris; Pradiran; back the same way.": "Segnavia del sentiero 1 a Violan; Clapéon; Diseille; Chapelle de Saint Jacques; Pradiran-Gorris; Pradiran; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Milani, Forno Canavese, where CAI path 401 starts": "Milani, Forno Canavese, dove parte il sentiero CAI 401",
   "Route map of Pian di Bensi from Milani: its line and its climb, drawn by ORMA": "Mappa del percorso Da Milani al Pian di Bensi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Milani (Forno Canavese), at about 900 m; there is a car park. The red and white signs for CAI path 401 start here.": "Parti da Milani (Forno Canavese), a circa 900 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 401.",
   "Follow the signs for CAI path 401 past Santuario dei Milani, Fontana della Vecchia and Alpe Cont to Pian di Bensi. Come back the same way.": "Segui i segnavia del sentiero CAI 401 passando per Santuario dei Milani, Fontana della Vecchia e Alpe Cont fino al Pian di Bensi. Torna per la stessa via.",
   "CAI path 401 signs at Milani; Santuario dei Milani; Fontana della Vecchia; Alpe Cont; Pian di Bensi; back the same way.": "Segnavia del sentiero CAI 401 a Milani; Santuario dei Milani; Fontana della Vecchia; Alpe Cont; Pian di Bensi; ritorno per la stessa via.",

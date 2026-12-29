@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bagni, Netro, where waymarked path B15 starts": "Bagni, Netro, dove parte il sentiero B15",
   "Route map of Santuario di Graglia from Bagni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bagni al Santuario di Graglia: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bagni (Netro), at about 774 m. The red and white signs for waymarked path B15 start here.": "Parti da Bagni (Netro), a circa 774 m. Qui partono i segnavia bianco-rossi del sentiero B15.",
   "Follow the signs for waymarked path B15 past Casale Campiglie to Santuario di Graglia. Come back the same way.": "Segui i segnavia del sentiero B15 passando per Casale Campiglie fino al Santuario di Graglia. Torna per la stessa via.",
   "Waymarked path B15 signs at Bagni; Casale Campiglie; Santuario di Graglia; back the same way.": "Segnavia del sentiero B15 a Bagni; Casale Campiglie; Santuario di Graglia; ritorno per la stessa via.",

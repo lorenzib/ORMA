@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Suretta, Madesimo, where waymarked path N511 starts": "Suretta, Madesimo, dove parte il sentiero N511",
   "A mountain lake between green pasture and a rocky slope with a few patches of snow.": "Un lago di montagna tra pascoli verdi e un versante roccioso con qualche chiazza di neve.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Suretta (Madesimo), at about 1,897 m; there is a car park. The red and white signs for waymarked path N511 start here.": "Parti da Suretta (Madesimo), a circa 1.897 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero N511.",
   "Follow the signs for waymarked path N511 past Lago di Emet to Passo di Emet. Come back the same way.": "Segui i segnavia del sentiero N511 passando per Lago di Emet fino al Passo di Emet. Torna per la stessa via.",
   "Waymarked path N511 signs at Suretta; Lago di Emet; Passo di Emet; back the same way.": "Segnavia del sentiero N511 a Suretta; Lago di Emet; Passo di Emet; ritorno per la stessa via.",

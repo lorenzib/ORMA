@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Eygliers, Aiguilles, where the waymarked path starts": "Les Eygliers, Aiguilles, dove parte il sentiero segnato",
   "Route map of La Pause from Les Eygliers: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Eygliers a La Pause: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Eygliers (Aiguilles), at about 1,966 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Eygliers (Aiguilles), a circa 1.966 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Pause. The path drops about 260 m to La Pause, at about 1,701 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Pause. Si scende di circa 260 m fino a La Pause, a circa 1.701 m. Torna per la stessa via.",
   "The waymarked path signs at Les Eygliers; La Pause; back the same way.": "Segnavia del sentiero segnato a Les Eygliers; La Pause; ritorno per la stessa via.",

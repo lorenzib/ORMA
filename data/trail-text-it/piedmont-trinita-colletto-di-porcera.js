@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Trinità, Entracque, where waymarked path M04 starts": "Trinità, Entracque, dove parte il sentiero M04",
   "Route map of Colletto di Porcera from Trinità: its line and its climb, drawn by ORMA": "Mappa del percorso Da Trinità al Colletto di Porcera: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Trinità (Entracque), at about 1,098 m. The red and white signs for waymarked path M04 start here.": "Parti da Trinità (Entracque), a circa 1.098 m. Qui partono i segnavia bianco-rossi del sentiero M04.",
   "Follow the signs for waymarked path M04 to Colletto di Porcera. Come back the same way.": "Segui i segnavia del sentiero M04 fino al Colletto di Porcera. Torna per la stessa via.",
   "Waymarked path M04 signs at Trinità; Colletto di Porcera; back the same way.": "Segnavia del sentiero M04 a Trinità; Colletto di Porcera; ritorno per la stessa via.",

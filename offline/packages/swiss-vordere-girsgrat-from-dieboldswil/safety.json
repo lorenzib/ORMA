@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-vordere-girsgrat-from-dieboldswil",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 341,
+    "highestPointM": 1062,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 46.894322,
+    "lng": 7.784605,
+    "label": "Dieboldswil, Eggiwil, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Take the way down slowly, to spare your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vordere Girsgrat from Dieboldswil": "Da Dieboldswil a Vordere Girsgrat",
+    "Dieboldswil, Eggiwil, where the waymarks start": "Dieboldswil, Eggiwil, dove partono i segnavia",
+    "Take the way down slowly, to spare your dog’s paws.": "Scendi con calma, per proteggere le zampe del cane."
+  }
+}

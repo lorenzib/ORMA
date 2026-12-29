@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Rovera, Foppolo, where CAI path 202 starts": "Rovera, Foppolo, dove parte il sentiero CAI 202",
   "Small wooden shrine on rock in an open mountain valley under a blue sky": "Piccola edicola in legno su roccia in un’aperta valle di montagna sotto un cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rovera (Foppolo), at about 1,675 m; there is a car park. The red and white signs for CAI path 202 start here.": "Parti da Rovera (Foppolo), a circa 1.675 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 202.",
   "Follow the signs for CAI path 202 past Ronchello and Passo Dordona to Lago Dordona. Come back the same way.": "Segui i segnavia del sentiero CAI 202 passando per Ronchello e Passo Dordona fino al Lago Dordona. Torna per la stessa via.",
   "CAI path 202 signs at Rovera; Ronchello; Passo Dordona; Lago Dordona; back the same way.": "Segnavia del sentiero CAI 202 a Rovera; Ronchello; Passo Dordona; Lago Dordona; ritorno per la stessa via.",

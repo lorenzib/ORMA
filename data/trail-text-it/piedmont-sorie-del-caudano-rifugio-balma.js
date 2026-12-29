@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Sorie del Caudano, Frabosa Sottana, where waymarked path F05A starts": "Sorie del Caudano, Frabosa Sottana, dove parte il sentiero F05A",
   "Route map of Rifugio Balma from Sorie del Caudano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sorie del Caudano al Rifugio Balma: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sorie del Caudano (Frabosa Sottana), at about 1,558 m. The red and white signs for waymarked path F05A start here.": "Parti da Sorie del Caudano (Frabosa Sottana), a circa 1.558 m. Qui partono i segnavia bianco-rossi del sentiero F05A.",
   "Follow the signs for waymarked path F05A past Sella del Gavo to Rifugio Balma. Come back the same way.": "Segui i segnavia del sentiero F05A passando per Sella del Gavo fino al Rifugio Balma. Torna per la stessa via.",
   "Waymarked path F05A signs at Sorie del Caudano; Sella del Gavo; Rifugio Balma; back the same way.": "Segnavia del sentiero F05A a Sorie del Caudano; Sella del Gavo; Rifugio Balma; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Favaro, Biella, where waymarked path C26 starts": "Favaro, Biella, dove parte il sentiero C26",
   "A hamlet with a bell tower in sunlight below a dark wooded slope": "Una borgata con un campanile al sole sotto un versante boscoso scuro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Favaro (Biella), at about 762 m; there is a car park. The red and white signs for waymarked path C26 start here.": "Parti da Favaro (Biella), a circa 762 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero C26.",
   "Follow the signs for waymarked path C26 to Chiavolino. Come back the same way.": "Segui i segnavia del sentiero C26 fino a Chiavolino. Torna per la stessa via.",
   "Waymarked path C26 signs at Favaro; Chiavolino; back the same way.": "Segnavia del sentiero C26 a Favaro; Chiavolino; ritorno per la stessa via.",

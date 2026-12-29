@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Au Teu, Notre-Dame-de-Bellecombe, where the waymarked path starts": "Au Teu, Notre-Dame-de-Bellecombe, dove parte il sentiero segnato",
   "Snowy peaks of the Mont Blanc range above a turquoise mountain reservoir and green pastures": "Cime innevate del massiccio del Monte Bianco sopra un bacino turchese e pascoli verdi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Au Teu (Notre-Dame-de-Bellecombe), at about 1,327 m. The yellow waymarks for the waymarked path start here.": "Parti da Au Teu (Notre-Dame-de-Bellecombe), a circa 1.327 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Ébranchets and La Thuile to A la Bale. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Ébranchets e La Thuile fino ad A la Bale. Torna per la stessa via.",
   "The waymarked path signs at Au Teu; Les Ébranchets; La Thuile; A la Bale; back the same way.": "Segnavia del sentiero segnato ad Au Teu; Les Ébranchets; La Thuile; A la Bale; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Ampaillan, Charvensod, where waymarked path 14M starts": "Ampaillan, Charvensod, dove parte il sentiero 14M",
   "The houses of Charvensod spread on a green slope, with wooded mountainsides rising behind": "Le case di Charvensod sparse su un pendio verde, con versanti boscosi che salgono alle spalle",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ampaillan (Charvensod), at about 735 m. The red and white signs for waymarked path 14M start here.": "Parti da Ampaillan (Charvensod), a circa 735 m. Qui partono i segnavia bianco-rossi del sentiero 14M.",
   "Follow the signs for waymarked path 14M to Sainte-Colombe. Come back the same way.": "Segui i segnavia del sentiero 14M fino a Sainte-Colombe. Torna per la stessa via.",
   "Waymarked path 14M signs at Ampaillan; Sainte-Colombe; back the same way.": "Segnavia del sentiero 14M ad Ampaillan; Sainte-Colombe; ritorno per la stessa via.",

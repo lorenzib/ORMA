@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Aimoni, Ormea, where waymarked path A21 starts": "Aimoni, Ormea, dove parte il sentiero A21",
   "Route map of Rifugio Quarzina from Aimoni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Aimoni al Rifugio Quarzina: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Aimoni (Ormea), at about 1,118 m. The red and white signs for waymarked path A21 start here.": "Parti da Aimoni (Ormea), a circa 1.118 m. Qui partono i segnavia bianco-rossi del sentiero A21.",
   "Follow the signs for waymarked path A21 past Pian della Morra and Brignacchi to Rifugio Quarzina. Come back the same way.": "Segui i segnavia del sentiero A21 passando per Pian della Morra e Brignacchi fino al Rifugio Quarzina. Torna per la stessa via.",
   "Waymarked path A21 signs at Aimoni; Pian della Morra; Brignacchi; Rifugio Quarzina; back the same way.": "Segnavia del sentiero A21 ad Aimoni; Pian della Morra; Brignacchi; Rifugio Quarzina; ritorno per la stessa via.",

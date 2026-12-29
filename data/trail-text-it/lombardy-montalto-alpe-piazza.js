@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Montalto, Montemezzo, where the waymarked path starts": "Montalto, Montemezzo, dove parte il sentiero segnato",
   "The north end of Lake Como and its plain far below, with the pointed Monte Legnone rising behind": "L'estremità nord del Lago di Como e la sua piana molto più in basso, con la cima aguzza del Legnone alle spalle",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Montalto (Montemezzo), at about 1,028 m. The red and white signs for the waymarked path start here.": "Parti da Montalto (Montemezzo), a circa 1.028 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Alpe Zocca to Alpe Piazza. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alpe Zocca fino all’Alpe Piazza. Torna per la stessa via.",
   "The waymarked path signs at Montalto; Alpe Zocca; Alpe Piazza; back the same way.": "Segnavia del sentiero segnato a Montalto; Alpe Zocca; Alpe Piazza; ritorno per la stessa via.",

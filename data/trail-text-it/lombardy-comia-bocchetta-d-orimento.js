@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Comia, Centro Valle Intelvi, where waymarked path 950 starts": "Comia, Centro Valle Intelvi, dove parte il sentiero 950",
   "Dry summer meadows with a small pond, scattered trees and wooded hills": "Prati estivi con un piccolo stagno, alberi sparsi e colline boscose",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Comia (Centro Valle Intelvi), at about 740 m. The red and white signs for waymarked path 950 start here.": "Parti da Comia (Centro Valle Intelvi), a circa 740 m. Qui partono i segnavia bianco-rossi del sentiero 950.",
   "Follow the signs for waymarked path 950 past Alpe Grande to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero 950 passando per Alpe Grande fino alla Bocchetta d'Orimento. Torna per la stessa via.",
   "Waymarked path 950 signs at Comia; Alpe Grande; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero 950 a Comia; Alpe Grande; Bocchetta d'Orimento; ritorno per la stessa via.",

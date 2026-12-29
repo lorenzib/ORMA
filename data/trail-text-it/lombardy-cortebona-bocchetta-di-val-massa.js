@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Cortebona, Vione, where waymarked path 168 starts": "Cortebona, Vione, dove parte il sentiero 168",
   "A gravel track between a wooden fence and a stone hut, through a green larch wood": "Una strada sterrata tra una staccionata di legno e una baita in pietra, in un verde bosco di larici",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cortebona (Vione), at about 1,761 m; there is a car park. The red and white signs for waymarked path 168 start here.": "Parti da Cortebona (Vione), a circa 1.761 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 168.",
   "Follow the signs for waymarked path 168 past Plas Tunàl, Malga Coleazzo and Baite del Coleazzo to Bocchetta di Val Massa. Come back the same way.": "Segui i segnavia del sentiero 168 passando per Plas Tunàl, Malga Coleazzo e Baite del Coleazzo fino alla Bocchetta di Val Massa. Torna per la stessa via.",
   "Waymarked path 168 signs at Cortebona; Plas Tunàl; Malga Coleazzo; Baite del Coleazzo; Bocchetta di Val Massa; back the same way.": "Segnavia del sentiero 168 a Cortebona; Plas Tunàl; Malga Coleazzo; Baite del Coleazzo; Bocchetta di Val Massa; ritorno per la stessa via.",

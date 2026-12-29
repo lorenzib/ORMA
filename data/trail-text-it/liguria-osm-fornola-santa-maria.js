@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Fornola, where path 201C starts": "Fornola, dove parte il sentiero 201C",
   "Route map of Fornola to Santa Maria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fornola a Santa Maria: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fornola. Path 201C starts here. It is probably not waymarked: follow the line on the map.": "Parti da Fornola. Il sentiero 201C parte da qui. Probabilmente non è segnalato: segui la linea sulla mappa.",
   "Follow path 201C on the map to Santa Maria. Come back the same way.": "Segui sulla mappa il sentiero 201C fino a Santa Maria. Torna per la stessa via.",
   "Path 201C from Fornola; Santa Maria; back the same way.": "Sentiero 201C da Fornola; Santa Maria; ritorno per la stessa via.",

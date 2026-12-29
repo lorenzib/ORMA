@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Gabbio, Alagna Valsesia, where waymarked path 212B starts": "Gabbio, Alagna Valsesia, dove parte il sentiero 212B",
   "A village lies on a green valley floor below steep wooded mountains topped by clouds.": "Un paese sul fondovalle verde sotto ripide montagne boscose con le cime tra le nuvole.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gabbio (Alagna Valsesia), at about 1,087 m; there is a car park. The red and white signs for waymarked path 212B start here.": "Parti da Gabbio (Alagna Valsesia), a circa 1.087 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 212B.",
   "Follow the signs for waymarked path 212B past Oratorio di San Pietro, Balma / Balm and Ilma der g'haissung to Ponte sul Sesia Resiga. Come back the same way.": "Segui i segnavia del sentiero 212B passando per Oratorio di San Pietro, Balma e Ilma der g'haissung fino al Ponte sul Sesia Resiga. Torna per la stessa via.",
   "Waymarked path 212B signs at Gabbio; Oratorio di San Pietro; Balma / Balm; Ilma der g'haissung; Ponte sul Sesia Resiga; back the same way.": "Segnavia del sentiero 212B a Gabbio; Oratorio di San Pietro; Balma; Ilma der g'haissung; Ponte sul Sesia Resiga; ritorno per la stessa via.",

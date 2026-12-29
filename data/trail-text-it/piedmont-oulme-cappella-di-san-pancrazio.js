@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Oulme, Salbertrand, where waymarked path 740 starts": "Oulme, Salbertrand, dove parte il sentiero 740",
   "Trees and sky are reflected in a small green lake at the edge of a wood.": "Alberi e cielo si riflettono in un piccolo lago verde al margine del bosco.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Oulme (Salbertrand), at about 1,045 m. The red and white signs for waymarked path 740 start here.": "Parti da Oulme (Salbertrand), a circa 1.045 m. Qui partono i segnavia bianco-rossi del sentiero 740.",
   "Follow the signs for waymarked path 740 past Cappella dell'Annunciazione dell'Oulme, Sàouma Lónzha, Case Reina and Sha Bó to Cappella di San Pancrazio. Come back the same way.": "Segui i segnavia del sentiero 740 passando per Cappella dell'Annunciazione dell'Oulme, Sàouma Lónzha, Case Reina e Sha Bó fino alla Cappella di San Pancrazio. Torna per la stessa via.",
   "Waymarked path 740 signs at Oulme; Cappella dell'Annunciazione dell'Oulme; Sàouma Lónzha; Case Reina; Sha Bó; Cappella di San Pancrazio; back the same way.": "Segnavia del sentiero 740 a Oulme; Cappella dell'Annunciazione dell'Oulme; Sàouma Lónzha; Case Reina; Sha Bó; Cappella di San Pancrazio; ritorno per la stessa via.",

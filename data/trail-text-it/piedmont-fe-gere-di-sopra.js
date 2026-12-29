@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Fé, Noasca, where waymarked path 544 starts": "Fé, Noasca, dove parte il sentiero 544",
   "A waterfall drops in front of an overhanging rock, with a village and wooded mountains beyond": "Una cascata scende davanti a una roccia sporgente, con un paese e montagne boscose sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fé (Noasca), at about 895 m. The red and white signs for waymarked path 544 start here.": "Parti da Fé (Noasca), a circa 895 m. Qui partono i segnavia bianco-rossi del sentiero 544.",
   "Follow the signs for waymarked path 544 past Prà, Cateri, Borno and Gere di Sotto to Gere di Sopra. Come back the same way.": "Segui i segnavia del sentiero 544 passando per Prà, Cateri, Borno e Gere di Sotto fino a Gere di Sopra. Torna per la stessa via.",
   "Waymarked path 544 signs at Fé; Prà; Cateri; Borno; Gere di Sotto; Gere di Sopra; back the same way.": "Segnavia del sentiero 544 a Fé; Prà; Cateri; Borno; Gere di Sotto; Gere di Sopra; ritorno per la stessa via.",

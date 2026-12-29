@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ussolo, Prazzo, where waymarked path T33 starts": "Ussolo, Prazzo, dove parte il sentiero T33",
   "Route map of Colletto Serasin from Ussolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ussolo al Colletto Serasin: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ussolo (Prazzo), at about 1,361 m. The red and white signs for waymarked path T33 start here.": "Parti da Ussolo (Prazzo), a circa 1.361 m. Qui partono i segnavia bianco-rossi del sentiero T33.",
   "Follow the signs for waymarked path T33 past Grangia Passo and Grange Chioligiera to Colletto Serasin. Come back the same way.": "Segui i segnavia del sentiero T33 passando per Grangia Passo e Grange Chioligiera fino al Colletto Serasin. Torna per la stessa via.",
   "Waymarked path T33 signs at Ussolo; Grangia Passo; Grange Chioligiera; Colletto Serasin; back the same way.": "Segnavia del sentiero T33 a Ussolo; Grangia Passo; Grange Chioligiera; Colletto Serasin; ritorno per la stessa via.",

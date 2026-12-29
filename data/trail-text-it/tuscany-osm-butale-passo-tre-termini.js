@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Butale, where path 284 starts": "Butale, dove parte il sentiero 284",
   "A small mountain lake on a wide grassy ridge, with an old lift pylon in front and blue mountains behind": "Un piccolo lago di montagna su un ampio crinale erboso, con un vecchio pilone in primo piano e montagne azzurre sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Butale.": "Parti da Butale.",
   "Follow the red and white signs for path 284 to Passo Tre Termini. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero 284 fino al Passo Tre Termini. Torna per la stessa via.",
   "Signs for path 284 from Butale; Passo Tre Termini; back the same way.": "Segnavia del sentiero 284 da Butale; Passo Tre Termini; ritorno per la stessa via.",

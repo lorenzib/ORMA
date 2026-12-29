@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-riedstettwald-from-schwandbachbrucke",
+  "distanceKm": 5,
+  "ascentM": 307,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 738
+    },
+    {
+      "km": 0.4,
+      "elev": 766
+    },
+    {
+      "km": 0.8,
+      "elev": 782
+    },
+    {
+      "km": 1.2,
+      "elev": 820
+    },
+    {
+      "km": 1.5,
+      "elev": 828
+    },
+    {
+      "km": 1.9,
+      "elev": 870
+    },
+    {
+      "km": 2.3,
+      "elev": 933
+    },
+    {
+      "km": 2.5,
+      "elev": 976
+    },
+    {
+      "km": 2.6,
+      "elev": 949
+    },
+    {
+      "km": 3,
+      "elev": 876
+    },
+    {
+      "km": 3.4,
+      "elev": 842
+    },
+    {
+      "km": 3.8,
+      "elev": 822
+    },
+    {
+      "km": 4.1,
+      "elev": 781
+    },
+    {
+      "km": 4.5,
+      "elev": 757
+    },
+    {
+      "km": 4.9,
+      "elev": 743
+    },
+    {
+      "km": 5,
+      "elev": 738
+    }
+  ]
+}

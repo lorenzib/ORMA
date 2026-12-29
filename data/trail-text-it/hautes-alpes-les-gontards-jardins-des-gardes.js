@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Jardins des Gardes, Chorges, where the waymarked path starts": "Jardins des Gardes, Chorges, dove parte il sentiero segnato",
   "A pale gravel track past a meadow with signposts and larches, under rocky ridges and a blue sky": "Una pista di ghiaia chiara lungo un prato con cartelli e larici, sotto creste rocciose e cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Jardins des Gardes (Chorges), at about 1,694 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Jardins des Gardes (Chorges), a circa 1.694 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Gontards. The path drops about 170 m to Les Gontards, at about 1,523 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Gontards. Si scende di circa 170 m fino a Les Gontards, a circa 1.523 m. Torna per la stessa via.",
   "The waymarked path signs at Jardins des Gardes; Les Gontards; back the same way.": "Segnavia del sentiero segnato a Jardins des Gardes; Les Gontards; ritorno per la stessa via.",

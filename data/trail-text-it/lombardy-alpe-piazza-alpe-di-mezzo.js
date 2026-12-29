@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Piazza, Montemezzo, where the waymarked path starts": "Alpe Piazza, Montemezzo, dove parte il sentiero segnato",
   "A stony path across a steep golden pasture, with blue mountain ridges far beyond": "Un sentiero sassoso che attraversa un ripido pascolo dorato, con lontane creste azzurre sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Piazza (Montemezzo), at about 1,264 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti dall’Alpe Piazza (Montemezzo), a circa 1.264 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Alpe Gigiai-Alpe Prato, Alpe Prato and Alpe Gigiai to Alpe di Mezzo. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alpe Gigiai-Alpe Prato, Alpe Prato e Alpe Gigiai fino all’Alpe di Mezzo. Torna per la stessa via.",
   "The waymarked path signs at Alpe Piazza; Alpe Gigiai-Alpe Prato; Alpe Prato; Alpe Gigiai; Alpe di Mezzo; back the same way.": "Segnavia del sentiero segnato all’Alpe Piazza; Alpe Gigiai-Alpe Prato; Alpe Prato; Alpe Gigiai; Alpe di Mezzo; ritorno per la stessa via.",

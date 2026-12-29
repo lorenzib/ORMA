@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Rio della Prussa, Corio, where waymarked path 418C starts": "Rio della Prussa, Corio, dove parte il sentiero 418C",
   "Route map of Colle del Timone from Rio della Prussa: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Rio della Prussa al Colle del Timone: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rio della Prussa (Corio), at about 530 m. The red and white signs for waymarked path 418C start here.": "Parti dal Rio della Prussa (Corio), a circa 530 m. Qui partono i segnavia bianco-rossi del sentiero 418C.",
   "Follow the signs for waymarked path 418C to Colle del Timone. Come back the same way.": "Segui i segnavia del sentiero 418C fino al Colle del Timone. Torna per la stessa via.",
   "Waymarked path 418C signs at Rio della Prussa; Colle del Timone; back the same way.": "Segnavia del sentiero 418C al Rio della Prussa; Colle del Timone; ritorno per la stessa via.",

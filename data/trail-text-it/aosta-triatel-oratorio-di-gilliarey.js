@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Triatel, Torgnon, where waymarked path 7 starts": "Triatel, Torgnon, dove parte il sentiero 7",
   "Route map of Oratorio di Gilliarey from Triatel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Triatel all’Oratorio di Gilliarey: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Triatel (Torgnon), at about 1,591 m. The red and white signs for waymarked path 7 start here.": "Parti da Triatel (Torgnon), a circa 1.591 m. Qui partono i segnavia bianco-rossi del sentiero 7.",
   "Follow the signs for waymarked path 7 past Étirol, Chanchevellaz and Belvedere sul Cervino e fondo valle to Oratorio di Gilliarey. Come back the same way.": "Segui i segnavia del sentiero 7 passando per Étirol, Chanchevellaz e Belvedere sul Cervino e fondo valle fino all’Oratorio di Gilliarey. Torna per la stessa via.",
   "Waymarked path 7 signs at Triatel; Étirol; Chanchevellaz; Belvedere sul Cervino e fondo valle; Oratorio di Gilliarey; back the same way.": "Segnavia del sentiero 7 a Triatel; Étirol; Chanchevellaz; Belvedere sul Cervino e fondo valle; Oratorio di Gilliarey; ritorno per la stessa via.",

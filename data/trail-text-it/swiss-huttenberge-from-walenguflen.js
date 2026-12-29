@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Walenguflen, Glarus Nord, where the waymarks start": "Walenguflen, Glarus Nord, dove partono i segnavia",
   "Green meadows and scattered houses above a wide grey-blue lake, with clouds on the mountains": "Prati verdi e case sparse sopra un ampio lago grigio-azzurro, con nuvole sulle montagne",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Walenguflen (Glarus Nord), at about 682 m; there is a car park nearby. The bus stop “Obstalden, Bödeli” is about 350 m away. The yellow waymarks start here.": "Parti da Walenguflen (Glarus Nord), a circa 682 m; c’è un parcheggio vicino. La fermata dell’autobus “Obstalden, Bödeli” è a circa 350 m. Qui partono i segnavia gialli.",
   "Follow the waymarks past Hüttlachen to Hüttenberge. Come back the same way.": "Segui i segnavia passando per Hüttlachen fino a Hüttenberge. Torna per la stessa via.",
   "Waymarks at Walenguflen; Hüttlachen; Hüttenberge; back the same way.": "Segnavia a Walenguflen; Hüttlachen; Hüttenberge; ritorno per la stessa via.",

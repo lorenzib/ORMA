@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Gabi, Andorno Micca, where waymarked path E98 starts": "Gabi, Andorno Micca, dove parte il sentiero E98",
   "A rounded green mountain above wooded valleys, with a hazy plain beyond": "Una montagna verde e arrotondata sopra valli boscose, con una pianura nella foschia oltre",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gabi (Andorno Micca), at about 707 m. The red and white signs for waymarked path E98 start here.": "Parti da Gabi (Andorno Micca), a circa 707 m. Qui partono i segnavia bianco-rossi del sentiero E98.",
   "Follow the signs for waymarked path E98 to Monte Casto. Come back the same way.": "Segui i segnavia del sentiero E98 fino al Monte Casto. Torna per la stessa via.",
   "Waymarked path E98 signs at Gabi; Monte Casto; back the same way.": "Segnavia del sentiero E98 a Gabi; Monte Casto; ritorno per la stessa via.",

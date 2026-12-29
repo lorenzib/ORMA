@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Belvedere, Ingria, where waymarked path 602A starts": "Belvedere, Ingria, dove parte il sentiero 602A",
   "Route map of Santuario di Santa Libera from Belvedere: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Belvedere al Santuario di Santa Libera: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Belvedere (Ingria), at about 740 m. The red and white signs for waymarked path 602A start here.": "Parti dal Belvedere (Ingria), a circa 740 m. Qui partono i segnavia bianco-rossi del sentiero 602A.",
   "Follow the signs for waymarked path 602A to Santuario di Santa Libera. Come back the same way.": "Segui i segnavia del sentiero 602A fino al Santuario di Santa Libera. Torna per la stessa via.",
   "Waymarked path 602A signs at Belvedere; Santuario di Santa Libera; back the same way.": "Segnavia del sentiero 602A al Belvedere; Santuario di Santa Libera; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Rocci, Cantoira, where CAI path 330 starts": "Rocci, Cantoira, dove parte il sentiero CAI 330",
   "Route map of Rivinin from Rocci: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rocci a Rivinin: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rocci (Cantoira), at about 748 m; there is a car park. The red and white signs for CAI path 330 start here.": "Parti da Rocci (Cantoira), a circa 748 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 330.",
   "Follow the signs for CAI path 330 past Crepunè and Vrù to Rivinin. Come back the same way.": "Segui i segnavia del sentiero CAI 330 passando per Crepunè e Vrù fino a Rivinin. Torna per la stessa via.",
   "CAI path 330 signs at Rocci; Crepunè; Vrù; Rivinin; back the same way.": "Segnavia del sentiero CAI 330 a Rocci; Crepunè; Vrù; Rivinin; ritorno per la stessa via.",

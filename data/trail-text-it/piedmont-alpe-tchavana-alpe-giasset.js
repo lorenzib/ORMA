@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpe Tchavana, Balme, where waymarked path 216 starts": "Alpe Tchavana, Balme, dove parte il sentiero 216",
   "Route map of Alpe Giasset from Alpe Tchavana: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Tchavana all’Alpe Giasset: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Tchavana (Balme), at about 1,569 m. The red and white signs for waymarked path 216 start here.": "Parti dall’Alpe Tchavana (Balme), a circa 1.569 m. Qui partono i segnavia bianco-rossi del sentiero 216.",
   "Follow the signs for waymarked path 216 past Alpe Roc Piat, Alpe Roccetta and Alpe Pontat to Alpe Giasset. Come back the same way.": "Segui i segnavia del sentiero 216 passando per Alpe Roc Piat, Alpe Roccetta e Alpe Pontat fino all’Alpe Giasset. Torna per la stessa via.",
   "Waymarked path 216 signs at Alpe Tchavana; Alpe Roc Piat; Alpe Roccetta; Alpe Pontat; Alpe Giasset; back the same way.": "Segnavia del sentiero 216 all’Alpe Tchavana; Alpe Roc Piat; Alpe Roccetta; Alpe Pontat; Alpe Giasset; ritorno per la stessa via.",

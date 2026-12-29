@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Salogni, Fabbrica Curone, where waymarked path 108 starts": "Salogni, Fabbrica Curone, dove parte il sentiero 108",
   "Route map of Bocca di Crenna from Salogni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Salogni a Bocca di Crenna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Salogni (Fabbrica Curone), at about 969 m. The red and white signs for waymarked path 108 start here.": "Parti da Salogni (Fabbrica Curone), a circa 969 m. Qui partono i segnavia bianco-rossi del sentiero 108.",
   "Follow the signs for waymarked path 108 to Bocca di Crenna. Come back the same way.": "Segui i segnavia del sentiero 108 fino a Bocca di Crenna. Torna per la stessa via.",
   "Waymarked path 108 signs at Salogni; Bocca di Crenna; back the same way.": "Segnavia del sentiero 108 a Salogni; Bocca di Crenna; ritorno per la stessa via.",

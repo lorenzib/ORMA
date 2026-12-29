@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Ca' de' Rat, Piedicavallo, where waymarked path E63 starts": "Ca' de' Rat, Piedicavallo, dove parte il sentiero E63",
   "A mountain village above a river bed of white stones, between green woods": "Un paese di montagna sopra un greto di pietre bianche, tra boschi verdi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ca' de' Rat (Piedicavallo), at about 1,123 m. The red and white signs for waymarked path E63 start here.": "Parti da Ca' de' Rat (Piedicavallo), a circa 1.123 m. Qui partono i segnavia bianco-rossi del sentiero E63.",
   "Follow the signs for waymarked path E63 past Pian d'Avej and Alpe Buron to Torrente Mologna. Come back the same way.": "Segui i segnavia del sentiero E63 passando per Pian d'Avej e Alpe Buron fino al Torrente Mologna. Torna per la stessa via.",
   "Waymarked path E63 signs at Ca' de' Rat; Pian d'Avej; Alpe Buron; Torrente Mologna; back the same way.": "Segnavia del sentiero E63 a Ca' de' Rat; Pian d'Avej; Alpe Buron; Torrente Mologna; ritorno per la stessa via.",
