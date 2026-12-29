@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-acquabianca-ca-batin",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.75,
-    "ascentM": 144,
-    "highestPointM": 680,
-    "expectedDuration": "1 h 20 min",
+    "ascentM": 201,
+    "highestPointM": 671,
+    "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 71
   },
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],

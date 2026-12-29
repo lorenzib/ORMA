@@ -1,8 +1,8 @@
 // liguria-osm-acquabianca-ca-batin in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "path 605C from Acquabianca up through the woods and open slopes of the hills to Ca’ Batin, and back the same way": "il sentiero 605C da Acquabianca sale tra i boschi e i pendii aperti delle colline a Ca’ Batin, e ritorno per la stessa via",
-  "Path 605C from Acquabianca to Ca’ Batin, through the woods and open slopes of the hills: 3.8 km there and back with 144 m of climb, about 1 h 20.": "Il sentiero 605C da Acquabianca a Ca’ Batin, tra i boschi e i pendii aperti delle colline: 3,8 km andata e ritorno con 144 m di dislivello, circa 1 h 20.",
-  "Start at Acquabianca: 1.9 km and about 90 m up to Ca’ Batin, then the same way back, about 1 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da Acquabianca: 1,9 km e circa 90 m di salita fino a Ca’ Batin, poi ritorno per la stessa via, circa 1 h 20 in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
+  "A short walk from Acquabianca to Ca’ Batin, mostly in the woods, with ups and downs along the way. Come back the same way.": "Una breve passeggiata da Acquabianca a Ca’ Batin, per lo più nel bosco, con vari saliscendi. Si torna per la stessa via.",
+  "There’s more climbing on the way back, so keep some energy for it. Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.": "Anche al ritorno c’è salita: tieni da parte un po’ di energie. La maggior parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
   "The path crosses or briefly follows a road (about 240 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 240 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Acquabianca, where path 605C starts": "Acquabianca, dove parte il sentiero 605C",

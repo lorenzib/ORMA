@@ -2,68 +2,68 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pietre-rosse-rovereto",
   "distanceKm": 3.2,
-  "ascentM": 138,
+  "ascentM": 182,
   "source": "ORMA route profile",
   "points": [
     {
       "km": 0,
-      "elev": 81
+      "elev": 83
     },
     {
       "km": 0.2,
-      "elev": 109
+      "elev": 102
     },
     {
       "km": 0.5,
-      "elev": 140
+      "elev": 146
     },
     {
       "km": 0.7,
-      "elev": 177
+      "elev": 187
     },
     {
       "km": 1,
-      "elev": 219
-    },
-    {
-      "km": 1.1,
-      "elev": 231
+      "elev": 225
     },
     {
       "km": 1.2,
-      "elev": 216
+      "elev": 215
     },
     {
       "km": 1.5,
-      "elev": 220
+      "elev": 222
+    },
+    {
+      "km": 1.6,
+      "elev": 236
     },
     {
       "km": 1.7,
-      "elev": 220
+      "elev": 223
     },
     {
       "km": 1.9,
-      "elev": 214
+      "elev": 212
     },
     {
       "km": 2.2,
-      "elev": 224
+      "elev": 222
     },
     {
       "km": 2.4,
-      "elev": 193
+      "elev": 197
     },
     {
       "km": 2.7,
-      "elev": 150
+      "elev": 154
     },
     {
       "km": 2.9,
-      "elev": 115
+      "elev": 116
     },
     {
       "km": 3.2,
-      "elev": 90
+      "elev": 89
     }
   ]
 }

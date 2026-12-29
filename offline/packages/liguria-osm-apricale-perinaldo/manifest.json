@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-apricale-perinaldo",
   "name": "Apricale to Perinaldo",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.854Z",
+  "version": "2026.12.29-beta.3",
+  "generatedAt": "2026-12-29T12:23:06.434Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 469354,
+  "packageBytes": 469403,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.86887,
@@ -35,9 +35,9 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
+    "pointCount": 17,
     "distanceKm": 4.6,
-    "ascentM": 286,
+    "ascentM": 349,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -209,7 +209,7 @@
       "label": "Apricale to Perinaldo route",
       "url": "route.geojson",
       "bytes": 36880,
-      "sha256": "bec0e8ed65d1e0f68c210465346259a4ce46d8e89bd4c64e969773bdc70ed93f"
+      "sha256": "ad6912e0bdce2477664147b51d38eca8290f383bac4113e8a6ac5955cc49bc53"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Apricale to Perinaldo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91224,
-      "sha256": "50d5a93ca9f99d6928d15c37fbee56d34fbb97636e34ec175e71dc2e01ab925a"
+      "sha256": "f802a01b6042c83c32361e682f812d2a1246786c8a706d38bfba800487978e9e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Apricale to Perinaldo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 929,
-      "sha256": "12eda2026a665f0db95a12e1418d7e513ea638db722745c872f176a58ab5b5f6"
+      "bytes": 977,
+      "sha256": "e3f8177336ee52b763be5ca05a7d5886f3a60c056f6ac1929ad958725cb32e4e"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Apricale to Perinaldo safety information",
       "url": "safety.json",
-      "bytes": 1860,
-      "sha256": "99e369dff2be780e75063ad1d5a4f630d34c4b2ca125195b93af4a0761b8ebc6"
+      "bytes": 1861,
+      "sha256": "163cbb8dbd513b9784fbdfc2ddc51ba37a307818c002533fab789422ea939585"
     }
   ]
 }

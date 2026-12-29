@@ -7,8 +7,8 @@
       "properties": {
         "name": "Petrognano to Monte Quercia del Papa",
         "distanceKm": 8.28,
-        "ascentM": 628,
-        "durationHours": 4.42,
+        "ascentM": 440,
+        "durationHours": 3.42,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

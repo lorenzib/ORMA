@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-acquabianca-ca-batin",
   "name": "Acquabianca to Ca’ Batin",
-  "version": "2026.12.26-beta.3",
-  "generatedAt": "2026-12-26T13:25:12.403Z",
+  "version": "2026.12.29-beta.4",
+  "generatedAt": "2026-12-29T12:27:16.593Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 287243,
+  "packageBytes": 287290,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.48737,
@@ -35,9 +35,9 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 3.7,
-    "ascentM": 144,
+    "ascentM": 201,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -208,8 +208,8 @@
       "required": true,
       "label": "Acquabianca to Ca’ Batin route",
       "url": "route.geojson",
-      "bytes": 18577,
-      "sha256": "2e4be4de4d0dfef7e86b392e6a1f06125bc5d7d8cf932cbc14abb308b8f46b4d"
+      "bytes": 18576,
+      "sha256": "54e1c33fdb6f69cb118e6ef5cba4baf53f5775757061dadb9ebebac206125b45"
     },
     {
       "role": "footpath-network",
@@ -217,15 +217,15 @@
       "label": "Acquabianca to Ca’ Batin routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 31906,
-      "sha256": "764c6ccfb88ea76099911d2993e8e726cb0afa1ea246946c91d0b988c90ba0c4"
+      "sha256": "ec325f378f5de463f2e582a0f9aa6072169df686c26155ea2ccbdd75f68e0877"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Acquabianca to Ca’ Batin stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 881,
-      "sha256": "1beec1ecfc312aed2ab82dd7827f0b440de4110ad6d04277a7708fd360fa87a0"
+      "bytes": 929,
+      "sha256": "686d1e41d25c940c9a3f0ba0dc93447c318febe3173e69c9e0fb0e7cf7dd41ac"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Acquabianca to Ca’ Batin safety information",
       "url": "safety.json",
       "bytes": 1600,
-      "sha256": "429cbe10f98e383287299f1953b57fa50a89c353863549daae399ecfd911d62f"
+      "sha256": "3e2772d62fcc29b0ebc873c5dbb9185c0bba6af8046ad411f2f8ae5125a37ef5"
     }
   ]
 }

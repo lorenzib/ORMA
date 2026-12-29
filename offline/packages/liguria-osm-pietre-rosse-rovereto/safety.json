@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-pietre-rosse-rovereto",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 3.26,
-    "ascentM": 138,
-    "highestPointM": 231,
-    "expectedDuration": "1 h 10 min",
-    "difficulty": "Easy",
+    "ascentM": 182,
+    "highestPointM": 236,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
     "shadePercent": 43
   },
   "trailhead": {
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
