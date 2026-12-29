@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Ponte dell'Acqua, Mezzoldo, where CAI path 114 starts": "Ponte dell'Acqua, Mezzoldo, dove parte il sentiero CAI 114",
   "Route map of Ca' San Marco from Ponte dell'Acqua: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte dell'Acqua a Ca' San Marco: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ponte dell'Acqua (Mezzoldo), at about 1,303 m. The red and white signs for CAI path 114 start here.": "Parti dal Ponte dell'Acqua (Mezzoldo), a circa 1.303 m. Qui partono i segnavia bianco-rossi del sentiero CAI 114.",
   "Follow the signs for CAI path 114 past Alpe Ancogno Soliva to Ca' San Marco. Come back the same way.": "Segui i segnavia del sentiero CAI 114 passando per Alpe Ancogno Soliva fino a Ca' San Marco. Torna per la stessa via.",
   "CAI path 114 signs at Ponte dell'Acqua; Alpe Ancogno Soliva; Ca' San Marco; back the same way.": "Segnavia del sentiero CAI 114 al Ponte dell'Acqua; Alpe Ancogno Soliva; Ca' San Marco; ritorno per la stessa via.",

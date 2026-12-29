@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chanavey, Rhêmes-Notre-Dame, where waymarked path 15A starts": "Chanavey, Rhêmes-Notre-Dame, dove parte il sentiero 15A",
   "A stream runs along a wide green valley between forests and steep mountains": "Un torrente percorre un’ampia valle verde tra boschi e montagne ripide",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chanavey (Rhêmes-Notre-Dame), at about 1,722 m. The red and white signs for waymarked path 15A start here.": "Parti da Chanavey (Rhêmes-Notre-Dame), a circa 1.722 m. Qui partono i segnavia bianco-rossi del sentiero 15A.",
   "Follow the signs for waymarked path 15A to Rhêmes-Notre-Dame. Come back the same way.": "Segui i segnavia del sentiero 15A fino a Rhêmes-Notre-Dame. Torna per la stessa via.",
   "Waymarked path 15A signs at Chanavey; Rhêmes-Notre-Dame; back the same way.": "Segnavia del sentiero 15A a Chanavey; Rhêmes-Notre-Dame; ritorno per la stessa via.",

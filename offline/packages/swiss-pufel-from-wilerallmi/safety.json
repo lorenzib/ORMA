@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-pufel-from-wilerallmi",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 375,
+    "highestPointM": 1307,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 46.723855,
+    "lng": 7.740217,
+    "label": "Wilerallmi, Sigriswil, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Püfel from Wilerallmi": "Da Wilerallmi a Püfel",
+    "Wilerallmi, Sigriswil, where the waymarks start": "Wilerallmi, Sigriswil, dove partono i segnavia",
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.": "Una parte del percorso è su sentiero di montagna e può essere ripida o stretta: tu e il cane dovete avere il passo sicuro."
+  }
+}

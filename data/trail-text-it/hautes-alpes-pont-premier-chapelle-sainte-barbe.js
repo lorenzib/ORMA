@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pont Premier, Ceillac, where the waymarked path starts": "Pont Premier, Ceillac, dove parte il sentiero segnato",
   "A path crosses a dry slope above a village and green fields ringed by mountains.": "Un sentiero attraversa un pendio secco sopra un paese e campi verdi circondati da montagne.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pont Premier (Ceillac), at about 1,709 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont Premier (Ceillac), a circa 1.709 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Martins and Le Villard to Chapelle Sainte-Barbe. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Martins e Le Villard fino alla Chapelle Sainte-Barbe. Torna per la stessa via.",
   "The waymarked path signs at Pont Premier; Les Martins; Le Villard; Chapelle Sainte-Barbe; back the same way.": "Segnavia del sentiero segnato al Pont Premier; Les Martins; Le Villard; Chapelle Sainte-Barbe; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Vigliano, Camandona, where waymarked path L73 starts": "Vigliano, Camandona, dove parte il sentiero L73",
   "A village with a square bell tower among green trees, with the plain beyond": "Un paese con un campanile quadrato tra alberi verdi, con la pianura oltre",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vigliano (Camandona), at about 617 m. The red and white signs for waymarked path L73 start here.": "Parti da Vigliano (Camandona), a circa 617 m. Qui partono i segnavia bianco-rossi del sentiero L73.",
   "Follow the signs for waymarked path L73 past Molino and Gallo to Mino. Come back the same way.": "Segui i segnavia del sentiero L73 passando per Molino e Gallo fino a Mino. Torna per la stessa via.",
   "Waymarked path L73 signs at Vigliano; Molino; Gallo; Mino; back the same way.": "Segnavia del sentiero L73 a Vigliano; Molino; Gallo; Mino; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Depassé l'Eau, Arvieux, where the waymarked path starts": "Depassé l'Eau, Arvieux, dove parte il sentiero segnato",
   "Route map of Col de Furfande from Depassé l'Eau: its line and its climb, drawn by ORMA": "Mappa del percorso Da Depassé l'Eau al Col de Furfande: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Depassé l'Eau (Arvieux), at about 2,157 m. The yellow waymarks for the waymarked path start here.": "Parti da Depassé l'Eau (Arvieux), a circa 2.157 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de Furfande. The path climbs about 330 m to Col de Furfande, at about 2,491 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de Furfande. Si sale di circa 330 m fino al Col de Furfande, a circa 2.491 m. Torna per la stessa via.",
   "The waymarked path signs at Depassé l'Eau; Col de Furfande; back the same way.": "Segnavia del sentiero segnato a Depassé l'Eau; Col de Furfande; ritorno per la stessa via.",

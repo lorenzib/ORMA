@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpeggio Chatelan, Bardonecchia, where waymarked path 728 starts": "Alpeggio Chatelan, Bardonecchia, dove parte il sentiero 728",
   "Pale gravel tracks wind through a wide grassy valley below bare mountains and a deep blue sky": "Piste sterrate chiare serpeggiano in un’ampia valle erbosa, sotto montagne spoglie e un cielo blu intenso",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpeggio Chatelan (Bardonecchia), at about 2,144 m. The red and white signs for waymarked path 728 start here.": "Parti dall’Alpeggio Chatelan (Bardonecchia), a circa 2.144 m. Qui partono i segnavia bianco-rossi del sentiero 728.",
   "Follow the signs for waymarked path 728 past Rifugio Scarfiotti to Lago Patarè. Come back the same way.": "Segui i segnavia del sentiero 728 passando per Rifugio Scarfiotti fino al Lago Patarè. Torna per la stessa via.",
   "Waymarked path 728 signs at Alpeggio Chatelan; Rifugio Scarfiotti; Lago Patarè; back the same way.": "Segnavia del sentiero 728 all’Alpeggio Chatelan; Rifugio Scarfiotti; Lago Patarè; ritorno per la stessa via.",

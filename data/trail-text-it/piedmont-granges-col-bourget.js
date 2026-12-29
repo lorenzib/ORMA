@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Granges, Pragelato, where waymarked path 325 starts": "Granges, Pragelato, dove parte il sentiero 325",
   "Route map of Col Bourget from Granges: its line and its climb, drawn by ORMA": "Mappa del percorso Da Granges al Col Bourget: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Granges (Pragelato), at about 1,553 m. The red and white signs for waymarked path 325 start here.": "Parti da Granges (Pragelato), a circa 1.553 m. Qui partono i segnavia bianco-rossi del sentiero 325.",
   "Follow the signs for waymarked path 325 past Notre Dame des Neiges and Allevè to Col Bourget. Come back the same way.": "Segui i segnavia del sentiero 325 passando per Notre Dame des Neiges e Allevè fino al Col Bourget. Torna per la stessa via.",
   "Waymarked path 325 signs at Granges; Notre Dame des Neiges; Allevè; Col Bourget; back the same way.": "Segnavia del sentiero 325 a Granges; Notre Dame des Neiges; Allevè; Col Bourget; ritorno per la stessa via.",

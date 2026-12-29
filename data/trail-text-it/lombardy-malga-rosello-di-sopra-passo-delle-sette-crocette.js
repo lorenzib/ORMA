@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Malga Rosello di Sopra, Esine, where CAI path 358 starts": "Malga Rosello di Sopra, Esine, dove parte il sentiero CAI 358",
   "Route map of Passo delle Sette Crocette from Malga Rosello di Sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Malga Rosello di Sopra al Passo delle Sette Crocette: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Malga Rosello di Sopra (Esine), at about 1,734 m. The red and white signs for CAI path 358 start here.": "Parti dalla Malga Rosello di Sopra (Esine), a circa 1.734 m. Qui partono i segnavia bianco-rossi del sentiero CAI 358.",
   "Follow the signs for CAI path 358 past Foppa del Mercato to Passo delle Sette Crocette. Come back the same way.": "Segui i segnavia del sentiero CAI 358 passando per Foppa del Mercato fino al Passo delle Sette Crocette. Torna per la stessa via.",
   "CAI path 358 signs at Malga Rosello di Sopra; Foppa del Mercato; Passo delle Sette Crocette; back the same way.": "Segnavia del sentiero CAI 358 alla Malga Rosello di Sopra; Foppa del Mercato; Passo delle Sette Crocette; ritorno per la stessa via.",

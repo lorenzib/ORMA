@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Porcili, Locana, where CAI path 509 starts": "Porcili, Locana, dove parte il sentiero CAI 509",
   "Route map of Rifugio Alpino Santa Pulenta from Porcili: its line and its climb, drawn by ORMA": "Mappa del percorso Da Porcili al Rifugio Alpino Santa Pulenta: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Porcili (Locana), at about 1,229 m; there is a car park. The red and white signs for CAI path 509 start here.": "Parti da Porcili (Locana), a circa 1.229 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 509.",
   "Follow the signs for CAI path 509 past San Vito and Cambrelle to Rifugio Alpino Santa Pulenta. Come back the same way.": "Segui i segnavia del sentiero CAI 509 passando per San Vito e Cambrelle fino al Rifugio Alpino Santa Pulenta. Torna per la stessa via.",
   "CAI path 509 signs at Porcili; San Vito; Cambrelle; Rifugio Alpino Santa Pulenta; back the same way.": "Segnavia del sentiero CAI 509 a Porcili; San Vito; Cambrelle; Rifugio Alpino Santa Pulenta; ritorno per la stessa via.",

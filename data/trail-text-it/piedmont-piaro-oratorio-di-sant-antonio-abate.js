@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Piaro, Campiglia Cervo, where waymarked path E82 starts": "Piaro, Campiglia Cervo, dove parte il sentiero E82",
   "A steep green grassy ridge rising to a summit, with hazy mountains beyond": "Una ripida cresta erbosa e verde che sale verso la vetta, con montagne velate sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piaro (Campiglia Cervo), at about 992 m. The red and white signs for waymarked path E82 start here.": "Parti da Piaro (Campiglia Cervo), a circa 992 m. Qui partono i segnavia bianco-rossi del sentiero E82.",
   "Follow the signs for waymarked path E82 past Alpe Tegge del Campello and Tegge del Castelletto to the path E28 junction near Alpe Castelletto Cravile. Come back the same way.": "Segui i segnavia del sentiero E82 passando per Alpe Tegge del Campello e Tegge del Castelletto fino al bivio col sentiero E28 presso l’Alpe Castelletto Cravile. Torna per la stessa via.",
   "Waymarked path E82 signs at Piaro; Alpe Tegge del Campello; Tegge del Castelletto; the path E28 junction near Alpe Castelletto Cravile; back the same way.": "Segnavia del sentiero E82 a Piaro; Alpe Tegge del Campello; Tegge del Castelletto; bivio col sentiero E28 presso l’Alpe Castelletto Cravile; ritorno per la stessa via.",

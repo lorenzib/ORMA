@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Lunassi, Fabbrica Curone, where waymarked path 109 starts": "Lunassi, Fabbrica Curone, dove parte il sentiero 109",
   "A wide waterfall spills over mossy rock steps into a shallow stream with fallen branches.": "Un’ampia cascata scende su gradini di roccia muschiosa in un torrente basso con rami caduti.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lunassi (Fabbrica Curone), at about 772 m. The red and white signs for waymarked path 109 start here.": "Parti da Lunassi (Fabbrica Curone), a circa 772 m. Qui partono i segnavia bianco-rossi del sentiero 109.",
   "Follow the signs for waymarked path 109 past Chiesa di San Secondo to the path 111 junction near Rio Stassone. Come back the same way.": "Segui i segnavia del sentiero 109 passando per Chiesa di San Secondo fino al bivio col sentiero 111 presso il Rio Stassone. Torna per la stessa via.",
   "Waymarked path 109 signs at Lunassi; Chiesa di San Secondo; the path 111 junction near Rio Stassone; back the same way.": "Segnavia del sentiero 109 a Lunassi; Chiesa di San Secondo; bivio col sentiero 111 presso il Rio Stassone; ritorno per la stessa via.",

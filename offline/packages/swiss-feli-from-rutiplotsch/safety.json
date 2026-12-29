@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-feli-from-rutiplotsch",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 212,
+    "highestPointM": 961,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 23
+  },
+  "trailhead": {
+    "lat": 46.791019,
+    "lng": 7.406627,
+    "label": "Rütiplötsch, Rüschegg, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 37% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Feli from Rütiplötsch": "Da Rütiplötsch a Feli",
+    "Rütiplötsch, Rüschegg, where the waymarks start": "Rütiplötsch, Rüschegg, dove partono i segnavia",
+    "About 37% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 37% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+  }
+}

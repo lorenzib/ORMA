@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Tornetti, Viù, where CAI path 130 starts": "Tornetti, Viù, dove parte il sentiero CAI 130",
   "A small village with a white church among woods below bare mountains": "Un piccolo paese con una chiesa bianca tra i boschi sotto montagne spoglie",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Tornetti (Viù), at about 1,153 m. The red and white signs for CAI path 130 start here.": "Parti da Tornetti (Viù), a circa 1.153 m. Qui partono i segnavia bianco-rossi del sentiero CAI 130.",
   "Follow the signs for CAI path 130 past Alpe Bianca - Alpe Saulera to Lago Rocca dell'Alpe. Come back the same way.": "Segui i segnavia del sentiero CAI 130 passando per Alpe Bianca - Alpe Saulera fino al Lago Rocca dell'Alpe. Torna per la stessa via.",
   "CAI path 130 signs at Tornetti; Alpe Bianca - Alpe Saulera; Lago Rocca dell'Alpe; back the same way.": "Segnavia del sentiero CAI 130 a Tornetti; Alpe Bianca - Alpe Saulera; Lago Rocca dell'Alpe; ritorno per la stessa via.",

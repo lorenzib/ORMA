@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "San Pietro Sovera, Carlazzo, where waymarked path 602 starts": "San Pietro Sovera, Carlazzo, dove parte il sentiero 602",
   "A small village in a clearing among steep wooded slopes.": "Un piccolo paese in una radura tra ripidi versanti boscosi.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Pietro Sovera (Carlazzo), at about 302 m. The red and white signs for waymarked path 602 start here.": "Parti da San Pietro Sovera (Carlazzo), a circa 302 m. Qui partono i segnavia bianco-rossi del sentiero 602.",
   "Follow the signs for waymarked path 602 past Santi Giacomo e Fedele, Carlazzo, Cappella Scalate and Ponte Dovia to Sora. Come back the same way.": "Segui i segnavia del sentiero 602 passando per Santi Giacomo e Fedele, Carlazzo, Cappella Scalate e Ponte Dovia fino a Sora. Torna per la stessa via.",
   "Waymarked path 602 signs at San Pietro Sovera; Santi Giacomo e Fedele; Carlazzo; Cappella Scalate; Ponte Dovia; Sora; back the same way.": "Segnavia del sentiero 602 a San Pietro Sovera; Santi Giacomo e Fedele; Carlazzo; Cappella Scalate; Ponte Dovia; Sora; ritorno per la stessa via.",

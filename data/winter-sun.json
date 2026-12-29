@@ -23976,6 +23976,11 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "swiss-alpweg-from-grutschalp": {
+      "hours": 2.8,
+      "noSunShare": 0,
+      "points": 17
+    },
     "swiss-altstafelruns-from-grund": {
       "hours": 3.7,
       "noSunShare": 0,
@@ -24006,6 +24011,11 @@
       "noSunShare": 0.5,
       "points": 20
     },
+    "swiss-beatenberg-from-fischbalme": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-bemont-from-bovernier": {
       "hours": 0.1,
       "noSunShare": 0.67,
@@ -24023,6 +24033,21 @@
     },
     "swiss-bistinepass-from-simplon-pass": {
       "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "swiss-bodeli-from-buetschli": {
+      "hours": 0.1,
+      "noSunShare": 0.75,
+      "points": 16
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "hours": 4.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -24044,6 +24069,11 @@
     "swiss-cabane-dessertze-from-thyon": {
       "hours": 6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "hours": 0.2,
+      "noSunShare": 0.8,
       "points": 20
     },
     "swiss-champex-ladray-champex-den-bas": {
@@ -24141,6 +24171,16 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "swiss-feli-from-rutiplotsch": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "hours": 2.7,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "swiss-giw-gibidum-lake-loop": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -24161,6 +24201,11 @@
       "noSunShare": 0.5,
       "points": 20
     },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-gstaljini-from-gampel": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -24170,6 +24215,16 @@
       "hours": 0.4,
       "noSunShare": 0.53,
       "points": 15
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "hours": 1.5,
+      "noSunShare": 0,
+      "points": 14
     },
     "swiss-habergschwand-from-fronalp": {
       "hours": 3.5,
@@ -24181,15 +24236,40 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-hasli-from-rickenbach": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "hours": 0,
       "noSunShare": 1,
       "points": 15
     },
+    "swiss-horbuelpass-from-suftene": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-huttenberge-from-walenguflen": {
       "hours": 1.6,
       "noSunShare": 0,
       "points": 18
+    },
+    "swiss-jetzloch-from-nuen": {
+      "hours": 0.2,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "hours": 0,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 17
     },
     "swiss-l-affe-from-champex-lac": {
       "hours": 4.9,
@@ -24271,6 +24351,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-le-chateau-from-lac-des-toules": {
       "hours": 3.3,
       "noSunShare": 0,
@@ -24321,6 +24406,16 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "swiss-lochegg-from-matt-schwandital": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
     "swiss-marecot-from-van-d-en-bas": {
       "hours": 4.2,
       "noSunShare": 0.2,
@@ -24341,6 +24436,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "swiss-niesen-from-schwandegg": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-ober-murtschen-from-merlen": {
       "hours": 2.3,
       "noSunShare": 0.2,
@@ -24356,10 +24456,20 @@
       "noSunShare": 0.35,
       "points": 20
     },
+    "swiss-obstaldenegg-from-hasle": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-obstock-from-facht": {
       "hours": 4.6,
       "noSunShare": 0,
       "points": 16
+    },
+    "swiss-obstock-from-filzbach": {
+      "hours": 1.4,
+      "noSunShare": 0.7,
+      "points": 20
     },
     "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
       "hours": 5.1,
@@ -24396,8 +24506,18 @@
       "noSunShare": 0,
       "points": 19
     },
+    "swiss-pufel-from-wilerallmi": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-quin-from-cabane-brunet": {
       "hours": 2.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "hours": 6.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -24405,6 +24525,16 @@
       "hours": 5.2,
       "noSunShare": 0,
       "points": 15
+    },
+    "swiss-rolleren-from-mulenen": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-safierberg-from-turrahus": {
+      "hours": 1.4,
+      "noSunShare": 0.5,
+      "points": 20
     },
     "swiss-saillon-from-la-cleusette": {
       "hours": 5.3,
@@ -24426,9 +24556,19 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-saxetwald-from-ried": {
+      "hours": 0.9,
+      "noSunShare": 0.13,
+      "points": 15
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "hours": 2.4,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "hours": 6.6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-schwandi-from-matt": {
@@ -24456,6 +24596,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "hours": 0.4,
+      "noSunShare": 0.56,
+      "points": 18
+    },
+    "swiss-steinboden-from-schwandi": {
+      "hours": 2.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 14
+    },
     "swiss-tewaldji-from-saas-grund": {
       "hours": 4.7,
       "noSunShare": 0,
@@ -24471,6 +24636,16 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "swiss-ueblenberg-from-frutigen": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "hours": 2.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "swiss-varneralp-from-colombire": {
       "hours": 7.4,
       "noSunShare": 0,
@@ -24483,6 +24658,21 @@
     },
     "swiss-volovron-from-evolene": {
       "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },

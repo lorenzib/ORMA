@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Roc dou Pat, Monastero di Lanzo, where CAI path 407 starts": "Roc dou Pat, Monastero di Lanzo, dove parte il sentiero CAI 407",
   "Route map of Rifugio Salvin from Roc dou Pat: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roc dou Pat al Rifugio Salvin: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Roc dou Pat (Monastero di Lanzo), at about 1,310 m. The red and white signs for CAI path 407 start here.": "Parti da Roc dou Pat (Monastero di Lanzo), a circa 1.310 m. Qui partono i segnavia bianco-rossi del sentiero CAI 407.",
   "Follow the signs for CAI path 407 to Rifugio Salvin. Come back the same way.": "Segui i segnavia del sentiero CAI 407 fino al Rifugio Salvin. Torna per la stessa via.",
   "CAI path 407 signs at Roc dou Pat; Rifugio Salvin; back the same way.": "Segnavia del sentiero CAI 407 a Roc dou Pat; Rifugio Salvin; ritorno per la stessa via.",

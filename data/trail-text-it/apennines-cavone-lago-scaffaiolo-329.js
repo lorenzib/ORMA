@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Cavone, Lizzano in Belvedere, where CAI path 329 starts": "Cavone, Lizzano in Belvedere, dove parte il sentiero CAI 329",
   "A gravel path between two grassy slopes, leading to a small lake under low cloud": "Un sentiero di ghiaia tra due pendii erbosi, che porta a un piccolo lago sotto nubi basse",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cavone, where path 329 begins.": "Parti da Cavone, dove inizia il sentiero 329.",
   "Follow the red and white signs for path 329, past the Rifugio Le Malghe, up to the lake. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero 329, passando per il Rifugio Le Malghe, in salita fino al lago. Torna per la stessa via.",
   "CAI path 329 signs at Cavone; Rifugio Le Malghe; Lago Scaffaiolo; back the same way.": "Segnavia del sentiero CAI 329 a Cavone; Rifugio Le Malghe; Lago Scaffaiolo; ritorno per la stessa via.",

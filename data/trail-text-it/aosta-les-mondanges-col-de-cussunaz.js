@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Les Mondanges, Valgrisenche, where waymarked path 8 starts": "Les Mondanges, Valgrisenche, dove parte il sentiero 8",
   "A long mountain lake between dark wooded slopes": "Un lungo lago di montagna tra versanti boscosi scuri",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Mondanges (Valgrisenche), at about 1,657 m. The red and white signs for waymarked path 8 start here.": "Parti da Les Mondanges (Valgrisenche), a circa 1.657 m. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 past Cappella di Saint Joseph, Benevy and Le Bois to Col de Cussunaz. Come back the same way.": "Segui i segnavia del sentiero 8 passando per Cappella di Saint Joseph, Benevy e Le Bois fino al Col de Cussunaz. Torna per la stessa via.",
   "Waymarked path 8 signs at Les Mondanges; Cappella di Saint Joseph; Benevy; Le Bois; Col de Cussunaz; back the same way.": "Segnavia del sentiero 8 a Les Mondanges; Cappella di Saint Joseph; Benevy; Le Bois; Col de Cussunaz; ritorno per la stessa via.",

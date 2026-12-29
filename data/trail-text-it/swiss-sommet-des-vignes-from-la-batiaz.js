@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Bâtiaz, Martigny, where the waymarked path starts": "La Bâtiaz, Martigny, dove parte il sentiero segnato",
   "A wooded mountain with a rocky top under a blue sky with a few white clouds": "Una montagna boscosa con la cima rocciosa sotto un cielo azzurro con qualche nuvola bianca",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Bâtiaz (Martigny), at about 467 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da La Bâtiaz (Martigny), a circa 467 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Plan Cerisier to Sommet des Vignes. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Plan Cerisier fino al Sommet des Vignes. Torna per la stessa via.",
   "The waymarked path signs at La Bâtiaz; Plan Cerisier; Sommet des Vignes; back the same way.": "Segnavia del sentiero segnato a La Bâtiaz; Plan Cerisier; Sommet des Vignes; ritorno per la stessa via.",

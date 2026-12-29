@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Bardonecchia, where waymarked path 730 starts": "Bardonecchia, dove parte il sentiero 730",
   "A mountain town with a stone bell tower between a green field and wooded slopes": "Un paese di montagna con un campanile in pietra tra un campo verde e versanti boscosi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bardonecchia, at about 1,259 m. The red and white signs for waymarked path 730 start here.": "Parti da Bardonecchia, a circa 1.259 m. Qui partono i segnavia bianco-rossi del sentiero 730.",
   "Follow the signs for waymarked path 730 past Millaures and Grange Garnier to Grange Horres. Come back the same way.": "Segui i segnavia del sentiero 730 passando per Millaures e Grange Garnier fino alle Grange Horres. Torna per la stessa via.",
   "Waymarked path 730 signs at Bardonecchia; Millaures; Grange Garnier; Grange Horres; back the same way.": "Segnavia del sentiero 730 a Bardonecchia; Millaures; Grange Garnier; Grange Horres; ritorno per la stessa via.",

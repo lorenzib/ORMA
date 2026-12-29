@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "L'Ébaudiaz, Notre-Dame-des-Millières, where the waymarked path starts": "L'Ébaudiaz, Notre-Dame-des-Millières, dove parte il sentiero segnato",
   "Route map of Col de la Lanche from L'Ébaudiaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da L'Ébaudiaz al Col de la Lanche: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at L'Ébaudiaz (Notre-Dame-des-Millières), at about 1,616 m. The yellow waymarks for the waymarked path start here.": "Parti da L'Ébaudiaz (Notre-Dame-des-Millières), a circa 1.616 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de la Lanche. The path climbs about 440 m to Col de la Lanche, at about 2,059 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de la Lanche. Si sale di circa 440 m fino al Col de la Lanche, a circa 2.059 m. Torna per la stessa via.",
   "The waymarked path signs at L'Ébaudiaz; Col de la Lanche; back the same way.": "Segnavia del sentiero segnato a L'Ébaudiaz; Col de la Lanche; ritorno per la stessa via.",

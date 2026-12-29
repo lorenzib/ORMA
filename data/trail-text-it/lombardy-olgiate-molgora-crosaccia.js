@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Olgiate Molgora, where waymarked path 202 starts": "Olgiate Molgora, dove parte il sentiero 202",
   "Terraced green slopes and houses above a wide plain, with distant mountains": "Pendii verdi terrazzati e case sopra un’ampia pianura, con montagne lontane",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Olgiate Molgora, at about 294 m. The red and white signs for waymarked path 202 start here.": "Parti da Olgiate Molgora, a circa 294 m. Qui partono i segnavia bianco-rossi del sentiero 202.",
   "Follow the signs for waymarked path 202 past Olcellera and Monastirolo to Crosaccia. Come back the same way.": "Segui i segnavia del sentiero 202 passando per Olcellera e Monastirolo fino a Crosaccia. Torna per la stessa via.",
   "Waymarked path 202 signs at Olgiate Molgora; Olcellera; Monastirolo; Crosaccia; back the same way.": "Segnavia del sentiero 202 a Olgiate Molgora; Olcellera; Monastirolo; Crosaccia; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Meyries, Château-Ville-Vieille, where the waymarked path starts": "Les Meyries, Château-Ville-Vieille, dove parte il sentiero segnato",
   "Route map of Les Bachasses from Les Meyries: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Meyries a Les Bachasses: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Meyries (Château-Ville-Vieille), at about 1,703 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Meyries (Château-Ville-Vieille), a circa 1.703 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Bachasses. The path climbs about 70 m to Les Bachasses, at about 1,771 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Bachasses. Si sale di circa 70 m fino a Les Bachasses, a circa 1.771 m. Torna per la stessa via.",
   "The waymarked path signs at Les Meyries; Les Bachasses; back the same way.": "Segnavia del sentiero segnato a Les Meyries; Les Bachasses; ritorno per la stessa via.",

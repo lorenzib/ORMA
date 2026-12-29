@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pian delle Nere, Castelnuovo Nigra, where CAI path 912B starts": "Pian delle Nere, Castelnuovo Nigra, dove parte il sentiero CAI 912B",
   "Route map of Loetto from Pian delle Nere: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian delle Nere a Loetto: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pian delle Nere (Castelnuovo Nigra), at about 1,334 m. The red and white signs for CAI path 912B start here.": "Parti dal Pian delle Nere (Castelnuovo Nigra), a circa 1.334 m. Qui partono i segnavia bianco-rossi del sentiero CAI 912B.",
   "Follow the signs for CAI path 912B past Pian del Gui and Santa Maria Maddalena di Quinzono to Loetto. Come back the same way.": "Segui i segnavia del sentiero CAI 912B passando per Pian del Gui e Santa Maria Maddalena di Quinzono fino a Loetto. Torna per la stessa via.",
   "CAI path 912B signs at Pian delle Nere; Pian del Gui; Santa Maria Maddalena di Quinzono; Loetto; back the same way.": "Segnavia del sentiero CAI 912B al Pian delle Nere; Pian del Gui; Santa Maria Maddalena di Quinzono; Loetto; ritorno per la stessa via.",

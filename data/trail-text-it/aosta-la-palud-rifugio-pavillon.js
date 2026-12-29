@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "La Palud, Courmayeur, where waymarked path 20 starts": "La Palud, Courmayeur, dove parte il sentiero 20",
   "View down the valley to Courmayeur from the slopes below the Pavillon, with snow on the far peaks": "Vista sulla valle fino a Courmayeur dai pendii sotto il Pavillon, con neve sulle cime lontane",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Palud (Courmayeur), at about 1,408 m; there is a car park. The red and white signs for waymarked path 20 start here.": "Parti da La Palud (Courmayeur), a circa 1.408 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 20.",
   "Follow the signs for waymarked path 20 past Chapy to Rifugio Pavillon. Come back the same way.": "Segui i segnavia del sentiero 20 passando per Chapy fino al Rifugio Pavillon. Torna per la stessa via.",
   "Waymarked path 20 signs at La Palud; Chapy; Rifugio Pavillon; back the same way.": "Segnavia del sentiero 20 a La Palud; Chapy; Rifugio Pavillon; ritorno per la stessa via.",

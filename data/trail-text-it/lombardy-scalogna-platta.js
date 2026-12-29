@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Scalogna, Valfurva, where waymarked path 574A starts": "Scalogna, Valfurva, dove parte il sentiero 574A",
   "Route map of Platta from Scalogna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Scalogna a Platta: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Scalogna (Valfurva), at about 1,676 m. The red and white signs for waymarked path 574A start here.": "Parti da Scalogna (Valfurva), a circa 1.676 m. Qui partono i segnavia bianco-rossi del sentiero 574A.",
   "Follow the signs for waymarked path 574A past Pagania, Sic di Sotto, Sic di Sopra and Valét to Platta. Come back the same way.": "Segui i segnavia del sentiero 574A passando per Pagania, Sic di Sotto, Sic di Sopra e Valét fino a Platta. Torna per la stessa via.",
   "Waymarked path 574A signs at Scalogna; Pagania; Sic di Sotto; Sic di Sopra; Valét; Platta; back the same way.": "Segnavia del sentiero 574A a Scalogna; Pagania; Sic di Sotto; Sic di Sopra; Valét; Platta; ritorno per la stessa via.",

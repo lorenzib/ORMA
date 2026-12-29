@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Casetti, Boccioleto, where waymarked path 371 starts": "Casetti, Boccioleto, dove parte il sentiero 371",
-  "Route map of Cà d'Marco from Casetti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casetti a Cà d'Marco: il tracciato e la salita, disegnati da ORMA",
+  "A small stone-roofed chapel and a palm tree beside a gravel lane, with wooded mountains behind": "Una piccola cappella con il tetto in pietra e una palma accanto a una stradina di ghiaia, con montagne boscose dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Casetti (Boccioleto), at about 682 m. The red and white signs for waymarked path 371 start here.": "Parti da Casetti (Boccioleto), a circa 682 m. Qui partono i segnavia bianco-rossi del sentiero 371.",
   "Follow the signs for waymarked path 371 past Oratorio di San Marco, San Matteo, Maria Ausiliatrice and Alpe Roccolo to Cà d'Marco. Come back the same way.": "Segui i segnavia del sentiero 371 passando per Oratorio di San Marco, San Matteo, Maria Ausiliatrice e Alpe Roccolo fino a Cà d'Marco. Torna per la stessa via.",
   "Waymarked path 371 signs at Casetti; Oratorio di San Marco; San Matteo; Maria Ausiliatrice; Alpe Roccolo; Cà d'Marco; back the same way.": "Segnavia del sentiero 371 a Casetti; Oratorio di San Marco; San Matteo; Maria Ausiliatrice; Alpe Roccolo; Cà d'Marco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna di Loreto chapel at Boccioleto, near the walk": "La cappella della Madonna di Loreto a Boccioleto, vicino al percorso"
 });

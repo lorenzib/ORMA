@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Vedun, Avise, where waymarked path 1D starts": "Vedun, Avise, dove parte il sentiero 1D",
   "Route map of Pré André from Vedun: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vedun a Pré André: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vedun (Avise), at about 1,527 m. The red and white signs for waymarked path 1D start here.": "Parti da Vedun (Avise), a circa 1.527 m. Qui partono i segnavia bianco-rossi del sentiero 1D.",
   "Follow the signs for waymarked path 1D past Clapion and Le Châtelet to Pré André. Come back the same way.": "Segui i segnavia del sentiero 1D passando per Clapion e Le Châtelet fino a Pré André. Torna per la stessa via.",
   "Waymarked path 1D signs at Vedun; Clapion; Le Châtelet; Pré André; back the same way.": "Segnavia del sentiero 1D a Vedun; Clapion; Le Châtelet; Pré André; ritorno per la stessa via.",

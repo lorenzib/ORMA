@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Cottarone, Angrogna, where waymarked path 150 starts": "Cottarone, Angrogna, dove parte il sentiero 150",
   "Route map of Colletto Souiran from Cottarone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cottarone al Colletto Souiran: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cottarone (Angrogna), at about 1,470 m. The red and white signs for waymarked path 150 start here.": "Parti da Cottarone (Angrogna), a circa 1.470 m. Qui partono i segnavia bianco-rossi del sentiero 150.",
   "Follow the signs for waymarked path 150 to Colletto Souiran. Come back the same way.": "Segui i segnavia del sentiero 150 fino al Colletto Souiran. Torna per la stessa via.",
   "Waymarked path 150 signs at Cottarone; Colletto Souiran; back the same way.": "Segnavia del sentiero 150 a Cottarone; Colletto Souiran; ritorno per la stessa via.",

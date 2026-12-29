@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Plan de Lognan, Courmayeur, where waymarked path 12 starts": "Plan de Lognan, Courmayeur, dove parte il sentiero 12",
   "Two white streams tumble down green slopes and rocks and join at the bottom.": "Due torrenti bianchi scendono tra pendii verdi e rocce e si uniscono in basso.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan de Lognan (Courmayeur), at about 1,674 m. The red and white signs for waymarked path 12 start here.": "Parti dal Plan de Lognan (Courmayeur), a circa 1.674 m. Qui partono i segnavia bianco-rossi del sentiero 12.",
   "Follow the signs for waymarked path 12 past Lex Blanche to Rifugio Elisabetta Soldini Montanaro. Come back the same way.": "Segui i segnavia del sentiero 12 passando per Lex Blanche fino al Rifugio Elisabetta Soldini Montanaro. Torna per la stessa via.",
   "Waymarked path 12 signs at Plan de Lognan; Lex Blanche; Rifugio Elisabetta Soldini Montanaro; back the same way.": "Segnavia del sentiero 12 al Plan de Lognan; Lex Blanche; Rifugio Elisabetta Soldini Montanaro; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Crissolo, where waymarked path V41A starts": "Crissolo, dove parte il sentiero V41A",
   "A rocky summit rising from clouds above green mountain slopes.": "Una cima rocciosa che spunta dalle nuvole sopra verdi versanti.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Crissolo, at about 1,370 m; there is a car park. The red and white signs for waymarked path V41A start here.": "Parti da Crissolo, a circa 1.370 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero V41A.",
   "Follow the signs for waymarked path V41A past Santuario di San Chiaffredo to Frazione Borgo. Come back the same way.": "Segui i segnavia del sentiero V41A passando per Santuario di San Chiaffredo fino a Frazione Borgo. Torna per la stessa via.",
   "Waymarked path V41A signs at Crissolo; Santuario di San Chiaffredo; Frazione Borgo; back the same way.": "Segnavia del sentiero V41A a Crissolo; Santuario di San Chiaffredo; Frazione Borgo; ritorno per la stessa via.",

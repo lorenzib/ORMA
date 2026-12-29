@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Saint-Oyen, where waymarked path 14D starts": "Saint-Oyen, dove parte il sentiero 14D",
   "The white church of San Leonardo and its bell tower on a grassy rise under a blue sky": "La chiesa bianca di San Leonardo con il suo campanile su un rialzo erboso sotto un cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Saint-Oyen, at about 1,342 m; there is a car park. The red and white signs for waymarked path 14D start here.": "Parti da Saint-Oyen, a circa 1.342 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 14D.",
   "Follow the signs for waymarked path 14D past Le Barral, Cerisey, Église de Saint-Léonard and Saint-Léonard to Chiesa di San Leonardo. Come back the same way.": "Segui i segnavia del sentiero 14D passando per Le Barral, Cerisey, Église de Saint-Léonard e Saint-Léonard fino alla Chiesa di San Leonardo. Torna per la stessa via.",
   "Waymarked path 14D signs at Saint-Oyen; Le Barral; Cerisey; Église de Saint-Léonard; Saint-Léonard; Chiesa di San Leonardo; back the same way.": "Segnavia del sentiero 14D a Saint-Oyen; Le Barral; Cerisey; Église de Saint-Léonard; Saint-Léonard; Chiesa di San Leonardo; ritorno per la stessa via.",

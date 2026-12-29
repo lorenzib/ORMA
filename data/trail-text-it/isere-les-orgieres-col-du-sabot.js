@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Orgières, Vaujany, where the waymarked path starts": "Les Orgières, Vaujany, dove parte il sentiero segnato",
   "A dark blue lake below green mountains with a pass between them": "Un lago blu scuro sotto montagne verdi con un valico in mezzo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Orgières (Vaujany), at about 1,705 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Orgières (Vaujany), a circa 1.705 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col du Sabot. The path climbs about 410 m to Col du Sabot, at about 2,115 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col du Sabot. Si sale di circa 410 m fino al Col du Sabot, a circa 2.115 m. Torna per la stessa via.",
   "The waymarked path signs at Les Orgières; Col du Sabot; back the same way.": "Segnavia del sentiero segnato a Les Orgières; Col du Sabot; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Piane, Coggiola, where waymarked path G01B starts": "Piane, Coggiola, dove parte il sentiero G01B",
   "Route map of Bocchetta di Foscale from Piane: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piane alla Bocchetta di Foscale: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piane (Coggiola), at about 1,000 m. The red and white signs for waymarked path G01B start here.": "Parti da Piane (Coggiola), a circa 1.000 m. Qui partono i segnavia bianco-rossi del sentiero G01B.",
   "Follow the signs for waymarked path G01B to Bocchetta di Foscale. Come back the same way.": "Segui i segnavia del sentiero G01B fino alla Bocchetta di Foscale. Torna per la stessa via.",
   "Waymarked path G01B signs at Piane; Bocchetta di Foscale; back the same way.": "Segnavia del sentiero G01B a Piane; Bocchetta di Foscale; ritorno per la stessa via.",

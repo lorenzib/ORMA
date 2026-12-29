@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Pré des Fauges, Lans-en-Vercors, where the waymarked path starts": "Pré des Fauges, Lans-en-Vercors, dove parte il sentiero segnato",
   "Route map of Les Bonnets from Pré des Fauges: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pré des Fauges a Les Bonnets: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pré des Fauges (Lans-en-Vercors), at about 980 m. The yellow waymarks for the waymarked path start here.": "Parti da Pré des Fauges (Lans-en-Vercors), a circa 980 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Bonnets. The path climbs about 50 m to Les Bonnets, at about 1,030 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Bonnets. Si sale di circa 50 m fino a Les Bonnets, a circa 1.030 m. Torna per la stessa via.",
   "The waymarked path signs at Pré des Fauges; Les Bonnets; back the same way.": "Segnavia del sentiero segnato a Pré des Fauges; Les Bonnets; ritorno per la stessa via.",

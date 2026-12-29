@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Cimallegra, Antrona Schieranco, where waymarked path C00C starts": "Cimallegra, Antrona Schieranco, dove parte il sentiero C00C",
   "A calm lake reflecting wooded mountains, a pointed peak and white clouds.": "Un lago calmo in cui si riflettono montagne boscose, una cima appuntita e nuvole bianche.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cimallegra (Antrona Schieranco), at about 1,046 m. The red and white signs for waymarked path C00C start here.": "Parti da Cimallegra (Antrona Schieranco), a circa 1.046 m. Qui partono i segnavia bianco-rossi del sentiero C00C.",
   "Follow the signs for waymarked path C00C to Alpe Loro Superiore. Come back the same way.": "Segui i segnavia del sentiero C00C fino all’Alpe Loro Superiore. Torna per la stessa via.",
   "Waymarked path C00C signs at Cimallegra; Alpe Loro Superiore; back the same way.": "Segnavia del sentiero C00C a Cimallegra; Alpe Loro Superiore; ritorno per la stessa via.",

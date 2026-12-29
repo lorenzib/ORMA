@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Olina, Pavullo nel Frignano, where CAI path 528 starts": "Olina, Pavullo nel Frignano, dove parte il sentiero CAI 528",
   "Route map of Olina round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Olina: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Olina (Pavullo nel Frignano), at about 609 m. The red and white signs for CAI path 528 start here.": "Parti da Olina (Pavullo nel Frignano), a circa 609 m. Qui partono i segnavia bianco-rossi del sentiero CAI 528.",
   "Follow the signs for CAI path 528 across open slopes and pastures and round back to Olina.": "Segui i segnavia del sentiero CAI 528 su pendii aperti e pascoli e torna a Olina.",
   "CAI path 528 signs at Olina; back to Olina.": "Segnavia del sentiero CAI 528 a Olina; ritorno a Olina.",

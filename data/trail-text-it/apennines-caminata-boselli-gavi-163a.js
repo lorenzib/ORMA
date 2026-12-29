@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Caminata Boselli, Coli, where waymarked path 163A starts": "Caminata Boselli, Coli, dove parte il sentiero 163A",
   "Route map of Gavi from Caminata Boselli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caminata Boselli a Gavi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Caminata Boselli (Coli), at about 614 m. The red and white signs for waymarked path 163A start here.": "Parti da Caminata Boselli (Coli), a circa 614 m. Qui partono i segnavia bianco-rossi del sentiero 163A.",
   "Follow the signs for waymarked path 163A to Gavi. Come back the same way.": "Segui i segnavia del sentiero 163A fino a Gavi. Torna per la stessa via.",
   "Waymarked path 163A signs at Caminata Boselli; Gavi; back the same way.": "Segnavia del sentiero 163A a Caminata Boselli; Gavi; ritorno per la stessa via.",

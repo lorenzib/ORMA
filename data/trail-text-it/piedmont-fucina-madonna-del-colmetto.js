@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Fucina, Ronco Canavese, where waymarked path 633 starts": "Fucina, Ronco Canavese, dove parte il sentiero 633",
   "A mountain torrent pouring between smooth boulders into a pool.": "Un torrente di montagna che scorre tra massi levigati in una pozza.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fucina (Ronco Canavese), at about 930 m. The red and white signs for waymarked path 633 start here.": "Parti da Fucina (Ronco Canavese), a circa 930 m. Qui partono i segnavia bianco-rossi del sentiero 633.",
   "Follow the signs for waymarked path 633 to Madonna del Colmetto. Come back the same way.": "Segui i segnavia del sentiero 633 fino alla Madonna del Colmetto. Torna per la stessa via.",
   "Waymarked path 633 signs at Fucina; Madonna del Colmetto; back the same way.": "Segnavia del sentiero 633 a Fucina; Madonna del Colmetto; ritorno per la stessa via.",

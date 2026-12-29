@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Grange del Pis, Bobbio Pellice, where waymarked path 111 starts": "Grange del Pis, Bobbio Pellice, dove parte il sentiero 111",
   "A wide grassy mountain bowl with a few snow patches below a rocky ridge": "Un’ampia conca erbosa di montagna con qualche chiazza di neve sotto una cresta rocciosa",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grange del Pis (Bobbio Pellice), at about 1,772 m. The red and white signs for waymarked path 111 start here.": "Parti dalle Grange del Pis (Bobbio Pellice), a circa 1.772 m. Qui partono i segnavia bianco-rossi del sentiero 111.",
   "Follow the signs for waymarked path 111 past Colle Proussera to Colle della Gianna. Come back the same way.": "Segui i segnavia del sentiero 111 passando per Colle Proussera fino al Colle della Gianna. Torna per la stessa via.",
   "Waymarked path 111 signs at Grange del Pis; Colle Proussera; Colle della Gianna; back the same way.": "Segnavia del sentiero 111 alle Grange del Pis; Colle Proussera; Colle della Gianna; ritorno per la stessa via.",

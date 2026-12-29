@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Piazza del Santuario, Bormio, where waymarked path 540B starts": "Piazza del Santuario, Bormio, dove parte il sentiero 540B",
   "A pale rocky range above forest and meadows under a blue sky": "Una catena di roccia chiara sopra boschi e prati sotto il cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piazza del Santuario (Bormio), at about 1,221 m. The red and white signs for waymarked path 540B start here.": "Parti da Piazza del Santuario (Bormio), a circa 1.221 m. Qui partono i segnavia bianco-rossi del sentiero 540B.",
   "Follow the signs for waymarked path 540B past Chiesa del Sassello to Uzza. Come back the same way.": "Segui i segnavia del sentiero 540B passando per Chiesa del Sassello fino a Uzza. Torna per la stessa via.",
   "Waymarked path 540B signs at Piazza del Santuario; Chiesa del Sassello; Uzza; back the same way.": "Segnavia del sentiero 540B a Piazza del Santuario; Chiesa del Sassello; Uzza; ritorno per la stessa via.",

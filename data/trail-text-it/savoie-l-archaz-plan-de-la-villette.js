@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "L'Archaz, Valloire, where the waymarked path starts": "L'Archaz, Valloire, dove parte il sentiero segnato",
   "Route map of Plan de la Villette from L'Archaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da L'Archaz al Plan de la Villette: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at L'Archaz (Valloire), at about 1,540 m. The yellow waymarks for the waymarked path start here.": "Parti da L'Archaz (Valloire), a circa 1.540 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Plan de la Villette. The path climbs about 140 m to Plan de la Villette, at about 1,679 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Plan de la Villette. Si sale di circa 140 m fino al Plan de la Villette, a circa 1.679 m. Torna per la stessa via.",
   "The waymarked path signs at L'Archaz; Plan de la Villette; back the same way.": "Segnavia del sentiero segnato a L'Archaz; Plan de la Villette; ritorno per la stessa via.",

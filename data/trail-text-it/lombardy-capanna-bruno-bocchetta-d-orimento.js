@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Capanna Bruno, Centro Valle Intelvi, where waymarked path VML1 starts": "Capanna Bruno, Centro Valle Intelvi, dove parte il sentiero VML1",
   "A grassy ridge with rust-coloured slopes, and a pointed rocky peak above wooded mountains": "Una cresta erbosa dai fianchi color ruggine e una cima rocciosa appuntita sopra monti boscosi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Capanna Bruno (Centro Valle Intelvi), at about 1,155 m. The red and white signs for waymarked path VML1 start here.": "Parti dalla Capanna Bruno (Centro Valle Intelvi), a circa 1.155 m. Qui partono i segnavia bianco-rossi del sentiero VML1.",
   "Follow the signs for waymarked path VML1 past Alpeggio delle coccole and Orimento to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero VML1 passando per Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento. Torna per la stessa via.",
   "Waymarked path VML1 signs at Capanna Bruno; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero VML1 alla Capanna Bruno; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; ritorno per la stessa via.",

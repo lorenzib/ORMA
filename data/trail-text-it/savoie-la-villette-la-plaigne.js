@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "La Villette, Albiez-Montrond, where the waymarked path starts": "La Villette, Albiez-Montrond, dove parte il sentiero segnato",
   "Route map of La Plaigne from La Villette: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Villette a La Plaigne: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Villette (Albiez-Montrond), at about 1,491 m. The yellow waymarks for the waymarked path start here.": "Parti da La Villette (Albiez-Montrond), a circa 1.491 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Plaigne. The path climbs about 180 m to La Plaigne, at about 1,674 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Plaigne. Si sale di circa 180 m fino a La Plaigne, a circa 1.674 m. Torna per la stessa via.",
   "The waymarked path signs at La Villette; La Plaigne; back the same way.": "Segnavia del sentiero segnato a La Villette; La Plaigne; ritorno per la stessa via.",

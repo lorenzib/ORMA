@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Costa, Alpette, where CAI path 502 starts": "Costa, Alpette, dove parte il sentiero CAI 502",
   "Route map of San Bernardo di Mares from Costa: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Costa a San Bernardo di Mares: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Costa (Alpette), at about 1,168 m. The red and white signs for CAI path 502 start here.": "Parti dalla Costa (Alpette), a circa 1.168 m. Qui partono i segnavia bianco-rossi del sentiero CAI 502.",
   "Follow the signs for CAI path 502 past Trione, Trione di Là and Alpe Cantel to San Bernardo di Mares. Come back the same way.": "Segui i segnavia del sentiero CAI 502 passando per Trione, Trione di Là e Alpe Cantel fino a San Bernardo di Mares. Torna per la stessa via.",
   "CAI path 502 signs at Costa; Trione; Trione di Là; Alpe Cantel; San Bernardo di Mares; back the same way.": "Segnavia del sentiero CAI 502 alla Costa; Trione; Trione di Là; Alpe Cantel; San Bernardo di Mares; ritorno per la stessa via.",

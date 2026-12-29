@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Vetan Dessous, Saint-Pierre, where waymarked path 12 starts": "Vetan Dessous, Saint-Pierre, dove parte il sentiero 12",
   "Golden grassy slopes and larch woods under big white clouds": "Pendii erbosi dorati e boschi di larici sotto grandi nuvole bianche",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vetan Dessous (Saint-Pierre), at about 1,695 m; there is a car park. The red and white signs for waymarked path 12 start here.": "Parti da Vetan Dessous (Saint-Pierre), a circa 1.695 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 12.",
   "Follow the signs for waymarked path 12 past Granzettaz to Loé. Come back the same way.": "Segui i segnavia del sentiero 12 passando per Granzettaz fino a Loé. Torna per la stessa via.",
   "Waymarked path 12 signs at Vetan Dessous; Granzettaz; Loé; back the same way.": "Segnavia del sentiero 12 a Vetan Dessous; Granzettaz; Loé; ritorno per la stessa via.",

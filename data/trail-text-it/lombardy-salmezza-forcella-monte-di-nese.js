@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Nese, Alzano Lombardo, where CAI path 531 starts": "Nese, Alzano Lombardo, dove parte il sentiero CAI 531",
   "Old farmhouses on a round green meadow, with wooded hills behind": "Vecchie cascine su un prato verde tondeggiante, con colline boscose dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Nese (Alzano Lombardo), at about 339 m. The red and white signs for CAI path 531 start here.": "Parti da Nese (Alzano Lombardo), a circa 339 m. Qui partono i segnavia bianco-rossi del sentiero CAI 531.",
   "Follow the signs for CAI path 531 past Chiesa della Natività di Maria Vergine and Chiesa della Forcella to Forcella Monte di Nese. Come back the same way.": "Segui i segnavia del sentiero CAI 531 passando per Chiesa della Natività di Maria Vergine e Chiesa della Forcella fino alla Forcella Monte di Nese. Torna per la stessa via.",
   "CAI path 531 signs at Nese; Chiesa della Natività di Maria Vergine; Chiesa della Forcella; Forcella Monte di Nese; back the same way.": "Segnavia del sentiero CAI 531 a Nese; Chiesa della Natività di Maria Vergine; Chiesa della Forcella; Forcella Monte di Nese; ritorno per la stessa via.",

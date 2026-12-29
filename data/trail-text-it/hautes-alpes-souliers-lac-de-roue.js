@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Souliers, Château-Ville-Vieille, where the waymarked path starts": "Souliers, Château-Ville-Vieille, dove parte il sentiero segnato",
   "A small hamlet on a sloping meadow, with golden larch forests and peaks around": "Un piccolo villaggio su un prato in pendenza, con boschi di larici dorati e cime tutt'intorno",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Souliers (Château-Ville-Vieille), at about 1,822 m. The yellow waymarks for the waymarked path start here.": "Parti da Souliers (Château-Ville-Vieille), a circa 1.822 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle Saint-Pierre to Lac de Roue. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Saint-Pierre fino al Lac de Roue. Torna per la stessa via.",
   "The waymarked path signs at Souliers; Chapelle Saint-Pierre; Lac de Roue; back the same way.": "Segnavia del sentiero segnato a Souliers; Chapelle Saint-Pierre; Lac de Roue; ritorno per la stessa via.",

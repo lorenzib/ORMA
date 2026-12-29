@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-taanwald-from-tavel-monument",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 45,
+    "highestPointM": 972,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 79
+  },
+  "trailhead": {
+    "lat": 46.839045,
+    "lng": 7.480301,
+    "label": "Tavel monument, Rüeggisberg, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Take the way down slowly, to spare your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Taanwald from Tavel monument": "Da Tavel monument a Taanwald",
+    "Tavel monument, Rüeggisberg, where the waymarks start": "Il monumento Tavel, Rüeggisberg, dove partono i segnavia",
+    "Take the way down slowly, to spare your dog’s paws.": "Scendi con calma, per proteggere le zampe del cane."
+  }
+}

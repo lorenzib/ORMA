@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Baracuchet, Saint-Sorlin-d'Arves, where the waymarked path starts": "Baracuchet, Saint-Sorlin-d'Arves, dove parte il sentiero segnato",
   "Route map of Alpage de Prabel from Baracuchet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Baracuchet all’Alpage de Prabel: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Baracuchet (Saint-Sorlin-d'Arves), at about 1,582 m. The yellow waymarks for the waymarked path start here.": "Parti da Baracuchet (Saint-Sorlin-d'Arves), a circa 1.582 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Praz Bel to Alpage de Prabel. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Praz Bel fino all’Alpage de Prabel. Torna per la stessa via.",
   "The waymarked path signs at Baracuchet; Praz Bel; Alpage de Prabel; back the same way.": "Segnavia del sentiero segnato a Baracuchet; Praz Bel; Alpage de Prabel; ritorno per la stessa via.",

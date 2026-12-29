@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Gioset, Sordevolo, where waymarked path C20 starts": "Gioset, Sordevolo, dove parte il sentiero C20",
   "Route map of Gioset to the path C19 junction near Alpe Verney: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gioset al bivio col sentiero C19 presso l’Alpe Verney: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gioset (Sordevolo), at about 994 m. The red and white signs for waymarked path C20 start here.": "Parti da Gioset (Sordevolo), a circa 994 m. Qui partono i segnavia bianco-rossi del sentiero C20.",
   "Follow the signs for waymarked path C20 to the path C19 junction near Alpe Verney. Come back the same way.": "Segui i segnavia del sentiero C20 fino al bivio col sentiero C19 presso l’Alpe Verney. Torna per la stessa via.",
   "Waymarked path C20 signs at Gioset; the path C19 junction near Alpe Verney; back the same way.": "Segnavia del sentiero C20 a Gioset; bivio col sentiero C19 presso l’Alpe Verney; ritorno per la stessa via.",

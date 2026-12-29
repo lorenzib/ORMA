@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Rima, Alto Sermenza, where waymarked path 292 starts": "Rima, Alto Sermenza, dove parte il sentiero 292",
   "Route map of Alpe Lavazei from Rima: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rima all’Alpe Lavazei: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rima (Alto Sermenza), at about 1,450 m. The red and white signs for waymarked path 292 start here.": "Parti da Rima (Alto Sermenza), a circa 1.450 m. Qui partono i segnavia bianco-rossi del sentiero 292.",
   "Follow the signs for waymarked path 292 past Alpe Lanciole di Sotto to Alpe Lavazei. Come back the same way.": "Segui i segnavia del sentiero 292 passando per Alpe Lanciole di Sotto fino all’Alpe Lavazei. Torna per la stessa via.",
   "Waymarked path 292 signs at Rima; Alpe Lanciole di Sotto; Alpe Lavazei; back the same way.": "Segnavia del sentiero 292 a Rima; Alpe Lanciole di Sotto; Alpe Lavazei; ritorno per la stessa via.",

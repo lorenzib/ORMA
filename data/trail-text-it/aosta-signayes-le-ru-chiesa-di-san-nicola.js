@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Signayes-Le Ru, Aosta / Aoste, where waymarked path 7 starts": "Signayes-Le Ru, Aosta / Aoste, dove parte il sentiero 7",
   "Route map of Chiesa di San Nicola from Signayes-Le Ru: its line and its climb, drawn by ORMA": "Mappa del percorso Da Signayes-Le Ru alla Chiesa di San Nicola: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Signayes-Le Ru (Aosta / Aoste), at about 685 m. The red and white signs for waymarked path 7 start here.": "Parti da Signayes-Le Ru (Aosta / Aoste), a circa 685 m. Qui partono i segnavia bianco-rossi del sentiero 7.",
   "Follow the signs for waymarked path 7 past Signayes-Seissinod to Chiesa di San Nicola. Come back the same way.": "Segui i segnavia del sentiero 7 passando per Signayes-Seissinod fino alla Chiesa di San Nicola. Torna per la stessa via.",
   "Waymarked path 7 signs at Signayes-Le Ru; Signayes-Seissinod; Chiesa di San Nicola; back the same way.": "Segnavia del sentiero 7 a Signayes-Le Ru; Signayes-Seissinod; Chiesa di San Nicola; ritorno per la stessa via.",

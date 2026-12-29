@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Colle Bicocca, Elva, where waymarked path T06 starts": "Colle Bicocca, Elva, dove parte il sentiero T06",
   "Route map of Fonte Nera from Colle Bicocca: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Colle Bicocca alla Fonte Nera: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Colle Bicocca (Elva), at about 2,273 m. The red and white signs for waymarked path T06 start here.": "Parti dal Colle Bicocca (Elva), a circa 2.273 m. Qui partono i segnavia bianco-rossi del sentiero T06.",
   "Follow the signs for waymarked path T06 past Colle della Bicocca and Bivacco Elio Bonfante alle Camoscere to Fonte Nera. Come back the same way.": "Segui i segnavia del sentiero T06 passando per Colle della Bicocca e Bivacco Elio Bonfante alle Camoscere fino alla Fonte Nera. Torna per la stessa via.",
   "Waymarked path T06 signs at Colle Bicocca; Colle della Bicocca; Bivacco Elio Bonfante alle Camoscere; Fonte Nera; back the same way.": "Segnavia del sentiero T06 al Colle Bicocca; Colle della Bicocca; Bivacco Elio Bonfante alle Camoscere; Fonte Nera; ritorno per la stessa via.",

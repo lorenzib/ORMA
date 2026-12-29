@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Grumello de' Zanchi, Zogno, where CAI path 514 starts": "Grumello de' Zanchi, Zogno, dove parte il sentiero CAI 514",
   "A white bell tower rising above woods, with houses and meadows behind": "Un campanile bianco che spunta dai boschi, con case e prati dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grumello de' Zanchi (Zogno), at about 324 m. The red and white signs for CAI path 514 start here.": "Parti da Grumello de' Zanchi (Zogno), a circa 324 m. Qui partono i segnavia bianco-rossi del sentiero CAI 514.",
   "Follow the signs for CAI path 514 past Chiesa di Santa Maria assunta, Endenna, Fracia and Chiesa di San Marco to La Passata. Come back the same way.": "Segui i segnavia del sentiero CAI 514 passando per Chiesa di Santa Maria assunta, Endenna, Fracia e Chiesa di San Marco fino a La Passata. Torna per la stessa via.",
   "CAI path 514 signs at Grumello de' Zanchi; Chiesa di Santa Maria assunta; Endenna; Fracia; Chiesa di San Marco; La Passata; back the same way.": "Segnavia del sentiero CAI 514 a Grumello de' Zanchi; Chiesa di Santa Maria assunta; Endenna; Fracia; Chiesa di San Marco; La Passata; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Canè, Vione, where path 9 starts": "Canè, Vione, dove parte il sentiero 9",
   "Route map of Cortebona from Canè: its line and its climb, drawn by ORMA": "Mappa del percorso Da Canè a Cortebona: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Canè (Vione), at about 1,513 m. Path 9 starts here. It is not waymarked: follow the line on the map.": "Parti da Canè (Vione), a circa 1.513 m. Qui parte il sentiero 9. Non è segnalato: segui la linea sulla mappa.",
   "Follow path 9 on the map to Cortebona. Come back the same way.": "Segui sulla mappa il sentiero 9 fino a Cortebona. Torna per la stessa via.",
   "Path 9 at Canè; Cortebona; back the same way.": "Sentiero 9 a Canè; Cortebona; ritorno per la stessa via.",

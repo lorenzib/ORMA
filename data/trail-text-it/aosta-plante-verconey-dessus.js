@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Planté, Valgrisenche, where waymarked path 5 starts": "Planté, Valgrisenche, dove parte il sentiero 5",
   "Route map of Verconey-Dessus from Planté: its line and its climb, drawn by ORMA": "Mappa del percorso Da Planté a Verconey-Dessus: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Planté (Valgrisenche), at about 1,661 m. The red and white signs for waymarked path 5 start here.": "Parti da Planté (Valgrisenche), a circa 1.661 m. Qui partono i segnavia bianco-rossi del sentiero 5.",
   "Follow the signs for waymarked path 5 past Verconey-Dessous to Verconey-Dessus. Come back the same way.": "Segui i segnavia del sentiero 5 passando per Verconey-Dessous fino a Verconey-Dessus. Torna per la stessa via.",
   "Waymarked path 5 signs at Planté; Verconey-Dessous; Verconey-Dessus; back the same way.": "Segnavia del sentiero 5 a Planté; Verconey-Dessous; Verconey-Dessus; ritorno per la stessa via.",

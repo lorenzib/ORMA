@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Casetta del Corso, Casola Valsenio, where CAI path 709 starts": "Casetta del Corso, Casola Valsenio, dove parte il sentiero CAI 709",
   "A white house on a brown grassy ridge, with fog filling the valley behind and blue sky above": "Una casa bianca su un crinale erboso, con la nebbia che riempie la valle e il cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start on Via del Corso, about 500 m from Casetta del Corso, where path 709 leaves the road.": "Parti da Via del Corso, a circa 500 m da Casetta del Corso, dove il sentiero 709 lascia la strada.",
   "Follow the red and white signs for path 709. You pass Roncosole and Monte Battagliola, then reach Ca’ Budrio. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero 709. Passi per Roncosole e Monte Battagliola, poi arrivi a Ca’ Budrio. Torna per la stessa via.",
   "CAI path 709 signs at Casetta del Corso; Roncosole; Monte Battagliola; Ca’ Budrio; back the same way.": "Segnavia del sentiero CAI 709 a Casetta del Corso; Roncosole; Monte Battagliola; Ca’ Budrio; ritorno per la stessa via.",

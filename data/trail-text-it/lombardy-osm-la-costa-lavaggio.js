@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "La Costa, where path 599H starts": "La Costa, dove parte il sentiero 599H",
   "Route map of La Costa to Lavaggio: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Costa a Lavaggio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Costa. Path 599H starts here: follow its red and white waymarks.": "Parti da La Costa. Il sentiero 599H parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 599H to Lavaggio. Come back the same way.": "Segui i segnavia del sentiero 599H fino a Lavaggio. Torna per la stessa via.",
   "Path 599H waymarks from La Costa; Lavaggio; back the same way.": "Segnavia del sentiero 599H da La Costa; Lavaggio; ritorno per la stessa via.",

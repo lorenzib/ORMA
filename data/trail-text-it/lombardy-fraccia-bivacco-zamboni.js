@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Fraccia, Mezzoldo, where CAI path 124A starts": "Fraccia, Mezzoldo, dove parte il sentiero CAI 124A",
   "Route map of Bivacco Zamboni from Fraccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fraccia al Bivacco Zamboni: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fraccia (Mezzoldo), at about 1,606 m. The red and white signs for CAI path 124A start here.": "Parti da Fraccia (Mezzoldo), a circa 1.606 m. Qui partono i segnavia bianco-rossi del sentiero CAI 124A.",
   "Follow the signs for CAI path 124A to Bivacco Zamboni. Come back the same way.": "Segui i segnavia del sentiero CAI 124A fino al Bivacco Zamboni. Torna per la stessa via.",
   "CAI path 124A signs at Fraccia; Bivacco Zamboni; back the same way.": "Segnavia del sentiero CAI 124A a Fraccia; Bivacco Zamboni; ritorno per la stessa via.",

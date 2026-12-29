@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Millaures, Bardonecchia, where waymarked path 760 starts": "Millaures, Bardonecchia, dove parte il sentiero 760",
   "Route map of Villards from Millaures: its line and its climb, drawn by ORMA": "Mappa del percorso Da Millaures a Villards: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Millaures (Bardonecchia), at about 1,308 m. The red and white signs for waymarked path 760 start here.": "Parti da Millaures (Bardonecchia), a circa 1.308 m. Qui partono i segnavia bianco-rossi del sentiero 760.",
   "Follow the signs for waymarked path 760 past San Giuseppe and Mej to Villards. Come back the same way.": "Segui i segnavia del sentiero 760 passando per San Giuseppe e Mej fino a Villards. Torna per la stessa via.",
   "Waymarked path 760 signs at Millaures; San Giuseppe; Mej; Villards; back the same way.": "Segnavia del sentiero 760 a Millaures; San Giuseppe; Mej; Villards; ritorno per la stessa via.",

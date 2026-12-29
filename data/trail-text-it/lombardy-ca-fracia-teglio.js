@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ca' Fracia, Teglio, where waymarked path 391 starts": "Ca' Fracia, Teglio, dove parte il sentiero 391",
   "A village below a wooded hill with a tower, in front of high blue mountains": "Un paese sotto una collina boscosa con una torre, davanti ad alte montagne azzurre",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ca' Fracia (Teglio), at about 543 m. The red and white signs for waymarked path 391 start here.": "Parti da Ca' Fracia (Teglio), a circa 543 m. Qui partono i segnavia bianco-rossi del sentiero 391.",
   "Follow the signs for waymarked path 391 past San Giovanni, Chiesa di San Giovanni and Scranzi to Teglio. Come back the same way.": "Segui i segnavia del sentiero 391 passando per San Giovanni, Chiesa di San Giovanni e Scranzi fino a Teglio. Torna per la stessa via.",
   "Waymarked path 391 signs at Ca' Fracia; San Giovanni; Chiesa di San Giovanni; Scranzi; Teglio; back the same way.": "Segnavia del sentiero 391 a Ca' Fracia; San Giovanni; Chiesa di San Giovanni; Scranzi; Teglio; ritorno per la stessa via.",

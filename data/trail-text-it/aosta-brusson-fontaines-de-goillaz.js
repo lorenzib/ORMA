@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Brusson, where waymarked path 2 starts": "Brusson, dove parte il sentiero 2",
   "Route map of Fontaines de Goillaz from Brusson: its line and its climb, drawn by ORMA": "Mappa del percorso Da Brusson a Fontaines de Goillaz: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Brusson, at about 1,369 m; there is a car park. The red and white signs for waymarked path 2 start here.": "Parti da Brusson, a circa 1.369 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 2.",
   "Follow the signs for waymarked path 2 past Porte to Fontaines de Goillaz. Come back the same way.": "Segui i segnavia del sentiero 2 passando per Porte fino a Fontaines de Goillaz. Torna per la stessa via.",
   "Waymarked path 2 signs at Brusson; Porte; Fontaines de Goillaz; back the same way.": "Segnavia del sentiero 2 a Brusson; Porte; Fontaines de Goillaz; ritorno per la stessa via.",

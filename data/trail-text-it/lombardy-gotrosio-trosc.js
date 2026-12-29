@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Gotrosio, Valdisotto, where waymarked path 544 starts": "Gotrosio, Valdisotto, dove parte il sentiero 544",
   "Route map of Trosc from Gotrosio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gotrosio a Trosc: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gotrosio (Valdisotto), at about 1,336 m. The red and white signs for waymarked path 544 start here.": "Parti da Gotrosio (Valdisotto), a circa 1.336 m. Qui partono i segnavia bianco-rossi del sentiero 544.",
   "Follow the signs for waymarked path 544 past Madonna del Soccorso, Chiesa Santel and Baita Turn to Trosc. Come back the same way.": "Segui i segnavia del sentiero 544 passando per Madonna del Soccorso, Chiesa Santel e Baita Turn fino a Trosc. Torna per la stessa via.",
   "Waymarked path 544 signs at Gotrosio; Madonna del Soccorso; Chiesa Santel; Baita Turn; Trosc; back the same way.": "Segnavia del sentiero 544 a Gotrosio; Madonna del Soccorso; Chiesa Santel; Baita Turn; Trosc; ritorno per la stessa via.",

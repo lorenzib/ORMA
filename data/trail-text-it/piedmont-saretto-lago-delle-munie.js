@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Saretto, Acceglio, where waymarked path S13 starts": "Saretto, Acceglio, dove parte il sentiero S13",
   "Route map of Lago delle Munie from Saretto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saretto al Lago delle Munie: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Saretto (Acceglio), at about 1,674 m. The red and white signs for waymarked path S13 start here.": "Parti da Saretto (Acceglio), a circa 1.674 m. Qui partono i segnavia bianco-rossi del sentiero S13.",
   "Follow the signs for waymarked path S13 to Lago delle Munie. Come back the same way.": "Segui i segnavia del sentiero S13 fino al Lago delle Munie. Torna per la stessa via.",
   "Waymarked path S13 signs at Saretto; Lago delle Munie; back the same way.": "Segnavia del sentiero S13 a Saretto; Lago delle Munie; ritorno per la stessa via.",

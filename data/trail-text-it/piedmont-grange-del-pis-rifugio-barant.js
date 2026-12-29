@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Grange del Pis, Bobbio Pellice, where waymarked path 117 starts": "Grange del Pis, Bobbio Pellice, dove parte il sentiero 117",
   "A stone hut above a small pond on a rocky mountain meadow": "Una baita in pietra sopra un laghetto in un prato di montagna roccioso",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grange del Pis (Bobbio Pellice), at about 1,721 m. The red and white signs for waymarked path 117 start here.": "Parti dalle Grange del Pis (Bobbio Pellice), a circa 1.721 m. Qui partono i segnavia bianco-rossi del sentiero 117.",
   "Follow the signs for waymarked path 117 past Colle Barant to Rifugio Barant. Come back the same way.": "Segui i segnavia del sentiero 117 passando per Colle Barant fino al Rifugio Barant. Torna per la stessa via.",
   "Waymarked path 117 signs at Grange del Pis; Colle Barant; Rifugio Barant; back the same way.": "Segnavia del sentiero 117 alle Grange del Pis; Colle Barant; Rifugio Barant; ritorno per la stessa via.",

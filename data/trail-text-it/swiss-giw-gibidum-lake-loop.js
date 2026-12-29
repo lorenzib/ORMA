@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Giw, Visperterminen, where the waymarked path starts": "Giw, Visperterminen, dove parte il sentiero segnato",
   "A calm mountain lake among dry grass slopes, with a pointed peak on the horizon under a grey sky": "Un lago di montagna calmo tra pendii d’erba secca, con una cima appuntita all’orizzonte sotto un cielo grigio",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Giw (Visperterminen), at about 1,962 m; there is a car park. The green waymarks for the waymarked path start here.": "Parti da Giw (Visperterminen), a circa 1.962 m; c’è un parcheggio. Qui partono i segnavia verdi del sentiero segnato.",
   "Follow the signs for the waymarked path across open slopes and pastures, past Gibidumpass and Gibidum, and round back to Giw.": "Segui i segnavia del sentiero segnato su pendii aperti e pascoli, passando per Gibidumpass e Gibidum, e torna a Giw.",
   "The waymarked path signs at Giw; Gibidumpass; Gibidum; back to Giw.": "Segnavia del sentiero segnato a Giw; Gibidumpass; Gibidum; ritorno a Giw.",

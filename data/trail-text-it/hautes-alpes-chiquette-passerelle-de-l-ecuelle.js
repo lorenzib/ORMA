@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chiquette, Vars, where the waymarked path starts": "Chiquette, Vars, dove parte il sentiero segnato",
   "Wide grassy slopes dotted with larches, below pale bare mountains": "Ampi pendii erbosi punteggiati di larici, sotto montagne chiare e spoglie",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiquette (Vars), at about 2,105 m. The yellow waymarks for the waymarked path start here.": "Parti da Chiquette (Vars), a circa 2.105 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Passerelle de l'Écuelle. The path climbs about 110 m to Passerelle de l'Écuelle, at about 2,217 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Passerelle de l'Écuelle. Si sale di circa 110 m fino a Passerelle de l'Écuelle, a circa 2.217 m. Torna per la stessa via.",
   "The waymarked path signs at Chiquette; Passerelle de l'Écuelle; back the same way.": "Segnavia del sentiero segnato a Chiquette; Passerelle de l'Écuelle; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Stapsets, La Giettaz, where the waymarked path starts": "Les Stapsets, La Giettaz, dove parte il sentiero segnato",
   "Route map of Chalet du Curé from Les Stapsets: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Stapsets al Chalet du Curé: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Stapsets (La Giettaz), at about 1,578 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Stapsets (La Giettaz), a circa 1.578 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Chalet du Curé. The path climbs about 60 m to Chalet du Curé, at about 1,637 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Chalet du Curé. Si sale di circa 60 m fino al Chalet du Curé, a circa 1.637 m. Torna per la stessa via.",
   "The waymarked path signs at Les Stapsets; Chalet du Curé; back the same way.": "Segnavia del sentiero segnato a Les Stapsets; Chalet du Curé; ritorno per la stessa via.",

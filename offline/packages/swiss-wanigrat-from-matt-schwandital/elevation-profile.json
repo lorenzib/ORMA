@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-wanigrat-from-matt-schwandital",
+  "distanceKm": 9.5,
+  "ascentM": 599,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1245
+    },
+    {
+      "km": 0.7,
+      "elev": 1326
+    },
+    {
+      "km": 1.5,
+      "elev": 1424
+    },
+    {
+      "km": 2.2,
+      "elev": 1494
+    },
+    {
+      "km": 2.9,
+      "elev": 1519
+    },
+    {
+      "km": 3.6,
+      "elev": 1559
+    },
+    {
+      "km": 4.2,
+      "elev": 1701
+    },
+    {
+      "km": 4.3,
+      "elev": 1692
+    },
+    {
+      "km": 4.9,
+      "elev": 1630
+    },
+    {
+      "km": 5.6,
+      "elev": 1602
+    },
+    {
+      "km": 6.4,
+      "elev": 1531
+    },
+    {
+      "km": 7.1,
+      "elev": 1541
+    },
+    {
+      "km": 7.8,
+      "elev": 1420
+    },
+    {
+      "km": 8.5,
+      "elev": 1346
+    },
+    {
+      "km": 9.2,
+      "elev": 1281
+    },
+    {
+      "km": 9.5,
+      "elev": 1245
+    }
+  ]
+}

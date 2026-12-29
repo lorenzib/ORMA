@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Zambla Bassa, Oltre il Colle, where waymarked path H29 starts": "Zambla Bassa, Oltre il Colle, dove parte il sentiero H29",
   "Green meadows with stone farm buildings and woodland lie below a rocky mountain with patches of snow": "Prati verdi con cascine di pietra e boschi sotto una montagna rocciosa con chiazze di neve",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Zambla Bassa (Oltre il Colle), at about 1,049 m. The red and white signs for waymarked path H29 start here.": "Parti da Zambla Bassa (Oltre il Colle), a circa 1.049 m. Qui partono i segnavia bianco-rossi del sentiero H29.",
   "Follow the signs for waymarked path H29 past Chiesa di Santa Lucia to Cappella Forcella. Come back the same way.": "Segui i segnavia del sentiero H29 passando per Chiesa di Santa Lucia fino alla Cappella Forcella. Torna per la stessa via.",
   "Waymarked path H29 signs at Zambla Bassa; Chiesa di Santa Lucia; Cappella Forcella; back the same way.": "Segnavia del sentiero H29 a Zambla Bassa; Chiesa di Santa Lucia; Cappella Forcella; ritorno per la stessa via.",

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Issologne, Nus, where waymarked path 4 starts": "Issologne, Nus, dove parte il sentiero 4",
   "Route map of Arlod from Issologne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Issologne ad Arlod: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Issologne (Nus), at about 1,438 m. The red and white signs for waymarked path 4 start here.": "Parti da Issologne (Nus), a circa 1.438 m. Qui partono i segnavia bianco-rossi del sentiero 4.",
   "Follow the signs for waymarked path 4 past Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy and Clémensod to Arlod. Come back the same way.": "Segui i segnavia del sentiero 4 passando per Chiesa di San Bartolomeo, Lignan - Saint-Barthélemy e Clémensod fino ad Arlod. Torna per la stessa via.",
   "Waymarked path 4 signs at Issologne; Chiesa di San Bartolomeo; Lignan - Saint-Barthélemy; Clémensod; Arlod; back the same way.": "Segnavia del sentiero 4 a Issologne; Chiesa di San Bartolomeo; Lignan - Saint-Barthélemy; Clémensod; Arlod; ritorno per la stessa via.",

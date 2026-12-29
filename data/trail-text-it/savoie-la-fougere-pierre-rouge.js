@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "La Fougère, Vimines, where the waymarked path starts": "La Fougère, Vimines, dove parte il sentiero segnato",
   "Route map of Pierre Rouge from La Fougère: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Fougère a Pierre Rouge: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Fougère (Vimines), at about 597 m. The yellow waymarks for the waymarked path start here.": "Parti da La Fougère (Vimines), a circa 597 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Pierre Rouge to Pierre Rouge. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Pierre Rouge fino a Pierre Rouge. Torna per la stessa via.",
   "The waymarked path signs at La Fougère; Pierre Rouge; Pierre Rouge; back the same way.": "Segnavia del sentiero segnato a La Fougère; Pierre Rouge; Pierre Rouge; ritorno per la stessa via.",

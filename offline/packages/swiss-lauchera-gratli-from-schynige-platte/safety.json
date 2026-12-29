@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lauchera-gratli-from-schynige-platte",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 176,
+    "highestPointM": 2000,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.652045,
+    "lng": 7.910869,
+    "label": "Schynige Platte, Gündlischwand, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.4 km is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lauchera Grätli from Schynige Platte": "Da Schynige Platte a Lauchera Grätli",
+    "Schynige Platte, Gündlischwand, where the waymarks start": "Schynige Platte, Gündlischwand, dove partono i segnavia",
+    "About 4.4 km is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 4,4 km sono su sentiero di montagna (T2), ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Rognettaz Désot, Valgrisenche, where waymarked path 14 starts": "Rognettaz Désot, Valgrisenche, dove parte il sentiero 14",
   "A stream and a track run up a mountain valley between forest and grassy slopes under dark clouds": "Un torrente e una strada sterrata risalgono una valle di montagna tra bosco e pendii erbosi sotto nuvole scure",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rognettaz Désot (Valgrisenche), at about 1,950 m; there is a car park. The red and white signs for waymarked path 14 start here.": "Parti da Rognettaz Désot (Valgrisenche), a circa 1.950 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 14.",
   "Follow the signs for waymarked path 14 past Grandalpe and Revera Bassa to Chapelle de Saint-Grat. Come back the same way.": "Segui i segnavia del sentiero 14 passando per Grandalpe e Revera Bassa fino alla Cappella di Saint-Grat. Torna per la stessa via.",
   "Waymarked path 14 signs at Rognettaz Désot; Grandalpe; Revera Bassa; Chapelle de Saint-Grat; back the same way.": "Segnavia del sentiero 14 a Rognettaz Désot; Grandalpe; Revera Bassa; Cappella di Saint-Grat; ritorno per la stessa via.",

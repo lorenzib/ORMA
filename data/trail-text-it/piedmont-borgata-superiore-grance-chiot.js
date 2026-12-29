@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Borgata Superiore, Marmora, where waymarked path S42 starts": "Borgata Superiore, Marmora, dove parte il sentiero S42",
   "Route map of Grance Chiot from Borgata Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Superiore alle Grance Chiot: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Borgata Superiore (Marmora), at about 1,530 m. The red and white signs for waymarked path S42 start here.": "Parti da Borgata Superiore (Marmora), a circa 1.530 m. Qui partono i segnavia bianco-rossi del sentiero S42.",
   "Follow the signs for waymarked path S42 past Chiesa di San Giorgio e San Massimo and Colle Intersile sud m.2077 to Grance Chiot. Come back the same way.": "Segui i segnavia del sentiero S42 passando per Chiesa di San Giorgio e San Massimo e Colle Intersile sud m.2077 fino alle Grance Chiot. Torna per la stessa via.",
   "Waymarked path S42 signs at Borgata Superiore; Chiesa di San Giorgio e San Massimo; Colle Intersile sud m.2077; Grance Chiot; back the same way.": "Segnavia del sentiero S42 a Borgata Superiore; Chiesa di San Giorgio e San Massimo; Colle Intersile sud m.2077; Grance Chiot; ritorno per la stessa via.",

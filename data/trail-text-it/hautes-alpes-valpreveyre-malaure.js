@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Valpréveyre, Abriès-Ristolas, where the waymarked path starts": "Valpréveyre, Abriès-Ristolas, dove parte il sentiero segnato",
   "Route map of Malaure from Valpréveyre: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valpréveyre a Malaure: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Valpréveyre (Abriès-Ristolas), at about 1,864 m. The yellow waymarks for the waymarked path start here.": "Parti da Valpréveyre (Abriès-Ristolas), a circa 1.864 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Valpreveyre and Chapelle Saint-Roch to Malaure. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Valpreveyre e Chapelle Saint-Roch fino a Malaure. Torna per la stessa via.",
   "The waymarked path signs at Valpréveyre; Valpreveyre; Chapelle Saint-Roch; Malaure; back the same way.": "Segnavia del sentiero segnato a Valpréveyre; Valpreveyre; Chapelle Saint-Roch; Malaure; ritorno per la stessa via.",

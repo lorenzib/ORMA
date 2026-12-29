@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Font Niera, Castelmagno, where waymarked path R55A starts": "Font Niera, Castelmagno, dove parte il sentiero R55A",
   "Pale rock faces and scree with green mountains and a pointed peak behind": "Pareti di roccia chiara e ghiaioni con montagne verdi e una cima appuntita sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Font Niera (Castelmagno), at about 2,319 m; there is a car park. The red and white signs for waymarked path R55A start here.": "Parti da Font Niera (Castelmagno), a circa 2.319 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero R55A.",
   "Follow the signs for waymarked path R55A past Bivacco Fauniera to Colle dal Nais. Come back the same way.": "Segui i segnavia del sentiero R55A passando per Bivacco Fauniera fino al Colle dal Nais. Torna per la stessa via.",
   "Waymarked path R55A signs at Font Niera; Bivacco Fauniera; Colle dal Nais; back the same way.": "Segnavia del sentiero R55A a Font Niera; Bivacco Fauniera; Colle dal Nais; ritorno per la stessa via.",

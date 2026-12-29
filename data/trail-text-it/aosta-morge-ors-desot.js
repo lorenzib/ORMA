@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Morge, La Salle, where waymarked path 3 starts": "Morge, La Salle, dove parte il sentiero 3",
   "Route map of Ors Desot from Morge: its line and its climb, drawn by ORMA": "Mappa del percorso Da Morge a Ors Desot: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Morge (La Salle), at about 1,723 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti da Morge (La Salle), a circa 1.723 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 past Pré-de-Thoulaz to Ors Desot. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Pré-de-Thoulaz fino a Ors Desot. Torna per la stessa via.",
   "Waymarked path 3 signs at Morge; Pré-de-Thoulaz; Ors Desot; back the same way.": "Segnavia del sentiero 3 a Morge; Pré-de-Thoulaz; Ors Desot; ritorno per la stessa via.",

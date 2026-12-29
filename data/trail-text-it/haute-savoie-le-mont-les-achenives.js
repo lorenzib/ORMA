@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Le Mont, Sixt-Fer-à-Cheval, where the waymarked path starts": "Le Mont, Sixt-Fer-à-Cheval, dove parte il sentiero segnato",
   "A stone bread oven under a wooden roof with red flowers, among green trees": "Un forno del pane in pietra sotto un tetto di legno con fiori rossi, tra alberi verdi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Mont (Sixt-Fer-à-Cheval), at about 978 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Mont (Sixt-Fer-à-Cheval), a circa 978 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Le Cret, La Charrière, Lachat and Creux Mouraz to Les Achenives. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Le Cret, La Charrière, Lachat e Creux Mouraz fino a Les Achenives. Torna per la stessa via.",
   "The waymarked path signs at Le Mont; Le Cret; La Charrière; Lachat; Creux Mouraz; Les Achenives; back the same way.": "Segnavia del sentiero segnato a Le Mont; Le Cret; La Charrière; Lachat; Creux Mouraz; Les Achenives; ritorno per la stessa via.",

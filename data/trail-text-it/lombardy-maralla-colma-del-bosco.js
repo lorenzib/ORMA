@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Maralla, Sormano, where waymarked path 417V starts": "Maralla, Sormano, dove parte il sentiero 417V",
   "Route map of Colma del Bosco from Maralla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Maralla alla Colma del Bosco: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Maralla (Sormano), at about 984 m. The red and white signs for waymarked path 417V start here.": "Parti da Maralla (Sormano), a circa 984 m. Qui partono i segnavia bianco-rossi del sentiero 417V.",
   "Follow the signs for waymarked path 417V to Colma del Bosco. Come back the same way.": "Segui i segnavia del sentiero 417V fino alla Colma del Bosco. Torna per la stessa via.",
   "Waymarked path 417V signs at Maralla; Colma del Bosco; back the same way.": "Segnavia del sentiero 417V a Maralla; Colma del Bosco; ritorno per la stessa via.",

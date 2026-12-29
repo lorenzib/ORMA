@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Steina, Gressoney-Saint-Jean, where waymarked path 12 starts": "Steina, Gressoney-Saint-Jean, dove parte il sentiero 12",
   "Route map of Cappella di San Lorenzo from Steina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Steina alla Cappella di San Lorenzo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Steina (Gressoney-Saint-Jean), at about 1,319 m; there is a car park. The red and white signs for waymarked path 12 start here.": "Parti da Steina (Gressoney-Saint-Jean), a circa 1.319 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 12.",
   "Follow the signs for waymarked path 12 past Chiesa di San Nicola, Lommato / Loomatten, Lòò Inferiore and Bodma Inferiore to Cappella di San Lorenzo. Come back the same way.": "Segui i segnavia del sentiero 12 passando per Chiesa di San Nicola, Lommato, Lòò Inferiore e Bodma Inferiore fino alla Cappella di San Lorenzo. Torna per la stessa via.",
   "Waymarked path 12 signs at Steina; Chiesa di San Nicola; Lommato / Loomatten; Lòò Inferiore; Bodma Inferiore; Cappella di San Lorenzo; back the same way.": "Segnavia del sentiero 12 a Steina; Chiesa di San Nicola; Lommato; Lòò Inferiore; Bodma Inferiore; Cappella di San Lorenzo; ritorno per la stessa via.",

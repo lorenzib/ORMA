@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Courmayeur, where the waymarked path starts": "Courmayeur, dove parte il sentiero segnato",
   "A snowy mountain ridge between two rocky slopes, with trees, a stone house and wooden fences in front": "Una cresta innevata tra due versanti rocciosi, con alberi, una casa in pietra e staccionate di legno in primo piano",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Courmayeur, at about 1,223 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Courmayeur, a circa 1.223 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Chiesa di San Pantaleone and Plan Chécrouit to Rifugio le Randonneur. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chiesa di San Pantaleone e Plan Chécrouit fino al Rifugio le Randonneur. Torna per la stessa via.",
   "The waymarked path signs at Courmayeur; Chiesa di San Pantaleone; Plan Chécrouit; Rifugio le Randonneur; back the same way.": "Segnavia del sentiero segnato a Courmayeur; Chiesa di San Pantaleone; Plan Chécrouit; Rifugio le Randonneur; ritorno per la stessa via.",

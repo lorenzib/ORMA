@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-steinboden-from-schwandi",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 530,
+    "highestPointM": 1470,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.930582,
+    "lng": 9.172843,
+    "label": "Schwändi, Glarus Süd, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.7 km is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Steinboden from Schwändi": "Da Schwändi a Steinboden",
+    "Schwändi, Glarus Süd, where the waymarks start": "Schwändi, Glarus Süd, dove partono i segnavia",
+    "About 1.7 km is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 1,7 km sono su sentiero di montagna (T2), ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 13% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

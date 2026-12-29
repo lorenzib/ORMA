@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Zoanno, Ponte di Legno, where waymarked path SI starts": "Zoanno, Ponte di Legno, dove parte il sentiero SI",
   "A mountain village in green meadows below a wooded slope and a bare summit": "Un paese di montagna tra prati verdi sotto un pendio boscoso e una cima spoglia",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Zoanno (Ponte di Legno), at about 1,310 m. The red and white signs for waymarked path SI start here.": "Parti da Zoanno (Ponte di Legno), a circa 1.310 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI to Case Plazzola. Come back the same way.": "Segui i segnavia del sentiero SI fino alle Case Plazzola. Torna per la stessa via.",
   "Waymarked path SI signs at Zoanno; Case Plazzola; back the same way.": "Segnavia del sentiero SI a Zoanno; Case Plazzola; ritorno per la stessa via.",

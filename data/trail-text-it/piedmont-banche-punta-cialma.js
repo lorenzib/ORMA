@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Banche, Coassolo Torinese, where CAI path 409 starts": "Banche, Coassolo Torinese, dove parte il sentiero CAI 409",
   "Route map of Punta Cialma from Banche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Banche alla Punta Cialma: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Banche (Coassolo Torinese), at about 935 m. The red and white signs for CAI path 409 start here.": "Parti da Banche (Coassolo Torinese), a circa 935 m. Qui partono i segnavia bianco-rossi del sentiero CAI 409.",
   "Follow the signs for CAI path 409 past Pian di Coppo and Fontanelle di Coppo to Punta Cialma. Come back the same way.": "Segui i segnavia del sentiero CAI 409 passando per Pian di Coppo e Fontanelle di Coppo fino alla Punta Cialma. Torna per la stessa via.",
   "CAI path 409 signs at Banche; Pian di Coppo; Fontanelle di Coppo; Punta Cialma; back the same way.": "Segnavia del sentiero CAI 409 a Banche; Pian di Coppo; Fontanelle di Coppo; Punta Cialma; ritorno per la stessa via.",

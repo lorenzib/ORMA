@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Sella di Monte Lavane, where path 501 starts": "Sella di Monte Lavane, dove parte il sentiero 501",
   "A rounded hill with bare trees stands above a green meadow, with mountains behind.": "Una collina arrotondata con alberi spogli sopra un prato verde, con montagne sullo sfondo.",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sella di Monte Lavane. Path 501 starts here: follow its red and white waymarks.": "Parti dalla Sella di Monte Lavane. Il sentiero 501 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 501 to Giogo di Corella. Come back the same way.": "Segui i segnavia del sentiero 501 fino al Giogo di Corella. Torna per la stessa via.",
   "Path 501 waymarks from Sella di Monte Lavane; Giogo di Corella; back the same way.": "Segnavia del sentiero 501 dalla Sella di Monte Lavane; Giogo di Corella; ritorno per la stessa via.",

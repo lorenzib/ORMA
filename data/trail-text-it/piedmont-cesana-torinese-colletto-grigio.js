@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Cesana Torinese, where waymarked path 601 starts": "Cesana Torinese, dove parte il sentiero 601",
   "A high rocky mountain above wooded slopes and a small hamlet": "Un’alta montagna rocciosa sopra versanti boscosi e una piccola borgata",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cesana Torinese, at about 1,344 m. The red and white signs for waymarked path 601 start here.": "Parti da Cesana Torinese, a circa 1.344 m. Qui partono i segnavia bianco-rossi del sentiero 601.",
   "Follow the signs for waymarked path 601 past Fenils to Colletto Grigio. Come back the same way.": "Segui i segnavia del sentiero 601 passando per Fenils fino al Colletto Grigio. Torna per la stessa via.",
   "Waymarked path 601 signs at Cesana Torinese; Fenils; Colletto Grigio; back the same way.": "Segnavia del sentiero 601 a Cesana Torinese; Fenils; Colletto Grigio; ritorno per la stessa via.",

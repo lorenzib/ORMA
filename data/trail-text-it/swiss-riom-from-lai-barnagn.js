@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Lai Barnagn, Surses, where the waymarks start": "Lai Barnagn, Surses, dove partono i segnavia",
   "A wooden bridge over a clear turquoise river, with wild flowers on the bank": "Un ponte di legno su un fiume turchese e limpido, con fiori selvatici sulla riva",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lai Barnagn (Surses), at about 1,162 m; there is a car park nearby. The bus stop “Savognin (Talstation)” is about 200 m away. The yellow waymarks start here.": "Parti da Lai Barnagn (Surses), a circa 1.162 m; c’è un parcheggio vicino. La fermata dell’autobus “Savognin (Talstation)” è a circa 200 m. Qui partono i segnavia gialli.",
   "Follow the waymarks past Crap Barnagn to Riom. Come back the same way.": "Segui i segnavia passando per Crap Barnagn fino a Riom. Torna per la stessa via.",
   "Waymarks at Lai Barnagn; Crap Barnagn; Riom; back the same way.": "Segnavia a Lai Barnagn; Crap Barnagn; Riom; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Campaccio, Livigno, where waymarked path 129 starts": "Campaccio, Livigno, dove parte il sentiero 129",
   "Route map of Passo Foscagno from Campaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campaccio al Passo Foscagno: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Campaccio (Livigno), at about 2,069 m. The red and white signs for waymarked path 129 start here.": "Parti da Campaccio (Livigno), a circa 2.069 m. Qui partono i segnavia bianco-rossi del sentiero 129.",
   "Follow the signs for waymarked path 129 to Passo Foscagno. Come back the same way.": "Segui i segnavia del sentiero 129 fino al Passo Foscagno. Torna per la stessa via.",
   "Waymarked path 129 signs at Campaccio; Passo Foscagno; back the same way.": "Segnavia del sentiero 129 a Campaccio; Passo Foscagno; ritorno per la stessa via.",

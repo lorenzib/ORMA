@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Pianezze, Pettinengo, where waymarked path P10A starts": "Pianezze, Pettinengo, dove parte il sentiero P10A",
   "Route map of Molino Azario from Pianezze: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pianezze a Molino Azario: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pianezze (Pettinengo), at about 597 m. The red and white signs for waymarked path P10A start here.": "Parti da Pianezze (Pettinengo), a circa 597 m. Qui partono i segnavia bianco-rossi del sentiero P10A.",
   "Follow the signs for waymarked path P10A to Molino Azario. Come back the same way.": "Segui i segnavia del sentiero P10A fino a Molino Azario. Torna per la stessa via.",
   "Waymarked path P10A signs at Pianezze; Molino Azario; back the same way.": "Segnavia del sentiero P10A a Pianezze; Molino Azario; ritorno per la stessa via.",

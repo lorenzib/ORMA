@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Colle di Caf, Adrara San Rocco, where CAI path 612A starts": "Colle di Caf, Adrara San Rocco, dove parte il sentiero CAI 612A",
   "A sloping green meadow with a hedge-covered hut, trees and hazy hills": "Un prato verde in pendio con un capanno coperto di siepe, alberi e colline velate",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Colle di Caf (Adrara San Rocco), at about 1,244 m. The red and white signs for CAI path 612A start here.": "Parti dal Colle di Caf (Adrara San Rocco), a circa 1.244 m. Qui partono i segnavia bianco-rossi del sentiero CAI 612A.",
   "Follow the signs for CAI path 612A to Foppalupo. Come back the same way.": "Segui i segnavia del sentiero CAI 612A fino a Foppalupo. Torna per la stessa via.",
   "CAI path 612A signs at Colle di Caf; Foppalupo; back the same way.": "Segnavia del sentiero CAI 612A al Colle di Caf; Foppalupo; ritorno per la stessa via.",

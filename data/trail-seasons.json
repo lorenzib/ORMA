@@ -63878,6 +63878,18 @@
         }
       }
     },
+    "swiss-alpweg-from-grutschalp": {
+      "highPoint": 1508,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1508
+      }
+    },
     "swiss-altstafelruns-from-grund": {
       "highPoint": 1256,
       "snow": {
@@ -63961,6 +63973,18 @@
         "highPoint": 1661
       }
     },
+    "swiss-beatenberg-from-fischbalme": {
+      "highPoint": 1139,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1139
+      }
+    },
     "swiss-bemont-from-bovernier": {
       "highPoint": 849,
       "snow": {
@@ -64015,6 +64039,49 @@
         ],
         "likelihood": "likely",
         "highPoint": 2422
+      }
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "highPoint": 1109,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1109
+      }
+    },
+    "swiss-bodeli-from-buetschli": {
+      "highPoint": 996,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 996
+      }
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "highPoint": 1645,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Wildlife rest zone Firstweng-Luegenweid, closed 1 December to 20 April (wildruhezonen.ch)",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-27"
+        }
       }
     },
     "swiss-bortelhuetten-from-wintrigmatta": {
@@ -64074,6 +64141,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2361
+      }
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "highPoint": 1129,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1129
       }
     },
     "swiss-champex-ladray-champex-den-bas": {
@@ -64318,6 +64397,32 @@
         "highPoint": 1538
       }
     },
+    "swiss-feli-from-rutiplotsch": {
+      "highPoint": 961,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 961
+      }
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "highPoint": 1772,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1772
+      }
+    },
     "swiss-giw-gibidum-lake-loop": {
       "highPoint": 2300,
       "snow": {
@@ -64374,6 +64479,21 @@
         "highPoint": 2463
       }
     },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "highPoint": 1953,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1953
+      }
+    },
     "swiss-gstaljini-from-gampel": {
       "highPoint": 1465,
       "snow": {
@@ -64402,6 +64522,33 @@
           "url": "https://schweizmobil.ch/",
           "accessedAt": "2026-12-26"
         }
+      }
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "highPoint": 1281,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1281
+      }
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "highPoint": 1980,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1980
       }
     },
     "swiss-habergschwand-from-fronalp": {
@@ -64436,6 +64583,27 @@
         "highPoint": 2123
       }
     },
+    "swiss-hasli-from-rickenbach": {
+      "highPoint": 1117,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "SchweizMobil trail closures: the path at Geschloo, Schwyz, is closed for forestry work from 10 December 2026 to 28 February 2027",
+          "url": "https://schweizmobil.ch/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "highPoint": 1069,
       "recommended": {
@@ -64454,6 +64622,25 @@
         }
       }
     },
+    "swiss-horbuelpass-from-suftene": {
+      "highPoint": 1650,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "SchweizMobil trail closures: the Gäggersteg is closed from 23 November 2026 to 1 May 2027",
+          "url": "https://schweizmobil.ch/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
     "swiss-huttenberge-from-walenguflen": {
       "highPoint": 1031,
       "snow": {
@@ -64464,6 +64651,46 @@
         ],
         "likelihood": "possible",
         "highPoint": 1031
+      }
+    },
+    "swiss-jetzloch-from-nuen": {
+      "highPoint": 1372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1372
+      }
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "highPoint": 988,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 988
+      }
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "highPoint": 2060,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2060
       }
     },
     "swiss-l-affe-from-champex-lac": {
@@ -64692,6 +64919,22 @@
         "highPoint": 1578
       }
     },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "highPoint": 2000,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Jungfrau Railways: the Schynige Platte railway season started on 21 June in 2025",
+          "url": "https://www.jungfrau.ch/en-gb/corporate/news/schynige-platte-railway-season-starts-on-21-june-2025/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
     "swiss-le-chateau-from-lac-des-toules": {
       "highPoint": 1835,
       "snow": {
@@ -64826,6 +65069,30 @@
         "highPoint": 1310
       }
     },
+    "swiss-lochegg-from-matt-schwandital": {
+      "highPoint": 1532,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1532
+      }
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "highPoint": 1595,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1595
+      }
+    },
     "swiss-marecot-from-van-d-en-bas": {
       "highPoint": 1422,
       "snow": {
@@ -64881,6 +65148,23 @@
         "highPoint": 2149
       }
     },
+    "swiss-niesen-from-schwandegg": {
+      "highPoint": 2310,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Niesenbahn: season 2027 from 24 April to 14 November",
+          "url": "https://www.niesen.ch/en/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
     "swiss-ober-murtschen-from-merlen": {
       "highPoint": 1730,
       "recommended": {
@@ -64922,6 +65206,18 @@
         "highPoint": 1468
       }
     },
+    "swiss-obstaldenegg-from-hasle": {
+      "highPoint": 1085,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1085
+      }
+    },
     "swiss-obstock-from-facht": {
       "highPoint": 902,
       "snow": {
@@ -64932,6 +65228,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 902
+      }
+    },
+    "swiss-obstock-from-filzbach": {
+      "highPoint": 992,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 992
       }
     },
     "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
@@ -65036,6 +65344,18 @@
         }
       }
     },
+    "swiss-pufel-from-wilerallmi": {
+      "highPoint": 1307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1307
+      }
+    },
     "swiss-quin-from-cabane-brunet": {
       "highPoint": 2228,
       "snow": {
@@ -65052,6 +65372,18 @@
         "highPoint": 2228
       }
     },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "highPoint": 976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 976
+      }
+    },
     "swiss-riom-from-lai-barnagn": {
       "highPoint": 1258,
       "snow": {
@@ -65062,6 +65394,34 @@
         ],
         "likelihood": "possible",
         "highPoint": 1258
+      }
+    },
+    "swiss-rolleren-from-mulenen": {
+      "highPoint": 1361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1361
+      }
+    },
+    "swiss-safierberg-from-turrahus": {
+      "highPoint": 2474,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2474
       }
     },
     "swiss-saillon-from-la-cleusette": {
@@ -65114,6 +65474,18 @@
         "highPoint": 1785
       }
     },
+    "swiss-saxetwald-from-ried": {
+      "highPoint": 1080,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1080
+      }
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "highPoint": 1254,
       "snow": {
@@ -65124,6 +65496,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1254
+      }
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "highPoint": 1634,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1634
       }
     },
     "swiss-schwandi-from-matt": {
@@ -65196,6 +65582,78 @@
         }
       }
     },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "highPoint": 932,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "SchweizMobil trail closures: the Gimmelwald – Stechelberg trail is closed for avalanches from 8 December to 30 April",
+          "url": "https://schweizmobil.ch/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
+    "swiss-steinboden-from-schwandi": {
+      "highPoint": 1470,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1470
+      }
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "highPoint": 1175,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1175
+      }
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "highPoint": 2317,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Niesenbahn: season 2027 from 24 April to 14 November",
+          "url": "https://www.niesen.ch/en/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "highPoint": 972,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 972
+      }
+    },
     "swiss-tewaldji-from-saas-grund": {
       "highPoint": 1834,
       "snow": {
@@ -65237,6 +65695,32 @@
         ],
         "likelihood": "likely",
         "highPoint": 2352
+      }
+    },
+    "swiss-ueblenberg-from-frutigen": {
+      "highPoint": 1264,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1264
+      }
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "highPoint": 1665,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1665
       }
     },
     "swiss-varneralp-from-colombire": {
@@ -65283,6 +65767,44 @@
         ],
         "likelihood": "likely",
         "highPoint": 1742
+      }
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "highPoint": 1062,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1062
+      }
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "highPoint": 1386,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1386
+      }
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "highPoint": 1701,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1701
       }
     },
     "swiss-wildspitz-from-halsegg": {

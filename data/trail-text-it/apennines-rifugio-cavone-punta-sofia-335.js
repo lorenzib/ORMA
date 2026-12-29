@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Rifugio Cavone, Lizzano in Belvedere, where CAI path 335 starts": "Rifugio Cavone, Lizzano in Belvedere, dove parte il sentiero CAI 335",
   "Rusty and green mountain slopes with rocks, junipers and yellow beeches in front": "Versanti di montagna rossicci e verdi, con rocce, ginepri e faggi gialli in primo piano",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rifugio Cavone (Lizzano in Belvedere), at about 1,426 m. The red and white signs for CAI path 335 start here.": "Parti dal Rifugio Cavone (Lizzano in Belvedere), a circa 1.426 m. Qui partono i segnavia bianco-rossi del sentiero CAI 335.",
   "Follow the signs for CAI path 335 past Passo della Porticciola to Punta Sofia. Come back the same way.": "Segui i segnavia del sentiero CAI 335 passando per il Passo della Porticciola fino alla Punta Sofia. Torna per la stessa via.",
   "CAI path 335 signs at Rifugio Cavone; Passo della Porticciola; Punta Sofia; back the same way.": "Segnavia del sentiero CAI 335 al Rifugio Cavone; Passo della Porticciola; Punta Sofia; ritorno per la stessa via.",

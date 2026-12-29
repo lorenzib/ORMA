@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Plan Prorion, Torgnon, where waymarked path 11 starts": "Plan Prorion, Torgnon, dove parte il sentiero 11",
   "A metal summit cross with mountain ranges behind": "Una croce di vetta in metallo con catene di montagne dietro",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan Prorion (Torgnon), at about 1,775 m. The red and white signs for waymarked path 11 start here.": "Parti dal Plan Prorion (Torgnon), a circa 1.775 m. Qui partono i segnavia bianco-rossi del sentiero 11.",
   "Follow the signs for waymarked path 11 past Col d'Aver to Becca d'Aver. Come back the same way.": "Segui i segnavia del sentiero 11 passando per Col d'Aver fino alla Becca d'Aver. Torna per la stessa via.",
   "Waymarked path 11 signs at Plan Prorion; Col d'Aver; Becca d'Aver; back the same way.": "Segnavia del sentiero 11 al Plan Prorion; Col d'Aver; Becca d'Aver; ritorno per la stessa via.",

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-kemmeribodenbad-from-bodeli",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 75,
+    "highestPointM": 988,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Easy",
+    "shadePercent": 8
+  },
+  "trailhead": {
+    "lat": 46.811167,
+    "lng": 7.908281,
+    "label": "Bödeli, Schangnau, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Take the way down slowly, to spare your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Kemmeribodenbad from Bödeli": "Da Bödeli a Kemmeribodenbad",
+    "Bödeli, Schangnau, where the waymarks start": "Bödeli, Schangnau, dove partono i segnavia",
+    "Take the way down slowly, to spare your dog’s paws.": "Scendi con calma, per proteggere le zampe del cane."
+  }
+}

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pra Claud, Cesana Torinese, where waymarked path 602B starts": "Pra Claud, Cesana Torinese, dove parte il sentiero 602B",
   "Route map of Colletto Grigio from Pra Claud: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pra Claud al Colletto Grigio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pra Claud (Cesana Torinese), at about 1,592 m. The red and white signs for waymarked path 602B start here.": "Parti dal Pra Claud (Cesana Torinese), a circa 1.592 m. Qui partono i segnavia bianco-rossi del sentiero 602B.",
   "Follow the signs for waymarked path 602B past Colletto Rosso to Colletto Grigio. Come back the same way.": "Segui i segnavia del sentiero 602B passando per Colletto Rosso fino al Colletto Grigio. Torna per la stessa via.",
   "Waymarked path 602B signs at Pra Claud; Colletto Rosso; Colletto Grigio; back the same way.": "Segnavia del sentiero 602B al Pra Claud; Colletto Rosso; Colletto Grigio; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Roncaiola, Tirano, where waymarked path 220 starts": "Roncaiola, Tirano, dove parte il sentiero 220",
   "A stone village with a white bell tower above green terraces, with snowy peaks beyond": "Un paese in pietra con un campanile bianco sopra terrazzamenti verdi, con cime innevate oltre",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Roncaiola (Tirano), at about 600 m. The red and white signs for waymarked path 220 start here.": "Parti da Roncaiola (Tirano), a circa 600 m. Qui partono i segnavia bianco-rossi del sentiero 220.",
   "Follow the signs for waymarked path 220 to Zocca. Come back the same way.": "Segui i segnavia del sentiero 220 fino a Zocca. Torna per la stessa via.",
   "Waymarked path 220 signs at Roncaiola; Zocca; back the same way.": "Segnavia del sentiero 220 a Roncaiola; Zocca; ritorno per la stessa via.",

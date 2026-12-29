@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Madonna della Neve, Canischio, where waymarked path 453 starts": "Madonna della Neve, Canischio, dove parte il sentiero 453",
   "Route map of San Bernardo di Mares from Madonna della Neve: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Madonna della Neve a San Bernardo di Mares: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Madonna della Neve (Canischio), at about 889 m. The red and white signs for waymarked path 453 start here.": "Parti dalla Madonna della Neve (Canischio), a circa 889 m. Qui partono i segnavia bianco-rossi del sentiero 453.",
   "Follow the signs for waymarked path 453 past Madonna della Neve di Canischio to San Bernardo di Mares. Come back the same way.": "Segui i segnavia del sentiero 453 passando per Madonna della Neve di Canischio fino a San Bernardo di Mares. Torna per la stessa via.",
   "Waymarked path 453 signs at Madonna della Neve; Madonna della Neve di Canischio; San Bernardo di Mares; back the same way.": "Segnavia del sentiero 453 alla Madonna della Neve; Madonna della Neve di Canischio; San Bernardo di Mares; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Alpage de Cenise, Glières-Val-de-Borne, where the waymarked path starts": "Alpage de Cenise, Glières-Val-de-Borne, dove parte il sentiero segnato",
   "A bright green pasture with a few cows below a steep grey mountain in cloud": "Un pascolo verde acceso con alcune mucche sotto una ripida montagna grigia tra le nuvole",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpage de Cenise (Glières-Val-de-Borne), at about 1,636 m. The yellow waymarks for the waymarked path start here.": "Parti dall’Alpage de Cenise (Glières-Val-de-Borne), a circa 1.636 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Alpage de Cenise to Col de Cenise. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alpage de Cenise fino al Col de Cenise. Torna per la stessa via.",
   "The waymarked path signs at Alpage de Cenise; Alpage de Cenise; Col de Cenise; back the same way.": "Segnavia del sentiero segnato all’Alpage de Cenise; Alpage de Cenise; Col de Cenise; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Santuario di Graglia, Graglia, where waymarked path B02 starts": "Santuario di Graglia, Graglia, dove parte il sentiero B02",
   "Route map of Chiesa di San Carlo from Santuario di Graglia: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Santuario di Graglia alla Chiesa di San Carlo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Santuario di Graglia (Graglia), at about 821 m. The red and white signs for waymarked path B02 start here.": "Parti dal Santuario di Graglia (Graglia), a circa 821 m. Qui partono i segnavia bianco-rossi del sentiero B02.",
   "Follow the signs for waymarked path B02 past San Carlo to Chiesa di San Carlo. Come back the same way.": "Segui i segnavia del sentiero B02 passando per San Carlo fino alla Chiesa di San Carlo. Torna per la stessa via.",
   "Waymarked path B02 signs at Santuario di Graglia; San Carlo; Chiesa di San Carlo; back the same way.": "Segnavia del sentiero B02 al Santuario di Graglia; San Carlo; Chiesa di San Carlo; ritorno per la stessa via.",

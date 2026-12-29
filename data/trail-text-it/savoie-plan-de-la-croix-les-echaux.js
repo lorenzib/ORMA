@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Plan de la Croix, Albiez-Montrond, where the waymarked path starts": "Plan de la Croix, Albiez-Montrond, dove parte il sentiero segnato",
   "Snowy mountains reflected in a calm lake with green banks": "Montagne innevate riflesse in un lago calmo dalle rive verdi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan de la Croix (Albiez-Montrond), at about 1,631 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dal Plan de la Croix (Albiez-Montrond), a circa 1.631 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Col du Mollard to Les Échaux. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Col du Mollard fino a Les Échaux. Torna per la stessa via.",
   "The waymarked path signs at Plan de la Croix; Col du Mollard; Les Échaux; back the same way.": "Segnavia del sentiero segnato al Plan de la Croix; Col du Mollard; Les Échaux; ritorno per la stessa via.",

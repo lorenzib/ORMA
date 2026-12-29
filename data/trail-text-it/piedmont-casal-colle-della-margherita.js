@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Casal, Pradleves, where waymarked path R32 starts": "Casal, Pradleves, dove parte il sentiero R32",
   "Route map of Colle della Margherita from Casal: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casal al Colle della Margherita: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Casal (Pradleves), at about 1,282 m. The red and white signs for waymarked path R32 start here.": "Parti da Casal (Pradleves), a circa 1.282 m. Qui partono i segnavia bianco-rossi del sentiero R32.",
   "Follow the signs for waymarked path R32 to Colle della Margherita. Come back the same way.": "Segui i segnavia del sentiero R32 fino al Colle della Margherita. Torna per la stessa via.",
   "Waymarked path R32 signs at Casal; Colle della Margherita; back the same way.": "Segnavia del sentiero R32 a Casal; Colle della Margherita; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Sant'Apollonia, Ponte di Legno, where CAI path 161 starts": "Sant'Apollonia, Ponte di Legno, dove parte il sentiero CAI 161",
   "A wide green valley with meadows and larches and a small village below wooded mountains": "Un’ampia valle verde con prati e larici e un piccolo paese sotto montagne boscose",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sant'Apollonia (Ponte di Legno), at about 1,593 m; there is a car park. The red and white signs for CAI path 161 start here.": "Parti da Sant'Apollonia (Ponte di Legno), a circa 1.593 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 161.",
   "Follow the signs for CAI path 161 to Chiesa di Santa Lucia. Come back the same way.": "Segui i segnavia del sentiero CAI 161 fino alla Chiesa di Santa Lucia. Torna per la stessa via.",
   "CAI path 161 signs at Sant'Apollonia; Chiesa di Santa Lucia; back the same way.": "Segnavia del sentiero CAI 161 a Sant'Apollonia; Chiesa di Santa Lucia; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Chez-les-Roset, Arvier, where waymarked path 19 starts": "Chez-les-Roset, Arvier, dove parte il sentiero 19",
   "Route map of L'Orfeuille from Chez-les-Roset: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chez-les-Roset a L'Orfeuille: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chez-les-Roset (Arvier), at about 1,549 m. The red and white signs for waymarked path 19 start here.": "Parti da Chez-les-Roset (Arvier), a circa 1.549 m. Qui partono i segnavia bianco-rossi del sentiero 19.",
   "Follow the signs for waymarked path 19 to L'Orfeuille. Come back the same way.": "Segui i segnavia del sentiero 19 fino a L'Orfeuille. Torna per la stessa via.",
   "Waymarked path 19 signs at Chez-les-Roset; L'Orfeuille; back the same way.": "Segnavia del sentiero 19 a Chez-les-Roset; L'Orfeuille; ritorno per la stessa via.",

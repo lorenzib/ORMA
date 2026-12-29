@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Pian dell'Avesso, Bagolino, where CAI path AVC starts": "Pian dell'Avesso, Bagolino, dove parte il sentiero CAI AVC",
   "Route map of Monte Matto from Pian dell'Avesso: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian dell'Avesso al Monte Matto: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pian dell'Avesso (Bagolino), at about 1,644 m. CAI path AVC starts here: look for its waymark, a red triangle on white.": "Parti dal Pian dell'Avesso (Bagolino), a circa 1.644 m. Qui parte il sentiero CAI AVC: cerca il suo segnavia, un triangolo rosso su sfondo bianco.",
   "Follow the signs for CAI path AVC past Zocchi and Cascate del Dasdana to Monte Matto. Come back the same way.": "Segui i segnavia del sentiero CAI AVC passando per Zocchi e Cascate del Dasdana fino al Monte Matto. Torna per la stessa via.",
   "CAI path AVC signs at Pian dell'Avesso; Zocchi; Cascate del Dasdana; Monte Matto; back the same way.": "Segnavia del sentiero CAI AVC al Pian dell'Avesso; Zocchi; Cascate del Dasdana; Monte Matto; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Giordano, Prali, where waymarked path 208 starts": "Giordano, Prali, dove parte il sentiero 208",
   "Route map of Bout du Col from Giordano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Giordano a Bout du Col: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Giordano (Prali), at about 1,501 m. The red and white signs for waymarked path 208 start here.": "Parti da Giordano (Prali), a circa 1.501 m. Qui partono i segnavia bianco-rossi del sentiero 208.",
   "Follow the signs for waymarked path 208 to Bout du Col. Come back the same way.": "Segui i segnavia del sentiero 208 fino a Bout du Col. Torna per la stessa via.",
   "Waymarked path 208 signs at Giordano; Bout du Col; back the same way.": "Segnavia del sentiero 208 a Giordano; Bout du Col; ritorno per la stessa via.",

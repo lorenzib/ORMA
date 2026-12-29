@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Piani Bassi, Valtorta, where waymarked path 103A starts": "Piani Bassi, Valtorta, dove parte il sentiero 103A",
   "Colourful houses stacked on a steep green slope": "Case colorate disposte su un ripido pendio verde",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piani Bassi (Valtorta), at about 958 m; there is a car park. The red and white signs for waymarked path 103A start here.": "Parti dai Piani Bassi (Valtorta), a circa 958 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 103A.",
   "Follow the signs for waymarked path 103A to Bruciati. Come back the same way.": "Segui i segnavia del sentiero 103A fino a Bruciati. Torna per la stessa via.",
   "Waymarked path 103A signs at Piani Bassi; Bruciati; back the same way.": "Segnavia del sentiero 103A ai Piani Bassi; Bruciati; ritorno per la stessa via.",

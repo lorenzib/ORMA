@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Bruyères, Lans-en-Vercors, where the waymarked path starts": "Les Bruyères, Lans-en-Vercors, dove parte il sentiero segnato",
   "Route map of Arboretum from Les Bruyères: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Bruyères ad Arboretum: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Bruyères (Lans-en-Vercors), at about 1,003 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Bruyères (Lans-en-Vercors), a circa 1.003 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Arboretum. The path climbs about 30 m to Arboretum, at about 1,032 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino ad Arboretum. Si sale di circa 30 m fino ad Arboretum, a circa 1.032 m. Torna per la stessa via.",
   "The waymarked path signs at Les Bruyères; Arboretum; back the same way.": "Segnavia del sentiero segnato a Les Bruyères; Arboretum; ritorno per la stessa via.",

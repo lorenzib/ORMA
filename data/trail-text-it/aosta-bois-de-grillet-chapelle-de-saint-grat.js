@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Bois de Grillet, Valgrisenche, where waymarked path 14C starts": "Bois de Grillet, Valgrisenche, dove parte il sentiero 14C",
   "Route map of Chapelle de Saint-Grat from Bois de Grillet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bois de Grillet a Chapelle de Saint-Grat: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bois de Grillet (Valgrisenche), at about 1,980 m. The red and white signs for waymarked path 14C start here.": "Parti da Bois de Grillet (Valgrisenche), a circa 1.980 m. Qui partono i segnavia bianco-rossi del sentiero 14C.",
   "Follow the signs for waymarked path 14C past Revera Alta to Chapelle de Saint-Grat. Come back the same way.": "Segui i segnavia del sentiero 14C passando per Revera Alta fino alla Cappella di Saint-Grat. Torna per la stessa via.",
   "Waymarked path 14C signs at Bois de Grillet; Revera Alta; Chapelle de Saint-Grat; back the same way.": "Segnavia del sentiero 14C a Bois de Grillet; Revera Alta; Cappella di Saint-Grat; ritorno per la stessa via.",

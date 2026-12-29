@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Sagliano Micca, Miagliano, where waymarked path E04 starts": "Sagliano Micca, Miagliano, dove parte il sentiero E04",
   "Route map of Oratorio di Sant'Andrea from Sagliano Micca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sagliano Micca all’Oratorio di Sant'Andrea: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sagliano Micca (Miagliano), at about 555 m. The red and white signs for waymarked path E04 start here.": "Parti da Sagliano Micca (Miagliano), a circa 555 m. Qui partono i segnavia bianco-rossi del sentiero E04.",
   "Follow the signs for waymarked path E04 past Oratorio della Trinità and Oneglie to Oratorio di Sant'Andrea. Come back the same way.": "Segui i segnavia del sentiero E04 passando per Oratorio della Trinità e Oneglie fino all’Oratorio di Sant'Andrea. Torna per la stessa via.",
   "Waymarked path E04 signs at Sagliano Micca; Oratorio della Trinità; Oneglie; Oratorio di Sant'Andrea; back the same way.": "Segnavia del sentiero E04 a Sagliano Micca; Oratorio della Trinità; Oneglie; Oratorio di Sant'Andrea; ritorno per la stessa via.",

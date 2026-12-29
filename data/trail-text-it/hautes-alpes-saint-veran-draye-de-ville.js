@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Saint-Véran, where the waymarked path starts": "Saint-Véran, dove parte il sentiero segnato",
   "A long village of close-set houses on an open grassy mountainside": "Un lungo paese di case ravvicinate su un versante aperto ed erboso",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Saint-Véran, at about 2,129 m. The yellow waymarks for the waymarked path start here.": "Parti da Saint-Véran, a circa 2.129 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sagnières. The path keeps roughly level to Sagnières, at about 2,117 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sagnières. Il percorso resta più o meno in quota fino a Sagnières, a circa 2.117 m. Torna per la stessa via.",
   "The waymarked path signs at Saint-Véran; Sagnières; back the same way.": "Segnavia del sentiero segnato a Saint-Véran; Sagnières; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "La Barmaz, Valtournenche, where waymarked path 31 starts": "La Barmaz, Valtournenche, dove parte il sentiero 31",
   "Wide alpine pasture and the hamlet of Cheneil, with Punta Falinère and a larch-covered ridge": "Ampio pascolo alpino e il villaggio di Cheneil, con la Punta Falinère e una cresta di larici",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Barmaz (Valtournenche), at about 2,025 m; there is a car park. The red and white signs for waymarked path 31 start here.": "Parti da La Barmaz (Valtournenche), a circa 2.025 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 31.",
   "Follow the signs for waymarked path 31 past Cheneil and Colle di Fontana Fredda to Santuario di Clavalité. Come back the same way.": "Segui i segnavia del sentiero 31 passando per Cheneil e Colle di Fontana Fredda fino al Santuario di Clavalité. Torna per la stessa via.",
   "Waymarked path 31 signs at La Barmaz; Cheneil; Colle di Fontana Fredda; Santuario di Clavalité; back the same way.": "Segnavia del sentiero 31 a La Barmaz; Cheneil; Colle di Fontana Fredda; Santuario di Clavalité; ritorno per la stessa via.",

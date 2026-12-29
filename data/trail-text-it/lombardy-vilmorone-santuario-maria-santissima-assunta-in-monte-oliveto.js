@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Vilmorone, Adrara San Martino, where CAI path 719A starts": "Vilmorone, Adrara San Martino, dove parte il sentiero CAI 719A",
   "Route map of Vilmorone to the path 701 junction near Ducone Alto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vilmorone al bivio col sentiero 701 presso Ducone Alto: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vilmorone (Adrara San Martino), at about 410 m. The red and white signs for CAI path 719A start here.": "Parti da Vilmorone (Adrara San Martino), a circa 410 m. Qui partono i segnavia bianco-rossi del sentiero CAI 719A.",
   "Follow the signs for CAI path 719A to the path 701 junction near Ducone Alto. Come back the same way.": "Segui i segnavia del sentiero CAI 719A fino al bivio col sentiero 701 presso Ducone Alto. Torna per la stessa via.",
   "CAI path 719A signs at Vilmorone; the path 701 junction near Ducone Alto; back the same way.": "Segnavia del sentiero CAI 719A a Vilmorone; bivio col sentiero 701 presso Ducone Alto; ritorno per la stessa via.",

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Plan Debat, Doues, where waymarked path 9 starts": "Plan Debat, Doues, dove parte il sentiero 9",
   "A long wooden mountain hut on open green pasture, with a stony track in front": "Un lungo rifugio di legno su un pascolo verde aperto, con una mulattiera sassosa davanti",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan Debat (Doues), at about 2,083 m. The red and white signs for waymarked path 9 start here.": "Parti dal Plan Debat (Doues), a circa 2.083 m. Qui partono i segnavia bianco-rossi del sentiero 9.",
   "Follow the signs for waymarked path 9 past Rifugio Letey-Champillon to Col de Champillon. Come back the same way.": "Segui i segnavia del sentiero 9 passando per Rifugio Letey-Champillon fino al Col de Champillon. Torna per la stessa via.",
   "Waymarked path 9 signs at Plan Debat; Rifugio Letey-Champillon; Col de Champillon; back the same way.": "Segnavia del sentiero 9 al Plan Debat; Rifugio Letey-Champillon; Col de Champillon; ritorno per la stessa via.",

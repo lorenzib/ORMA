@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "San Carlo, Graglia, where CAI path B07 starts": "San Carlo, Graglia, dove parte il sentiero CAI B07",
   "Route map of Amburnero di Sopra from San Carlo: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Carlo ad Amburnero di Sopra: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Carlo (Graglia), at about 1,022 m; there is a car park. The red and white signs for CAI path B07 start here.": "Parti da San Carlo (Graglia), a circa 1.022 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI B07.",
   "Follow the signs for CAI path B07 to Amburnero di Sopra. Come back the same way.": "Segui i segnavia del sentiero CAI B07 fino ad Amburnero di Sopra. Torna per la stessa via.",
   "CAI path B07 signs at San Carlo; Amburnero di Sopra; back the same way.": "Segnavia del sentiero CAI B07 a San Carlo; Amburnero di Sopra; ritorno per la stessa via.",

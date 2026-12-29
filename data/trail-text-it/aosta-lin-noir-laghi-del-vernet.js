@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Lin Noir, Aosta / Aoste, where waymarked path 3 - 5 - 4 starts": "Lin Noir, Aosta / Aoste, dove parte il sentiero 3 - 5 - 4",
   "Route map of Laghi del Vernet from Lin Noir: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lin Noir ai Laghi del Vernet: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lin Noir (Aosta / Aoste), at about 1,289 m. The red and white signs for waymarked path 3 - 5 - 4 start here.": "Parti da Lin Noir (Aosta / Aoste), a circa 1.289 m. Qui partono i segnavia bianco-rossi del sentiero 3 - 5 - 4.",
   "Follow the signs for waymarked path 3 - 5 - 4 past Rotson, Planes and Chacotteyes to Laghi del Vernet. Come back the same way.": "Segui i segnavia del sentiero 3 - 5 - 4 passando per Rotson, Planes e Chacotteyes fino ai Laghi del Vernet. Torna per la stessa via.",
   "Waymarked path 3 - 5 - 4 signs at Lin Noir; Rotson; Planes; Chacotteyes; Laghi del Vernet; back the same way.": "Segnavia del sentiero 3 - 5 - 4 a Lin Noir; Rotson; Planes; Chacotteyes; Laghi del Vernet; ritorno per la stessa via.",

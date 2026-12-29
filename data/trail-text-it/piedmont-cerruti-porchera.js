@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cerruti, Andorno Micca, where waymarked path E09 starts": "Cerruti, Andorno Micca, dove parte il sentiero E09",
   "An old weathered chapel with a brick bell tower on a sunny meadow, backed by trees": "Una vecchia cappella consumata dal tempo con campanile di mattoni su un prato soleggiato, davanti agli alberi",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cerruti (Andorno Micca), at about 656 m. The red and white signs for waymarked path E09 start here.": "Parti da Cerruti (Andorno Micca), a circa 656 m. Qui partono i segnavia bianco-rossi del sentiero E09.",
   "Follow the signs for waymarked path E09 to Porchera. Come back the same way.": "Segui i segnavia del sentiero E09 fino a Porchera. Torna per la stessa via.",
   "Waymarked path E09 signs at Cerruti; Porchera; back the same way.": "Segnavia del sentiero E09 a Cerruti; Porchera; ritorno per la stessa via.",

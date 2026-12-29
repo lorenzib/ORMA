@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Stramba, Tavigliano, where waymarked path E02 starts": "Stramba, Tavigliano, dove parte il sentiero E02",
   "Route map of Trabbia from Stramba: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stramba a Trabbia: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Stramba (Tavigliano), at about 765 m. The red and white signs for waymarked path E02 start here.": "Parti da Stramba (Tavigliano), a circa 765 m. Qui partono i segnavia bianco-rossi del sentiero E02.",
   "Follow the signs for waymarked path E02 past Socco and Lucca to Trabbia. Come back the same way.": "Segui i segnavia del sentiero E02 passando per Socco e Lucca fino a Trabbia. Torna per la stessa via.",
   "Waymarked path E02 signs at Stramba; Socco; Lucca; Trabbia; back the same way.": "Segnavia del sentiero E02 a Stramba; Socco; Lucca; Trabbia; ritorno per la stessa via.",

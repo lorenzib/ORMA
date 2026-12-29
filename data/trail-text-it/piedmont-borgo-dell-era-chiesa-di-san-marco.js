@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Borgo dell'Era, Crevoladossola, where the waymarked path starts": "Borgo dell'Era, Crevoladossola, dove parte il sentiero segnato",
   "Route map of Chiesa di San Marco from Borgo dell'Era: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Borgo dell'Era alla Chiesa di San Marco: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Borgo dell'Era (Crevoladossola), at about 493 m. The red and white signs for the waymarked path start here.": "Parti dal Borgo dell'Era (Crevoladossola), a circa 493 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Alcone, Castagnolo, Traversagno and Simbo to Chiesa di San Marco. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alcone, Castagnolo, Traversagno e Simbo fino alla Chiesa di San Marco. Torna per la stessa via.",
   "The waymarked path signs at Borgo dell'Era; Alcone; Castagnolo; Traversagno; Simbo; Chiesa di San Marco; back the same way.": "Segnavia del sentiero segnato al Borgo dell'Era; Alcone; Castagnolo; Traversagno; Simbo; Chiesa di San Marco; ritorno per la stessa via.",
