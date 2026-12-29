@@ -1,0 +1,1438 @@
+[
+ {
+  "id": "swiss-rundsee-from-grimsel-pass",
+  "slug": "swiss-rundsee-from-grimsel-pass",
+  "key": "t004",
+  "rel": "19448810",
+  "ref": null,
+  "osmName": "9 Seen-Weg",
+  "op": "Gemeinde Obergoms",
+  "network": "lwn",
+  "from": "Grimselpass (Passhöhe)",
+  "to": "Ulrichen Bahnhof",
+  "stretch": true,
+  "loop": false,
+  "km1": 4.9,
+  "km": 9.8,
+  "up1": 442,
+  "up": 565,
+  "e0": 2168,
+  "e1": 2487,
+  "emin": 2164,
+  "emax": 2562,
+  "timeMin": 254,
+  "lanePct": 0,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 4030,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Obergoms"
+  ],
+  "start": {
+   "name": "Grimsel Pass",
+   "it": "Passo del Grimsel",
+   "parking": true
+  },
+  "dest": {
+   "name": "Rundsee"
+  },
+  "valley": "Goms",
+  "valleyIt": "Goms",
+  "via": [
+   {
+    "name": "Jostsee"
+   }
+  ],
+  "water": [],
+  "area": "Grimsel Pass – Obergoms",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "nameIt": "Dal Passo del Grimsel al Rundsee",
+  "lakeEnd": true,
+  "pathName": "9 Seen-Weg",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Grimsel Pass road: closed in winter, usually from November to June (TCS)",
+    "url": "https://www.tcs.ch/de/tools/verkehrsinfo-verkehrslage/grimsel.php",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "CH.VS.Oberwald.Obergoms 2021-08-25 Grimselpass 2466 16x9-R 26K.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CH.VS.Oberwald.Obergoms_2021-08-25_Grimselpass_2466_16x9-R_26K.jpg",
+   "creator": "Roy Egloff",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-25 12:43:27",
+   "distance": 226,
+   "credit": "The Totesee lake at the Grimsel Pass, near the start of the walk",
+   "creditIt": "Il lago Totesee al Passo del Grimsel, vicino alla partenza",
+   "alt": "A dark blue lake with a tiny island, a few buildings on the far shore and rocky mountains behind",
+   "altIt": "Un lago blu scuro con un’isoletta, qualche edificio sulla riva opposta e montagne rocciose sullo sfondo"
+  }
+ },
+ {
+  "id": "swiss-jaun-waterfall-from-im-fang",
+  "slug": "swiss-jaun-waterfall-from-im-fang",
+  "key": "t011",
+  "rel": "10962519",
+  "ref": "3",
+  "osmName": "Chemin panorama alpin",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "Jaun",
+  "to": "Gruyères",
+  "stretch": true,
+  "loop": false,
+  "km1": 3.1,
+  "km": 6.19,
+  "up1": 83,
+  "up": 87,
+  "e0": 923,
+  "e1": 1004,
+  "emin": 923,
+  "emax": 1004,
+  "timeMin": 107,
+  "lanePct": 0,
+  "trackPct": 76,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Jaun"
+  ],
+  "start": {
+   "name": "Im Fang",
+   "parking": true
+  },
+  "dest": {
+   "name": "Jaun waterfall",
+   "it": "Cascata di Jaun"
+  },
+  "valley": "Jauntal",
+  "valleyIt": "Jauntal",
+  "via": [],
+  "water": [],
+  "area": "Jauntal – Im Fang",
+  "overlap": 0,
+  "shade": 39,
+  "shadeProvisional": false,
+  "region": "CH-FR",
+  "nameIt": "Da Im Fang alla Cascata di Jaun",
+  "nameEn": "Jaun waterfall from Im Fang",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "grazing": true,
+  "photo": {
+   "platform": "commons",
+   "file": "Feldwegbrücke bei Fuhra über den Jaunbach, Im Fang FR 20240830-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feldwegbr%C3%BCcke_bei_Fuhra_%C3%BCber_den_Jaunbach,_Im_Fang_FR_20240830-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-30 13:33:02",
+   "distance": 4,
+   "credit": "A wooden bridge over the Jaunbach at Im Fang, on the walk",
+   "creditIt": "Un ponte di legno sullo Jaunbach a Im Fang, lungo il percorso",
+   "alt": "A gravel track leads onto a wooden bridge with railings, with trees on the far side",
+   "altIt": "Una strada sterrata porta su un ponte di legno con parapetti, con alberi sull’altro lato"
+  }
+ },
+ {
+  "id": "swiss-le-reservoir-from-les-faverzes",
+  "slug": "swiss-le-reservoir-from-les-faverzes",
+  "key": "t014",
+  "rel": "19743011",
+  "ref": "58",
+  "osmName": "06-Chemin des Bisses",
+  "op": "Wanderland Schweiz",
+  "network": "rwn",
+  "from": "Nax centre (Arrêt de bus)",
+  "to": "Vercorin",
+  "stretch": true,
+  "loop": false,
+  "km1": 6.76,
+  "km": 13.52,
+  "up1": 439,
+  "up": 642,
+  "e0": 1227,
+  "e1": 1462,
+  "emin": 1227,
+  "emax": 1662,
+  "timeMin": 311,
+  "lanePct": 25,
+  "trackPct": 27,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Grône",
+   "Chalais"
+  ],
+  "start": {
+   "name": "Les Faverzes",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Réservoir"
+  },
+  "valley": "Vercorin",
+  "valleyIt": "Vercorin",
+  "via": [
+   {
+    "name": "Vallon de Réchy"
+   }
+  ],
+  "water": [],
+  "area": "Grône – Vercorin",
+  "overlap": 0,
+  "shade": 71,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "nameIt": "Da Les Faverzes a Le Réservoir",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "L'A de Bran, (1798 m) Val d'Anniviers. Europese larix (Larix decidua) 03.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27A_de_Bran,_(1798_m)_Val_d%27Anniviers._Europese_larix_(Larix_decidua)_03.JPG",
+   "creator": "Dominicus Johannes Bergsma",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-12 11:17:19",
+   "distance": 460,
+   "credit": "Larches beside a track at L’A de Bran, on the slopes above the walk",
+   "creditIt": "Larici accanto a una strada sterrata a L’A de Bran, sui pendii sopra il percorso",
+   "alt": "A tall green larch beside a pale track, with clouds and mountains across the valley",
+   "altIt": "Un alto larice verde accanto a una strada chiara, con nuvole e montagne oltre la valle"
+  }
+ },
+ {
+  "id": "swiss-col-du-blancsex-from-col-de-taney",
+  "slug": "swiss-col-du-blancsex-from-col-de-taney",
+  "key": "t016",
+  "rel": "18585002",
+  "ref": "6",
+  "osmName": "42-Chemin des cols alpins",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "Torgon",
+  "to": "Taney",
+  "stretch": true,
+  "loop": false,
+  "km1": 4.32,
+  "km": 8.65,
+  "up1": 407,
+  "up": 683,
+  "e0": 1434,
+  "e1": 1567,
+  "emin": 1217,
+  "emax": 1567,
+  "timeMin": 283,
+  "lanePct": 0,
+  "trackPct": 44,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Vouvry"
+  ],
+  "start": {
+   "name": "Col de Taney",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col du Blancsex"
+  },
+  "valley": "Chablais",
+  "valleyIt": "Chablais",
+  "via": [
+   {
+    "name": "Plan de l’Ortie"
+   }
+  ],
+  "water": [],
+  "area": "Vouvry – Taney",
+  "overlap": 0,
+  "shade": 75,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "nameIt": "Dal Col de Taney al Col du Blancsex",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Lac de Taney et Le Tâche.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Taney_et_Le_T%C3%A2che.jpg",
+   "creator": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-06-29 15:53:00",
+   "distance": 408,
+   "credit": "The Lac de Taney and the peak of Le Tâche, near the start of the walk",
+   "creditIt": "Il Lac de Taney e la cima di Le Tâche, vicino alla partenza",
+   "alt": "A blue mountain lake with forested slopes and a rocky peak on the far side",
+   "altIt": "Un lago di montagna blu con pendii boscosi e una cima rocciosa sulla riva opposta"
+  }
+ },
+ {
+  "id": "swiss-balcon-du-ciel-from-bramois",
+  "slug": "swiss-balcon-du-ciel-from-bramois",
+  "key": "t026",
+  "rel": "3084276",
+  "ref": null,
+  "osmName": "06-Tour pédestre du Val d'Hérens",
+  "op": "Val d’Hérens and Valrando",
+  "network": "rwn",
+  "from": "Nax",
+  "to": "Sion gare",
+  "stretch": true,
+  "loop": false,
+  "km1": 4.21,
+  "km": 8.42,
+  "up1": 793,
+  "up": 793,
+  "e0": 507,
+  "e1": 1299,
+  "emin": 507,
+  "emax": 1299,
+  "timeMin": 317,
+  "lanePct": 31,
+  "trackPct": 12,
+  "mainm": 10,
+  "t2m": 798,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Mont-Noble",
+   "Sion"
+  ],
+  "start": {
+   "name": "Bramois",
+   "parking": true
+  },
+  "dest": {
+   "name": "Balcon du Ciel"
+  },
+  "valley": "Val d’Hérens",
+  "valleyIt": "Val d’Hérens",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Sion – Mont-Noble",
+  "overlap": 0,
+  "shade": 42,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "nameIt": "Da Bramois al Balcon du Ciel",
+  "pathName": "Tour du Val d’Hérens",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Gorges de la Borgne depuis Longeborgne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorges_de_la_Borgne_depuis_Longeborgne.jpg",
+   "creator": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-27 10:40:08",
+   "distance": 283,
+   "credit": "The gorge of the Borgne river at Bramois, near the start of the walk",
+   "creditIt": "La gola del torrente Borgne a Bramois, vicino alla partenza",
+   "alt": "A river runs through a narrow gorge between grey cliffs and trees in spring leaf",
+   "altIt": "Un torrente scorre in una gola stretta tra pareti grigie e alberi con le foglie di primavera"
+  }
+ },
+ {
+  "id": "swiss-schallbett-from-simplon-pass",
+  "slug": "swiss-schallbett-from-simplon-pass",
+  "key": "t036",
+  "rel": "18576364",
+  "ref": "6",
+  "osmName": "17-Alpenpässe-Weg",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "Rosswald",
+  "to": "Simplon Hospiz",
+  "stretch": true,
+  "loop": false,
+  "km1": 2.37,
+  "km": 4.74,
+  "up1": 108,
+  "up": 207,
+  "e0": 1999,
+  "e1": 2009,
+  "emin": 1940,
+  "emax": 2009,
+  "timeMin": 104,
+  "lanePct": 4,
+  "trackPct": 16,
+  "mainm": 100,
+  "t2m": 430,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Ried-Brig",
+   "Simplon"
+  ],
+  "start": {
+   "name": "Simplon Pass",
+   "it": "Passo del Sempione",
+   "parking": true
+  },
+  "dest": {
+   "name": "Schallbett"
+  },
+  "valley": "Simplon",
+  "valleyIt": "Sempione",
+  "via": [],
+  "water": [],
+  "area": "Simplon Pass – Schallbett",
+  "overlap": 0,
+  "shade": 16,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "nameIt": "Dal Passo del Sempione a Schallbett",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "gallery": 300,
+  "photo": {
+   "platform": "commons",
+   "file": "Simplonpassstrasse, Wallis (Schweiz).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simplonpassstrasse,_Wallis_(Schweiz).jpg",
+   "creator": "Olga Ernst",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-26 11:56:29",
+   "distance": 3,
+   "credit": "The Simplon Pass road and the Wasenhorn, seen from the walk",
+   "creditIt": "La strada del Passo del Sempione e il Wasenhorn, visti dal percorso",
+   "alt": "Green mountain slopes with streams, crossed by a long covered road, below a pointed grey peak",
+   "altIt": "Pendii verdi con torrenti, attraversati da una lunga strada coperta, sotto una cima grigia a punta"
+  }
+ },
+ {
+  "id": "swiss-ritzubode-from-hohtenn",
+  "slug": "swiss-ritzubode-from-hohtenn",
+  "key": "t045",
+  "rel": "4091323",
+  "ref": null,
+  "osmName": "Via Alpina Red R97",
+  "op": null,
+  "network": "iwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "loop": false,
+  "km1": 4.6,
+  "km": 9.2,
+  "up1": 188,
+  "up": 359,
+  "e0": 1075,
+  "e1": 1093,
+  "emin": 962,
+  "emax": 1093,
+  "timeMin": 196,
+  "lanePct": 8,
+  "trackPct": 6,
+  "mainm": 0,
+  "t2m": 15,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Niedergesteln",
+   "Raron",
+   "Steg-Hohtenn"
+  ],
+  "start": {
+   "name": "Hohtenn",
+   "parking": true
+  },
+  "dest": {
+   "name": "Ritzubode"
+  },
+  "valley": "Rhone valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [
+   {
+    "name": "Wintereggu"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Hohtenn – Niedergesteln",
+  "overlap": 0,
+  "shade": 26,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "marks": [
+   "yellow",
+   "gialli"
+  ],
+  "plainSigns": true,
+  "season": {
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "source": {
+    "label": "Official closure of the path from 10 December to 2 April (federal hiking closures layer, geo.admin.ch)",
+    "url": "https://map.geo.admin.ch/?layers=ch.astra.wanderland-sperrungen_umleitungen",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "caution": [
+   "There are some steps and a very short tunnel on the way, and trains run close to the path: keep your dog near you.",
+   "Lungo il percorso ci sono alcuni gradini e una galleria molto breve, e i treni passano vicino al sentiero: tieni il cane accanto a te."
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "2012-08-04 11-13-07 Switzerland Canton du Valais Niedergesteln 5v 129°.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2012-08-04_11-13-07_Switzerland_Canton_du_Valais_Niedergesteln_5v_129%C2%B0.JPG",
+   "creator": "Hansueli Krapf  This",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-04 11:13:07",
+   "distance": 4,
+   "credit": "The Luogelkin railway viaduct, seen from the walk",
+   "creditIt": "Il viadotto ferroviario Luogelkin, visto dal percorso",
+   "alt": "A tall stone railway viaduct with arches crosses a rocky gorge, with the wide valley behind",
+   "altIt": "Un alto viadotto ferroviario in pietra ad archi attraversa una gola rocciosa, con l’ampia valle sullo sfondo"
+  }
+ },
+ {
+  "id": "swiss-la-rosettaz-from-l-etivaz",
+  "slug": "swiss-la-rosettaz-from-l-etivaz",
+  "key": "t046",
+  "rel": "14249126",
+  "ref": "1",
+  "osmName": "Via Alpina",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "L'Étivaz",
+  "to": "Rossinière",
+  "stretch": true,
+  "loop": false,
+  "km1": 5.98,
+  "km": 11.96,
+  "up1": 114,
+  "up": 390,
+  "e0": 1139,
+  "e1": 976,
+  "emin": 976,
+  "emax": 1139,
+  "timeMin": 242,
+  "lanePct": 7,
+  "trackPct": 34,
+  "mainm": 104,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Château-d’Oex"
+  ],
+  "start": {
+   "name": "L’Etivaz",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Rosettaz"
+  },
+  "valley": "Pays-d’Enhaut",
+  "valleyIt": "Pays-d’Enhaut",
+  "via": [
+   {
+    "name": "Les Vieux Bains"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Pays-d’Enhaut – L’Etivaz",
+  "overlap": 0,
+  "shade": 55,
+  "shadeProvisional": false,
+  "region": "CH-VD",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Шато-Д'оэкс - panoramio (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%82%D0%BE-%D0%94%27%D0%BE%D1%8D%D0%BA%D1%81_-_panoramio_(1).jpg",
+   "creator": "Андрей Бобровский",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "Taken on 29 October 2010",
+   "distance": 53,
+   "credit": "The gorge of the Torneresse stream in autumn, seen from near the walk",
+   "creditIt": "La gola del torrente Torneresse in autunno, vista da vicino al percorso",
+   "alt": "A white stream runs far below between a steep rock face and trees in autumn colours",
+   "altIt": "Un torrente bianco scorre in basso tra una parete ripida e alberi dai colori autunnali"
+  }
+ },
+ {
+  "id": "swiss-zollhaus-from-schwarzsee",
+  "slug": "swiss-zollhaus-from-schwarzsee",
+  "key": "t058",
+  "rel": "1514742",
+  "ref": "78",
+  "osmName": "Freiburger Voralpenweg",
+  "op": "Wanderland Schweiz",
+  "network": "rwn",
+  "from": "Fribourg",
+  "to": "Châteu-d'Oex",
+  "stretch": true,
+  "loop": false,
+  "km1": 5.68,
+  "km": 11.35,
+  "up1": 6,
+  "up": 172,
+  "e0": 1047,
+  "e1": 888,
+  "emin": 887,
+  "emax": 1047,
+  "timeMin": 198,
+  "lanePct": 4,
+  "trackPct": 4,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Plaffeien"
+  ],
+  "start": {
+   "name": "Schwarzsee",
+   "parking": true
+  },
+  "dest": {
+   "name": "Zollhaus"
+  },
+  "valley": "Sense",
+  "valleyIt": "Sense",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Plaffeien – Schwarzsee",
+  "overlap": 0,
+  "shade": 53,
+  "shadeProvisional": false,
+  "region": "CH-FR",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "caution": [
+   "For about 300 m the path crosses the Rohrmoos, a protected fen: stay on the path with your dog.",
+   "Per circa 300 m il sentiero attraversa il Rohrmoos, una palude protetta: resta sul sentiero con il cane."
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Schwarzsee (FR) le 17 mai 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwarzsee_(FR)_le_17_mai_2020.jpg",
+   "creator": "Sfavez1814",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-17 14:42:12",
+   "distance": 159,
+   "credit": "The Schwarzsee lake in spring, near the start of the walk",
+   "creditIt": "Il lago Schwarzsee in primavera, vicino alla partenza",
+   "alt": "Reeds and three wooden posts in a calm lake, with green hills and dark peaks behind",
+   "altIt": "Canne e tre pali di legno in un lago calmo, con colline verdi e cime scure sullo sfondo"
+  }
+ },
+ {
+  "id": "swiss-choruderri-from-ausserberg",
+  "slug": "swiss-choruderri-from-ausserberg",
+  "key": "t066",
+  "rel": "4091323",
+  "ref": null,
+  "osmName": "Via Alpina Red R97",
+  "op": null,
+  "network": "iwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "loop": false,
+  "km1": 3.24,
+  "km": 6.47,
+  "up1": 272,
+  "up": 292,
+  "e0": 1006,
+  "e1": 1259,
+  "emin": 1006,
+  "emax": 1277,
+  "timeMin": 148,
+  "lanePct": 11,
+  "trackPct": 11,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 28,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Ausserberg"
+  ],
+  "start": {
+   "name": "Ausserberg",
+   "parking": true
+  },
+  "dest": {
+   "name": "Choruderri"
+  },
+  "valley": "Rhone valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Ausserberg – Baltschiedertal",
+  "overlap": 0,
+  "shade": 40,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "marks": [
+   "yellow",
+   "gialli"
+  ],
+  "plainSigns": true,
+  "photo": {
+   "platform": "commons",
+   "file": "Ausserberg VS - Tunnel Trip (25801327244).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ausserberg_VS_-_Tunnel_Trip_(25801327244).jpg",
+   "creator": "Kecko",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016-04-10 10:45:01",
+   "distance": 240,
+   "credit": "Ausserberg and the Rhone valley, seen from near the walk",
+   "creditIt": "Ausserberg e la valle del Rodano, visti da vicino al percorso",
+   "alt": "A village on a steep green slope above a wide valley, with snowy mountains under low clouds",
+   "altIt": "Un paese su un ripido pendio verde sopra un’ampia valle, con montagne innevate sotto nuvole basse"
+  }
+ },
+ {
+  "id": "swiss-heremence-from-euseigne",
+  "slug": "swiss-heremence-from-euseigne",
+  "key": "t072",
+  "rel": "19743013",
+  "ref": "58",
+  "osmName": "04-Chemin des Bisses",
+  "op": "Wanderland Schweiz",
+  "network": "rwn",
+  "from": "Veysonnaz (Télécabine)",
+  "to": "St.Martin centre (Arrêt de bus)",
+  "stretch": true,
+  "loop": false,
+  "km1": 4.4,
+  "km": 8.81,
+  "up1": 333,
+  "up": 490,
+  "e0": 1049,
+  "e1": 1225,
+  "emin": 1049,
+  "emax": 1225,
+  "timeMin": 223,
+  "lanePct": 14,
+  "trackPct": 62,
+  "mainm": 126,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Hérémence"
+  ],
+  "start": {
+   "name": "Euseigne",
+   "parking": true
+  },
+  "dest": {
+   "name": "Hérémence"
+  },
+  "valley": "Val d’Hérens",
+  "valleyIt": "Val d’Hérens",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Val d’Hérens – Euseigne",
+  "overlap": 0,
+  "shade": 75,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Euseignes Steinpyramiden (214611695).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Euseignes_Steinpyramiden_(214611695).jpeg",
+   "creator": "Jakob Signer",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "27 May 2017, 18:42:01 (UTC)",
+   "distance": 328,
+   "credit": "The earth pyramids of Euseigne, near the start of the walk",
+   "creditIt": "Le piramidi di terra di Euseigne, vicino alla partenza",
+   "alt": "Pointed grey earth pillars, some topped with a boulder, above green trees and a wooded slope",
+   "altIt": "Colonne di terra grigie e appuntite, alcune con un masso in cima, sopra alberi verdi e un pendio boscoso"
+  }
+ },
+ {
+  "id": "swiss-la-bourliandaz-from-im-fang",
+  "slug": "swiss-la-bourliandaz-from-im-fang",
+  "key": "t079",
+  "rel": "10962519",
+  "ref": "3",
+  "osmName": "Chemin panorama alpin",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "Jaun",
+  "to": "Gruyères",
+  "stretch": true,
+  "loop": false,
+  "km1": 5.41,
+  "km": 10.81,
+  "up1": 20,
+  "up": 92,
+  "e0": 923,
+  "e1": 873,
+  "emin": 872,
+  "emax": 923,
+  "timeMin": 177,
+  "lanePct": 9,
+  "trackPct": 28,
+  "mainm": 103,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Jaun",
+   "Val-de-Charmey"
+  ],
+  "start": {
+   "name": "Im Fang",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Bourliandaz"
+  },
+  "valley": "Jauntal",
+  "valleyIt": "Jauntal",
+  "via": [
+   {
+    "name": "La Jogne"
+   },
+   {
+    "name": "Praz-Jean"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Jauntal – Im Fang",
+  "overlap": 0,
+  "shade": 53,
+  "shadeProvisional": false,
+  "region": "CH-FR",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "grazing": true,
+  "photo": {
+   "platform": "commons",
+   "file": "A Fall Afternoon Grazing (231533089).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Fall_Afternoon_Grazing_(231533089).jpeg",
+   "creator": "R D",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "11 October 2017, 00:00:00 (UTC)",
+   "distance": 103,
+   "credit": "Cows grazing in the Jauntal below Im Fang in autumn, near the walk",
+   "creditIt": "Mucche al pascolo nella Jauntal sotto Im Fang in autunno, vicino al percorso",
+   "alt": "Brown and white cows and a barn in a flat green meadow below steep, partly wooded cliffs",
+   "altIt": "Mucche marroni e bianche e un fienile in un prato verde e piano sotto ripide pareti in parte boscose"
+  }
+ },
+ {
+  "id": "swiss-solalex-from-route-de-bovonne",
+  "slug": "swiss-solalex-from-route-de-bovonne",
+  "key": "t083",
+  "rel": "20031892",
+  "ref": "46",
+  "osmName": "Tour des Alpes Vaudoises Étape 7",
+  "op": "Wanderland Schweiz",
+  "network": "rwn",
+  "from": "Villars-sur-Ollon",
+  "to": "Gryon",
+  "stretch": true,
+  "loop": false,
+  "km1": 2.07,
+  "km": 4.14,
+  "up1": 163,
+  "up": 166,
+  "e0": 1294,
+  "e1": 1456,
+  "emin": 1292,
+  "emax": 1456,
+  "timeMin": 90,
+  "lanePct": 25,
+  "trackPct": 18,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Bex"
+  ],
+  "start": {
+   "name": "Route de Bovonne",
+   "parking": false
+  },
+  "dest": {
+   "name": "Solalex"
+  },
+  "valley": "Vaud Alps",
+  "valleyIt": "Alpi vodesi",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Gryon – Solalex",
+  "overlap": 0,
+  "shade": 53,
+  "shadeProvisional": false,
+  "region": "CH-VD",
+  "nameIt": "Dalla Route de Bovonne a Solalex",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "View on Les Diablerets from Solalex - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_on_Les_Diablerets_from_Solalex_-_panoramio.jpg",
+   "creator": "Björn S.",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 26 October 2013",
+   "distance": 108,
+   "credit": "The Diablerets seen from the meadows of Solalex, at the turning point",
+   "creditIt": "I Diablerets visti dai prati di Solalex, dove si torna indietro",
+   "alt": "A long grey rocky ridge above dark conifers and a wide alpine meadow with a paved lane",
+   "altIt": "Una lunga cresta rocciosa grigia sopra conifere scure e un ampio prato alpino con una stradina asfaltata"
+  }
+ },
+ {
+  "id": "swiss-la-creta-from-gueuroz",
+  "slug": "swiss-la-creta-from-gueuroz",
+  "key": "t085",
+  "rel": "20133691",
+  "ref": null,
+  "osmName": "Via Alpina Stage 79: Vernayaz - Trient",
+  "op": "via-alpina.org",
+  "network": "iwn",
+  "from": "Vernayaz",
+  "to": "Trient",
+  "stretch": true,
+  "loop": false,
+  "km1": 5.49,
+  "km": 10.99,
+  "up1": 470,
+  "up": 502,
+  "e0": 642,
+  "e1": 1082,
+  "emin": 642,
+  "emax": 1083,
+  "timeMin": 253,
+  "lanePct": 19,
+  "trackPct": 72,
+  "mainm": 0,
+  "t2m": 56,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Salvan",
+   "Vernayaz",
+   "Martigny-Combe"
+  ],
+  "start": {
+   "name": "Gueuroz",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Creta"
+  },
+  "valley": "Vallée du Trient",
+  "valleyIt": "Valle del Trient",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Vernayaz – Salvan",
+  "overlap": 0,
+  "shade": 94,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "pathName": "Via Alpina",
+  "marks": [
+   "yellow",
+   "gialli"
+  ],
+  "plainSigns": true,
+  "photo": {
+   "platform": "commons",
+   "file": "Trient (river).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trient_(river).jpg",
+   "creator": "copetan",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-07-01 13:22",
+   "distance": 179,
+   "credit": "The Trient river in its gorge, near the walk",
+   "creditIt": "Il torrente Trient nella sua gola, vicino al percorso",
+   "alt": "A small river tumbles over boulders between tall rock walls under green trees",
+   "altIt": "Un piccolo torrente scende tra i massi, fra alte pareti di roccia sotto alberi verdi"
+  }
+ },
+ {
+  "id": "swiss-la-palanche-from-les-diablerets",
+  "slug": "swiss-la-palanche-from-les-diablerets",
+  "key": "t090",
+  "rel": "20031894",
+  "ref": "46",
+  "osmName": "Tour des Alpes Vaudoises Étape 5",
+  "op": "Wanderland Schweiz",
+  "network": "rwn",
+  "from": "L'Etivaz",
+  "to": "Les Diablerets",
+  "stretch": true,
+  "loop": false,
+  "km1": 2.08,
+  "km": 4.16,
+  "up1": 101,
+  "up": 107,
+  "e0": 1157,
+  "e1": 1252,
+  "emin": 1157,
+  "emax": 1258,
+  "timeMin": 80,
+  "lanePct": 20,
+  "trackPct": 2,
+  "mainm": 106,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Ormont-Dessus"
+  ],
+  "start": {
+   "name": "Les Diablerets",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Palanche"
+  },
+  "valley": "Les Diablerets",
+  "valleyIt": "Les Diablerets",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Les Diablerets",
+  "overlap": 0,
+  "shade": 56,
+  "shadeProvisional": false,
+  "region": "CH-VD",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Massif des diablerets.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massif_des_diablerets.jpg",
+   "creator": "Viking59",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "14 July 2023 (according to Exif data)",
+   "distance": 296,
+   "credit": "Aigue Noire and the Diablerets massif, near the walk",
+   "creditIt": "Aigue Noire e il massiccio dei Diablerets, vicino al percorso",
+   "alt": "A wide green meadow with wooden chalets below forested slopes and high rocky mountains",
+   "altIt": "Un ampio prato verde con chalet di legno sotto pendii boscosi e alte montagne rocciose"
+  }
+ },
+ {
+  "id": "swiss-la-poprija-from-rumeling",
+  "slug": "swiss-la-poprija-from-rumeling",
+  "key": "t099",
+  "rel": "19661415",
+  "ref": "187",
+  "osmName": "Über die Raspille",
+  "op": "Wanderland Schweiz",
+  "network": "lwn",
+  "from": "Inden Dorf Bushaltestelle",
+  "to": "Miège église (Arrête de bus)",
+  "stretch": true,
+  "loop": false,
+  "km1": 7.4,
+  "km": 14.81,
+  "up1": 237,
+  "up": 543,
+  "e0": 1093,
+  "e1": 1024,
+  "emin": 946,
+  "emax": 1136,
+  "timeMin": 309,
+  "lanePct": 6,
+  "trackPct": 20,
+  "mainm": 0,
+  "t2m": 270,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Varen",
+   "Salgesch",
+   "Inden",
+   "Crans-Montana"
+  ],
+  "start": {
+   "name": "Rumeling",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Poprija"
+  },
+  "valley": "Pfyn-Finges",
+  "valleyIt": "Pfyn-Finges",
+  "via": [
+   {
+    "name": "Bisse de Varen"
+   }
+  ],
+  "water": [],
+  "area": "Inden – Salgesch",
+  "overlap": 0,
+  "shade": 64,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "-i---i- (48199887197).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:-i---i-_(48199887197).jpg",
+   "creator": "Thomas Woodtli from Zürich, Switzerland",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-06-30 09:38",
+   "distance": 5,
+   "credit": "The Rhone valley, seen from the walk",
+   "creditIt": "La valle del Rodano, vista dal percorso",
+   "alt": "A wide sunny valley with vineyards and villages, framed by trees, with snowy peaks far away",
+   "altIt": "Un’ampia valle soleggiata con vigneti e paesi, incorniciata dagli alberi, con cime innevate in lontananza"
+  }
+ },
+ {
+  "id": "swiss-refuge-de-bonavau-from-barme",
+  "slug": "swiss-refuge-de-bonavau-from-barme",
+  "key": "t009",
+  "rel": "18585000",
+  "ref": "6",
+  "osmName": "39-Chemin des cols alpins",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "Cabane de Salanfe",
+  "to": "Barme",
+  "stretch": true,
+  "loop": false,
+  "km1": 3.49,
+  "km": 6.98,
+  "up1": 319,
+  "up": 580,
+  "e0": 1493,
+  "e1": 1550,
+  "emin": 1483,
+  "emax": 1800,
+  "timeMin": 238,
+  "lanePct": 0,
+  "trackPct": 9,
+  "mainm": 0,
+  "t2m": 3178,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Champéry"
+  ],
+  "start": {
+   "name": "Barme",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de Bonavau"
+  },
+  "valley": "Val d’Illiez",
+  "valleyIt": "Val d’Illiez",
+  "via": [],
+  "water": [],
+  "area": "Champéry – Barme",
+  "overlap": 0,
+  "shade": 28,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Barme: reached by car on a mountain road, in winter only on snowshoes or skis; huts open mid-May to end of October (refuges.info)",
+    "url": "https://www.refuges.info/point/3143/gite-d-etape/cantine-des-Dents-Blanches/en/",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Refuge de Bonavau.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Refuge_de_Bonavau.jpg",
+   "creator": "Daniel Reust",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-02",
+   "distance": 11,
+   "credit": "The Refuge de Bonavau, at the turning point",
+   "creditIt": "Il Refuge de Bonavau, dove si torna indietro",
+   "alt": "A wooden mountain hut with flowers and a small path, between steep rock walls and a snowy peak",
+   "altIt": "Un rifugio di legno con fiori e un piccolo sentiero, tra ripide pareti di roccia e una cima innevata"
+  }
+ },
+ {
+  "id": "swiss-saflischpass-from-rosswald",
+  "slug": "swiss-saflischpass-from-rosswald",
+  "key": "t018",
+  "rel": "18576126",
+  "ref": "6",
+  "osmName": "Alpenpässe-Weg",
+  "op": "Wanderland Schweiz",
+  "network": "nwn",
+  "from": "Binn",
+  "to": "Rosswald",
+  "stretch": true,
+  "loop": false,
+  "km1": 5.39,
+  "km": 10.79,
+  "up1": 692,
+  "up": 692,
+  "e0": 1870,
+  "e1": 2562,
+  "emin": 1868,
+  "emax": 2564,
+  "timeMin": 302,
+  "lanePct": 2,
+  "trackPct": 44,
+  "mainm": 116,
+  "t2m": 2923,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Termen"
+  ],
+  "start": {
+   "name": "Rosswald",
+   "parking": true
+  },
+  "dest": {
+   "name": "Saflischpass"
+  },
+  "valley": "Simplon",
+  "valleyIt": "Sempione",
+  "via": [
+   {
+    "name": "Fleschbode"
+   }
+  ],
+  "water": [],
+  "area": "Termen – Rosswald",
+  "overlap": 0,
+  "shade": 7,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "nameIt": "Da Rosswald al Saflischpass",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Rosswald: by car in summer only, in winter only by cable car (Rosswald Bahnen)",
+    "url": "https://www.rosswald-bahnen.ch/en/arrival/",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Saflischpass Blick nach NO.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saflischpass_Blick_nach_NO.jpg",
+   "creator": "Whgler",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-25",
+   "distance": 0,
+   "credit": "The view north-east from the Saflischpass, at the turning point",
+   "creditIt": "La vista verso nord-est dal Saflischpass, dove si torna indietro",
+   "alt": "Grassy mountain slopes with a patch of snow and small ponds, and a long line of peaks behind",
+   "altIt": "Pendii erbosi di montagna con una chiazza di neve e piccole pozze, e una lunga fila di cime sullo sfondo"
+  }
+ },
+ {
+  "id": "swiss-col-des-mosses-from-les-anteinettes",
+  "slug": "swiss-col-des-mosses-from-les-anteinettes",
+  "key": "t020",
+  "rel": "20031896",
+  "ref": "46",
+  "osmName": "Tour des Alpes Vaudoises Étape 3",
+  "op": "Wanderland Schweiz",
+  "network": "rwn",
+  "from": "Les Mosses",
+  "to": "Châteaux-d'Oex",
+  "stretch": true,
+  "loop": false,
+  "km1": 3.22,
+  "km": 6.45,
+  "up1": 161,
+  "up": 230,
+  "e0": 1352,
+  "e1": 1445,
+  "emin": 1351,
+  "emax": 1498,
+  "timeMin": 133,
+  "lanePct": 5,
+  "trackPct": 62,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Ormont-Dessous",
+   "Château-d’Oex"
+  ],
+  "start": {
+   "name": "Les Anteinettes",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Mosses"
+  },
+  "valley": "Pays-d’Enhaut",
+  "valleyIt": "Pays-d’Enhaut",
+  "via": [],
+  "water": [],
+  "area": "La Lécherette – Les Mosses",
+  "overlap": 0,
+  "shade": 18,
+  "shadeProvisional": false,
+  "region": "CH-VD",
+  "nameIt": "Da Les Anteinettes al Col des Mosses",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "caution": [
+   "The path crosses protected moorland: stay on the path with your dog.",
+   "Il sentiero attraversa una torbiera protetta: resta sul sentiero con il cane."
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Col des Mosses Aug17b.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_des_Mosses_Aug17b.JPG",
+   "creator": "Adrian Michael",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2017-10-15",
+   "distance": 1,
+   "credit": "The Col des Mosses, looking south-west, at the turning point",
+   "creditIt": "Il Col des Mosses, guardando verso sud-ovest, dove si torna indietro",
+   "alt": "Dry autumn meadows and a line of conifers and golden trees below a rocky mountain",
+   "altIt": "Prati secchi d’autunno e una fila di conifere e alberi dorati sotto una montagna rocciosa"
+  }
+ }
+]

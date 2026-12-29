@@ -1,0 +1,101 @@
+{
+ "Ausserberg": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement (homologated 2024), animal article",
+  "where": "no lead rule: animals must not endanger or bother people nor roam on others' land; listed dangerous dogs lead + muzzle",
+  "url": "https://www.ausserberg.ch/?action=get_file&id=128&resource_link_id=564",
+  "read": "2026-12-28"
+ },
+ "Raron": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement, animal article al. 3",
+  "where": "Innerhalb des Wohngebiets sind saemtliche Hunde an der Leine zu fuehren",
+  "url": "https://raron.ch/wordpress21/wp-content/uploads/2023/07/Polizeireglement-ohne-Unterschrift.pdf",
+  "read": "2026-12-28"
+ },
+ "Steg-Hohtenn": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 19",
+  "where": "no lead rule except listed dangerous dogs",
+  "url": "https://regionalpolizei-leuk-leukerbad.ch/wp-content/uploads/2026/12/Polizeireglement_Gemeinde_Steg-Hohtenn.pdf",
+  "read": "2026-12-28"
+ },
+ "Salgesch": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement (homologated 2014-10-01) Art. 16 ch. 3",
+  "where": "lead inside the inhabited area",
+  "url": "https://regionalpolizei-leuk-leukerbad.ch/wp-content/uploads/2026/12/Polizeireglement_Gemeinde_Salgesch.pdf",
+  "read": "2026-12-28"
+ },
+ "Salvan": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Reglement de police intercommunal du Salentin (2018) art. 35",
+  "where": "tenus en laisse a l'interieur d'une localite et sous controle en dehors",
+  "url": "https://www.salvan.ch/fr/reglements-communaux-fp1150",
+  "read": "2026-12-28"
+ },
+ "Vernayaz": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Reglement de police intercommunal du Salentin (2018) art. 35",
+  "where": "same text as Salvan",
+  "url": "https://www.vernayaz.ch/fr/reglements-communaux-fp975",
+  "read": "2026-12-28"
+ },
+ "Martigny-Combe": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Reglement de police (homologated 2022-07-13) art. 32",
+  "where": "lead as in cantonal LALPA art. 30: localities, busy or blind roads, near livestock, where signed",
+  "url": "https://www.martigny-combe.ch/fr/Administration/Reglements-communaux/Reglement-de-police/",
+  "read": "2026-12-28"
+ },
+ "Grône": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Reglement de police 1998, animal article al. 2-3",
+  "where": "lead in residential zones; outside when the dog could frighten people or cause damage",
+  "url": "https://www.grone.ch/data/documents/reglements/reglementPolice1.pdf",
+  "read": "2026-12-28"
+ },
+ "Château-d'Oex": {
+  "canton": "VD",
+  "verdict": "none-found",
+  "article": "Reglement general de police (2023) art. 66",
+  "where": "the municipality may name places with a ban or lead duty; none listed in the text",
+  "url": "https://www.chateaudoex-admin.ch/reglements",
+  "read": "2026-12-28"
+ },
+ "Niedergesteln": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "",
+  "where": "online list of regulations (14 files) has no police regulation; the commune has no police of its own (cantonal police, Susten). Cantonal art. 30 applies. Same case as Bourg-Saint-Pierre in batch 2",
+  "url": "https://niedergesteln.ch/de/reglemente",
+  "read": "2026-12-28"
+ },
+ "Vouvry": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police de St-Gingolph, Port-Valais, Vouvry et Vionnaz, art. 34 al. 1",
+  "quote": "tenus en laisse à l'intérieur d'une localité et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2018-02-21 (homologated)",
+  "url": "https://www.port-valais.ch/data/documents/Reglements/Rglementdepolice2018.pdf",
+  "note": "Joint regulation naming Vouvry, read on the Port-Valais site."
+ },
+ "Ormont-Dessus": {
+  "canton": "VD",
+  "verdict": "none-found",
+  "article": "Règlement communal de police 2021, art. 87",
+  "where": "short lead in public places, transport and events as in the cantonal dog law (LPolC art. 17); the municipality may name lead or no-dog places, none listed",
+  "url": "https://ormontdessus.ch/wp-content/uploads/2021/09/Reglement_communal_de_police_2021.pdf",
+  "read": "2026-12-28"
+ }
+}

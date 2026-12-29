@@ -72,6 +72,29 @@
         8,
         9
       ]
+    },
+    "grimsel-pass-road": {
+      "name": "Grimsel Pass road",
+      "operator": "Canton of Bern and Canton du Valais",
+      "url": "https://www.tcs.ch/de/tools/verkehrsinfo-verkehrslage/grimsel.php",
+      "accessedAt": "2026-12-28",
+      "usually": {
+        "from": {
+          "part": "early",
+          "month": 6
+        },
+        "to": {
+          "part": "early",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     }
   },
   "access": {
@@ -568,6 +591,11 @@
     "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
       "roads": [
         "great-st-bernard-road-swiss"
+      ]
+    },
+    "swiss-rundsee-from-grimsel-pass": {
+      "roads": [
+        "grimsel-pass-road"
       ]
     }
   },

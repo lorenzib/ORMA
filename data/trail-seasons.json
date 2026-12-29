@@ -63973,6 +63973,18 @@
         "highPoint": 1661
       }
     },
+    "swiss-balcon-du-ciel-from-bramois": {
+      "highPoint": 1260,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1260
+      }
+    },
     "swiss-beatenberg-from-fischbalme": {
       "highPoint": 1139,
       "snow": {
@@ -64229,6 +64241,18 @@
         "highPoint": 1068
       }
     },
+    "swiss-choruderri-from-ausserberg": {
+      "highPoint": 1284,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1284
+      }
+    },
     "swiss-chraje-from-eigenthal": {
       "highPoint": 1014,
       "snow": {
@@ -64279,6 +64303,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2047
+      }
+    },
+    "swiss-col-des-mosses-from-les-anteinettes": {
+      "highPoint": 1515,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1515
+      }
+    },
+    "swiss-col-du-blancsex-from-col-de-taney": {
+      "highPoint": 1552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1552
       }
     },
     "swiss-coude-du-rhone-from-dorenaz": {
@@ -64604,6 +64652,18 @@
         }
       }
     },
+    "swiss-heremence-from-euseigne": {
+      "highPoint": 1221,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1221
+      }
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "highPoint": 1069,
       "recommended": {
@@ -64651,6 +64711,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1031
+      }
+    },
+    "swiss-jaun-waterfall-from-im-fang": {
+      "highPoint": 1009,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1009
       }
     },
     "swiss-jetzloch-from-nuen": {
@@ -64736,6 +64808,30 @@
         "highPoint": 2116
       }
     },
+    "swiss-la-bourliandaz-from-im-fang": {
+      "highPoint": 941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 941
+      }
+    },
+    "swiss-la-creta-from-gueuroz": {
+      "highPoint": 1075,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1075
+      }
+    },
     "swiss-la-crevasse-from-col-des-planches": {
       "highPoint": 1794,
       "snow": {
@@ -64762,6 +64858,30 @@
         "highPoint": 912
       }
     },
+    "swiss-la-palanche-from-les-diablerets": {
+      "highPoint": 1271,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1271
+      }
+    },
+    "swiss-la-poprija-from-rumeling": {
+      "highPoint": 1186,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1186
+      }
+    },
     "swiss-la-remointse-from-arolla": {
       "highPoint": 2430,
       "snow": {
@@ -64776,6 +64896,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2430
+      }
+    },
+    "swiss-la-rosettaz-from-l-etivaz": {
+      "highPoint": 1149,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1149
       }
     },
     "swiss-la-tseumette-from-mauvoisin": {
@@ -64964,6 +65096,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 2274
+      }
+    },
+    "swiss-le-reservoir-from-les-faverzes": {
+      "highPoint": 1676,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1676
       }
     },
     "swiss-leidboden-from-davos-wiesen": {
@@ -65372,6 +65518,23 @@
         "highPoint": 2228
       }
     },
+    "swiss-refuge-de-bonavau-from-barme": {
+      "highPoint": 1781,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Barme: reached by car on a mountain road, in winter only on snowshoes or skis; huts open mid-May to end of October (refuges.info)",
+          "url": "https://www.refuges.info/point/3143/gite-d-etape/cantine-des-Dents-Blanches/en/",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "swiss-riedstettwald-from-schwandbachbrucke": {
       "highPoint": 976,
       "snow": {
@@ -65396,6 +65559,26 @@
         "highPoint": 1258
       }
     },
+    "swiss-ritzubode-from-hohtenn": {
+      "highPoint": 1090,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Official closure of the path from 10 December to 2 April (federal hiking closures layer, geo.admin.ch)",
+          "url": "https://map.geo.admin.ch/?layers=ch.astra.wanderland-sperrungen_umleitungen",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "swiss-rolleren-from-mulenen": {
       "highPoint": 1361,
       "snow": {
@@ -65406,6 +65589,23 @@
         ],
         "likelihood": "possible",
         "highPoint": 1361
+      }
+    },
+    "swiss-rundsee-from-grimsel-pass": {
+      "highPoint": 2551,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Grimsel Pass road: closed in winter, usually from November to June (TCS)",
+          "url": "https://www.tcs.ch/de/tools/verkehrsinfo-verkehrslage/grimsel.php",
+          "accessedAt": "2026-12-28"
+        }
       }
     },
     "swiss-safierberg-from-turrahus": {
@@ -65422,6 +65622,23 @@
         ],
         "likelihood": "likely",
         "highPoint": 2474
+      }
+    },
+    "swiss-saflischpass-from-rosswald": {
+      "highPoint": 2562,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Rosswald: by car in summer only, in winter only by cable car (Rosswald Bahnen)",
+          "url": "https://www.rosswald-bahnen.ch/en/arrival/",
+          "accessedAt": "2026-12-28"
+        }
       }
     },
     "swiss-saillon-from-la-cleusette": {
@@ -65484,6 +65701,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1080
+      }
+    },
+    "swiss-schallbett-from-simplon-pass": {
+      "highPoint": 2016,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2016
       }
     },
     "swiss-schonboden-from-davos-wiesen": {
@@ -65551,6 +65784,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1936
+      }
+    },
+    "swiss-solalex-from-route-de-bovonne": {
+      "highPoint": 1458,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1458
       }
     },
     "swiss-sommet-des-vignes-from-la-batiaz": {
@@ -65841,6 +66086,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 965
+      }
+    },
+    "swiss-zollhaus-from-schwarzsee": {
+      "highPoint": 1050,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1050
       }
     },
     "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {

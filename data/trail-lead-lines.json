@@ -141,6 +141,10 @@
    "title": "On a lead",
    "text": "In the Cap Lardier estate: estate rule. On beaches dogs may only cross."
   },
+  "chalais-all-year-near-livestock": {
+   "title": "On a lead",
+   "text": "In the commune of Chalais, about half of the walk, all year; elsewhere near livestock: commune rule and Valais law."
+  },
   "commune": {
    "title": "On a lead",
    "text": "For the whole walk: commune rule."
@@ -325,9 +329,29 @@
    "title": "On a lead",
    "text": "In the protected nature site; elsewhere a lead or a muzzle: local rules."
   },
+  "public-paths-mythen-reserve-schwyz-federal-law": {
+   "title": "On a lead",
+   "text": "On public paths and in the Mythen federal reserve, all year: Schwyz and federal law."
+  },
+  "ried-brig-all-year-near-livestock": {
+   "title": "On a lead",
+   "text": "In the commune of Ried-Brig, more than half of the walk, all year; elsewhere near livestock: commune rule and Valais law."
+  },
   "round-chapfensee-commune": {
    "title": "On a lead",
    "text": "Round the Chapfensee: commune rule."
+  },
+  "scheibe-wildlife-area-woods-1-december-31-july": {
+   "title": "On a lead",
+   "text": "In the woods of the Scheibe wildlife area from 1 December to 31 July, and on grazed pasture all year: Bern law."
+  },
+  "schupfenfluh-wildlife-area-1-december-30-june": {
+   "title": "On a lead",
+   "text": "In the Schüpfenfluh wildlife area from 1 December to 30 June, and on grazed pasture all year: Bern law."
+  },
+  "schwarzhorn-reserve-grazed-pasture-all-year": {
+   "title": "On a lead",
+   "text": "In the Schwarzhorn federal reserve and on grazed pasture, all year: federal and Bern law."
   },
   "schwyz-side-all-year-zug-woods-1-april-31-july": {
    "title": "On a lead",
@@ -389,6 +413,10 @@
    "title": "On a lead",
    "text": "For the whole walk."
   },
+  "wildlife-rest-zone-near-top-grazed-pasture": {
+   "title": "On a lead",
+   "text": "In the wildlife rest zone near the top and on grazed pasture, all year: commune rule and Bern law."
+  },
   "wildlife-zone-by-sarine-from-early-may-end-july": {
    "title": "On a lead",
    "text": "In the wildlife zone by the Sarine from early May to the end of July; in and along the forest from 1 April to 15 July; near livestock all year."
@@ -405,33 +433,13 @@
    "title": "On a lead",
    "text": "In the woods and along their edge, all year: Glarus law."
   },
-  "woods-rest-zones-grazed-land-all-year-commune": {
-   "title": "On a lead",
-   "text": "In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule."
-  },
-  "public-paths-mythen-reserve-schwyz-federal-law": {
-   "title": "On a lead",
-   "text": "On public paths and in the Mythen federal reserve, all year: Schwyz and federal law."
-  },
-  "scheibe-wildlife-area-woods-1-december-31-july": {
-   "title": "On a lead",
-   "text": "In the woods of the Scheibe wildlife area from 1 December to 31 July, and on grazed pasture all year: Bern law."
-  },
-  "schupfenfluh-wildlife-area-1-december-30-june": {
-   "title": "On a lead",
-   "text": "In the Schüpfenfluh wildlife area from 1 December to 30 June, and on grazed pasture all year: Bern law."
-  },
-  "schwarzhorn-reserve-grazed-pasture-all-year": {
-   "title": "On a lead",
-   "text": "In the Schwarzhorn federal reserve and on grazed pasture, all year: federal and Bern law."
-  },
-  "wildlife-rest-zone-near-top-grazed-pasture": {
-   "title": "On a lead",
-   "text": "In the wildlife rest zone near the top and on grazed pasture, all year: commune rule and Bern law."
-  },
   "woods-edge-glarus-law-schwandital-rest-zone": {
    "title": "On a lead",
    "text": "In the woods and along their edge, all year: Glarus law. In the Schwändital rest zone from 21 December to 31 March."
+  },
+  "woods-rest-zones-grazed-land-all-year-commune": {
+   "title": "On a lead",
+   "text": "In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule."
   }
  },
  "walks": {
@@ -3888,6 +3896,7 @@
   "swiss-ardeve-from-grugnay": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-arosa-and-ochsenalp-loop": "woods-rest-zones-grazed-land-all-year-commune",
   "swiss-arpette-from-champex-lac": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-balcon-du-ciel-from-bramois": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-beatenberg-from-fischbalme": "any-pasture-where-animals-are-grazing-bern-law",
   "swiss-bemont-from-bovernier": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-bergli-unter-stafel-from-chnu": "glarus-woods-and-federal-reserve",
@@ -3907,10 +3916,13 @@
   "swiss-chemin-dessous-from-martigny": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-chlustalden-from-richisau": "woods-along-their-edge-all-year-glarus-law",
   "swiss-chlustalden-from-steppelbrucke": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-choruderri-from-ausserberg": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-chraje-from-eigenthal": "along-forest-from-1-april-31-july-lucerne-law",
   "swiss-chreuelberg-from-mattlaui": "woods-along-their-edge-all-year-glarus-law",
   "swiss-col-de-la-forclaz-from-trient": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-col-de-portalo-from-col-de-la-forclaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-col-des-mosses-from-les-anteinettes": "along-forest-from-1-april-15-july-near-livestock",
+  "swiss-col-du-blancsex-from-col-de-taney": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-coude-du-rhone-from-dorenaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-crestasee-conn-and-caumasee-loop": "trin-woods-crestasee-baths",
   "swiss-creusi-from-emosson-dam": "villages-stops-beside-busy-roads-near-livestock-valais-law",
@@ -3934,18 +3946,25 @@
   "swiss-habergschwand-from-fronalp": "glarus-woods-mittler-nuen-rest-zone",
   "swiss-hannigalp-from-graechen": "commune",
   "swiss-hasli-from-rickenbach": "public-paths-mythen-reserve-schwyz-federal-law",
+  "swiss-heremence-from-euseigne": "villages-near-public-roads-near-livestock",
   "swiss-hinter-saggberg-from-weiden": "woods-along-their-edge-all-year-glarus-law",
   "swiss-horbuelpass-from-suftene": "schupfenfluh-wildlife-area-1-december-30-june",
   "swiss-huttenberge-from-walenguflen": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-jaun-waterfall-from-im-fang": "forest-from-1-april-15-july-fribourg-law",
   "swiss-jetzloch-from-nuen": "woods-along-their-edge-all-year-glarus-law",
   "swiss-kemmeribodenbad-from-bodeli": "any-pasture-where-animals-are-grazing-bern-law",
   "swiss-kleine-scheidegg-from-wengernalp": "any-pasture-where-animals-are-grazing-bern-law",
   "swiss-l-affe-from-champex-lac": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-l-encrene-from-lac-des-chavonnes": "along-forest-from-1-april-15-july-near-livestock",
   "swiss-l-hospitalet-from-lac-des-toules": "val-ferret-reserve-all-year-near-livestock",
+  "swiss-la-bourliandaz-from-im-fang": "forest-from-1-april-15-july-fribourg-law",
+  "swiss-la-creta-from-gueuroz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-la-crevasse-from-col-des-planches": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-la-garde-from-la-douay": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-la-palanche-from-les-diablerets": "along-forest-from-1-april-15-july-near-livestock",
+  "swiss-la-poprija-from-rumeling": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-la-remointse-from-arolla": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-la-rosettaz-from-l-etivaz": "along-forest-from-1-april-15-july-near-livestock",
   "swiss-la-tseumette-from-mauvoisin": "all-year-federal-reserve",
   "swiss-la-vare-from-pont-de-nant": "commune",
   "swiss-lac-bleu-from-arolla": "villages-stops-beside-busy-roads-near-livestock-valais-law",
@@ -3959,6 +3978,7 @@
   "swiss-lauchera-gratli-from-schynige-platte": "any-pasture-where-animals-are-grazing-bern-law",
   "swiss-le-chateau-from-lac-des-toules": "val-ferret-reserve-all-year-near-livestock",
   "swiss-le-coeur-from-bourg-saint-pierre": "villages-near-public-roads-near-livestock",
+  "swiss-le-reservoir-from-les-faverzes": "chalais-all-year-near-livestock",
   "swiss-leidboden-from-davos-wiesen": "woods-all-year-commune",
   "swiss-les-avants-narcissus-path": "along-forest-from-1-april-15-july-near-livestock",
   "swiss-les-chargiaux-from-chateau-d-oex": "along-forest-from-1-april-15-july-near-livestock",
@@ -3989,20 +4009,26 @@
   "swiss-plaun-sulla-sesa-from-alvaneu-dorf": "got-davains-rest-zone-commune",
   "swiss-pufel-from-wilerallmi": "justistal-reserve-grazed-pasture-all-year-bern-law",
   "swiss-quin-from-cabane-brunet": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-refuge-de-bonavau-from-barme": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-riedstettwald-from-schwandbachbrucke": "any-pasture-where-animals-are-grazing-bern-law",
   "swiss-riom-from-lai-barnagn": "none",
+  "swiss-ritzubode-from-hohtenn": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-rolleren-from-mulenen": "niesen-wildlife-area-1-december-31-july",
+  "swiss-rundsee-from-grimsel-pass": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-safierberg-from-turrahus": "none",
+  "swiss-saflischpass-from-rosswald": "commune",
   "swiss-saillon-from-la-cleusette": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-salvan-from-vernayaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-sarine-chateau-doex-gerignoz": "wildlife-zone-by-sarine-from-early-may-end-july",
   "swiss-sautodoz-from-haut-de-caux": "villeneuve-all-year-forest-from-1-april-15-july",
   "swiss-saxetwald-from-ried": "any-pasture-where-animals-are-grazing-bern-law",
+  "swiss-schallbett-from-simplon-pass": "ried-brig-all-year-near-livestock",
   "swiss-schonboden-from-davos-wiesen": "woods-all-year-commune",
   "swiss-schwadrei-from-oberwil-im-simmental": "scheibe-wildlife-area-woods-1-december-31-july",
   "swiss-schwandi-from-matt": "woods-along-their-edge-all-year-glarus-law",
   "swiss-schwandi-from-rigi-staffel": "cantonal-law",
   "swiss-sickerchaeller-from-binn": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-solalex-from-route-de-bovonne": "all-year-federal-reserve",
   "swiss-sommet-des-vignes-from-la-batiaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-stafel-from-rosswald": "commune",
   "swiss-stechelberg-from-schilthornbahn": "any-pasture-where-animals-are-grazing-bern-law",
@@ -4024,6 +4050,7 @@
   "swiss-wildspitz-from-halsegg": "schwyz-side-all-year-zug-woods-1-april-31-july",
   "swiss-wysswasser-path-from-fiesch": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-zinols-from-surava": "none",
+  "swiss-zollhaus-from-schwarzsee": "forest-from-1-april-15-july-gypsera-all-year",
   "tagliacozzo-osmcai-540c-madonnina-delle-nevi": "national",
   "tagliacozzo-osmcai-540h-sorbo": "national",
   "taleggio-avolasio-piani-artavaggio": "none",

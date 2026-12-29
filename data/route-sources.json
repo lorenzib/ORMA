@@ -43489,6 +43489,158 @@
       "quote": "OpenStreetMap hiking route 11131367 · from Eschen · to Chaibenloch · operator Verein Glarner Wanderwege · joined end to end with relation 9052618",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-rundsee-from-grimsel-pass": {
+      "url": "https://www.openstreetmap.org/relation/19448810",
+      "publisher": "Gemeinde Obergoms, as mapped on OpenStreetMap",
+      "name": "9 Seen-Weg",
+      "quote": "OpenStreetMap hiking route 19448810 · name 9 Seen-Weg · from Grimselpass (Passhöhe) · to Ulrichen Bahnhof · operator Gemeinde Obergoms · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-jaun-waterfall-from-im-fang": {
+      "url": "https://www.openstreetmap.org/relation/10962519",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Chemin panorama alpin",
+      "quote": "OpenStreetMap hiking route 10962519 · name Chemin panorama alpin · ref 3 · from Jaun · to Gruyères · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-le-reservoir-from-les-faverzes": {
+      "url": "https://www.openstreetmap.org/relation/19743011",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "06-Chemin des Bisses",
+      "quote": "OpenStreetMap hiking route 19743011 · name 06-Chemin des Bisses · ref 58 · from Nax centre (Arrêt de bus) · to Vercorin · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-col-du-blancsex-from-col-de-taney": {
+      "url": "https://www.openstreetmap.org/relation/18585002",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "42-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18585002 · name 42-Chemin des cols alpins · ref 6 · from Torgon · to Taney · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-balcon-du-ciel-from-bramois": {
+      "url": "https://www.openstreetmap.org/relation/3084276",
+      "publisher": "Val d’Hérens and Valrando, as mapped on OpenStreetMap",
+      "name": "06-Tour pédestre du Val d'Hérens",
+      "quote": "OpenStreetMap hiking route 3084276 · name 06-Tour pédestre du Val d'Hérens · from Nax · to Sion gare · operator Val d’Hérens and Valrando · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-schallbett-from-simplon-pass": {
+      "url": "https://www.openstreetmap.org/relation/18576364",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "17-Alpenpässe-Weg",
+      "quote": "OpenStreetMap hiking route 18576364 · name 17-Alpenpässe-Weg · ref 6 · from Rosswald · to Simplon Hospiz · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-ritzubode-from-hohtenn": {
+      "url": "https://www.openstreetmap.org/relation/4091323",
+      "publisher": "the official Swiss network of signposted hiking trails; line as mapped on OpenStreetMap",
+      "name": "Via Alpina Red R97",
+      "quote": "OpenStreetMap hiking route 4091323 · name Via Alpina Red R97 · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-la-rosettaz-from-l-etivaz": {
+      "url": "https://www.openstreetmap.org/relation/14249126",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Via Alpina",
+      "quote": "OpenStreetMap hiking route 14249126 · name Via Alpina · ref 1 · from L'Étivaz · to Rossinière · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-zollhaus-from-schwarzsee": {
+      "url": "https://www.openstreetmap.org/relation/1514742",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Freiburger Voralpenweg",
+      "quote": "OpenStreetMap hiking route 1514742 · name Freiburger Voralpenweg · ref 78 · from Fribourg · to Châteu-d'Oex · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-choruderri-from-ausserberg": {
+      "url": "https://www.openstreetmap.org/relation/4091323",
+      "publisher": "the official Swiss network of signposted hiking trails; line as mapped on OpenStreetMap",
+      "name": "Via Alpina Red R97",
+      "quote": "OpenStreetMap hiking route 4091323 · name Via Alpina Red R97 · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-heremence-from-euseigne": {
+      "url": "https://www.openstreetmap.org/relation/19743013",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "04-Chemin des Bisses",
+      "quote": "OpenStreetMap hiking route 19743013 · name 04-Chemin des Bisses · ref 58 · from Veysonnaz (Télécabine) · to St.Martin centre (Arrêt de bus) · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-la-bourliandaz-from-im-fang": {
+      "url": "https://www.openstreetmap.org/relation/10962519",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Chemin panorama alpin",
+      "quote": "OpenStreetMap hiking route 10962519 · name Chemin panorama alpin · ref 3 · from Jaun · to Gruyères · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-solalex-from-route-de-bovonne": {
+      "url": "https://www.openstreetmap.org/relation/20031892",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 7",
+      "quote": "OpenStreetMap hiking route 20031892 · name Tour des Alpes Vaudoises Étape 7 · ref 46 · from Villars-sur-Ollon · to Gryon · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-la-creta-from-gueuroz": {
+      "url": "https://www.openstreetmap.org/relation/20133691",
+      "publisher": "via-alpina.org, as mapped on OpenStreetMap",
+      "name": "Via Alpina Stage 79: Vernayaz - Trient",
+      "quote": "OpenStreetMap hiking route 20133691 · name Via Alpina Stage 79: Vernayaz - Trient · from Vernayaz · to Trient · operator via-alpina.org · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-la-palanche-from-les-diablerets": {
+      "url": "https://www.openstreetmap.org/relation/20031894",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 5",
+      "quote": "OpenStreetMap hiking route 20031894 · name Tour des Alpes Vaudoises Étape 5 · ref 46 · from L'Etivaz · to Les Diablerets · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-la-poprija-from-rumeling": {
+      "url": "https://www.openstreetmap.org/relation/19661415",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Über die Raspille",
+      "quote": "OpenStreetMap hiking route 19661415 · name Über die Raspille · ref 187 · from Inden Dorf Bushaltestelle · to Miège église (Arrête de bus) · operator Wanderland Schweiz · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-refuge-de-bonavau-from-barme": {
+      "url": "https://www.openstreetmap.org/relation/18585000",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "39-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18585000 · name 39-Chemin des cols alpins · ref 6 · from Cabane de Salanfe · to Barme · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-saflischpass-from-rosswald": {
+      "url": "https://www.openstreetmap.org/relation/18576126",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Alpenpässe-Weg",
+      "quote": "OpenStreetMap hiking route 18576126 · name Alpenpässe-Weg · ref 6 · from Binn · to Rosswald · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "swiss-col-des-mosses-from-les-anteinettes": {
+      "url": "https://www.openstreetmap.org/relation/20031896",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 3",
+      "quote": "OpenStreetMap hiking route 20031896 · name Tour des Alpes Vaudoises Étape 3 · ref 46 · from Les Mosses · to Châteaux-d'Oex · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
     }
   }
 }

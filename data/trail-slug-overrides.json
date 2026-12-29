@@ -27611,6 +27611,101 @@
       "name": "Chaibenloch from Eschen",
       "slug": "chaibenloch-from-eschen",
       "gloss": "the waymarked path from Eschen up through woods and clearings past Morgenholz to Chaibenloch, and back the same way"
+    },
+    "swiss-rundsee-from-grimsel-pass": {
+      "name": "Rundsee from Grimsel Pass",
+      "slug": "swiss-rundsee-from-grimsel-pass",
+      "gloss": "a high mountain walk from the Grimsel Pass across open, stony slopes, past the small Jostsee lake, to the Rundsee lake"
+    },
+    "swiss-jaun-waterfall-from-im-fang": {
+      "name": "Jaun waterfall from Im Fang",
+      "slug": "swiss-jaun-waterfall-from-im-fang",
+      "gloss": "a gentle walk up the valley on farm tracks beside the Jaunbach stream, from Im Fang to the waterfall at Jaun"
+    },
+    "swiss-le-reservoir-from-les-faverzes": {
+      "name": "Le Réservoir from Les Faverzes",
+      "slug": "swiss-le-reservoir-from-les-faverzes",
+      "gloss": "a long walk on forest tracks and paths high above the Rhone valley, past the mouth of the Vallon de Réchy, to a small reservoir near Vercorin"
+    },
+    "swiss-col-du-blancsex-from-col-de-taney": {
+      "name": "Col du Blancsex from Col de Taney",
+      "slug": "swiss-col-du-blancsex-from-col-de-taney",
+      "gloss": "a forest walk from the Col de Taney, near the Lac de Taney, first down to Plan de l’Ortie and then up to the Col du Blancsex"
+    },
+    "swiss-balcon-du-ciel-from-bramois": {
+      "name": "Balcon du Ciel from Bramois",
+      "slug": "swiss-balcon-du-ciel-from-bramois",
+      "gloss": "a long, steep climb from Bramois in the Rhone valley, first past vineyards and then through forest, to the Balcon du Ciel viewpoint near Nax"
+    },
+    "swiss-schallbett-from-simplon-pass": {
+      "name": "Schallbett from Simplon Pass",
+      "slug": "swiss-schallbett-from-simplon-pass",
+      "gloss": "a short mountain walk from the Simplon Pass to Schallbett, across open slopes close to the pass road"
+    },
+    "swiss-ritzubode-from-hohtenn": {
+      "name": "Ritzubode from Hohtenn",
+      "slug": "swiss-ritzubode-from-hohtenn",
+      "gloss": "a walk along the sunny side of the Rhone valley, close to the Lötschberg railway and its stone Luogelkin viaduct, from Hohtenn station to the hamlet of Ritzubode"
+    },
+    "swiss-la-rosettaz-from-l-etivaz": {
+      "name": "La Rosettaz from L’Etivaz",
+      "slug": "swiss-la-rosettaz-from-l-etivaz",
+      "gloss": "a long walk down the valley from L’Etivaz, past Les Vieux Bains and above the gorge of the Torneresse stream, to La Rosettaz"
+    },
+    "swiss-zollhaus-from-schwarzsee": {
+      "name": "Zollhaus from Schwarzsee",
+      "slug": "swiss-zollhaus-from-schwarzsee",
+      "gloss": "a gentle walk down the valley from the Schwarzsee lake, along the Warme Sense stream, to Zollhaus"
+    },
+    "swiss-choruderri-from-ausserberg": {
+      "name": "Choruderri from Ausserberg",
+      "slug": "swiss-choruderri-from-ausserberg",
+      "gloss": "a climb from the village of Ausserberg, high on the sunny side of the Rhone valley, to the hamlet of Choruderri"
+    },
+    "swiss-heremence-from-euseigne": {
+      "name": "Hérémence from Euseigne",
+      "slug": "swiss-heremence-from-euseigne",
+      "gloss": "a climb on forest tracks from Euseigne, with its earth pyramids, to the village of Hérémence"
+    },
+    "swiss-la-bourliandaz-from-im-fang": {
+      "name": "La Bourliandaz from Im Fang",
+      "slug": "swiss-la-bourliandaz-from-im-fang",
+      "gloss": "a gentle walk down the valley from Im Fang, along the Jaunbach stream and through meadows, to La Bourliandaz near Charmey"
+    },
+    "swiss-solalex-from-route-de-bovonne": {
+      "name": "Solalex from Route de Bovonne",
+      "slug": "swiss-solalex-from-route-de-bovonne",
+      "gloss": "a short climb from the Route de Bovonne bus stop above Gryon, along the Avançon stream, to the hamlet of Solalex below the Diablerets"
+    },
+    "swiss-la-creta-from-gueuroz": {
+      "name": "La Creta from Gueuroz",
+      "slug": "swiss-la-creta-from-gueuroz",
+      "gloss": "a long climb on forest tracks from Gueuroz, above the gorge of the Trient river, to the hamlet of La Creta"
+    },
+    "swiss-la-palanche-from-les-diablerets": {
+      "name": "La Palanche from Les Diablerets",
+      "slug": "swiss-la-palanche-from-les-diablerets",
+      "gloss": "a short walk from the village of Les Diablerets up the valley to La Palanche, with the Diablerets massif ahead"
+    },
+    "swiss-la-poprija-from-rumeling": {
+      "name": "La Poprija from Rumeling",
+      "slug": "swiss-la-poprija-from-rumeling",
+      "gloss": "a long walk along the sunny side of the Rhone valley from Rumeling, near Inden, partly beside the Bisse de Varen water channel, to La Poprija"
+    },
+    "swiss-refuge-de-bonavau-from-barme": {
+      "name": "Refuge de Bonavau from Barme",
+      "slug": "swiss-refuge-de-bonavau-from-barme",
+      "gloss": "a mountain walk from the Barme plateau above Champéry, over the shoulder below the Signal de Bonavau, to the Refuge de Bonavau mountain hut"
+    },
+    "swiss-saflischpass-from-rosswald": {
+      "name": "Saflischpass from Rosswald",
+      "slug": "swiss-saflischpass-from-rosswald",
+      "gloss": "a long climb from the car-free village of Rosswald, past Fleschbode and across open mountain slopes, to the Saflischpass"
+    },
+    "swiss-col-des-mosses-from-les-anteinettes": {
+      "name": "Col des Mosses from Les Anteinettes",
+      "slug": "swiss-col-des-mosses-from-les-anteinettes",
+      "gloss": "a gentle walk from Les Anteinettes, near La Lécherette, along the forest edge and across the moorland meadows to the Col des Mosses"
     }
   }
 }
