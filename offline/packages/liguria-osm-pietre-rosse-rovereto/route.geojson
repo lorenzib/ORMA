@@ -7,8 +7,8 @@
       "properties": {
         "name": "Pietre Rosse to Rovereto",
         "distanceKm": 3.26,
-        "ascentM": 138,
-        "durationHours": 1.17,
+        "ascentM": 182,
+        "durationHours": 1.42,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

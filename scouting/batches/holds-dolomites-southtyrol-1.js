@@ -735,8 +735,8 @@ const walks = [
     itName: 'Dal parcheggio di Malga Fane alla malga Tschiffernaun',
     it: {
       gloss: 'un’escursione in montagna sopra Valles, dal parcheggio di Malga Fane su per la strada forestale e il sentiero 15A attraverso un fitto bosco fino alla malga Stin e poi su ampi pascoli alpini, con viste sulle cime circostanti, fino alla malga Tschiffernaun, e ritorno per la stessa via',
-      desc: 'Un’escursione dal parcheggio di Malga Fane sopra Valles attraverso il bosco e i pascoli alpini fino alla malga Tschiffernaun, con viste sulle cime circostanti, e ritorno per la stessa via: 5,4 km, 504 m di dislivello, Iabout 3 h 10.',
-      tips: 'Parcheggia al parcheggio di Malga Fane sopra Valles (a pagamento; navetta da Berg am Boden quando è pieno): 2,7 km fino alla malga Tschiffernaun come indica l’ente, 5,4 km andata e ritorno con 504 m di dislivello, Iabout 3 h 10 secondo la stima di ORMA. Da giugno a ottobre; verifica prima gli orari di apertura della malga.',
+      desc: 'Un’escursione dal parcheggio di Malga Fane sopra Valles attraverso il bosco e i pascoli alpini fino alla malga Tschiffernaun, con viste sulle cime circostanti, e ritorno per la stessa via: 5,4 km, 504 m di dislivello, circa 3 h 10.',
+      tips: 'Parcheggia al parcheggio di Malga Fane sopra Valles (a pagamento; navetta da Berg am Boden quando è pieno): 2,7 km fino alla malga Tschiffernaun come indica l’ente, 5,4 km andata e ritorno con 504 m di dislivello, circa 3 h 10 secondo la stima di ORMA. Da giugno a ottobre; verifica prima gli orari di apertura della malga.',
       terrainType: 'Strada forestale, poi sentiero di montagna sui pascoli alpini',
       shadeDesc: 'Per lo più al sole: un breve tratto di bosco sopra Malga Fane, poi pascoli alpini aperti dalla malga Stin.',
       terrainDesc: 'Una salita da Malga Fane, l’antico villaggio di baite in fondo alla Val di Valles, alla malga Tschiffernaun. Il sentiero 15A sale prima in un fitto bosco; oltre la malga Stin attraversa ampi pascoli alpini con viste aperte sulle cime circostanti.',
@@ -801,8 +801,8 @@ const walks = [
     itName: 'Sasso del Diavolo e malga Pertinger a Terento',
     it: {
       gloss: 'una passeggiata nel bosco sopra Terento, dal parcheggio Schneeberg lungo la strada forestale del sentiero 5 e un sentiero nel bosco oltre il Sasso del Diavolo, un masso che secondo la leggenda il diavolo abbandonò all’alba, fino alla malga Pertinger con la sua ampia vista sulla Val Pusteria, e ritorno per la stessa via',
-      desc: 'Una passeggiata facile nel bosco sopra Terento oltre il Sasso del Diavolo fino alla malga Pertinger, con un’ampia vista sulla Val Pusteria, e ritorno per la stessa via: 5,2 km, 281 m di dislivello, Iabout 2 h 10.',
-      tips: 'Parti dal parcheggio Schneeberg sopra Terento: 2,6 km fino alla malga Pertinger come indica l’ente, 5,2 km andata e ritorno con 281 m di dislivello, Iabout 2 h 10 secondo la stima di ORMA. Verifica prima gli orari di apertura della malga.',
+      desc: 'Una passeggiata facile nel bosco sopra Terento oltre il Sasso del Diavolo fino alla malga Pertinger, con un’ampia vista sulla Val Pusteria, e ritorno per la stessa via: 5,2 km, 281 m di dislivello, circa 2 h 10.',
+      tips: 'Parti dal parcheggio Schneeberg sopra Terento: 2,6 km fino alla malga Pertinger come indica l’ente, 5,2 km andata e ritorno con 281 m di dislivello, circa 2 h 10 secondo la stima di ORMA. Verifica prima gli orari di apertura della malga.',
       terrainType: 'Strada forestale e sentiero nel bosco',
       shadeDesc: 'In gran parte all’ombra: la strada forestale e il sentiero del Sasso del Diavolo corrono nel bosco; la malga Pertinger in cima è aperta.',
       terrainDesc: 'Una passeggiata facile nel bosco sopra Terento che unisce natura, tradizione e una malga. A metà salita un sentiero tra gli alberi porta al Sasso del Diavolo: secondo la leggenda il diavolo, furioso con i contadini di Selva dei Molini, voleva farlo rotolare dal Monte Muta fino a valle, ma all’alba, al suono della campana della preghiera, dovette abbandonarlo e scomparire. La malga Pertinger in cima offre un’ampia vista sulla Val Pusteria.',
@@ -933,8 +933,8 @@ const walks = [
     itName: 'Alla cascata di Raschtl sopra Selva dei Molini',
     it: {
       gloss: 'una passeggiata dal Lago di Selva dei Molini verso l’interno della valle in direzione della Goschta Säge, poi su per una strada forestale e uno stretto sentiero nel bosco fino alla cascata di Raschtl, che scende per diverse gradinate rocciose in mezzo al bosco, e ritorno per la stessa via',
-      desc: 'Una facile passeggiata dal Lago di Selva dei Molini nella valle e su nel bosco fino alla cascata di Raschtl, che scende per gradinate rocciose nella foresta, e ritorno per la stessa via: 10,8 km, 241 m di dislivello, Iabout 3 h 30.',
-      tips: 'Parti dal Lago di Selva dei Molini: 5,4 km fino alla cascata di Raschtl come indica l’ente, 10,8 km andata e ritorno con 241 m di dislivello, Iabout 3 h 30 secondo la stima di ORMA. Da maggio a ottobre; meglio in una giornata di sole, quando la nebbiolina della cascata luccica.',
+      desc: 'Una facile passeggiata dal Lago di Selva dei Molini nella valle e su nel bosco fino alla cascata di Raschtl, che scende per gradinate rocciose nella foresta, e ritorno per la stessa via: 10,8 km, 241 m di dislivello, circa 3 h 30.',
+      tips: 'Parti dal Lago di Selva dei Molini: 5,4 km fino alla cascata di Raschtl come indica l’ente, 10,8 km andata e ritorno con 241 m di dislivello, circa 3 h 30 secondo la stima di ORMA. Da maggio a ottobre; meglio in una giornata di sole, quando la nebbiolina della cascata luccica.',
       terrainType: 'Sentiero di fondovalle, strada forestale e stretto sentiero nel bosco',
       shadeDesc: 'Per metà all’ombra: il fondovalle vicino al lago è aperto, la strada forestale e il sentiero verso la cascata corrono nel bosco, e la nebbiolina della cascata rinfresca l’aria.',
       terrainDesc: 'Una passeggiata facile nella tranquilla valle di Selva dei Molini, laterale della Valle Aurina. Dal laghetto sotto il paese segue il fondovalle e una strada forestale nel bosco, poi uno stretto sentiero sale dolcemente fino alla cascata di Raschtl, nascosta nella foresta, dove l’acqua precipita per diverse gradinate rocciose e forma una nebbiolina fine che luccica nelle giornate di sole e offre un po’ di fresco.',
@@ -1137,8 +1137,8 @@ const walks = [
     itName: 'Casera Casavento sulle orme del dinosauro',
     it: {
       gloss: 'una breve passeggiata sopra Claut nelle Dolomiti Friulane, da Pian de Cea attraverso il guado sulle Grave da Giere e lungo una strada alberata fino a Casera Casavento, poi fino al Ciol de Ciasavent, da superare sui massi accanto a una cascata, dove un grande masso inclinato porta due impronte di dinosauro, e ritorno per la stessa via',
-      desc: 'Una breve passeggiata sopra Claut attraverso le Grave da Giere e lungo una strada forestale fino a Casera Casavento e alle orme di dinosauro presso la cascata del Ciol de Ciasavent, e ritorno per la stessa via: 2,8 km, 47 m di dislivello, Iabout 50 minutes.',
-      tips: 'Lascia l’auto a Pian de Cea (verifica che la strada di accesso sia aperta): 1,4 km fino alle orme di dinosauro come indica l’ente, 2,8 km andata e ritorno quasi senza dislivello, Iabout 50 minutes secondo la stima di ORMA. Fai coincidere la passeggiata con il pranzo a Casera Casavento, come suggerisce l’ente, e verifica prima gli orari di apertura.',
+      desc: 'Una breve passeggiata sopra Claut attraverso le Grave da Giere e lungo una strada forestale fino a Casera Casavento e alle orme di dinosauro presso la cascata del Ciol de Ciasavent, e ritorno per la stessa via: 2,8 km, 47 m di dislivello, circa 50 minuti.',
+      tips: 'Lascia l’auto a Pian de Cea (verifica che la strada di accesso sia aperta): 1,4 km fino alle orme di dinosauro come indica l’ente, 2,8 km andata e ritorno quasi senza dislivello, circa 50 minuti secondo la stima di ORMA. Fai coincidere la passeggiata con il pranzo a Casera Casavento, come suggerisce l’ente, e verifica prima gli orari di apertura.',
       terrainType: 'Strada forestale sterrata, con un guado e un torrente da superare sui massi',
       shadeDesc: 'In parte all’ombra: la strada forestale è alberata e attraversa il bosco; il greto delle Grave da Giere e la radura di Casera Casavento sono aperti.',
       terrainDesc: 'Una breve passeggiata per famiglie in Valcellina sopra Claut. Un guado attraversa l’ampio greto delle Grave da Giere, poi una strada alberata esce dal bosco fino a Casera Casavento. Poco oltre, al di là del Ciol de Ciasavent con una cascata accanto al passaggio, un grande masso inclinato porta due impronte di dinosauro, illustrate da pannelli informativi.',

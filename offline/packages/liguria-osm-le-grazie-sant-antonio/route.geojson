@@ -7,8 +7,8 @@
       "properties": {
         "name": "Le Grazie to Sant’Antonio",
         "distanceKm": 2.65,
-        "ascentM": 57,
-        "durationHours": 0.83,
+        "ascentM": 90,
+        "durationHours": 0.92,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

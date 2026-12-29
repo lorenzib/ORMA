@@ -1,0 +1,828 @@
+{
+ "bad-feilnbach-path-bf13-bf13": {
+  "en": {
+   "summary": "A loop through woods and clearings near Bad Feilnbach, past Malerwinkel.",
+   "tips": "The climbing adds up, so give your dog a few rests along the way.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.8 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 1.8 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello tra boschi e radure vicino a Bad Feilnbach, passando per Malerwinkel.",
+   "tips": "La salita si fa sentire, quindi concedi al cane qualche pausa lungo il percorso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,8 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 1,8 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+  "en": {
+   "summary": "A walk through shady woods to the ruins of an old cement works (Zementwerk Litzldorf).",
+   "tips": "There is some climbing in both directions, so save some energy for the way back.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 1.6 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata nel bosco ombroso fino ai ruderi di un vecchio cementificio (Zementwerk Litzldorf).",
+   "tips": "C’è salita in entrambe le direzioni, quindi tieni da parte un po’ di energie per il ritorno.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 1,6 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa."
+   ]
+  }
+ },
+ "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+  "en": {
+   "summary": "A loop from Hirschbach through woods and clearings.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Hirschbach and follow the signs for the “Georg’s Geowelt Forscherpfad” trail. You pass Steinköpfle after about 2.7 km, then come back round to the start.",
+   "start": "Start at the car park at Hirschbach, at about 850 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.6 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Un giro ad anello da Hirschbach tra boschi e radure.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Hirschbach e segui i segnavia del percorso “Georg’s Geowelt Forscherpfad”. Passi per Steinköpfle dopo circa 2,7 km, poi torni alla partenza.",
+   "start": "Parti dal parcheggio di Hirschbach, a circa 850 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,6 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "bayrischzell-path-660b-wendelsteiner-almen": {
+  "en": {
+   "summary": "A climb through woods and open meadows to Wendelsteiner Almen, below the Wendelstein.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 3.3 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "Cows may graze around Sigl-Alm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e prati aperti fino a Wendelsteiner Almen, sotto il Wendelstein.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 3,3 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "D’estate possono pascolare mucche intorno a Sigl-Alm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "bayrischzell-path-660c-bergcafe-siglhof": {
+  "en": {
+   "summary": "A climb through woods and open meadows to Bergcafé Siglhof. Come back the same way.",
+   "tips": "Part of the walk is in the woods, and the rest is open.",
+   "directions": "Start at the car park at Osterhofen and follow the signs for path 660c to Bergcafé Siglhof. Come back the same way.",
+   "start": "Start at the car park at Osterhofen, at about 789 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.5 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "About 2.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e prati aperti fino a Bergcafé Siglhof. Ritorno per la stessa via.",
+   "tips": "Una parte del percorso è nel bosco, il resto è allo scoperto.",
+   "directions": "Parti dal parcheggio di Osterhofen e segui i segnavia del sentiero 660c fino a Bergcafé Siglhof. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Osterhofen, a circa 789 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,5 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Circa 2,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "bischofswiesen-path-81-gotschenkopf": {
+  "en": {
+   "summary": "A long climb through woods and open meadows to Götschenkopf, above Bischofswiesen.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.3 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "While the Götschen ski lifts run, usually from December to March, walkers and loose dogs are not allowed on the ski runs: come outside the ski season."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e prati aperti fino a Götschenkopf, sopra Bischofswiesen.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,3 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "Quando gli impianti del Götschen sono aperti, di solito da dicembre a marzo, sulle piste sono vietati i pedoni e i cani sciolti: vieni fuori dalla stagione sciistica."
+   ]
+  }
+ },
+ "brannenburg-path-7-kirchbach": {
+  "en": {
+   "summary": "A climb through woods and open meadows to Kirchbach. Come back the same way.",
+   "tips": "Part of the walk is in the woods, and the rest is open.",
+   "directions": "Start at the car park at Sankt Margarethen and follow the signs for path 7. You pass Drei Linden after about 0.9 km, then reach Kirchbach after 2.6 km. Come back the same way.",
+   "start": "Start at the car park at Sankt Margarethen, at about 643 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 1.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e prati aperti fino a Kirchbach. Ritorno per la stessa via.",
+   "tips": "Una parte del percorso è nel bosco, il resto è allo scoperto.",
+   "directions": "Parti dal parcheggio di Sankt Margarethen e segui i segnavia del sentiero 7. Passi per Drei Linden dopo circa 0,9 km, poi arrivi a Kirchbach dopo 2,6 km. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Sankt Margarethen, a circa 643 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 1,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "brannenburg-path-br3-biberrundweg": {
+  "en": {
+   "summary": "A short, almost level loop through woods and clearings near Brannenburg.",
+   "tips": "There is very little climbing, so you can take it at your dog’s pace.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "You cross or briefly follow a main road, about 222 m in all: keep your dog on a short lead there.",
+    "About 630 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello breve e quasi in piano tra boschi e radure, vicino a Brannenburg.",
+   "tips": "C’è pochissima salita, quindi puoi andare al passo del tuo cane.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Attraversi o segui per breve tratto una strada principale, circa 222 m in tutto: lì tieni il cane al guinzaglio corto.",
+    "Circa 630 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "fischbachau-path-661-bocksteinscharte": {
+  "en": {
+   "summary": "A long climb through woods and clearings to Bocksteinscharte, above Fischbachau.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 4.9 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 272 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e radure fino a Bocksteinscharte, sopra Fischbachau.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 4,9 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 272 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "fischbachau-path-665-breitenstein": {
+  "en": {
+   "summary": "A long climb through woods and clearings to Breitenstein. Come back the same way.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Birkenstein and follow the signs for path 665. You pass Kesselalm after about 2.8 km, then reach Breitenstein after 4.6 km. Come back the same way.",
+   "start": "Start at the car park at Birkenstein, at about 864 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.4 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "About 438 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Kesselalm and Zachalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e radure fino a Breitenstein. Ritorno per la stessa via.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Birkenstein e segui i segnavia del sentiero 665. Passi per Kesselalm dopo circa 2,8 km, poi arrivi a Breitenstein dopo 4,6 km. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Birkenstein, a circa 864 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,4 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Circa 438 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Kesselalm e a Zachalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "fischbachau-path-672-taferlmoos": {
+  "en": {
+   "summary": "A climb from open farmland into the woods, up to Taferlmoos, between Fischbachau and Schliersee.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.9 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "About 350 m of rough track in the woods, a little before Taferlmoos, can be very wet and muddy: wear waterproof boots."
+   ]
+  },
+  "it": {
+   "summary": "Una salita dai campi aperti al bosco, fino a Taferlmoos, tra Fischbachau e Schliersee.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,9 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "Circa 350 m di strada sconnessa nel bosco, poco prima di Taferlmoos, possono essere molto bagnati e fangosi: usa scarponi impermeabili."
+   ]
+  }
+ },
+ "frasdorf-path-53-hofalm-runde": {
+  "en": {
+   "summary": "A long loop on forest tracks from Lederstube, past Frasdorfer Hütte and across open pastures to Hofalm.",
+   "tips": "The climbing adds up, so give your dog a few rests along the way.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.5 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 1.8 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "Cows may graze around Hofalm in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Un lungo anello su strade forestali da Lederstube, oltre Frasdorfer Hütte e tra pascoli aperti fino a Hofalm.",
+   "tips": "La salita si fa sentire, quindi concedi al cane qualche pausa lungo il percorso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,5 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 1,8 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Hofalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+   ]
+  }
+ },
+ "gmund-path-683-neureuth": {
+  "en": {
+   "summary": "A climb through the woods to Neureuth. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at Oberbuchberg and follow the signs for path 683 to Neureuth. Come back the same way.",
+   "start": "Start at Oberbuchberg, at about 812 m, by the road. Park only where it is allowed.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.8 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "Cows may graze around Berger Alm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Neureuth. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Oberbuchberg e segui i segnavia del sentiero 683 fino a Neureuth. Torna per la stessa via.",
+   "start": "Parti da Oberbuchberg, a circa 812 m, vicino alla strada. Parcheggia solo dove è consentito.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,8 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "D’estate possono pascolare mucche intorno a Berger Alm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "gmund-path-683a-neureuth": {
+  "en": {
+   "summary": "A climb through shady woods to Neureuth, above the Tegernsee.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 294 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco ombroso fino a Neureuth, sopra il Tegernsee.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 294 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+  "en": {
+   "summary": "An almost level loop through woods and open meadows near Inzell.",
+   "tips": "There is very little climbing, so you can take it at your dog’s pace.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 265 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello quasi in piano tra boschi e prati aperti, vicino a Inzell.",
+   "tips": "C’è pochissima salita, quindi puoi andare al passo del tuo cane.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 265 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "kreuth-koenigsalm": {
+  "en": {
+   "summary": "A quiet round from Siebenhütten near Wildbad Kreuth through the mountain forest to the ducal Geißalm and Königsalm, and back along the Weißach.",
+   "tips": "Start at the Siebenhütten/Gernberg car park near Wildbad Kreuth (bus stop Gernberg bridge). Best from spring to autumn, while the Königsalm is open; the ducal fish farm and the Altes Bad inn are near the end.",
+   "care": [
+    "Paths 615 and 615a are mountain paths for much of the way, narrow and rooty in places, and it crosses the stream in the Klammgraben. Keep your dog close, and take care when it is wet.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away. The Duchess Helene in Bayern’s horses also graze round the Königsalm.",
+    "The forest road down from the Königsalm is the alm’s access road: the odd vehicle may come by."
+   ]
+  },
+  "it": {
+   "summary": "Un giro tranquillo da Siebenhütten, vicino a Wildbad Kreuth, nel bosco di montagna fino alle malghe ducali Geißalm e Königsalm, e ritorno lungo la Weißach.",
+   "tips": "Parti dal parcheggio Siebenhütten/Gernberg vicino a Wildbad Kreuth (fermata ponte di Gernberg). Al meglio dalla primavera all’autunno, quando la Königsalm è aperta; la pescheria ducale e la locanda Altes Bad sono vicino all’arrivo.",
+   "care": [
+    "I sentieri 615 e 615a sono per buona parte sentieri di montagna, stretti e con radici in alcuni punti, e attraversano il torrente nel Klammgraben. Tieni il cane vicino e fai attenzione col bagnato.",
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati. Intorno alla Königsalm pascolano anche i cavalli della duchessa Helene in Baviera.",
+    "La strada forestale che scende dalla Königsalm è l’accesso alla malga: può passare qualche veicolo."
+   ]
+  }
+ },
+ "lenggries-path-473-brauneck": {
+  "en": {
+   "summary": "A long climb through woods and open meadows to Brauneck, above Lenggries.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.0 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 1.7 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "Cows may graze around Kreinbauernalm and Brauneckalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e prati aperti fino a Brauneck, sopra Lenggries.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,0 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 1,7 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Kreinbauernalm e a Brauneckalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "mittenwald-path-830-hoher-kranzberg": {
+  "en": {
+   "summary": "A climb through woods and open meadows to Hoher Kranzberg, above Mittenwald.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 1.3 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e prati aperti fino a Hoher Kranzberg, sopra Mittenwald.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 1,3 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "nussdorf-am-inn-path-12-deindlhutte": {
+  "en": {
+   "summary": "A shady loop through the woods below the Heuberg, up to the open meadow at Deindlhütte and past a clear blue reservoir at Duft.",
+   "tips": "The climbing adds up, so give your dog a few rests along the way.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.2 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 2.4 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Un anello ombroso nel bosco ai piedi dell’Heuberg, fino al prato aperto di Deindlhütte e accanto a un limpido bacino blu a Duft.",
+   "tips": "La salita si fa sentire, quindi concedi al cane qualche pausa lungo il percorso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,2 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 2,4 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+   ]
+  }
+ },
+ "nussdorf-am-inn-path-215b-trockenbachtal": {
+  "en": {
+   "summary": "A walk on forest tracks to Trockenbachtal, through woods and open pastures below the Hochries.",
+   "tips": "There is some climbing in both directions, so save some energy for the way back.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.3 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 458 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "The last part of the walk is in Tyrol: carry a muzzle there.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata su strade forestali fino a Trockenbachtal, tra boschi e pascoli aperti ai piedi dell’Hochries.",
+   "tips": "C’è salita in entrambe le direzioni, quindi tieni da parte un po’ di energie per il ritorno.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,3 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 458 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "L’ultima parte del percorso è in Tirolo: lì porta la museruola.",
+    "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+   ]
+  }
+ },
+ "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+  "en": {
+   "summary": "A short climb through shady woods to the huts of the Daffnerwald-Almen, on open meadows below the Heuberg.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita nel bosco ombroso fino alle baite delle Daffnerwald-Almen, sui prati aperti ai piedi dell’Heuberg.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+   ]
+  }
+ },
+ "oberaudorf-path-5c-wildbarren": {
+  "en": {
+   "summary": "A climb through the woods to Wildbarren. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at the car park at Bichlersee and follow the signs for path 5c. You pass Dreifaltigkeitskapelle after about 3.0 km, then reach Wildbarren after 3.3 km. Come back the same way.",
+   "start": "Start at the car park at Bichlersee, at about 972 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.5 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Wildbarren. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Bichlersee e segui i segnavia del sentiero 5c. Passi per Dreifaltigkeitskapelle dopo circa 3,0 km, poi arrivi a Wildbarren dopo 3,3 km. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Bichlersee, a circa 972 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,5 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "obermaiselstein-path-pwb-beslerrunde": {
+  "en": {
+   "summary": "A loop from Abzweig Wannenkopfhütte through woods and open meadows.",
+   "tips": "Part of the walk is in the woods, and the rest is open.",
+   "directions": "Start at the car park at Abzweig Wannenkopfhütte and follow the signs for the “Beslerrunde” trail. You pass Obere Gundalpe after about 2.8 km, Besler after about 4.2 km and up a side path of about 0.5 km walked both ways, and Beslergrat after about 5.0 km, then come back round to the start.",
+   "start": "Start at the car park at Abzweig Wannenkopfhütte, at about 1,218 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 4.4 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "A short via ferrata is a shortcut to the top of the Besler: do not take it with a dog, stay on the normal path.",
+    "About 30 m by the Besler are a short, harder mountain step: keep your dog close and take it slowly.",
+    "About 236 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Alpe Herzberg and Obere Gundalpe in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Un giro ad anello da Abzweig Wannenkopfhütte tra boschi e prati aperti.",
+   "tips": "Una parte del percorso è nel bosco, il resto è allo scoperto.",
+   "directions": "Parti dal parcheggio di Abzweig Wannenkopfhütte e segui i segnavia del percorso “Beslerrunde”. Passi per Obere Gundalpe dopo circa 2,8 km, per Besler dopo circa 4,2 km e su un sentiero laterale di circa 0,5 km percorso nei due sensi, e per Beslergrat dopo circa 5,0 km, poi torni alla partenza.",
+   "start": "Parti dal parcheggio di Abzweig Wannenkopfhütte, a circa 1.218 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 4,4 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Una breve via ferrata è una scorciatoia per la cima del Besler: non prenderla con il cane, resta sul sentiero normale.",
+    "Circa 30 m vicino al Besler sono un breve passaggio più impegnativo: tieni il cane vicino e vai piano.",
+    "Circa 236 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno all'Alpe Herzberg e a Obere Gundalpe: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-61-seeklause": {
+  "en": {
+   "summary": "A long climb through the woods to Seeklause. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at the car park at Wimbachbrücke and follow the signs for path 61. You pass Wimbachklamm after about 0.7 km and Hintersee-Blick after about 5.7 km, then reach Seeklause after 7.3 km. Come back the same way.",
+   "start": "Start at the car park at Wimbachbrücke, at about 637 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.9 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "About 926 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita nel bosco fino a Seeklause. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Wimbachbrücke e segui i segnavia del sentiero 61. Passi per Wimbachklamm dopo circa 0,7 km e per Hintersee-Blick dopo circa 5,7 km, poi arrivi a Seeklause dopo 7,3 km. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Wimbachbrücke, a circa 637 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,9 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Circa 926 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+  "en": {
+   "summary": "A short loop from Hintersee through woods and clearings.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Hintersee and follow the signs for path 62. You pass Stundsäule after about 0.5 km, Selletlack after about 1.4 km and Antoniuskapelle after about 1.9 km, then come back round to the start.",
+   "start": "Start at the car park at Hintersee, at about 795 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro ad anello da Hintersee tra boschi e radure.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Hintersee e segui i segnavia del sentiero 62. Passi per Stundsäule dopo circa 0,5 km, per Selletlack dopo circa 1,4 km e per Antoniuskapelle dopo circa 1,9 km, poi torni alla partenza.",
+   "start": "Parti dal parcheggio di Hintersee, a circa 795 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-63-halsalm": {
+  "en": {
+   "summary": "A loop from Gasthof Auzinger through woods and clearings.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Gasthof Auzinger and follow the signs for path 63. You pass Klausbachhaus after about 0.4 km, then come back round to the start.",
+   "start": "Start at the car park at Gasthof Auzinger, at about 799 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 809 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Halsalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Un giro ad anello da Gasthof Auzinger tra boschi e radure.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Gasthof Auzinger e segui i segnavia del sentiero 63. Passi per Klausbachhaus dopo circa 0,4 km, poi torni alla partenza.",
+   "start": "Parti dal parcheggio di Gasthof Auzinger, a circa 799 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 809 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Halsalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+  "en": {
+   "summary": "A long climb through woods and clearings to Toter Mann. Come back the same way.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Wimbachbrücke and follow the signs for path 67 to Toter Mann. Come back the same way.",
+   "start": "Start at the car park at Wimbachbrücke, at about 637 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 3.3 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "The walk crosses or briefly follows a main road (about 136 m in all): keep your dog on a short lead there.",
+    "About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e radure fino a Toter Mann. Ritorno per la stessa via.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Wimbachbrücke e segui i segnavia del sentiero 67 fino a Toter Mann. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Wimbachbrücke, a circa 637 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 3,3 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Il percorso attraversa o segue per breve tratto una strada principale (circa 136 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "Circa 2,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+  "en": {
+   "summary": "A short loop from Taubensee through woods and open meadows.",
+   "tips": "Part of the walk is in the woods, and the rest is open.",
+   "directions": "Start at the car park at Taubensee and follow the signs for path 73 round the loop, back to the start.",
+   "start": "Start at the car park at Taubensee, at about 917 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.6 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro ad anello da Taubensee tra boschi e prati aperti.",
+   "tips": "Una parte del percorso è nel bosco, il resto è allo scoperto.",
+   "directions": "Parti dal parcheggio di Taubensee e segui i segnavia del sentiero 73 lungo tutto l’anello, fino a tornare alla partenza.",
+   "start": "Parti dal parcheggio di Taubensee, a circa 917 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 0,6 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+  "en": {
+   "summary": "A long loop with plenty of climbing, through woods and open meadows above Ramsau, past Mordau-Alm.",
+   "tips": "The climbing adds up, so give your dog a few rests along the way.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 4.6 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 240 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "Cows may graze around Mordau-Alm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Un lungo anello con molta salita, tra boschi e prati aperti sopra Ramsau, passando per Mordau-Alm.",
+   "tips": "La salita si fa sentire, quindi concedi al cane qualche pausa lungo il percorso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 4,6 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 240 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Mordau-Alm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+  "en": {
+   "summary": "A short, gentle loop through woods and clearings by the Hintersee.",
+   "tips": "There is very little climbing, so you can take it at your dog’s pace.",
+   "care": [
+    "Keep your dog on a lead for the whole walk."
+   ]
+  },
+  "it": {
+   "summary": "Un anello breve e dolce tra boschi e radure, presso l’Hintersee.",
+   "tips": "C’è pochissima salita, quindi puoi andare al passo del tuo cane.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso."
+   ]
+  }
+ },
+ "ruhpolding-path-33-kaitlalm": {
+  "en": {
+   "summary": "A long walk through woods and clearings to Kaitlalm. Come back the same way.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Laubau and follow the signs for path 33. You pass Schwarzachen Hütte after about 3.3 km, then reach Kaitlalm after 6.2 km. Come back the same way.",
+   "start": "Start at the car park at Laubau, at about 700 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 11.4 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "About 984 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Kaitlalm in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata tra boschi e radure fino a Kaitlalm. Ritorno per la stessa via.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Laubau e segui i segnavia del sentiero 33. Passi per Schwarzachen Hütte dopo circa 3,3 km, poi arrivi a Kaitlalm dopo 6,2 km. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Laubau, a circa 700 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 11,4 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Circa 984 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Kaitlalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+   ]
+  }
+ },
+ "samerberg-path-216d-hochries": {
+  "en": {
+   "summary": "A long climb through woods and clearings to Hochries. Come back the same way.",
+   "tips": "More than half of the walk is in the shade.",
+   "directions": "Start at the car park at Spatenau and follow the red-white-red signs for path 216d. You pass Seitenalm after about 4.9 km, then reach Hochries after 6.0 km. Come back the same way.",
+   "start": "Start at the car park at Spatenau, at about 772 m.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 3.3 km is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.",
+    "About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Wimmeralm and Seitenalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e radure fino a Hochries. Ritorno per la stessa via.",
+   "tips": "Più di metà del percorso è all’ombra.",
+   "directions": "Parti dal parcheggio di Spatenau e segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 216d. Passi per Seitenalm dopo circa 4,9 km, poi arrivi a Hochries dopo 6,0 km. Torna per la stessa via.",
+   "start": "Parti dal parcheggio di Spatenau, a circa 772 m.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 3,3 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
+    "Circa 2,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Wimmeralm e a Seitenalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "samerberg-path-74-schwarzer-see": {
+  "en": {
+   "summary": "A walk through woods and across open meadows to Schwarzer See, a small lake below the Hochries.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 4.0 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "Cows may graze around Glasenalm and Jager-Alm in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata tra boschi e prati aperti fino a Schwarzer See, un piccolo lago ai piedi dell’Hochries.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 4,0 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Glasenalm e a Jager-Alm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+   ]
+  }
+ },
+ "schliersee-path-649-valepp": {
+  "en": {
+   "summary": "A long, gentle walk through woods and open meadows, from the Spitzingsee down to Valepp.",
+   "tips": "The way out is mostly downhill. Save some energy, because the climb is on the way back.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 5.8 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga passeggiata dolce tra boschi e prati aperti, dallo Spitzingsee giù fino a Valepp.",
+   "tips": "L’andata è quasi tutta in discesa. Tieni da parte un po’ di energie, perché la salita è al ritorno.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 5,8 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+  "en": {
+   "summary": "A gentle loop through woods and open meadows by the Spitzingsee.",
+   "tips": "There is very little climbing, so you can take it at your dog’s pace.",
+   "care": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.1 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Un anello dolce tra boschi e prati aperti, presso lo Spitzingsee.",
+   "tips": "C’è pochissima salita, quindi puoi andare al passo del tuo cane.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso.",
+    "Circa 2,1 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "spitzingsee-stuempfling": {
+  "en": {
+   "summary": "A short summit walk from the Spitzingsee past the Firstalmen to the Stümpfling viewpoint. Come back the same way.",
+   "tips": "Start at the Kurvenlift car park at the Spitzingsee. Lovely at sunrise or sunset: bring a torch."
+  },
+  "it": {
+   "summary": "Una breve escursione in vetta dallo Spitzingsee oltre le Firstalmen fino al belvedere dello Stümpfling. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio del Kurvenlift allo Spitzingsee. Bellissima all’alba o al tramonto: porta una torcia."
+  }
+ },
+ "winter-fischbachau-tregleralm": {
+  "en": {
+   "summary": "A short, steady walk from Hundham up a broad cleared track to the Tregleralm and its terrace over the Alpine foothills. Come back the same way.",
+   "tips": "Start at the walkers’ car park at Hundham (bus 352 to Fischhausen-Neuhaus). A cleared winter walk; good boots help on icy days.",
+   "care": [
+    "The track is the alm’s access road: the odd vehicle may come by, so keep your dog close.",
+    "The track can be icy in winter even when cleared: wear good boots, and take care on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita regolare da Hundham su un’ampia strada sgomberata fino alla Tregleralm e alla sua terrazza sulle Prealpi. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio escursionistico di Hundham (autobus 352 fino a Fischhausen-Neuhaus). Una camminata invernale su sentiero sgomberato; nei giorni di ghiaccio servono buoni scarponi.",
+   "care": [
+    "La strada è l’accesso alla malga: può passare qualche veicolo, quindi tieni il cane vicino.",
+    "D’inverno la strada può essere ghiacciata anche se sgomberata: metti buoni scarponi e fai attenzione in discesa."
+   ]
+  }
+ }
+}

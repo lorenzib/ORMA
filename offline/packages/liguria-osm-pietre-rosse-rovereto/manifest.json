@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pietre-rosse-rovereto",
   "name": "Pietre Rosse to Rovereto",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:12.193Z",
+  "version": "2026.12.29-beta.3",
+  "generatedAt": "2026-12-29T12:24:30.964Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 351090,
+  "packageBytes": 351094,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.21791,
@@ -37,7 +37,7 @@
     "strategy": "route-profile-v1",
     "pointCount": 15,
     "distanceKm": 3.2,
-    "ascentM": 138,
+    "ascentM": 182,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -209,7 +209,7 @@
       "label": "Pietre Rosse to Rovereto route",
       "url": "route.geojson",
       "bytes": 18331,
-      "sha256": "e52af950bd89c7a56c5008d52b4a3b06f4d45a47a835197d1a4699bc611620c8"
+      "sha256": "6c3d4ad8af04784cda726c20a10ff7b982418932330dc2adb09cb1e5167f4b88"
     },
     {
       "role": "footpath-network",
@@ -217,7 +217,7 @@
       "label": "Pietre Rosse to Rovereto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35292,
-      "sha256": "d6fc54e36aef38ee606d7f5a7f35057416b979bda06ef9ebec53aef9c81eef36"
+      "sha256": "5eec6cc1bd497bec473e7e9e974e5f1e619a0201a375e455e0c676559651add8"
     },
     {
       "role": "elevation-profile",
@@ -225,15 +225,15 @@
       "label": "Pietre Rosse to Rovereto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 880,
-      "sha256": "eea324908259cbddf06afcd3e78d725aca3f705fe01d695daeadb5e41d534218"
+      "sha256": "4fae39343c2b2d9e7c87f2d381e530e653782c3fe3f12edbf4c0280744227b12"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Pietre Rosse to Rovereto safety information",
       "url": "safety.json",
-      "bytes": 1879,
-      "sha256": "b027df7ac7c398463d2e6a1c2d1ebcd7f819be2b126c6a7191669e1394158ae2"
+      "bytes": 1883,
+      "sha256": "eb85797895e557e00c749fd820aa1e52f1da36774bf322251c3effd6e1c369ac"
     }
   ]
 }

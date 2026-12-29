@@ -24268,7 +24268,7 @@
       }
     },
     "liguria-osm-acquabianca-ca-batin": {
-      "highPoint": 680,
+      "highPoint": 671,
       "snow": {
         "months": [
           1,
@@ -24276,7 +24276,7 @@
           12
         ],
         "likelihood": "occasional",
-        "highPoint": 680
+        "highPoint": 671
       }
     },
     "liguria-osm-acquasanta-cappellina-baiarda": {
@@ -24342,7 +24342,7 @@
       }
     },
     "liguria-osm-apricale-perinaldo": {
-      "highPoint": 368,
+      "highPoint": 378,
       "snow": {
         "months": [
           1,
@@ -24350,11 +24350,11 @@
           12
         ],
         "likelihood": "occasional",
-        "highPoint": 368
+        "highPoint": 378
       }
     },
     "liguria-osm-arenzano-sentiero-inglesi-loop": {
-      "highPoint": 283,
+      "highPoint": 281,
       "snow": {
         "months": [
           1,
@@ -24362,7 +24362,7 @@
           12
         ],
         "likelihood": "occasional",
-        "highPoint": 283
+        "highPoint": 281
       }
     },
     "liguria-osm-arzeno-passo-del-biscia": {
@@ -24942,7 +24942,7 @@
       }
     },
     "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
-      "highPoint": 616,
+      "highPoint": 603,
       "snow": {
         "months": [
           1,
@@ -24950,7 +24950,7 @@
           12
         ],
         "likelihood": "occasional",
-        "highPoint": 616
+        "highPoint": 603
       }
     },
     "liguria-osm-casun-du-rissu-case-luxiata": {
@@ -25506,7 +25506,7 @@
       }
     },
     "liguria-osm-le-grazie-sant-antonio": {
-      "highPoint": 74,
+      "highPoint": 83,
       "snow": {
         "months": [
           1,
@@ -25514,7 +25514,7 @@
           12
         ],
         "likelihood": "occasional",
-        "highPoint": 74
+        "highPoint": 83
       }
     },
     "liguria-osm-levanto-campodonia": {
@@ -25974,7 +25974,7 @@
       }
     },
     "liguria-osm-pietre-rosse-rovereto": {
-      "highPoint": 231,
+      "highPoint": 236,
       "snow": {
         "months": [
           1,
@@ -25982,7 +25982,7 @@
           12
         ],
         "likelihood": "occasional",
-        "highPoint": 231
+        "highPoint": 236
       }
     },
     "liguria-osm-pignone-prato-di-corno": {

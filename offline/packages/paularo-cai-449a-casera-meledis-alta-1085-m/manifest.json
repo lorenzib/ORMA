@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "paularo-cai-449a-casera-meledis-alta-1085-m",
-  "name": "Casera Meledis Alta: 1085 M from .",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:49.636Z",
+  "name": "Casera Meledis Alta from Casera Meledis Bassa",
+  "version": "2026.12.29-beta.3",
+  "generatedAt": "2026-12-29T13:50:59.686Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 247422,
+  "packageBytes": 247513,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.57698,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casera Meledis Alta: 1085 M from . OSM offline map",
+      "label": "Casera Meledis Alta from Casera Meledis Bassa OSM offline map",
       "url": "map.svg",
-      "bytes": 71980,
-      "sha256": "d9eef849019b67d5676091b3ba0c20063b719b02301b55873c3feb5a591794af"
+      "bytes": 72002,
+      "sha256": "b920bafe53a16f5f0e22ced972240eef15dca2a5f413262b4cd95ab29dc9a782"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casera Meledis Alta: 1085 M from . route",
+      "label": "Casera Meledis Alta from Casera Meledis Bassa route",
       "url": "route.geojson",
-      "bytes": 17381,
-      "sha256": "d0f011d55937779e1b5ca8b086ecb305d6ca5b631fb9d5c8ffbd5388519d4f07"
+      "bytes": 17392,
+      "sha256": "57a9b479f2c1343da5f34d6817e65028b14c79ce0e81db82a6e5c399bdce53aa"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casera Meledis Alta: 1085 M from . routable footpath corridor",
+      "label": "Casera Meledis Alta from Casera Meledis Bassa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 33802,
-      "sha256": "06f50ec8f206e7e74d91384b8b512e17c2bbfef099c3acc0f61b81f65b7c2c25"
+      "sha256": "4da5ca7747bdf4d4241d21a6e5c7b07b07cd4b97e6819833037eb38e8b8f6dd2"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casera Meledis Alta: 1085 M from . stored route elevation profile",
+      "label": "Casera Meledis Alta from Casera Meledis Bassa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 901,
       "sha256": "a24da93e1eb1a29d3ccc6f04b4b62105dc01f8f4ffa1eae21ce3f95fd448aa31"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casera Meledis Alta: 1085 M from . safety information",
+      "label": "Casera Meledis Alta from Casera Meledis Bassa safety information",
       "url": "safety.json",
-      "bytes": 2125,
-      "sha256": "b2ba82b20d41c2af005aefee43824bd506f351623d51808c5a2671a9ec407ccf"
+      "bytes": 2183,
+      "sha256": "62e4621789ba56a39483accc27ba915efc78adadb767fbaa2f1a690bec3bdd6d"
     }
   ]
 }

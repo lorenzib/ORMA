@@ -2,28 +2,32 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-apricale-perinaldo",
   "distanceKm": 4.6,
-  "ascentM": 286,
+  "ascentM": 349,
   "source": "ORMA route profile",
   "points": [
     {
       "km": 0,
-      "elev": 253
+      "elev": 272
     },
     {
       "km": 0.4,
-      "elev": 261
+      "elev": 241
     },
     {
       "km": 0.7,
-      "elev": 184
+      "elev": 178
+    },
+    {
+      "km": 0.9,
+      "elev": 148
     },
     {
       "km": 1.1,
-      "elev": 168
+      "elev": 152
     },
     {
       "km": 1.4,
-      "elev": 263
+      "elev": 254
     },
     {
       "km": 1.8,
@@ -31,43 +35,43 @@
     },
     {
       "km": 2.1,
-      "elev": 357
+      "elev": 350
+    },
+    {
+      "km": 2.3,
+      "elev": 378
     },
     {
       "km": 2.4,
-      "elev": 362
-    },
-    {
-      "km": 2.5,
-      "elev": 368
+      "elev": 358
     },
     {
       "km": 2.8,
-      "elev": 326
+      "elev": 327
     },
     {
       "km": 3.1,
-      "elev": 290
+      "elev": 291
     },
     {
       "km": 3.5,
-      "elev": 190
+      "elev": 189
     },
     {
       "km": 3.8,
-      "elev": 171
+      "elev": 164
     },
     {
       "km": 4.2,
-      "elev": 248
+      "elev": 226
     },
     {
       "km": 4.5,
-      "elev": 264
+      "elev": 263
     },
     {
       "km": 4.6,
-      "elev": 253
+      "elev": 272
     }
   ]
 }

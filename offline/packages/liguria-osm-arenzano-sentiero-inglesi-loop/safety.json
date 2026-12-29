@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-arenzano-sentiero-inglesi-loop",
-  "generatedAt": "2026-12-24T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.15,
-    "ascentM": 283,
-    "highestPointM": 294,
-    "expectedDuration": "2 h 10 min",
-    "difficulty": "Hard",
+    "ascentM": 231,
+    "highestPointM": 281,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
     "shadePercent": 41
   },
   "trailhead": {
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-24",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
