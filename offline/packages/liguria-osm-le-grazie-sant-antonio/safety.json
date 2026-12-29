@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-le-grazie-sant-antonio",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 2.65,
-    "ascentM": 57,
-    "highestPointM": 74,
-    "expectedDuration": "50 min",
-    "difficulty": "Easy",
+    "ascentM": 90,
+    "highestPointM": 83,
+    "expectedDuration": "55 min",
+    "difficulty": "Moderate",
     "shadePercent": 28
   },
   "trailhead": {
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],

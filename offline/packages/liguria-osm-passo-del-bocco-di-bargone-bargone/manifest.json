@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-del-bocco-di-bargone-bargone",
   "name": "Bargone to Passo del Bocco di Bargone",
-  "version": "2026.12.26-beta.3",
-  "generatedAt": "2026-12-26T13:25:11.583Z",
+  "version": "2026.12.29-beta.4",
+  "generatedAt": "2026-12-29T12:24:52.843Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 624380,
@@ -217,7 +217,7 @@
       "label": "Bargone to Passo del Bocco di Bargone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 162274,
-      "sha256": "21a1ed9c36b2942994c811d9feb6ee5da637042b99fcdaa5c307c7c90e1e3e9a"
+      "sha256": "7f07a22a854f209b9aae942280e0c6f4008efa76edfc698bbe4bb5323669659c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bargone to Passo del Bocco di Bargone safety information",
       "url": "safety.json",
       "bytes": 2053,
-      "sha256": "5c84baa1dfca4632d3d0d8762311435f9c4cd3259579b55ae73ac00eae1a04be"
+      "sha256": "f3324c6b6d09d2342996afc1c051228e687e0bccd3a9068cffde8e8c721e069e"
     }
   ]
 }

@@ -7,8 +7,8 @@
       "properties": {
         "name": "Apricale to Perinaldo",
         "distanceKm": 4.71,
-        "ascentM": 286,
-        "durationHours": 2.08,
+        "ascentM": 349,
+        "durationHours": 2.42,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

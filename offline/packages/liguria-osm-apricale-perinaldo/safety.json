@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-apricale-perinaldo",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4.71,
-    "ascentM": 286,
-    "highestPointM": 368,
-    "expectedDuration": "2 h 5 min",
+    "ascentM": 349,
+    "highestPointM": 378,
+    "expectedDuration": "2 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 59
   },
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
