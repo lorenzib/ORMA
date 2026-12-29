@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Roche Béranger, Chamrousse, where the waymarked path starts": "Roche Béranger, Chamrousse, dove parte il sentiero segnato",
   "Route map of Col de la Balme from Roche Béranger: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Roche Béranger al Col de la Balme: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Roche Béranger (Chamrousse), at about 1,780 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dalla Roche Béranger (Chamrousse), a circa 1.780 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Lac des Vallons to Col de la Balme. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Lac des Vallons fino al Col de la Balme. Torna per la stessa via.",
   "The waymarked path signs at Roche Béranger; Lac des Vallons; Col de la Balme; back the same way.": "Segnavia del sentiero segnato alla Roche Béranger; Lac des Vallons; Col de la Balme; ritorno per la stessa via.",

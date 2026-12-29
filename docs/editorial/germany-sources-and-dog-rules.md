@@ -288,3 +288,26 @@ line enters one of these, or build it with its closed months in
 | Samerberg | Large dogs always on a lead of at most 3 m on public paths, roads and squares (28 April 2009, to about May 2029) |
 | Brannenburg, Fischbachau, Oberaudorf, Bad Hindelang, Obermaiselstein, Ramsau bei Berchtesgaden | No dog lead order found |
 | Ruhpolding | Lead in the public green areas and the Kurpark only |
+
+## Communes read on 26 December 2026
+
+| Commune | Rule found |
+|---|---|
+| Lenggries | Dogs of 20 kg or 40 cm and more on a lead of at most 1.2 m in built-up areas |
+| Mittenwald | Large dogs on a lead in the built-up area, on the Barfußwanderweg at the Kranzberg, and within 50 m of the Lautersee, Ferchensee and Luttensee (14 April 2011) |
+| Schliersee | Large dogs on a lead on the streets and paths marked on its plans; plans not read |
+| Inzell | Dog tax order only; the Moor-Erlebnis-Pfad folder asks for a lead and for staying on the paths |
+| Bad Feilnbach, Schneizlreuth | No dog lead order found |
+
+The landscape reserve Lattengebirge (order of 1971) and the Miesbach landscape
+reserve texts for the Spitzingsee and Schliersee have no dog clause.
+
+## Communes read on 27 December 2026
+
+| Commune | Rule found |
+|---|---|
+| Nußdorf am Inn | Large dogs on a lead of at most 3 m in the valley strip by the Inn marked on its map (21 March 2017, map supplement of 2025) |
+| Samerberg | Large dogs on a lead of at most 3 m on all public ways |
+| Bischofswiesen | Large dogs on a lead of at most 3 m in the built-up areas and on named paths; no walkers and no loose dogs on the Götschen ski runs while the lifts run (3 August 2018) |
+| Frasdorf | Large dogs on a lead of at most 5 m on all public ways (the fines clause says 3 m); undated copy on frasdorf.de, in force for 20 years |
+| Aschau im Chiemgau | No lead order found (dog tax only) |

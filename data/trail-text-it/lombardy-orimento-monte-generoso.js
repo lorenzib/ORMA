@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Orimento, Centro Valle Intelvi, where waymarked path 951 starts": "Orimento, Centro Valle Intelvi, dove parte il sentiero 951",
   "A narrow footpath through golden grass along an open ridge, under white clouds": "Uno stretto sentiero tra l’erba dorata lungo un crinale aperto, sotto nuvole bianche",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Orimento (Centro Valle Intelvi), at about 1,279 m. The red and white signs for waymarked path 951 start here.": "Parti da Orimento (Centro Valle Intelvi), a circa 1.279 m. Qui partono i segnavia bianco-rossi del sentiero 951.",
   "Follow the signs for waymarked path 951 past Bocchetta d'Orimento, Alpeggio delle coccole and Alpe Pesció di mezzo to Monte Generoso. Come back the same way.": "Segui i segnavia del sentiero 951 passando per Bocchetta d'Orimento, Alpeggio delle coccole e Alpe Pesció di mezzo fino al Monte Generoso. Torna per la stessa via.",
   "Waymarked path 951 signs at Orimento; Bocchetta d'Orimento; Alpeggio delle coccole; Alpe Pesció di mezzo; Monte Generoso; back the same way.": "Segnavia del sentiero 951 a Orimento; Bocchetta d'Orimento; Alpeggio delle coccole; Alpe Pesció di mezzo; Monte Generoso; ritorno per la stessa via.",

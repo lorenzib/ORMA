@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Bourg, Antey-Saint-André, where waymarked path 3 starts": "Bourg, Antey-Saint-André, dove parte il sentiero 3",
   "Route map of Cappella di Messelod from Bourg: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bourg alla Cappella di Messelod: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bourg (Antey-Saint-André), at about 1,076 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti da Bourg (Antey-Saint-André), a circa 1.076 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 past Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara and Oratorio Notre Dame de Tout Pouvoir to Cappella di Messelod. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara e Oratorio Notre Dame de Tout Pouvoir fino alla Cappella di Messelod. Torna per la stessa via.",
   "Waymarked path 3 signs at Bourg; Chiesa di Sant'Andrea; Avout; Cappella di Santa Barbara; Oratorio Notre Dame de Tout Pouvoir; Cappella di Messelod; back the same way.": "Segnavia del sentiero 3 a Bourg; Chiesa di Sant'Andrea; Avout; Cappella di Santa Barbara; Oratorio Notre Dame de Tout Pouvoir; Cappella di Messelod; ritorno per la stessa via.",

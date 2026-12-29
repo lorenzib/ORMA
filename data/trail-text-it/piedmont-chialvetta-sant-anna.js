@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Chialvetta, Acceglio, where waymarked path S09A starts": "Chialvetta, Acceglio, dove parte il sentiero S09A",
   "A chapel with a tall slender bell tower on a grassy slope, with mountains behind": "Una cappella con un campanile alto e snello su un pendio erboso, con montagne alle spalle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chialvetta (Acceglio), at about 1,494 m. The red and white signs for waymarked path S09A start here.": "Parti da Chialvetta (Acceglio), a circa 1.494 m. Qui partono i segnavia bianco-rossi del sentiero S09A.",
   "Follow the signs for waymarked path S09A past Sant'Anna, Capanna Sociale Unerzio and Pratorotondo to Viviere. Come back the same way.": "Segui i segnavia del sentiero S09A passando per Sant'Anna, Capanna Sociale Unerzio e Pratorotondo fino a Viviere. Torna per la stessa via.",
   "Waymarked path S09A signs at Chialvetta; Sant'Anna; Capanna Sociale Unerzio; Pratorotondo; Viviere; back the same way.": "Segnavia del sentiero S09A a Chialvetta; Sant'Anna; Capanna Sociale Unerzio; Pratorotondo; Viviere; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Casa Valogna, Verghereto, where waymarked path 171A starts": "Casa Valogna, Verghereto, dove parte il sentiero 171A",
   "Route map of Poggio Biancarda from Casa Valogna: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Casa Valogna al Poggio Biancarda: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Casa Valogna (Verghereto), at about 820 m. The red and white signs for waymarked path 171A start here.": "Parti dalla Casa Valogna (Verghereto), a circa 820 m. Qui partono i segnavia bianco-rossi del sentiero 171A.",
   "Follow the signs for waymarked path 171A to Poggio Biancarda. Come back the same way.": "Segui i segnavia del sentiero 171A fino al Poggio Biancarda. Torna per la stessa via.",
   "Waymarked path 171A signs at Casa Valogna; Poggio Biancarda; back the same way.": "Segnavia del sentiero 171A alla Casa Valogna; Poggio Biancarda; ritorno per la stessa via.",

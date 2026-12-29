@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Col de Granon, Saint-Chaffrey, where the waymarked path starts": "Col de Granon, Saint-Chaffrey, dove parte il sentiero segnato",
   "A grassy slope with pink flowers above a valley town, with rows of mountains behind": "Un pendio erboso con fiori rosa sopra una città di fondovalle, con file di montagne sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Col de Granon (Saint-Chaffrey), at about 2,403 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de Granon (Saint-Chaffrey), a circa 2.403 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de Barteaux. The path keeps roughly level to Col de Barteaux, at about 2,383 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de Barteaux. Il percorso resta più o meno in quota fino al Col de Barteaux, a circa 2.383 m. Torna per la stessa via.",
   "The waymarked path signs at Col de Granon; Col de Barteaux; back the same way.": "Segnavia del sentiero segnato al Col de Granon; Col de Barteaux; ritorno per la stessa via.",

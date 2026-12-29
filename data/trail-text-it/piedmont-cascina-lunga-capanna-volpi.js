@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cascina Lunga, Sagliano Micca, where waymarked path E97 starts": "Cascina Lunga, Sagliano Micca, dove parte il sentiero E97",
   "Route map of Capanna Volpi from Cascina Lunga: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cascina Lunga alla Capanna Volpi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cascina Lunga (Sagliano Micca), at about 1,226 m. The red and white signs for waymarked path E97 start here.": "Parti dalla Cascina Lunga (Sagliano Micca), a circa 1.226 m. Qui partono i segnavia bianco-rossi del sentiero E97.",
   "Follow the signs for waymarked path E97 past Cappella Caduti Alpini to Capanna Volpi. Come back the same way.": "Segui i segnavia del sentiero E97 passando per Cappella Caduti Alpini fino alla Capanna Volpi. Torna per la stessa via.",
   "Waymarked path E97 signs at Cascina Lunga; Cappella Caduti Alpini; Capanna Volpi; back the same way.": "Segnavia del sentiero E97 alla Cascina Lunga; Cappella Caduti Alpini; Capanna Volpi; ritorno per la stessa via.",

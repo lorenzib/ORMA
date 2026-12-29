@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pian delle Betulle, Margno, where waymarked path 661B starts": "Pian delle Betulle, Margno, dove parte il sentiero 661B",
   "A still pond reflecting the white spire of the Madonna degli Alpini church and a wooden hut, under a deep blue sky": "Un laghetto immobile che riflette la guglia bianca della chiesa della Madonna degli Alpini e una baita, sotto un cielo blu intenso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pian delle Betulle (Margno), at about 1,481 m. The red and white signs for waymarked path 661B start here.": "Parti dal Pian delle Betulle (Margno), a circa 1.481 m. Qui partono i segnavia bianco-rossi del sentiero 661B.",
   "Follow the signs for waymarked path 661B past Chiesa della Madonna degli Alpini to Cima del Laghetto. Come back the same way.": "Segui i segnavia del sentiero 661B passando per Chiesa della Madonna degli Alpini fino alla Cima del Laghetto. Torna per la stessa via.",
   "Waymarked path 661B signs at Pian delle Betulle; Chiesa della Madonna degli Alpini; Cima del Laghetto; back the same way.": "Segnavia del sentiero 661B al Pian delle Betulle; Chiesa della Madonna degli Alpini; Cima del Laghetto; ritorno per la stessa via.",

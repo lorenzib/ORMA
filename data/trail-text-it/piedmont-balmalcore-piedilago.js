@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Balmalcore, Baceno, where waymarked path G002 starts": "Balmalcore, Baceno, dove parte il sentiero G002",
   "A small wooden and stone hut in a green clearing with tall trees around it": "Una piccola baita in legno e pietra in una radura verde circondata da alti alberi",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Balmalcore (Baceno), at about 631 m. The red and white signs for waymarked path G002 start here.": "Parti da Balmalcore (Baceno), a circa 631 m. Qui partono i segnavia bianco-rossi del sentiero G002.",
   "Follow the signs for waymarked path G002 past Pioda, Oratorio di San Rocco, Piazza and Cagiogno to Piedilago. Come back the same way.": "Segui i segnavia del sentiero G002 passando per Pioda, Oratorio di San Rocco, Piazza e Cagiogno fino a Piedilago. Torna per la stessa via.",
   "Waymarked path G002 signs at Balmalcore; Pioda; Oratorio di San Rocco; Piazza; Cagiogno; Piedilago; back the same way.": "Segnavia del sentiero G002 a Balmalcore; Pioda; Oratorio di San Rocco; Piazza; Cagiogno; Piedilago; ritorno per la stessa via.",

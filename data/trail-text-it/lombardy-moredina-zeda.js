@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Moredina, Garzeno, where the waymarked path starts": "Moredina, Garzeno, dove parte il sentiero segnato",
   "Route map of Zeda from Moredina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Moredina a Zeda: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Moredina (Garzeno), at about 689 m. The red and white signs for the waymarked path start here.": "Parti da Moredina (Garzeno), a circa 689 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Zeda. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Zeda. Torna per la stessa via.",
   "The waymarked path signs at Moredina; Zeda; back the same way.": "Segnavia del sentiero segnato a Moredina; Zeda; ritorno per la stessa via.",

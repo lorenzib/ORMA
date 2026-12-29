@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pioglio, Caprile, where waymarked path G15A starts": "Pioglio, Caprile, dove parte il sentiero G15A",
   "Route map of Goghero from Pioglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pioglio a Goghero: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pioglio (Caprile), at about 601 m. The red and white signs for waymarked path G15A start here.": "Parti da Pioglio (Caprile), a circa 601 m. Qui partono i segnavia bianco-rossi del sentiero G15A.",
   "Follow the signs for waymarked path G15A past Chiesa di Sant'Antonio and Rifugio Moglietti to Goghero. Come back the same way.": "Segui i segnavia del sentiero G15A passando per Chiesa di Sant'Antonio e Rifugio Moglietti fino a Goghero. Torna per la stessa via.",
   "Waymarked path G15A signs at Pioglio; Chiesa di Sant'Antonio; Rifugio Moglietti; Goghero; back the same way.": "Segnavia del sentiero G15A a Pioglio; Chiesa di Sant'Antonio; Rifugio Moglietti; Goghero; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Grange Ciarviera, Acceglio, where waymarked path T13 starts": "Grange Ciarviera, Acceglio, dove parte il sentiero T13",
   "Route map of Col de Mary / Colle del Maurin from Grange Ciarviera: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange Ciarviera al Col de Mary / Colle del Maurin: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Grange Ciarviera (Acceglio), at about 1,943 m. The red and white signs for waymarked path T13 start here.": "Parti dalle Grange Ciarviera (Acceglio), a circa 1.943 m. Qui partono i segnavia bianco-rossi del sentiero T13.",
   "Follow the signs for waymarked path T13 past Grange Collet to Col de Mary / Colle del Maurin. Come back the same way.": "Segui i segnavia del sentiero T13 passando per Grange Collet fino al Colle del Maurin. Torna per la stessa via.",
   "Waymarked path T13 signs at Grange Ciarviera; Grange Collet; Col de Mary / Colle del Maurin; back the same way.": "Segnavia del sentiero T13 alle Grange Ciarviera; Grange Collet; Colle del Maurin; ritorno per la stessa via.",

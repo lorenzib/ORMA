@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-great-st-bernard-hospice-from-l-hospitalet",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 344,
+    "highestPointM": 2463,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.885734,
+    "lng": 7.187761,
+    "label": "L’Hospitalet, Bourg-Saint-Pierre, on waymarked path 6"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Great St Bernard Hospice from L’Hospitalet": "Da L’Hospitalet all’Ospizio del Gran San Bernardo",
+    "L’Hospitalet, Bourg-Saint-Pierre, on waymarked path 6": "L’Hospitalet, Bourg-Saint-Pierre, sul sentiero 6",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

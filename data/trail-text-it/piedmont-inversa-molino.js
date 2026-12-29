@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Inversa, Cantoira, where CAI path 301A starts": "Inversa, Cantoira, dove parte il sentiero CAI 301A",
   "Route map of Molino from Inversa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Inversa a Molino: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Inversa (Cantoira), at about 725 m. The red and white signs for CAI path 301A start here.": "Parti da Inversa (Cantoira), a circa 725 m. Qui partono i segnavia bianco-rossi del sentiero CAI 301A.",
   "Follow the signs for CAI path 301A past Le Grange and Case Chios to Molino. Come back the same way.": "Segui i segnavia del sentiero CAI 301A passando per Le Grange e Case Chios fino a Molino. Torna per la stessa via.",
   "CAI path 301A signs at Inversa; Le Grange; Case Chios; Molino; back the same way.": "Segnavia del sentiero CAI 301A a Inversa; Le Grange; Case Chios; Molino; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Alpe Balma, Frabosa Soprana, where CAI path E09 starts": "Alpe Balma, Frabosa Soprana, dove parte il sentiero CAI E09",
   "A small blue lake in a green alpine hollow among rocky grassy slopes": "Un piccolo lago azzurro in una conca alpina verde tra pendii erbosi e rocciosi",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Alpe Balma (Frabosa Soprana), at about 1,874 m. The red and white signs for CAI path E09 start here.": "Parti dall’Alpe Balma (Frabosa Soprana), a circa 1.874 m. Qui partono i segnavia bianco-rossi del sentiero CAI E09.",
   "Follow the signs for CAI path E09 past Colletto Balma, Lago della Brignola and Bocchino della Brignola to Raschera. Come back the same way.": "Segui i segnavia del sentiero CAI E09 passando per Colletto Balma, Lago della Brignola e Bocchino della Brignola fino a Raschera. Torna per la stessa via.",
   "CAI path E09 signs at Alpe Balma; Colletto Balma; Lago della Brignola; Bocchino della Brignola; Raschera; back the same way.": "Segnavia del sentiero CAI E09 all’Alpe Balma; Colletto Balma; Lago della Brignola; Bocchino della Brignola; Raschera; ritorno per la stessa via.",

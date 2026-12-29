@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Bals, Bellino, where waymarked path U33 starts": "Bals, Bellino, dove parte il sentiero U33",
   "Route map of Grange Espeirea from Bals: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bals alle Grange Espeirea: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bals (Bellino), at about 1,599 m. The red and white signs for waymarked path U33 start here.": "Parti da Bals (Bellino), a circa 1.599 m. Qui partono i segnavia bianco-rossi del sentiero U33.",
   "Follow the signs for waymarked path U33 past Grange Verne to Grange Espeirea. Come back the same way.": "Segui i segnavia del sentiero U33 passando per Grange Verne fino alle Grange Espeirea. Torna per la stessa via.",
   "Waymarked path U33 signs at Bals; Grange Verne; Grange Espeirea; back the same way.": "Segnavia del sentiero U33 a Bals; Grange Verne; Grange Espeirea; ritorno per la stessa via.",

@@ -456,3 +456,22 @@ Findings from the code, 27 October 2026:
 - **Not needed:**
   - Board walks need no new promote region.
   - The elevation cache, offline packages and weather work by coordinates.
+
+## Oberpinzgau communes read on 27 December 2026
+
+| Commune | Rule found |
+|---|---|
+| Uttendorf | Lead or muzzle in the whole commune, outside fenced ground (26 February 2019) |
+| Hollersbach | Lead on all signposted walking paths; no dogs on winter walking paths and cross-country tracks (29 June 2022) |
+| Krimml, Erl, Sankt Michael im Lungau | No lead order found |
+
+## Communes read on 27 December 2026 (Tyrol and Carinthia)
+
+| Commune | Rule found |
+|---|---|
+| Pill, Fügenberg, Obsteig, Wildschönau (Tyrol) | No lead order found |
+| St. Jakob im Rosental, Finkenstein am Faaker See (Carinthia) | Dog tax only |
+| Umhausen (Tyrol) | No lead order found |
+
+The Krimml waterfall path is inside the Hohe Tauern National Park (Salzburg) from
+about 500 m after its start (SAGIS, 27 December 2026): the lead is the law there.

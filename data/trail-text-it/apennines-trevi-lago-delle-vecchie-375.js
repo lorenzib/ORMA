@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Trevi, where CAI path 375 starts": "Trevi, dove parte il sentiero CAI 375",
   "A hill town of pale stone houses above olive groves, under a clear blue sky": "Una cittadina di case in pietra chiara su un colle sopra gli uliveti, sotto un cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Trevi, at about 413 m. The red and white signs for CAI path 375 start here.": "Parti da Trevi, a circa 413 m. Qui partono i segnavia bianco-rossi del sentiero CAI 375.",
   "Follow the signs for CAI path 375 to Lago delle Vecchie. Come back the same way.": "Segui i segnavia del sentiero CAI 375 fino al Lago delle Vecchie. Torna per la stessa via.",
   "CAI path 375 signs at Trevi; Lago delle Vecchie; back the same way.": "Segnavia del sentiero CAI 375 a Trevi; Lago delle Vecchie; ritorno per la stessa via.",

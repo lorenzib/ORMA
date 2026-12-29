@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Oltre il Colle, where waymarked path H27 starts": "Oltre il Colle, dove parte il sentiero H27",
   "A green meadow and bare trees above a valley, with a snow-topped rocky mountain under heavy clouds": "Un prato verde e alberi spogli sopra una valle, con una montagna rocciosa innevata in cima sotto nuvole dense",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Oltre il Colle, at about 1,018 m; there is a car park. The red and white signs for waymarked path H27 start here.": "Parti da Oltre il Colle, a circa 1.018 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero H27.",
   "Follow the signs for waymarked path H27 to Chiesa di Santa Maria Nascente. Come back the same way.": "Segui i segnavia del sentiero H27 fino alla Chiesa di Santa Maria Nascente. Torna per la stessa via.",
   "Waymarked path H27 signs at Oltre il Colle; Chiesa di Santa Maria Nascente; back the same way.": "Segnavia del sentiero H27 a Oltre il Colle; Chiesa di Santa Maria Nascente; ritorno per la stessa via.",

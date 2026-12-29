@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Le Thyl, Saint-Michel-de-Maurienne, where the waymarked path starts": "Le Thyl, Saint-Michel-de-Maurienne, dove parte il sentiero segnato",
   "Stone roofs and a house in front of green trees and a wide mountain range": "Tetti in pietra e una casa davanti ad alberi verdi e a un’ampia catena montuosa",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Le Thyl (Saint-Michel-de-Maurienne), at about 1,361 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Le Thyl (Saint-Michel-de-Maurienne), a circa 1.361 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Routes d'en Haut. The path climbs about 290 m to Les Routes d'en Haut, at about 1,647 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Routes d'en Haut. Si sale di circa 290 m fino a Les Routes d'en Haut, a circa 1.647 m. Torna per la stessa via.",
   "The waymarked path signs at Le Thyl; Les Routes d'en Haut; back the same way.": "Segnavia del sentiero segnato a Le Thyl; Les Routes d'en Haut; ritorno per la stessa via.",

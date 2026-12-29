@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Civenna, Bellagio, where waymarked path 411 starts": "Civenna, Bellagio, dove parte il sentiero 411",
   "A small village sits on a green, wooded slope above a lake, with mountains beyond.": "Un piccolo paese su un versante verde e boscoso sopra un lago, con le montagne sullo sfondo.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Civenna (Bellagio), at about 634 m; there is a car park. The red and white signs for waymarked path 411 start here.": "Parti da Civenna (Bellagio), a circa 634 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 411.",
   "Follow the signs for waymarked path 411 to Regina Pacis. Come back the same way.": "Segui i segnavia del sentiero 411 fino a Regina Pacis. Torna per la stessa via.",
   "Waymarked path 411 signs at Civenna; Regina Pacis; back the same way.": "Segnavia del sentiero 411 a Civenna; Regina Pacis; ritorno per la stessa via.",

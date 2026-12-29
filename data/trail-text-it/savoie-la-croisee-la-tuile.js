@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "La Croisée, Sainte-Hélène-sur-Isère, where the waymarked path starts": "La Croisée, Sainte-Hélène-sur-Isère, dove parte il sentiero segnato",
   "A long snowy ridge above dark forest, under a pale blue sky": "Una lunga cresta innevata sopra boschi scuri, sotto un cielo azzurro pallido",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Croisée (Sainte-Hélène-sur-Isère), at about 1,825 m. The yellow waymarks for the waymarked path start here.": "Parti da La Croisée (Sainte-Hélène-sur-Isère), a circa 1.825 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Tuile. The path climbs about 390 m to La Tuile, at about 2,218 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Tuile. Si sale di circa 390 m fino a La Tuile, a circa 2.218 m. Torna per la stessa via.",
   "The waymarked path signs at La Croisée; La Tuile; back the same way.": "Segnavia del sentiero segnato a La Croisée; La Tuile; ritorno per la stessa via.",

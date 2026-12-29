@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Villaggio Primavera, Argentera, where waymarked path P65 starts": "Villaggio Primavera, Argentera, dove parte il sentiero P65",
   "A grassy lane between old stone houses, green slopes behind": "Un viottolo erboso tra vecchie case in pietra, con pendii verdi dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Villaggio Primavera (Argentera), at about 1,490 m. The red and white signs for waymarked path P65 start here.": "Parti dal Villaggio Primavera (Argentera), a circa 1.490 m. Qui partono i segnavia bianco-rossi del sentiero P65.",
   "Follow the signs for waymarked path P65 past Chiesa Parrocchiale di San Giacomo to Rifugio Becchi Rossi. Come back the same way.": "Segui i segnavia del sentiero P65 passando per Chiesa Parrocchiale di San Giacomo fino al Rifugio Becchi Rossi. Torna per la stessa via.",
   "Waymarked path P65 signs at Villaggio Primavera; Chiesa Parrocchiale di San Giacomo; Rifugio Becchi Rossi; back the same way.": "Segnavia del sentiero P65 al Villaggio Primavera; Chiesa Parrocchiale di San Giacomo; Rifugio Becchi Rossi; ritorno per la stessa via.",

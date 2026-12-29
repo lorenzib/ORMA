@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Treviso Bresciano, where waymarked path 464 starts": "Treviso Bresciano, dove parte il sentiero 464",
   "A church on a wooded knoll with forested mountains behind.": "Una chiesa su un poggio boscoso, con montagne coperte di foreste.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Treviso Bresciano, at about 691 m. The red and white signs for waymarked path 464 start here.": "Parti da Treviso Bresciano, a circa 691 m. Qui partono i segnavia bianco-rossi del sentiero 464.",
   "Follow the signs for waymarked path 464 across open slopes and pastures, past Chiesa di Sant'Antonio, La Cocca, Facchetti and Chiesa di San Martino, and round back to Treviso Bresciano.": "Segui i segnavia del sentiero 464 su pendii aperti e pascoli, passando per Chiesa di Sant'Antonio, La Cocca, Facchetti e Chiesa di San Martino, e torna a Treviso Bresciano.",
   "Waymarked path 464 signs at Treviso Bresciano; Chiesa di Sant'Antonio; La Cocca; Facchetti; Chiesa di San Martino; back to Treviso Bresciano.": "Segnavia del sentiero 464 a Treviso Bresciano; Chiesa di Sant'Antonio; La Cocca; Facchetti; Chiesa di San Martino; ritorno a Treviso Bresciano.",

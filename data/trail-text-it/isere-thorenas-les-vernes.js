@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Thorenas, Autrans-Méaudre en Vercors, where the waymarked path starts": "Thorenas, Autrans-Méaudre en Vercors, dove parte il sentiero segnato",
   "Route map of Les vernes from Thorenas: its line and its climb, drawn by ORMA": "Mappa del percorso Da Thorenas a Les vernes: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Thorenas (Autrans-Méaudre en Vercors), at about 999 m. The yellow waymarks for the waymarked path start here.": "Parti da Thorenas (Autrans-Méaudre en Vercors), a circa 999 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les vernes. The path climbs about 30 m to Les vernes, at about 1,029 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les vernes. Si sale di circa 30 m fino a Les vernes, a circa 1.029 m. Torna per la stessa via.",
   "The waymarked path signs at Thorenas; Les vernes; back the same way.": "Segnavia del sentiero segnato a Thorenas; Les vernes; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Porte di Viù, Viù, where CAI path 136 starts": "Porte di Viù, Viù, dove parte il sentiero CAI 136",
   "Route map of Viù from Porte di Viù: its line and its climb, drawn by ORMA": "Mappa del percorso Da Porte di Viù a Viù: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Porte di Viù (Viù), at about 746 m. The red and white signs for CAI path 136 start here.": "Parti da Porte di Viù (Viù), a circa 746 m. Qui partono i segnavia bianco-rossi del sentiero CAI 136.",
   "Follow the signs for CAI path 136 past Chiesa di San Giovanni Battista, Fontanelle, Cappella della Conversione di San Paolo and Oldri to Viù. Come back the same way.": "Segui i segnavia del sentiero CAI 136 passando per Chiesa di San Giovanni Battista, Fontanelle, Cappella della Conversione di San Paolo e Oldri fino a Viù. Torna per la stessa via.",
   "CAI path 136 signs at Porte di Viù; Chiesa di San Giovanni Battista; Fontanelle; Cappella della Conversione di San Paolo; Oldri; Viù; back the same way.": "Segnavia del sentiero CAI 136 a Porte di Viù; Chiesa di San Giovanni Battista; Fontanelle; Cappella della Conversione di San Paolo; Oldri; Viù; ritorno per la stessa via.",

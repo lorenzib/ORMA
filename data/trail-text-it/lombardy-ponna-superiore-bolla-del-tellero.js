@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponna Superiore, Ponna, where waymarked path 843 starts": "Ponna Superiore, Ponna, dove parte il sentiero 843",
   "Route map of Bolla del Tellero from Ponna Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponna Superiore a Bolla del Tellero: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ponna Superiore (Ponna), at about 903 m; there is a car park. The red and white signs for waymarked path 843 start here.": "Parti da Ponna Superiore (Ponna), a circa 903 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 843.",
   "Follow the signs for waymarked path 843 past Località Nigare and Alpe Tellero to Bolla del Tellero. Come back the same way.": "Segui i segnavia del sentiero 843 passando per Località Nigare e Alpe Tellero fino a Bolla del Tellero. Torna per la stessa via.",
   "Waymarked path 843 signs at Ponna Superiore; Località Nigare; Alpe Tellero; Bolla del Tellero; back the same way.": "Segnavia del sentiero 843 a Ponna Superiore; Località Nigare; Alpe Tellero; Bolla del Tellero; ritorno per la stessa via.",

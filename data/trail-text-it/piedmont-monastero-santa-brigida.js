@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Monastero, Dronero, where waymarked path S01E starts": "Monastero, Dronero, dove parte il sentiero S01E",
   "An old round stone tower among trees and green fields, with mountains and sunbeams behind": "Una vecchia torre rotonda in pietra tra alberi e campi verdi, con montagne e raggi di sole alle spalle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Monastero (Dronero), at about 553 m. The red and white signs for waymarked path S01E start here.": "Parti da Monastero (Dronero), a circa 553 m. Qui partono i segnavia bianco-rossi del sentiero S01E.",
   "Follow the signs for waymarked path S01E to Santa Brigida. Come back the same way.": "Segui i segnavia del sentiero S01E fino a Santa Brigida. Torna per la stessa via.",
   "Waymarked path S01E signs at Monastero; Santa Brigida; back the same way.": "Segnavia del sentiero S01E a Monastero; Santa Brigida; ritorno per la stessa via.",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "assling-path-20-herol",
+  "distanceKm": 4.1,
+  "ascentM": 275,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 884
+    },
+    {
+      "km": 0.3,
+      "elev": 936
+    },
+    {
+      "km": 0.6,
+      "elev": 1000
+    },
+    {
+      "km": 0.9,
+      "elev": 1010
+    },
+    {
+      "km": 1.2,
+      "elev": 1069
+    },
+    {
+      "km": 1.6,
+      "elev": 1092
+    },
+    {
+      "km": 1.9,
+      "elev": 1134
+    },
+    {
+      "km": 2,
+      "elev": 1152
+    },
+    {
+      "km": 2.1,
+      "elev": 1139
+    },
+    {
+      "km": 2.4,
+      "elev": 1091
+    },
+    {
+      "km": 2.8,
+      "elev": 1069
+    },
+    {
+      "km": 3.1,
+      "elev": 1018
+    },
+    {
+      "km": 3.4,
+      "elev": 982
+    },
+    {
+      "km": 3.7,
+      "elev": 948
+    },
+    {
+      "km": 4,
+      "elev": 899
+    },
+    {
+      "km": 4.1,
+      "elev": 884
+    }
+  ]
+}

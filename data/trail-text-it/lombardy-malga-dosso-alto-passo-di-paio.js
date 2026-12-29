@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Malga Dosso Alto, Bagolino, where waymarked path 443 starts": "Malga Dosso Alto, Bagolino, dove parte il sentiero 443",
   "Dark rocky mountain beyond a grassy ridge with scattered conifers": "Montagna rocciosa e scura oltre un crinale erboso con conifere sparse",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Malga Dosso Alto (Bagolino), at about 1,733 m. The red and white signs for waymarked path 443 start here.": "Parti dalla Malga Dosso Alto (Bagolino), a circa 1.733 m. Qui partono i segnavia bianco-rossi del sentiero 443.",
   "Follow the signs for waymarked path 443 past Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline and Capanna Tita Secchi to Passo di Paio. Come back the same way.": "Segui i segnavia del sentiero 443 passando per Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline e Capanna Tita Secchi fino al Passo di Paio. Torna per la stessa via.",
   "Waymarked path 443 signs at Malga Dosso Alto; Passo Dosso Alto; Passo delle Portole; Chiesetta Alpina di Cima Caldoline; Capanna Tita Secchi; Passo di Paio; back the same way.": "Segnavia del sentiero 443 alla Malga Dosso Alto; Passo Dosso Alto; Passo delle Portole; Chiesetta Alpina di Cima Caldoline; Capanna Tita Secchi; Passo di Paio; ritorno per la stessa via.",

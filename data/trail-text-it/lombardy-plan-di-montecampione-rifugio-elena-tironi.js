@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Plan di Montecampione, Artogne, where CAI path 710 starts": "Plan di Montecampione, Artogne, dove parte il sentiero CAI 710",
   "Route map of Rifugio Elena Tironi from Plan di Montecampione: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan di Montecampione al Rifugio Elena Tironi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Plan di Montecampione (Artogne), at about 1,729 m. The red and white signs for CAI path 710 start here.": "Parti dal Plan di Montecampione (Artogne), a circa 1.729 m. Qui partono i segnavia bianco-rossi del sentiero CAI 710.",
   "Follow the signs for CAI path 710 past Malga Bassinale, Malga Cimosco and Malga La Paglia to Rifugio Elena Tironi. Come back the same way.": "Segui i segnavia del sentiero CAI 710 passando per Malga Bassinale, Malga Cimosco e Malga La Paglia fino al Rifugio Elena Tironi. Torna per la stessa via.",
   "CAI path 710 signs at Plan di Montecampione; Malga Bassinale; Malga Cimosco; Malga La Paglia; Rifugio Elena Tironi; back the same way.": "Segnavia del sentiero CAI 710 al Plan di Montecampione; Malga Bassinale; Malga Cimosco; Malga La Paglia; Rifugio Elena Tironi; ritorno per la stessa via.",

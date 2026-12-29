@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Chapelles, Autrans-Méaudre en Vercors, where the waymarked path starts": "Les Chapelles, Autrans-Méaudre en Vercors, dove parte il sentiero segnato",
   "Route map of Le Bouchet from Les Chapelles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Chapelles a Le Bouchet: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Chapelles (Autrans-Méaudre en Vercors), at about 1,014 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Chapelles (Autrans-Méaudre en Vercors), a circa 1.014 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Bouchet. The path climbs about 100 m to Le Bouchet, at about 1,117 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Bouchet. Si sale di circa 100 m fino a Le Bouchet, a circa 1.117 m. Torna per la stessa via.",
   "The waymarked path signs at Les Chapelles; Le Bouchet; back the same way.": "Segnavia del sentiero segnato a Les Chapelles; Le Bouchet; ritorno per la stessa via.",

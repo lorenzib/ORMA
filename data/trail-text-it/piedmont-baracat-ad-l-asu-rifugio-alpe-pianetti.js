@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Baracat ad l'Asu, Graglia, where waymarked path B04 starts": "Baracat ad l'Asu, Graglia, dove parte il sentiero B04",
   "Route map of Rifugio Alpe Pianetti from Baracat ad l'Asu: its line and its climb, drawn by ORMA": "Mappa del percorso Da Baracat ad l'Asu al Rifugio Alpe Pianetti: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Baracat ad l'Asu (Graglia), at about 1,170 m. The red and white signs for waymarked path B04 start here.": "Parti da Baracat ad l'Asu (Graglia), a circa 1.170 m. Qui partono i segnavia bianco-rossi del sentiero B04.",
   "Follow the signs for waymarked path B04 past Alpe Fontana Fredda and Alpe Pianetti to Rifugio Alpe Pianetti. Come back the same way.": "Segui i segnavia del sentiero B04 passando per Alpe Fontana Fredda e Alpe Pianetti fino al Rifugio Alpe Pianetti. Torna per la stessa via.",
   "Waymarked path B04 signs at Baracat ad l'Asu; Alpe Fontana Fredda; Alpe Pianetti; Rifugio Alpe Pianetti; back the same way.": "Segnavia del sentiero B04 a Baracat ad l'Asu; Alpe Fontana Fredda; Alpe Pianetti; Rifugio Alpe Pianetti; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "San Gottardo, Valfurva, where waymarked path 567 starts": "San Gottardo, Valfurva, dove parte il sentiero 567",
   "Shallow mountain stream between green banks, with a wooded slope and white clouds": "Torrente di montagna poco profondo tra rive verdi, con un pendio boscoso e nuvole bianche",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at San Gottardo (Valfurva), at about 1,388 m. The red and white signs for waymarked path 567 start here.": "Parti da San Gottardo (Valfurva), a circa 1.388 m. Qui partono i segnavia bianco-rossi del sentiero 567.",
   "Follow the signs for waymarked path 567 past Capel, Drezola d'Inzu, Pradaccio di Sotto and Laradena to La Pecianeccia. Come back the same way.": "Segui i segnavia del sentiero 567 passando per Capel, Drezola d'Inzu, Pradaccio di Sotto e Laradena fino a La Pecianeccia. Torna per la stessa via.",
   "Waymarked path 567 signs at San Gottardo; Capel; Drezola d'Inzu; Pradaccio di Sotto; Laradena; La Pecianeccia; back the same way.": "Segnavia del sentiero 567 a San Gottardo; Capel; Drezola d'Inzu; Pradaccio di Sotto; Laradena; La Pecianeccia; ritorno per la stessa via.",

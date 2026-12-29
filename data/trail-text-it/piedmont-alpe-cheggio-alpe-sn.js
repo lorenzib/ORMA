@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpe Cheggio, Antrona Schieranco, where waymarked path C24 starts": "Alpe Cheggio, Antrona Schieranco, dove parte il sentiero C24",
   "Route map of Alpe SN from Alpe Cheggio: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Cheggio all’Alpe SN: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Alpe Cheggio (Antrona Schieranco), at about 1,486 m. The red and white signs for waymarked path C24 start here.": "Parti dall’Alpe Cheggio (Antrona Schieranco), a circa 1.486 m. Qui partono i segnavia bianco-rossi del sentiero C24.",
   "Follow the signs for waymarked path C24 past Oratorio di San Bernardo, Alpe Meri Inferiore and Alpe Meri Superiore to Alpe SN. Come back the same way.": "Segui i segnavia del sentiero C24 passando per Oratorio di San Bernardo, Alpe Meri Inferiore e Alpe Meri Superiore fino all’Alpe SN. Torna per la stessa via.",
   "Waymarked path C24 signs at Alpe Cheggio; Oratorio di San Bernardo; Alpe Meri Inferiore; Alpe Meri Superiore; Alpe SN; back the same way.": "Segnavia del sentiero C24 all’Alpe Cheggio; Oratorio di San Bernardo; Alpe Meri Inferiore; Alpe Meri Superiore; Alpe SN; ritorno per la stessa via.",

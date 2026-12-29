@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-great-st-bernard-hospice-from-l-hospitalet",
+  "distanceKm": 5.1,
+  "ascentM": 344,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2132
+    },
+    {
+      "km": 0.4,
+      "elev": 2179
+    },
+    {
+      "km": 0.8,
+      "elev": 2208
+    },
+    {
+      "km": 1.2,
+      "elev": 2248
+    },
+    {
+      "km": 1.6,
+      "elev": 2297
+    },
+    {
+      "km": 2,
+      "elev": 2366
+    },
+    {
+      "km": 2.4,
+      "elev": 2425
+    },
+    {
+      "km": 2.5,
+      "elev": 2463
+    },
+    {
+      "km": 2.7,
+      "elev": 2436
+    },
+    {
+      "km": 3.1,
+      "elev": 2374
+    },
+    {
+      "km": 3.5,
+      "elev": 2303
+    },
+    {
+      "km": 3.9,
+      "elev": 2251
+    },
+    {
+      "km": 4.3,
+      "elev": 2212
+    },
+    {
+      "km": 4.7,
+      "elev": 2182
+    },
+    {
+      "km": 5.1,
+      "elev": 2145
+    }
+  ]
+}

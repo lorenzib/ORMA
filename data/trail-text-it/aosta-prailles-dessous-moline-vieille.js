@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Prailles-Dessous, Étroubles, where waymarked path 20B starts": "Prailles-Dessous, Étroubles, dove parte il sentiero 20B",
   "Route map of Moline Vieille from Prailles-Dessous: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prailles-Dessous a Moline Vieille: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Prailles-Dessous (Étroubles), at about 1,565 m. The red and white signs for waymarked path 20B start here.": "Parti da Prailles-Dessous (Étroubles), a circa 1.565 m. Qui partono i segnavia bianco-rossi del sentiero 20B.",
   "Follow the signs for waymarked path 20B past Alpe Ponteille Inferiore, Menovy and Arvus to Moline Vieille. Come back the same way.": "Segui i segnavia del sentiero 20B passando per Alpe Ponteille Inferiore, Menovy e Arvus fino a Moline Vieille. Torna per la stessa via.",
   "Waymarked path 20B signs at Prailles-Dessous; Alpe Ponteille Inferiore; Menovy; Arvus; Moline Vieille; back the same way.": "Segnavia del sentiero 20B a Prailles-Dessous; Alpe Ponteille Inferiore; Menovy; Arvus; Moline Vieille; ritorno per la stessa via.",

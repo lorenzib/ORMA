@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Prima Cappelluccia, Gubbio, where CAI path 257 starts": "Prima Cappelluccia, Gubbio, dove parte il sentiero CAI 257",
   "Yellow flowering bushes and trees on a slope above a town, fields and distant hills.": "Cespugli dai fiori gialli e alberi su un pendio sopra una città, campi e colline lontane.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Prima Cappelluccia (Gubbio), at about 639 m; there is a car park. The red and white signs for CAI path 257 start here.": "Parti dalla Prima Cappelluccia (Gubbio), a circa 639 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 257.",
   "Follow the signs for CAI path 257 past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to the path 251 junction on Monte Ingino. Come back the same way.": "Segui i segnavia del sentiero CAI 257 passando per Terza Cappelluccia, Basilica di Sant'Ubaldo e Rocca del Monte Ingino fino al bivio col sentiero 251 sul Monte Ingino. Torna per la stessa via.",
   "CAI path 257 signs at Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; the path 251 junction on Monte Ingino; back the same way.": "Segnavia del sentiero CAI 257 alla Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; bivio col sentiero 251 sul Monte Ingino; ritorno per la stessa via.",

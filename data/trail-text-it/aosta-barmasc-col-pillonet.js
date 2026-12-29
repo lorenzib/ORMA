@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Barmasc, Ayas, where waymarked path 2A starts": "Barmasc, Ayas, dove parte il sentiero 2A",
   "Route map of Col Pillonet from Barmasc: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barmasc al Col Pillonet: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Barmasc (Ayas), at about 1,899 m. The red and white signs for waymarked path 2A start here.": "Parti da Barmasc (Ayas), a circa 1.899 m. Qui partono i segnavia bianco-rossi del sentiero 2A.",
   "Follow the signs for waymarked path 2A past Alpe Corneuil to Col Pillonet. Come back the same way.": "Segui i segnavia del sentiero 2A passando per Alpe Corneuil fino al Col Pillonet. Torna per la stessa via.",
   "Waymarked path 2A signs at Barmasc; Alpe Corneuil; Col Pillonet; back the same way.": "Segnavia del sentiero 2A a Barmasc; Alpe Corneuil; Col Pillonet; ritorno per la stessa via.",

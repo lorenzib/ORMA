@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casetta-del-corso-ca-budrio-709",
+  "distanceKm": 8.7,
+  "ascentM": 356,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 491
+    },
+    {
+      "km": 0.6,
+      "elev": 550
+    },
+    {
+      "km": 0.7,
+      "elev": 536
+    },
+    {
+      "km": 1.4,
+      "elev": 458
+    },
+    {
+      "km": 2,
+      "elev": 385
+    },
+    {
+      "km": 2.6,
+      "elev": 423
+    },
+    {
+      "km": 3.3,
+      "elev": 403
+    },
+    {
+      "km": 4,
+      "elev": 371
+    },
+    {
+      "km": 4.5,
+      "elev": 395
+    },
+    {
+      "km": 5.2,
+      "elev": 391
+    },
+    {
+      "km": 5.8,
+      "elev": 421
+    },
+    {
+      "km": 6.5,
+      "elev": 396
+    },
+    {
+      "km": 7.2,
+      "elev": 439
+    },
+    {
+      "km": 7.8,
+      "elev": 509
+    },
+    {
+      "km": 8.5,
+      "elev": 508
+    },
+    {
+      "km": 8.7,
+      "elev": 491
+    }
+  ]
+}

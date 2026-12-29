@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bad-feilnbach-path-leiblweg-zementwerk-litzldorf",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 363,
+    "highestPointM": 672,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 47.762986,
+    "lng": 12.015697,
+    "label": "The car park at Jenbachtal"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 1.6 km is mountain path (T2), stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Zementwerk Litzldorf from Jenbachtal": "Zementwerk Litzldorf da Jenbachtal",
+    "The car park at Jenbachtal": "Il parcheggio di Jenbachtal",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 1.6 km is mountain path (T2), stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.": "Circa 1,6 km sono su sentiero di montagna (T2), a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa."
+  }
+}

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cadalbert, Valfurva, where waymarked path 547 starts": "Cadalbert, Valfurva, dove parte il sentiero 547",
   "A small painted chapel under larch branches, with a fresco of the Madonna": "Una piccola cappella dipinta sotto rami di larice, con un affresco della Madonna",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cadalbert (Valfurva), at about 1,639 m. The red and white signs for waymarked path 547 start here.": "Parti da Cadalbert (Valfurva), a circa 1.639 m. Qui partono i segnavia bianco-rossi del sentiero 547.",
   "Follow the signs for waymarked path 547 past Fantelle to La Pecianeccia. Come back the same way.": "Segui i segnavia del sentiero 547 passando per Fantelle fino a La Pecianeccia. Torna per la stessa via.",
   "Waymarked path 547 signs at Cadalbert; Fantelle; La Pecianeccia; back the same way.": "Segnavia del sentiero 547 a Cadalbert; Fantelle; La Pecianeccia; ritorno per la stessa via.",

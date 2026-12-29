@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Villanova, Ronco Canavese, where waymarked path 602 starts": "Villanova, Ronco Canavese, dove parte il sentiero 602",
   "Route map of Cappella della Sacra Sindone from Villanova: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villanova alla Cappella della Sacra Sindone: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Villanova (Ronco Canavese), at about 782 m. The red and white signs for waymarked path 602 start here.": "Parti da Villanova (Ronco Canavese), a circa 782 m. Qui partono i segnavia bianco-rossi del sentiero 602.",
   "Follow the signs for waymarked path 602 past Crotto, Ciuccia and Mombianco to Cappella della Sacra Sindone. Come back the same way.": "Segui i segnavia del sentiero 602 passando per Crotto, Ciuccia e Mombianco fino alla Cappella della Sacra Sindone. Torna per la stessa via.",
   "Waymarked path 602 signs at Villanova; Crotto; Ciuccia; Mombianco; Cappella della Sacra Sindone; back the same way.": "Segnavia del sentiero 602 a Villanova; Crotto; Ciuccia; Mombianco; Cappella della Sacra Sindone; ritorno per la stessa via.",

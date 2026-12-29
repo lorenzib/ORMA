@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Saccona, Coassolo Torinese, where CAI path 413 starts": "Saccona, Coassolo Torinese, dove parte il sentiero CAI 413",
   "Route map of Rocca Turi from Saccona: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saccona alla Rocca Turi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Saccona (Coassolo Torinese), at about 888 m. The red and white signs for CAI path 413 start here.": "Parti da Saccona (Coassolo Torinese), a circa 888 m. Qui partono i segnavia bianco-rossi del sentiero CAI 413.",
   "Follow the signs for CAI path 413 past Santissima Trinità, Goffi, Grange Prarosso and Rocca Frigerola to Rocca Turi. Come back the same way.": "Segui i segnavia del sentiero CAI 413 passando per Santissima Trinità, Goffi, Grange Prarosso e Rocca Frigerola fino alla Rocca Turi. Torna per la stessa via.",
   "CAI path 413 signs at Saccona; Santissima Trinità; Goffi; Grange Prarosso; Rocca Frigerola; Rocca Turi; back the same way.": "Segnavia del sentiero CAI 413 a Saccona; Santissima Trinità; Goffi; Grange Prarosso; Rocca Frigerola; Rocca Turi; ritorno per la stessa via.",

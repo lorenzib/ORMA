@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Reno Superiore, Condove, where waymarked path 567 starts": "Reno Superiore, Condove, dove parte il sentiero 567",
   "Route map of Alpe della Portia from Reno Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Reno Superiore all’Alpe della Portia: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Reno Superiore (Condove), at about 1,228 m. The red and white signs for waymarked path 567 start here.": "Parti da Reno Superiore (Condove), a circa 1.228 m. Qui partono i segnavia bianco-rossi del sentiero 567.",
   "Follow the signs for waymarked path 567 past Conca dei Martiri and Alpe Tinetti to Alpe della Portia. Come back the same way.": "Segui i segnavia del sentiero 567 passando per Conca dei Martiri e Alpe Tinetti fino all’Alpe della Portia. Torna per la stessa via.",
   "Waymarked path 567 signs at Reno Superiore; Conca dei Martiri; Alpe Tinetti; Alpe della Portia; back the same way.": "Segnavia del sentiero 567 a Reno Superiore; Conca dei Martiri; Alpe Tinetti; Alpe della Portia; ritorno per la stessa via.",

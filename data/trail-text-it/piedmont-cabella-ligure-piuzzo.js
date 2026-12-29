@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cabella Ligure, where waymarked path 224 starts": "Cabella Ligure, dove parte il sentiero 224",
   "The stone houses of Teo on a wooded hillside, with green ridges behind": "Le case in pietra di Teo su un versante boscoso, con creste verdi alle spalle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cabella Ligure, at about 474 m. The red and white signs for waymarked path 224 start here.": "Parti da Cabella Ligure, a circa 474 m. Qui partono i segnavia bianco-rossi del sentiero 224.",
   "Follow the signs for waymarked path 224 past Chiesa di San Lorenzo, Teo and Costa to Piuzzo. Come back the same way.": "Segui i segnavia del sentiero 224 passando per Chiesa di San Lorenzo, Teo e Costa fino a Piuzzo. Torna per la stessa via.",
   "Waymarked path 224 signs at Cabella Ligure; Chiesa di San Lorenzo; Teo; Costa; Piuzzo; back the same way.": "Segnavia del sentiero 224 a Cabella Ligure; Chiesa di San Lorenzo; Teo; Costa; Piuzzo; ritorno per la stessa via.",

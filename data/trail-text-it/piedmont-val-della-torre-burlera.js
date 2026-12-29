@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Val della Torre, where CAI path 001 starts": "Val della Torre, dove parte il sentiero CAI 001",
   "Route map of Burlera from Val della Torre: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Val della Torre a Burlera: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Val della Torre, at about 510 m. The red and white signs for CAI path 001 start here.": "Parti dalla Val della Torre, a circa 510 m. Qui partono i segnavia bianco-rossi del sentiero CAI 001.",
   "Follow the signs for CAI path 001 past Chiesa Parrocchiale di S. Donato, Borgata Verna, Borgata Rossi - Gallo and San Martino to Burlera. Come back the same way.": "Segui i segnavia del sentiero CAI 001 passando per Chiesa Parrocchiale di S. Donato, Borgata Verna, Borgata Rossi - Gallo e San Martino fino a Burlera. Torna per la stessa via.",
   "CAI path 001 signs at Val della Torre; Chiesa Parrocchiale di S. Donato; Borgata Verna; Borgata Rossi - Gallo; San Martino; Burlera; back the same way.": "Segnavia del sentiero CAI 001 alla Val della Torre; Chiesa Parrocchiale di S. Donato; Borgata Verna; Borgata Rossi - Gallo; San Martino; Burlera; ritorno per la stessa via.",

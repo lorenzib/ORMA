@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ponte-di-strettara-la-testa-465",
+  "distanceKm": 7.3,
+  "ascentM": 566,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 560
+    },
+    {
+      "km": 0.6,
+      "elev": 637
+    },
+    {
+      "km": 1.1,
+      "elev": 764
+    },
+    {
+      "km": 1.7,
+      "elev": 822
+    },
+    {
+      "km": 2.3,
+      "elev": 899
+    },
+    {
+      "km": 2.8,
+      "elev": 957
+    },
+    {
+      "km": 3.4,
+      "elev": 1075
+    },
+    {
+      "km": 3.7,
+      "elev": 1129
+    },
+    {
+      "km": 3.8,
+      "elev": 1104
+    },
+    {
+      "km": 4.4,
+      "elev": 984
+    },
+    {
+      "km": 4.9,
+      "elev": 928
+    },
+    {
+      "km": 5.5,
+      "elev": 841
+    },
+    {
+      "km": 6,
+      "elev": 786
+    },
+    {
+      "km": 6.6,
+      "elev": 665
+    },
+    {
+      "km": 7.2,
+      "elev": 586
+    },
+    {
+      "km": 7.3,
+      "elev": 560
+    }
+  ]
+}

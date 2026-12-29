@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brannenburg-path-br3-biberrundweg",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 22,
+    "highestPointM": 517,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 47.726138,
+    "lng": 12.110666,
+    "label": "The car park at Brannenburg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "You cross or briefly follow a main road, about 222 m in all: keep your dog on a short lead there.",
+    "About 630 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Biberrundweg loop from Brannenburg": "Anello Biberrundweg da Brannenburg",
+    "The car park at Brannenburg": "Il parcheggio di Brannenburg",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "You cross or briefly follow a main road, about 222 m in all: keep your dog on a short lead there.": "Attraversi o segui per breve tratto una strada principale, circa 222 m in tutto: lì tieni il cane al guinzaglio corto.",
+    "About 630 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.": "Circa 630 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

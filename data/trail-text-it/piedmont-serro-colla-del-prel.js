@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Serro, Frabosa Soprana, where waymarked path E13 starts": "Serro, Frabosa Soprana, dove parte il sentiero E13",
   "A village on a wooded ridge under a cloudy sky": "Un paese su un crinale boscoso sotto un cielo nuvoloso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Serro (Frabosa Soprana), at about 876 m. The red and white signs for waymarked path E13 start here.": "Parti da Serro (Frabosa Soprana), a circa 876 m. Qui partono i segnavia bianco-rossi del sentiero E13.",
   "Follow the signs for waymarked path E13 past Cappella della Visitazione, Località Truna, Lanza Villa and Case Manassero to Colla del Prel. Come back the same way.": "Segui i segnavia del sentiero E13 passando per Cappella della Visitazione, Località Truna, Lanza Villa e Case Manassero fino alla Colla del Prel. Torna per la stessa via.",
   "Waymarked path E13 signs at Serro; Cappella della Visitazione; Località Truna; Lanza Villa; Case Manassero; Colla del Prel; back the same way.": "Segnavia del sentiero E13 a Serro; Cappella della Visitazione; Località Truna; Lanza Villa; Case Manassero; Colla del Prel; ritorno per la stessa via.",

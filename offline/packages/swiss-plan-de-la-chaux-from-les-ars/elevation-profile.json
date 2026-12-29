@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-plan-de-la-chaux-from-les-ars",
+  "distanceKm": 3.7,
+  "ascentM": 234,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1800
+    },
+    {
+      "km": 0.3,
+      "elev": 1840
+    },
+    {
+      "km": 0.6,
+      "elev": 1856
+    },
+    {
+      "km": 0.9,
+      "elev": 1911
+    },
+    {
+      "km": 1.1,
+      "elev": 1959
+    },
+    {
+      "km": 1.4,
+      "elev": 1980
+    },
+    {
+      "km": 1.7,
+      "elev": 2025
+    },
+    {
+      "km": 1.9,
+      "elev": 2030
+    },
+    {
+      "km": 2,
+      "elev": 2027
+    },
+    {
+      "km": 2.2,
+      "elev": 1993
+    },
+    {
+      "km": 2.6,
+      "elev": 1964
+    },
+    {
+      "km": 2.8,
+      "elev": 1921
+    },
+    {
+      "km": 3.1,
+      "elev": 1873
+    },
+    {
+      "km": 3.4,
+      "elev": 1853
+    },
+    {
+      "km": 3.7,
+      "elev": 1804
+    }
+  ]
+}

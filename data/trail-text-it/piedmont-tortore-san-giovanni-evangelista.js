@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tortore, Pessinetto, where CAI path 350A starts": "Tortore, Pessinetto, dove parte il sentiero CAI 350A",
   "Route map of San Giovanni Evangelista from Tortore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tortore a San Giovanni Evangelista: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Tortore (Pessinetto), at about 910 m. The red and white signs for CAI path 350A start here.": "Parti da Tortore (Pessinetto), a circa 910 m. Qui partono i segnavia bianco-rossi del sentiero CAI 350A.",
   "Follow the signs for CAI path 350A past Chiaves to San Giovanni Evangelista. Come back the same way.": "Segui i segnavia del sentiero CAI 350A passando per Chiaves fino a San Giovanni Evangelista. Torna per la stessa via.",
   "CAI path 350A signs at Tortore; Chiaves; San Giovanni Evangelista; back the same way.": "Segnavia del sentiero CAI 350A a Tortore; Chiaves; San Giovanni Evangelista; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Fondo li Gabbi, Malesco, where waymarked path M14A starts": "Fondo li Gabbi, Malesco, dove parte il sentiero M14A",
   "Route map of Le Fornaci from Fondo li Gabbi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fondo li Gabbi a Le Fornaci: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Fondo li Gabbi (Malesco), at about 1,250 m. The red and white signs for waymarked path M14A start here.": "Parti da Fondo li Gabbi (Malesco), a circa 1.250 m. Qui partono i segnavia bianco-rossi del sentiero M14A.",
   "Follow the signs for waymarked path M14A to Le Fornaci. Come back the same way.": "Segui i segnavia del sentiero M14A fino a Le Fornaci. Torna per la stessa via.",
   "Waymarked path M14A signs at Fondo li Gabbi; Le Fornaci; back the same way.": "Segnavia del sentiero M14A a Fondo li Gabbi; Le Fornaci; ritorno per la stessa via.",

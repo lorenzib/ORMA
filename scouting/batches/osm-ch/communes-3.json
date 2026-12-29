@@ -1,0 +1,253 @@
+{
+ "Chalais": {
+  "canton": "VS",
+  "verdict": "path-lead",
+  "article": "Règlement de police art. 11",
+  "quote": "Les chiens doivent être tenus en laisse.",
+  "where": "no place limit in the text, so the whole commune, paths included",
+  "when": "all year",
+  "date": "1987-08-19 (homologated); art. 11 not among the later changes listed",
+  "url": "https://chalais.ch/wp-content/uploads/2026/09/Reglement-de-Police.pdf",
+  "note": "The article does not name paths or limit the rule to the village; whole-commune reach is our reading. The commune repeats the article on its dog page (https://chalais.ch/pratique/demarches-administratives-et-formulaires/enregistrement-dun-chien/). Dogs may be barred from public events and public establishments; no path ban in the article. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed.",
+  "say": {
+   "en": "The commune of Chalais asks for dogs to be kept on a lead, all year.",
+   "it": "Il comune di Chalais chiede di tenere i cani al guinzaglio, tutto l’anno."
+  }
+ },
+ "Crans-Montana": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement intercommunal de police art. 33 al. 1",
+  "quote": "tenus en laisse à l'intérieur de la localité et être sous contrôle en dehors",
+  "where": "inside the locality; under control outside",
+  "when": "all year",
+  "date": "2013-02-20 (homologated)",
+  "url": "https://www.commune-cransmontana.ch/media/document/0/police-reglement-homologue-2013.pdf",
+  "note": "The commune confirmed the same rule in a news page of 2026-04-10 (https://www.commune-cransmontana.ch/news/chiens-quand-ils-peuvent-doivent-etre-detaches-et-ou-la-laisse-est-obligatoire-7212). An older version (homologated 2007-12-19, art. 34) is also online with the same rule. A news page of 2024-04-18 only recommends a lead in the breeding season. The commune may ban dogs from public places (al. 4): no list found. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Finhaut": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Règlement de police (art. 5 covers keeping animals in general)",
+  "quote": "",
+  "where": "",
+  "when": "",
+  "date": "1996-10-30 (homologated)",
+  "url": "https://www.finhaut.ch/UserFiles/File/organisme/UserFiles-finhaut/File/202112_reglement_police.pdf",
+  "note": "Scan read by OCR, all 12 articles: no lead rule and no path ban; art. 5 only asks owners to watch animals so they do not threaten or disturb neighbours. No dog page found on the commune's site. Tourist page on finhaut.ch for the Tour du Ruan says dogs are not allowed in the Sixt-Passy reserve, which is in France. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Leysin": {
+  "canton": "VD",
+  "verdict": "none-found",
+  "article": "Règlement communal de police art. 90 al. 3-4",
+  "quote": "",
+  "where": "no general lead rule; al. 3 refers to the cantonal dog law (LPolC art. 17): short lead in buildings open to the public, public transport, school yards, playgrounds and at public events",
+  "when": "all year",
+  "date": "2020-05-14 (adopted by the communal council; approval date not legible)",
+  "url": "https://leysin-commune.ch/wp-content/uploads/2020/11/114_Reglement_approuve.pdf",
+  "note": "Al. 4 lets the Municipalité name places where dogs are banned or must be on a lead: no such list found on leysin.ch, so one may exist offline. Art. 90 text read in full. LPolC art. 17 read in the version in force from 2014-05-01 (lexfind copy of 2021). Vaud RLFaune art. 7b also applies."
+ },
+ "Rossinière": {
+  "canton": "VD",
+  "verdict": "path-lead",
+  "article": "Règlement de police art. 30",
+  "quote": "Sur la voie publique ou dans un lieu accessible au public ... en laisse",
+  "where": "any public way or place open to the public, in the whole commune",
+  "when": "all year",
+  "date": "1998-01-21 (approved)",
+  "url": "https://rossiniere.ch/uploads/373502c1156a2830a34268a872cb6902/documents/Reglement_de_police_1600068863.pdf",
+  "note": "Paths are not named, but they are places open to the public. Dogs banned in food shops; may be barred from public events; no path ban in the article. The regional park's visitor page says dogs are not allowed in the Vanil Noir and La Pierreuse reserves; whether either reaches Rossinière was not checked. Vaud RLFaune art. 7b also applies.",
+  "say": {
+   "en": "The commune of Rossinière asks for a lead in all places open to the public, all year.",
+   "it": "Il comune di Rossinière chiede il guinzaglio in tutti i luoghi aperti al pubblico, tutto l’anno."
+  }
+ },
+ "Ernen": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement Art. 4 (Hundehaltung a-b)",
+  "quote": "Wer Hunde innerorts bzw. bewohntem Gebiet nicht an der Leine führt",
+  "where": "inside the villages and inhabited areas; under control outside",
+  "when": "all year",
+  "date": "2022-07-20 (homologated)",
+  "url": "https://www.ernen.ch/gemeinde/?action=get_file&id=16&resource_link_id=1b2",
+  "note": "The commune's dog page says the same: https://www.ernen.ch/gemeinde/einwohnerdienste/hundehaltung . Letter b lets the council name places where a lead is needed: no list found. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Gampel-Bratsch": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Commune dog page (Hundesteuern), citing the cantonal law",
+  "quote": "innerorts an der Leine geführt werden und ausserorts unter Kontrolle stehen",
+  "where": "inside the locality; under control outside",
+  "when": "all year",
+  "date": "page undated, read 2026-12-27; Polizeireglement 2011-01-12 (homologated)",
+  "url": "https://www.gampel-bratsch.ch/dienstleistungen/29776",
+  "note": "No communal lead rule of its own: Polizeireglement Art. 20 (https://www.gampel-bratsch.ch/_doc/1021068) only asks lead and muzzle for dogs on the cantonal dangerous-dog list. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Grächen": {
+  "canton": "VS",
+  "verdict": "path-lead",
+  "article": "Polizei- und Verkehrsreglement Art. 51",
+  "quote": "Hunde sind an der Leine zu halten",
+  "where": "the whole commune (Art. 1); no exception for paths or land outside the village",
+  "when": "all year",
+  "date": "2003-08-27 (homologated)",
+  "url": "https://gemeinde.graechen.ch/wp-content/uploads/2023/08/Polizei-undVerkehrsreglementderGemeindeGraechen.pdf",
+  "note": "Paths are not named: the sentence is general and the regulation covers the whole commune. The commune's dog page only covers tax and registration. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed.",
+  "say": {
+   "en": "The commune of Grächen asks for dogs to be kept on a lead, all year.",
+   "it": "Il comune di Grächen chiede di tenere i cani al guinzaglio, tutto l’anno."
+  }
+ },
+ "Leukerbad": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement Art. 23 Abs. 1-2",
+  "quote": "Hunde müssen Innerorts an der Leine geführt werden und ausserorts unter Kontrolle stehen",
+  "where": "inside the locality; under control outside",
+  "when": "all year",
+  "date": "2014-10-22 (date on the State Council decision approving it)",
+  "url": "https://www.leukerbad.org/_doc/1327476",
+  "note": "Scan read by OCR. The council may name places where dogs are banned (Abs. 2): no list found. The separate fines list (_doc/2053514) did not download in two tries and was not read. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Obergoms": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 5",
+  "quote": "",
+  "where": "no lead rule: animals must not endanger or bother people",
+  "when": "",
+  "date": "2009-09-09 (approved by the State Council)",
+  "url": "https://gemeinde.obergoms.ch/files/Verwaltung/Sicherheit/Merkbl%C3%A4tter/Gemeinde-Obergoms-Polizeireglement.pdf",
+  "note": "Full text read. The forest-road regulation (2024) does not mention dogs. Not official: a search result says the tourist site goms.ch asks for a lead on winter hiking trails and has a dog cross-country track Oberwald-Obergesteln; those pages were not opened. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Saas-Grund": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 36",
+  "quote": "",
+  "where": "no lead rule: animals must not endanger or bother people; strays are caught",
+  "when": "",
+  "date": "2024-11-06 (homologated)",
+  "url": "https://www.3910.ch/reglemente.html?file=files/Dateien/Online_Schalter/Reglemente/Polizeireglement%202024%3B%20Endversion%2C%20homologiert%2006.11.2024.pdf&cid=881",
+  "note": "The alp regulation (2022) does not mention dogs. No dog page found on the commune's site. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Termen": {
+  "canton": "VS",
+  "verdict": "path-lead",
+  "article": "Commune dog page (Leinenzwang); Polizeireglement Art. 17 Abs. 3",
+  "quote": "Innerhalb der Bauzonen und auf den Schul- und Wanderwegen gilt ein Leinenzwang",
+  "where": "building zones, school paths and hiking trails; the regulation asks for a lead everywhere except areas the commune names",
+  "when": "all year",
+  "date": "2017-05-16 (voted by the commune assembly; approval date blank in the PDF); dog page undated, read 2026-12-27",
+  "url": "https://termen.ch/hundehaltung/",
+  "note": "Quote is from the dog page. Regulation: https://termen.ch/wp-content/uploads/2021/07/polizeireglementtermen-16.05.pdf . No list of lead-free areas found. The Rosswald traffic and noise regulation has no dog rule. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed.",
+  "say": {
+   "en": "The commune of Termen requires a lead on hiking trails, all year.",
+   "it": "Il comune di Termen impone il guinzaglio sui sentieri escursionistici, tutto l’anno."
+  }
+ },
+ "Goms": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement Art. 28 Abs. 2-3",
+  "quote": "sind Hunde innerorts an der Leine zu führen und müssen ausserorts unter Kontrolle stehen",
+  "where": "inside the localities; under control outside",
+  "when": "all year",
+  "date": "2022-07-06 (homologated)",
+  "url": "https://www.gemeinde-goms.ch/files/Online-Schalter/reglemente/20220706_Polizeireglement.pdf",
+  "note": "Abs. 3 lets the council name places where dogs are banned: no list found on the pages read. The forest road regulation (2017) does not mention dogs. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead in built-up areas, near livestock, by busy or blind roads, where signed."
+ },
+ "Inden": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 6 (Tierhaltung)",
+  "quote": "",
+  "where": "no lead rule: animals must not endanger or bother people, nor roam on others' land",
+  "when": "",
+  "date": "1997-07-10 (homologated)",
+  "url": "https://www.inden.ch/_doc/5880592",
+  "note": "Whole text read (scan with OCR text), plus the 2002 supplement Art. 12a (manure only). Dogs are not named. The commune's services page has no dog entry. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead in built-up areas, near livestock, by busy or blind roads, where signed."
+ },
+ "Saas-Balen": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 36",
+  "quote": "",
+  "where": "no lead rule: animals must be kept so that they do not endanger or bother people",
+  "when": "",
+  "date": "2024-11-06 (homologated)",
+  "url": "https://www.3908.ch/_doc/5530498",
+  "note": "Scan read by OCR; dogs are not named. Art. 36 reserves the cantonal animal-protection rules. No path ban found. Other communes of the valley have their own texts; do not carry them over. LALPA/AGTSchG art. 30 (cantonal) also applies: lead in built-up areas, near livestock, by busy or blind roads, where signed."
+ },
+ "Liddes": {
+  "canton": "VS",
+  "verdict": "area-lead",
+  "article": "Règlement de police art. 11",
+  "quote": "Dans les zones d’habitation et à proximité des voies publiques, les chiens doivent être tenus en laisse",
+  "where": "residential areas and near public ways (voies publiques); trails are not named and the term is not defined",
+  "when": "all year",
+  "date": "1998-09-02 (homologated), in force 1999-01-01",
+  "url": "https://www.liddes.ch/assets/pdf/Reglement-de-police-de-la-commune-de-Liddes.pdf",
+  "note": "Unsure: 'voies publiques' is not defined, so it could be read to include public paths. Dogs are banned from cemeteries, market places and food shops; no path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead in built-up areas, near livestock, by busy or blind roads, where signed.",
+  "say": {
+   "en": "The commune of Liddes asks for dogs to be kept on a lead in residential areas and near public roads.",
+   "it": "Il comune di Liddes chiede di tenere i cani al guinzaglio nelle zone abitate e vicino alle strade pubbliche."
+  }
+ },
+ "Grengiols": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 14 (last paragraph)",
+  "quote": "Bezüglich der Leinenpflicht für Hunde gelten die im AGTSchG definierten Vorschriften",
+  "where": "no lead rule of its own: it refers to the cantonal law",
+  "when": "as the cantonal law",
+  "date": "2025-12-10 (homologated)",
+  "url": "https://grengiols.ch/gemeinde/?action=get_file&id=66&resource_link_id=58f",
+  "note": "Scan read by OCR. In practice the cantonal rule is the commune's rule. The forest and alp road regulation does not mention dogs. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead in built-up areas, near livestock, by busy or blind roads, where signed."
+ },
+ "Varen": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 13",
+  "quote": "",
+  "where": "no lead rule: animals must not endanger or bother people, nor roam on others' land",
+  "when": "",
+  "date": "1998-02-04 (approved by the State Council)",
+  "url": "https://www.varen.ch/_doc/242439",
+  "note": "Whole text read; dogs are not named. The commune's services page has no dog entry. Its forest and alp road and picnic-site regulations were not opened. No path ban found. LALPA/AGTSchG art. 30 (cantonal) also applies: lead in built-up areas, near livestock, by busy or blind roads, where signed."
+ },
+ "Ormont-Dessous": {
+  "canton": "VD",
+  "verdict": "none-found",
+  "article": "Règlement communal de police art. 89 al. 3-4",
+  "quote": "La Municipalité peut en plus définir des lieux publics dont l’accès est interdit aux chiens",
+  "where": "no general lead rule; short lead only in public premises, public transport and events (al. 3, by reference to the cantonal dog law)",
+  "when": "all year",
+  "date": "2020-07-02 (adopted by the communal council)",
+  "url": "https://www.ormont-dessous.ch/_doc/5690071",
+  "note": "The municipality may name places where dogs are banned or need a lead (al. 4): no list found. Named place, from the canton and not the commune: the RECOMMENDED wildlife quiet zone Mont d’Or (no. 10) asks people, when there is snow, to stay on the marked routes and keep dogs on a lead; it is a request, not a duty (https://www.vd.ch/fileadmin/user_upload/themes/environnement/biodiversite/fichiers_pdf/DirZTF_Annexes_20230306.pdf, Annexe 2, March 2023). The say line covers only that. The same list has binding zones closed to everyone in snow (Lioson, Petit Chamossaire, Perche). The rules of the Les Mosses - La Lécherette marsh plan (PAC 292A) were not found, so not read. Vaud RLFaune art. 7b also applies: lead in forest and edges 1 April to 15 July, in grazed pastures all year."
+ },
+ "Anniviers": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police art. 72 al. 1",
+  "where": "inside the localities; under control outside",
+  "when": "all year",
+  "date": "2015-08-26 (homologated)",
+  "note": "As cited on the live Saint-Luc – Chandolin walk."
+ },
+ "Naters": {
+  "canton": "VS",
+  "verdict": "path-lead",
+  "article": "Polizeireglement art. 7 lit. e",
+  "where": "a fine for not following the lead order inside the perimeter the council defines; the perimeter is not published online",
+  "when": "all year",
+  "date": "2013-11-27",
+  "note": "As on the live Belalp walks: ORMA says lead throughout.",
+  "say": {
+   "en": "Naters lets its council set zones where dogs must be on a lead, and its map is not published online, so keep your dog on a lead for the whole walk.",
+   "it": "Naters lascia al consiglio comunale il compito di fissare le zone con obbligo di guinzaglio e la mappa non è pubblicata online, quindi tieni il cane al guinzaglio per tutto il percorso."
+  }
+ }
+}

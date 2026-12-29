@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Abriès, Abriès-Ristolas, where the waymarked path starts": "Abriès, Abriès-Ristolas, dove parte il sentiero segnato",
   "Route map of Le Fusteit from Abriès: its line and its climb, drawn by ORMA": "Mappa del percorso Da Abriès a Le Fusteit: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Abriès (Abriès-Ristolas), at about 1,553 m. The yellow waymarks for the waymarked path start here.": "Parti da Abriès (Abriès-Ristolas), a circa 1.553 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Le Varenc and Étang du Moussou to Le Fusteit. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Le Varenc e Étang du Moussou fino a Le Fusteit. Torna per la stessa via.",
   "The waymarked path signs at Abriès; Le Varenc; Étang du Moussou; Le Fusteit; back the same way.": "Segnavia del sentiero segnato ad Abriès; Le Varenc; Étang du Moussou; Le Fusteit; ritorno per la stessa via.",

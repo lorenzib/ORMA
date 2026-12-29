@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 249,
+    "highestPointM": 714,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 43.527071,
+    "lng": 12.554775,
+    "label": "Cerreto, Cagli, where CAI path 24B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole walk is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Orrido dei Cupi di Fiamma from Cerreto": "Da Cerreto all’Orrido dei Cupi di Fiamma",
+    "Cerreto, Cagli, where CAI path 24B starts": "Cerreto, Cagli, dove parte il sentiero CAI 24B",
+    "The whole walk is on mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Tutta la camminata è su sentiero di montagna (T2), a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+  }
+}

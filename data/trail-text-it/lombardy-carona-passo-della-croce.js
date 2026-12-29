@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Carona, where waymarked path 207 starts": "Carona, dove parte il sentiero 207",
   "Route map of Passo della Croce from Carona: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carona al Passo della Croce: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Carona, at about 1,180 m. The red and white signs for waymarked path 207 start here.": "Parti da Carona, a circa 1.180 m. Qui partono i segnavia bianco-rossi del sentiero 207.",
   "Follow the signs for waymarked path 207 past Alpe Soliva to Passo della Croce. Come back the same way.": "Segui i segnavia del sentiero 207 passando per Alpe Soliva fino al Passo della Croce. Torna per la stessa via.",
   "Waymarked path 207 signs at Carona; Alpe Soliva; Passo della Croce; back the same way.": "Segnavia del sentiero 207 a Carona; Alpe Soliva; Passo della Croce; ritorno per la stessa via.",

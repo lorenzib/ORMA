@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Bibian, Aosta / Aoste, where waymarked path 2B starts": "Bibian, Aosta / Aoste, dove parte il sentiero 2B",
   "Route map of Bacino di Entrebin from Bibian: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bibian a Bacino di Entrebin: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bibian (Aosta / Aoste), at about 598 m; there is a car park. The red and white signs for waymarked path 2B start here.": "Parti da Bibian (Aosta / Aoste), a circa 598 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 2B.",
   "Follow the signs for waymarked path 2B to Bacino di Entrebin. Come back the same way.": "Segui i segnavia del sentiero 2B fino a Bacino di Entrebin. Torna per la stessa via.",
   "Waymarked path 2B signs at Bibian; Bacino di Entrebin; back the same way.": "Segnavia del sentiero 2B a Bibian; Bacino di Entrebin; ritorno per la stessa via.",

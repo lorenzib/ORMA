@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "San Giovanni, Polaveno, where path 308 starts": "San Giovanni, Polaveno, dove parte il sentiero 308",
   "Route map of Monte della Pugna from San Giovanni: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Giovanni al Monte della Pugna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at San Giovanni (Polaveno), at about 600 m; there is a car park. Path 308 starts here. It is not waymarked: follow the line on the map.": "Parti da San Giovanni (Polaveno), a circa 600 m; c’è un parcheggio. Qui parte il sentiero 308. Non è segnalato: segui la linea sulla mappa.",
   "Follow path 308 on the map past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna. Come back the same way.": "Segui sulla mappa il sentiero 308 passando per Chiesa di San Giovanni Battista e Cornelle fino al Monte della Pugna. Torna per la stessa via.",
   "Path 308 at San Giovanni; Chiesa di San Giovanni Battista; Cornelle; Monte della Pugna; back the same way.": "Sentiero 308 a San Giovanni; Chiesa di San Giovanni Battista; Cornelle; Monte della Pugna; ritorno per la stessa via.",

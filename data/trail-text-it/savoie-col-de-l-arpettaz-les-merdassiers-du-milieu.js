@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Col de L'Arpettaz, Ugine, where the waymarked path starts": "Col de L'Arpettaz, Ugine, dove parte il sentiero segnato",
   "Green pastures and wooded ridges below a rocky mountain range": "Pascoli verdi e crinali boscosi ai piedi di una catena rocciosa",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Col de L'Arpettaz (Ugine), at about 1,587 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de L'Arpettaz (Ugine), a circa 1.587 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Col de L'Arpettaz and Refuge du Col de L'Arpettaz to Les Merdassiers du Milieu. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Col de L'Arpettaz e Refuge du Col de L'Arpettaz fino a Les Merdassiers du Milieu. Torna per la stessa via.",
   "The waymarked path signs at Col de L'Arpettaz; Col de L'Arpettaz; Refuge du Col de L'Arpettaz; Les Merdassiers du Milieu; back the same way.": "Segnavia del sentiero segnato al Col de L'Arpettaz; Col de L'Arpettaz; Refuge du Col de L'Arpettaz; Les Merdassiers du Milieu; ritorno per la stessa via.",

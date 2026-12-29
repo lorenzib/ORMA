@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Case Saline, Vione, where CAI path 103 starts": "Case Saline, Vione, dove parte il sentiero CAI 103",
   "Route map of Cappella delle Paoline from Case Saline: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Case Saline alla Cappella delle Paoline: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Case Saline (Vione), at about 1,678 m. The red and white signs for CAI path 103 start here.": "Parti dalle Case Saline (Vione), a circa 1.678 m. Qui partono i segnavia bianco-rossi del sentiero CAI 103.",
   "Follow the signs for CAI path 103 past Soncané alto, Case Vialazzo, Chigolo and Paulìne to Cappella delle Paoline. Come back the same way.": "Segui i segnavia del sentiero CAI 103 passando per Soncané alto, Case Vialazzo, Chigolo e Paulìne fino alla Cappella delle Paoline. Torna per la stessa via.",
   "CAI path 103 signs at Case Saline; Soncané alto; Case Vialazzo; Chigolo; Paulìne; Cappella delle Paoline; back the same way.": "Segnavia del sentiero CAI 103 alle Case Saline; Soncané alto; Case Vialazzo; Chigolo; Paulìne; Cappella delle Paoline; ritorno per la stessa via.",

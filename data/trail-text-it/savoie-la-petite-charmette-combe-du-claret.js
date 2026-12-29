@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Petite Charmette, Valloire, where the waymarked path starts": "La Petite Charmette, Valloire, dove parte il sentiero segnato",
   "A stream winds through a green valley between steep scree slopes": "Un torrente serpeggia in una valle verde tra ripidi pendii di ghiaia",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Petite Charmette (Valloire), at about 1,767 m. The yellow waymarks for the waymarked path start here.": "Parti da La Petite Charmette (Valloire), a circa 1.767 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Combe du Claret. The path climbs about 260 m to Combe du Claret, at about 2,023 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Combe du Claret. Si sale di circa 260 m fino alla Combe du Claret, a circa 2.023 m. Torna per la stessa via.",
   "The waymarked path signs at La Petite Charmette; Combe du Claret; back the same way.": "Segnavia del sentiero segnato a La Petite Charmette; Combe du Claret; ritorno per la stessa via.",

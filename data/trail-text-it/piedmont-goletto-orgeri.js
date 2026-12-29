@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Goletto, Mezzenile, where CAI path 206 starts": "Goletto, Mezzenile, dove parte il sentiero CAI 206",
   "Route map of Orgeri from Goletto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Goletto a Orgeri: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Goletto (Mezzenile), at about 885 m. The red and white signs for CAI path 206 start here.": "Parti da Goletto (Mezzenile), a circa 885 m. Qui partono i segnavia bianco-rossi del sentiero CAI 206.",
   "Follow the signs for CAI path 206 past Cappella di Giardino, Sart and Baudé to Orgeri. Come back the same way.": "Segui i segnavia del sentiero CAI 206 passando per Cappella di Giardino, Sart e Baudé fino a Orgeri. Torna per la stessa via.",
   "CAI path 206 signs at Goletto; Cappella di Giardino; Sart; Baudé; Orgeri; back the same way.": "Segnavia del sentiero CAI 206 a Goletto; Cappella di Giardino; Sart; Baudé; Orgeri; ritorno per la stessa via.",

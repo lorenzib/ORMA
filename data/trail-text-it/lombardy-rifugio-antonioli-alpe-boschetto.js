@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Rifugio Antonioli, Mazzo di Valtellina, where waymarked path 430 starts": "Rifugio Antonioli, Mazzo di Valtellina, dove parte il sentiero 430",
   "A green meadow and a forested slope, with a range of snow-streaked peaks in the distance": "Un prato verde e un versante boscoso, con una catena di cime chiazzate di neve in lontananza",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Rifugio Antonioli (Mazzo di Valtellina), at about 1,797 m. The red and white signs for waymarked path 430 start here.": "Parti dal Rifugio Antonioli (Mazzo di Valtellina), a circa 1.797 m. Qui partono i segnavia bianco-rossi del sentiero 430.",
   "Follow the signs for waymarked path 430 past Rifugio Antonioli to Alpe Boschetto. Come back the same way.": "Segui i segnavia del sentiero 430 passando per Rifugio Antonioli fino all’Alpe Boschetto. Torna per la stessa via.",
   "Waymarked path 430 signs at Rifugio Antonioli; Rifugio Antonioli; Alpe Boschetto; back the same way.": "Segnavia del sentiero 430 al Rifugio Antonioli; Rifugio Antonioli; Alpe Boschetto; ritorno per la stessa via.",

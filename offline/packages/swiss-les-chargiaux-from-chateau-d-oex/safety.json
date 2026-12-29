@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-les-chargiaux-from-chateau-d-oex",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.9,
+    "ascentM": 403,
+    "highestPointM": 1410,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.478425,
+    "lng": 7.138954,
+    "label": "Château-d’Oex, on waymarked path 78"
+  },
+  "waypoints": [],
+  "cautions": [
+    "More than a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Chargiaux from Château-d’Oex": "Da Château-d’Oex a Les Chargiaux",
+    "Château-d’Oex, on waymarked path 78": "Château-d’Oex, sul sentiero 78",
+    "More than a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Più di un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

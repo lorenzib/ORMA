@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pera Malfaita, Groscavallo, where CAI path 320 starts": "Pera Malfaita, Groscavallo, dove parte il sentiero CAI 320",
   "A stone-slab roof among autumn trees, with the first sun on the mountain tops behind.": "Un tetto in lastre di pietra tra alberi autunnali, con il primo sole sulle cime dietro.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pera Malfaita (Groscavallo), at about 1,489 m. The red and white signs for CAI path 320 start here.": "Parti da Pera Malfaita (Groscavallo), a circa 1.489 m. Qui partono i segnavia bianco-rossi del sentiero CAI 320.",
   "Follow the signs for CAI path 320 past Case Giordano to Gias Travet di Sopra. Come back the same way.": "Segui i segnavia del sentiero CAI 320 passando per Case Giordano fino al Gias Travet di Sopra. Torna per la stessa via.",
   "CAI path 320 signs at Pera Malfaita; Case Giordano; Gias Travet di Sopra; back the same way.": "Segnavia del sentiero CAI 320 a Pera Malfaita; Case Giordano; Gias Travet di Sopra; ritorno per la stessa via.",

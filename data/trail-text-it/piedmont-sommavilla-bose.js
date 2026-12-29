@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Sommavilla, Sparone, where CAI path 504 starts": "Sommavilla, Sparone, dove parte il sentiero CAI 504",
   "Route map of Bose from Sommavilla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sommavilla a Bose: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sommavilla (Sparone), at about 587 m; there is a car park. The red and white signs for CAI path 504 start here.": "Parti da Sommavilla (Sparone), a circa 587 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 504.",
   "Follow the signs for CAI path 504 to Bose. Come back the same way.": "Segui i segnavia del sentiero CAI 504 fino a Bose. Torna per la stessa via.",
   "CAI path 504 signs at Sommavilla; Bose; back the same way.": "Segnavia del sentiero CAI 504 a Sommavilla; Bose; ritorno per la stessa via.",

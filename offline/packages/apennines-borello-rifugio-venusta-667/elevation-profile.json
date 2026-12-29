@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-borello-rifugio-venusta-667",
+  "distanceKm": 7.5,
+  "ascentM": 559,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1234
+    },
+    {
+      "km": 0.2,
+      "elev": 1186
+    },
+    {
+      "km": 0.6,
+      "elev": 1241
+    },
+    {
+      "km": 1.2,
+      "elev": 1242
+    },
+    {
+      "km": 1.8,
+      "elev": 1357
+    },
+    {
+      "km": 2.3,
+      "elev": 1481
+    },
+    {
+      "km": 2.9,
+      "elev": 1498
+    },
+    {
+      "km": 3.2,
+      "elev": 1524
+    },
+    {
+      "km": 3.4,
+      "elev": 1465
+    },
+    {
+      "km": 3.9,
+      "elev": 1424
+    },
+    {
+      "km": 4.5,
+      "elev": 1516
+    },
+    {
+      "km": 5.1,
+      "elev": 1496
+    },
+    {
+      "km": 5.6,
+      "elev": 1393
+    },
+    {
+      "km": 6.2,
+      "elev": 1260
+    },
+    {
+      "km": 6.8,
+      "elev": 1259
+    },
+    {
+      "km": 7.3,
+      "elev": 1188
+    },
+    {
+      "km": 7.5,
+      "elev": 1234
+    }
+  ]
+}

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Fontarin, Torgnon, where waymarked path 8 starts": "Fontarin, Torgnon, dove parte il sentiero 8",
   "Route map of Anticima del Monte Meabé from Fontarin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fontarin ad Anticima del Monte Meabé: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Fontarin (Torgnon), at about 1,858 m. The red and white signs for waymarked path 8 start here.": "Parti da Fontarin (Torgnon), a circa 1.858 m. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 past Fontarin dessous to Anticima del Monte Meabé. Come back the same way.": "Segui i segnavia del sentiero 8 passando per Fontarin dessous fino ad Anticima del Monte Meabé. Torna per la stessa via.",
   "Waymarked path 8 signs at Fontarin; Fontarin dessous; Anticima del Monte Meabé; back the same way.": "Segnavia del sentiero 8 a Fontarin; Fontarin dessous; Anticima del Monte Meabé; ritorno per la stessa via.",

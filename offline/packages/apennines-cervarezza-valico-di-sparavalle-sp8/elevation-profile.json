@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cervarezza-valico-di-sparavalle-sp8",
+  "distanceKm": 8.9,
+  "ascentM": 399,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 895
+    },
+    {
+      "km": 0.7,
+      "elev": 881
+    },
+    {
+      "km": 1.4,
+      "elev": 792
+    },
+    {
+      "km": 1.8,
+      "elev": 739
+    },
+    {
+      "km": 2.1,
+      "elev": 763
+    },
+    {
+      "km": 2.7,
+      "elev": 835
+    },
+    {
+      "km": 3.4,
+      "elev": 938
+    },
+    {
+      "km": 4.1,
+      "elev": 945
+    },
+    {
+      "km": 4.5,
+      "elev": 973
+    },
+    {
+      "km": 4.6,
+      "elev": 955
+    },
+    {
+      "km": 5.3,
+      "elev": 939
+    },
+    {
+      "km": 6,
+      "elev": 872
+    },
+    {
+      "km": 6.7,
+      "elev": 784
+    },
+    {
+      "km": 7.4,
+      "elev": 777
+    },
+    {
+      "km": 8.1,
+      "elev": 853
+    },
+    {
+      "km": 8.7,
+      "elev": 899
+    },
+    {
+      "km": 8.9,
+      "elev": 895
+    }
+  ]
+}

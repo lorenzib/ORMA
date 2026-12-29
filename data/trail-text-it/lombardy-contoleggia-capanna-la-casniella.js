@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Contoleggia, Pagnona, where waymarked path 630 starts": "Contoleggia, Pagnona, dove parte il sentiero 630",
   "A stone-built village on a green ridge below wooded mountains": "Un paese in pietra su una dorsale verde sotto montagne boscose",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Contoleggia (Pagnona), at about 832 m. The red and white signs for waymarked path 630 start here.": "Parti da Contoleggia (Pagnona), a circa 832 m. Qui partono i segnavia bianco-rossi del sentiero 630.",
   "Follow the signs for waymarked path 630 past Pagnona, Subiale, Bedoledo and La Casniella to Capanna la Casniella. Come back the same way.": "Segui i segnavia del sentiero 630 passando per Pagnona, Subiale, Bedoledo e La Casniella fino alla Capanna la Casniella. Torna per la stessa via.",
   "Waymarked path 630 signs at Contoleggia; Pagnona; Subiale; Bedoledo; La Casniella; Capanna la Casniella; back the same way.": "Segnavia del sentiero 630 a Contoleggia; Pagnona; Subiale; Bedoledo; La Casniella; Capanna la Casniella; ritorno per la stessa via.",
