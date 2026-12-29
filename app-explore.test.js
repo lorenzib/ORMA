@@ -191,10 +191,12 @@ describe('Record is also where a route is planned', () => {
     expect(read('walk-page.js')).toContain("sessionStorage.getItem('orma-explore-map-view')");
   });
 
-  test('the Record tab is lit on the recorder and the planner', () => {
-    // The app uses the website's tab bar (owner, 6 Dec).
+  test('the Record tab is lit on the recorder; the planner lights Saved', () => {
+    // The app uses the website's tab bar (owner, 6 Dec). Drawn routes are
+    // kept in Saved, so the planner lights Saved (owner, 27 Dec).
     const nav = read('mobile-nav.js');
-    expect(nav).toContain("const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'");
+    expect(nav).toContain("const current = file === 'walk.html' ? 'record'");
+    expect(nav).toContain(": file === 'route-planner.html' ? 'saved'");
   });
 });
 

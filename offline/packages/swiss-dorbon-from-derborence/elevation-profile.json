@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-dorbon-from-derborence",
+  "distanceKm": 7.7,
+  "ascentM": 522,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1470
+    },
+    {
+      "km": 0.6,
+      "elev": 1551
+    },
+    {
+      "km": 1.2,
+      "elev": 1625
+    },
+    {
+      "km": 1.8,
+      "elev": 1671
+    },
+    {
+      "km": 2.3,
+      "elev": 1732
+    },
+    {
+      "km": 2.9,
+      "elev": 1778
+    },
+    {
+      "km": 3.5,
+      "elev": 1891
+    },
+    {
+      "km": 3.8,
+      "elev": 1954
+    },
+    {
+      "km": 4,
+      "elev": 1925
+    },
+    {
+      "km": 4.6,
+      "elev": 1807
+    },
+    {
+      "km": 5.2,
+      "elev": 1739
+    },
+    {
+      "km": 5.7,
+      "elev": 1693
+    },
+    {
+      "km": 6.3,
+      "elev": 1635
+    },
+    {
+      "km": 6.9,
+      "elev": 1582
+    },
+    {
+      "km": 7.5,
+      "elev": 1489
+    },
+    {
+      "km": 7.7,
+      "elev": 1470
+    }
+  ]
+}

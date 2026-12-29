@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "reutte-path-5-fort-claudia",
+  "distanceKm": 2.3,
+  "ascentM": 132,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 970
+    },
+    {
+      "km": 0.2,
+      "elev": 954
+    },
+    {
+      "km": 0.3,
+      "elev": 995
+    },
+    {
+      "km": 0.5,
+      "elev": 1014
+    },
+    {
+      "km": 0.7,
+      "elev": 1043
+    },
+    {
+      "km": 0.9,
+      "elev": 1073
+    },
+    {
+      "km": 1,
+      "elev": 1087
+    },
+    {
+      "km": 1.1,
+      "elev": 1098
+    },
+    {
+      "km": 1.2,
+      "elev": 1095
+    },
+    {
+      "km": 1.4,
+      "elev": 1077
+    },
+    {
+      "km": 1.5,
+      "elev": 1050
+    },
+    {
+      "km": 1.7,
+      "elev": 1019
+    },
+    {
+      "km": 1.9,
+      "elev": 1008
+    },
+    {
+      "km": 2.1,
+      "elev": 960
+    },
+    {
+      "km": 2.3,
+      "elev": 968
+    }
+  ]
+}

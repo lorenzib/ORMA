@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fischbachau-path-661-bocksteinscharte",
+  "distanceKm": 9.5,
+  "ascentM": 766,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 851
+    },
+    {
+      "km": 0.8,
+      "elev": 905
+    },
+    {
+      "km": 1.4,
+      "elev": 1026
+    },
+    {
+      "km": 2.2,
+      "elev": 1159
+    },
+    {
+      "km": 2.9,
+      "elev": 1327
+    },
+    {
+      "km": 3.6,
+      "elev": 1412
+    },
+    {
+      "km": 4.3,
+      "elev": 1493
+    },
+    {
+      "km": 4.7,
+      "elev": 1570
+    },
+    {
+      "km": 5,
+      "elev": 1536
+    },
+    {
+      "km": 5.7,
+      "elev": 1417
+    },
+    {
+      "km": 6.4,
+      "elev": 1371
+    },
+    {
+      "km": 7.1,
+      "elev": 1218
+    },
+    {
+      "km": 7.8,
+      "elev": 1092
+    },
+    {
+      "km": 8.6,
+      "elev": 933
+    },
+    {
+      "km": 9.3,
+      "elev": 867
+    },
+    {
+      "km": 9.5,
+      "elev": 851
+    }
+  ]
+}

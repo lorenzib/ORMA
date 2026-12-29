@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nussdorf-am-inn-path-223a-daffnerwald-almen",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 168,
+    "highestPointM": 1060,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 47.732617,
+    "lng": 12.211564,
+    "label": "The car park at Bruchfeld"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Daffnerwald-Almen from Bruchfeld": "Daffnerwald-Almen da Bruchfeld",
+    "The car park at Bruchfeld": "Il parcheggio di Bruchfeld",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.": "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

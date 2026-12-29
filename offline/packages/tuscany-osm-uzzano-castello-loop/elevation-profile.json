@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-uzzano-castello-loop",
+  "distanceKm": 6,
+  "ascentM": 261,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 256
+    },
+    {
+      "km": 0.5,
+      "elev": 361
+    },
+    {
+      "km": 0.9,
+      "elev": 429
+    },
+    {
+      "km": 1.4,
+      "elev": 475
+    },
+    {
+      "km": 1.8,
+      "elev": 464
+    },
+    {
+      "km": 2.3,
+      "elev": 459
+    },
+    {
+      "km": 2.7,
+      "elev": 429
+    },
+    {
+      "km": 3.1,
+      "elev": 399
+    },
+    {
+      "km": 3.5,
+      "elev": 383
+    },
+    {
+      "km": 4,
+      "elev": 366
+    },
+    {
+      "km": 4.5,
+      "elev": 369
+    },
+    {
+      "km": 4.9,
+      "elev": 351
+    },
+    {
+      "km": 5.4,
+      "elev": 318
+    },
+    {
+      "km": 5.8,
+      "elev": 267
+    },
+    {
+      "km": 6,
+      "elev": 256
+    }
+  ]
+}

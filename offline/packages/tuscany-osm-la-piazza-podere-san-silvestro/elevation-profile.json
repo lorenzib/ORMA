@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-la-piazza-podere-san-silvestro",
+  "distanceKm": 7.3,
+  "ascentM": 187,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 334
+    },
+    {
+      "km": 0.6,
+      "elev": 371
+    },
+    {
+      "km": 1.1,
+      "elev": 407
+    },
+    {
+      "km": 1.7,
+      "elev": 464
+    },
+    {
+      "km": 2.2,
+      "elev": 483
+    },
+    {
+      "km": 2.7,
+      "elev": 499
+    },
+    {
+      "km": 2.8,
+      "elev": 499
+    },
+    {
+      "km": 3.4,
+      "elev": 482
+    },
+    {
+      "km": 3.8,
+      "elev": 471
+    },
+    {
+      "km": 4.4,
+      "elev": 495
+    },
+    {
+      "km": 4.9,
+      "elev": 486
+    },
+    {
+      "km": 5.5,
+      "elev": 463
+    },
+    {
+      "km": 6.1,
+      "elev": 413
+    },
+    {
+      "km": 6.6,
+      "elev": 380
+    },
+    {
+      "km": 7.2,
+      "elev": 338
+    },
+    {
+      "km": 7.3,
+      "elev": 333
+    }
+  ]
+}

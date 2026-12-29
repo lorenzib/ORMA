@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-scandolaro-abbazia-di-sassovivo-s-u",
+  "distanceKm": 10.8,
+  "ascentM": 449,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 474
+    },
+    {
+      "km": 0.8,
+      "elev": 530
+    },
+    {
+      "km": 1.7,
+      "elev": 534
+    },
+    {
+      "km": 2.5,
+      "elev": 511
+    },
+    {
+      "km": 3.3,
+      "elev": 384
+    },
+    {
+      "km": 4.1,
+      "elev": 445
+    },
+    {
+      "km": 4.9,
+      "elev": 537
+    },
+    {
+      "km": 5.2,
+      "elev": 578
+    },
+    {
+      "km": 5.6,
+      "elev": 578
+    },
+    {
+      "km": 6.4,
+      "elev": 467
+    },
+    {
+      "km": 7.2,
+      "elev": 402
+    },
+    {
+      "km": 7.5,
+      "elev": 382
+    },
+    {
+      "km": 8.1,
+      "elev": 480
+    },
+    {
+      "km": 8.9,
+      "elev": 532
+    },
+    {
+      "km": 9.7,
+      "elev": 532
+    },
+    {
+      "km": 10.5,
+      "elev": 469
+    },
+    {
+      "km": 10.8,
+      "elev": 474
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-presa-alta-passo-di-lama-lite-633",
+  "distanceKm": 15.3,
+  "ascentM": 590,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1258
+    },
+    {
+      "km": 1.2,
+      "elev": 1412
+    },
+    {
+      "km": 2.4,
+      "elev": 1522
+    },
+    {
+      "km": 3.5,
+      "elev": 1652
+    },
+    {
+      "km": 4.6,
+      "elev": 1701
+    },
+    {
+      "km": 5.8,
+      "elev": 1739
+    },
+    {
+      "km": 7,
+      "elev": 1755
+    },
+    {
+      "km": 7.6,
+      "elev": 1791
+    },
+    {
+      "km": 7.9,
+      "elev": 1774
+    },
+    {
+      "km": 9.1,
+      "elev": 1732
+    },
+    {
+      "km": 10.2,
+      "elev": 1712
+    },
+    {
+      "km": 11.4,
+      "elev": 1677
+    },
+    {
+      "km": 12.6,
+      "elev": 1539
+    },
+    {
+      "km": 13.7,
+      "elev": 1493
+    },
+    {
+      "km": 14.9,
+      "elev": 1331
+    },
+    {
+      "km": 15.3,
+      "elev": 1258
+    }
+  ]
+}

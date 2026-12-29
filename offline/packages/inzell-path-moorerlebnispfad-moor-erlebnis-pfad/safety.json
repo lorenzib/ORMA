@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "inzell-path-moorerlebnispfad-moor-erlebnis-pfad",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 21,
+    "highestPointM": 700,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Easy",
+    "shadePercent": 28
+  },
+  "trailhead": {
+    "lat": 47.77733,
+    "lng": 12.741116,
+    "label": "The car park at Schwarzberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 265 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Moor-Erlebnis-Pfad loop from Schwarzberg": "Anello Moor-Erlebnis-Pfad da Schwarzberg",
+    "The car park at Schwarzberg": "Il parcheggio di Schwarzberg",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 265 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.": "Circa 265 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

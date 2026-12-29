@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lac-noir-from-villars",
+  "distanceKm": 11.1,
+  "ascentM": 713,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1267
+    },
+    {
+      "km": 0.9,
+      "elev": 1373
+    },
+    {
+      "km": 1.7,
+      "elev": 1518
+    },
+    {
+      "km": 2.5,
+      "elev": 1620
+    },
+    {
+      "km": 3.4,
+      "elev": 1751
+    },
+    {
+      "km": 4.2,
+      "elev": 1779
+    },
+    {
+      "km": 4.7,
+      "elev": 1809
+    },
+    {
+      "km": 5.1,
+      "elev": 1781
+    },
+    {
+      "km": 5.8,
+      "elev": 1773
+    },
+    {
+      "km": 6.6,
+      "elev": 1795
+    },
+    {
+      "km": 7.5,
+      "elev": 1774
+    },
+    {
+      "km": 8.3,
+      "elev": 1660
+    },
+    {
+      "km": 9.2,
+      "elev": 1555
+    },
+    {
+      "km": 10,
+      "elev": 1366
+    },
+    {
+      "km": 10.9,
+      "elev": 1291
+    },
+    {
+      "km": 11.1,
+      "elev": 1267
+    }
+  ]
+}

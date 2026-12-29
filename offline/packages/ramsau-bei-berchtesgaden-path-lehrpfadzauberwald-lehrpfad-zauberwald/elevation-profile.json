@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald",
+  "distanceKm": 1.8,
+  "ascentM": 41,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 799
+    },
+    {
+      "km": 0.1,
+      "elev": 803
+    },
+    {
+      "km": 0.3,
+      "elev": 792
+    },
+    {
+      "km": 0.4,
+      "elev": 801
+    },
+    {
+      "km": 0.5,
+      "elev": 797
+    },
+    {
+      "km": 0.7,
+      "elev": 804
+    },
+    {
+      "km": 0.8,
+      "elev": 811
+    },
+    {
+      "km": 1,
+      "elev": 800
+    },
+    {
+      "km": 1.1,
+      "elev": 784
+    },
+    {
+      "km": 1.2,
+      "elev": 760
+    },
+    {
+      "km": 1.4,
+      "elev": 770
+    },
+    {
+      "km": 1.5,
+      "elev": 787
+    },
+    {
+      "km": 1.7,
+      "elev": 795
+    },
+    {
+      "km": 1.8,
+      "elev": 799
+    }
+  ]
+}

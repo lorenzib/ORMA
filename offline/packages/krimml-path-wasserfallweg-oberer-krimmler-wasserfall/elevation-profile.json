@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "krimml-path-wasserfallweg-oberer-krimmler-wasserfall",
+  "distanceKm": 6.5,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1093
+    },
+    {
+      "km": 0.2,
+      "elev": 1077
+    },
+    {
+      "km": 0.5,
+      "elev": 1095
+    },
+    {
+      "km": 1,
+      "elev": 1157
+    },
+    {
+      "km": 1.5,
+      "elev": 1171
+    },
+    {
+      "km": 2,
+      "elev": 1289
+    },
+    {
+      "km": 2.5,
+      "elev": 1338
+    },
+    {
+      "km": 3,
+      "elev": 1409
+    },
+    {
+      "km": 3.2,
+      "elev": 1469
+    },
+    {
+      "km": 3.4,
+      "elev": 1446
+    },
+    {
+      "km": 3.9,
+      "elev": 1353
+    },
+    {
+      "km": 4.4,
+      "elev": 1293
+    },
+    {
+      "km": 4.8,
+      "elev": 1246
+    },
+    {
+      "km": 5.3,
+      "elev": 1153
+    },
+    {
+      "km": 5.8,
+      "elev": 1119
+    },
+    {
+      "km": 6.3,
+      "elev": 1084
+    },
+    {
+      "km": 6.5,
+      "elev": 1093
+    }
+  ]
+}

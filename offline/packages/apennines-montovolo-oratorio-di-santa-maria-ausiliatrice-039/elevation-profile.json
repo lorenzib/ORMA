@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039",
+  "distanceKm": 4,
+  "ascentM": 298,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 852
+    },
+    {
+      "km": 0.3,
+      "elev": 899
+    },
+    {
+      "km": 0.5,
+      "elev": 907
+    },
+    {
+      "km": 0.6,
+      "elev": 878
+    },
+    {
+      "km": 0.9,
+      "elev": 826
+    },
+    {
+      "km": 1.2,
+      "elev": 786
+    },
+    {
+      "km": 1.5,
+      "elev": 713
+    },
+    {
+      "km": 1.8,
+      "elev": 664
+    },
+    {
+      "km": 1.9,
+      "elev": 646
+    },
+    {
+      "km": 2.1,
+      "elev": 647
+    },
+    {
+      "km": 2.4,
+      "elev": 697
+    },
+    {
+      "km": 2.7,
+      "elev": 758
+    },
+    {
+      "km": 3,
+      "elev": 825
+    },
+    {
+      "km": 3.3,
+      "elev": 847
+    },
+    {
+      "km": 3.6,
+      "elev": 900
+    },
+    {
+      "km": 3.9,
+      "elev": 861
+    },
+    {
+      "km": 4,
+      "elev": 852
+    }
+  ]
+}

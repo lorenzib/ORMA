@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cavone-lago-scaffaiolo-329",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 272,
+    "highestPointM": 1783,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 19
+  },
+  "trailhead": {
+    "lat": 44.130682,
+    "lng": 10.814775,
+    "label": "Cavone, Lizzano in Belvedere, where CAI path 329 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 50 m in all: put the lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago Scaffaiolo from Cavone": "Da Cavone al Lago Scaffaiolo",
+    "Cavone, Lizzano in Belvedere, where CAI path 329 starts": "Cavone, Lizzano in Belvedere, dove parte il sentiero CAI 329",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "You cross or follow a road for about 50 m in all: put the lead on there.": "Attraversi o segui una strada per circa 50 m in tutto: lì metti il guinzaglio."
+  }
+}

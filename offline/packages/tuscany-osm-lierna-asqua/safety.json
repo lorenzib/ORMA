@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-lierna-asqua",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.66,
+    "ascentM": 543,
+    "highestPointM": 967,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 43.760972,
+    "lng": 11.790706,
+    "label": "Lierna, where path 92 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.9 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road (SP67) for about 210 m each way: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lierna to Asqua": "Da Lierna ad Asqua",
+    "Lierna, where path 92 starts": "Lierna, dove parte il sentiero 92",
+    "About 0.9 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "You cross or follow a road (SP67) for about 210 m each way: use a short lead there.": "Attraversi o segui una strada (SP67) per circa 210 m per ogni senso: lì usa il guinzaglio corto."
+  }
+}

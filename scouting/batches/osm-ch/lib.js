@@ -20,8 +20,9 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
 // Italian article for "to <place>" / "at <place>" from the place's first word.
 const ART = [
-  [/^(Chalets|Granges|Lacs|Cabanes|Gorges|Aiguilles|Dents|Crêtes|Rochers|Balcons)\b/i, 'ai '], [/^(Refuge|Pic|Signal|Plateau|Belvédère|Chalet|Pont|Moulin|Fort|Château|Hameau|Sommet|Crêt|Mont|Col|Lac|Bec|Roc|Rocher|Cirque|Vallon|Torrent|Pas|Collet|Plan|Puy|Grand|Petit|Saut|Tour)\b/i, 'al '], [/^(Croix|Pointe|Tête|Dent|Cascade|Chapelle|Église|Source|Fontaine|Grotte|Cabane|Grange|Crête|Combe|Roche|Montagne|Tour|Aiguille|Cime|Forêt|Glacière|Maison|Bergerie|Baisse|Brèche|Porte|Petite|Grande)\b/i, 'alla '], [/^(Abbaye|Alpage|Oratoire|Ermitage|Observatoire|Étang|Ancien)\b/i, 'all’'],
-  [/^(Laghi|Piani|Monti|Colli|Prati|Tetti)\s/i, 'ai '], [/^(Grange|Grance|Baite|Cascate|Case|Casere|Malghe|Alpi|Miniere|Cave|Rocche)\b/i, 'alle '], [/^(Alpe|Alpeggio|Abbazia|Oratorio|Eremo|Ospizio|Osservatorio)\b/i, 'all’'],
+  [/^Pont de Nant\b/, 'a '],
+  [/^(Chalets|Granges|Lacs|Cabanes|Gorges|Aiguilles|Dents|Crêtes|Rochers|Balcons)\b/i, 'ai '], [/^(Refuge|Pic|Signal|Plateau|Belvédère|Chalet|Pont|Moulin|Fort|Château|Hameau|Sommet|Crêt|Mont|Col|Lac|Bec|Roc|Rocher|Cirque|Vallon|Torrent|Pas|Collet|Plan|Puy|Grand|Petit|Saut|Tour)\b/i, 'al '], [/^Binntalhütte\b/i, 'alla '], [/^Bistinepass\b/i, 'al '], [/^(Croix|Pointe|Tête|Dent|Cascade|Chapelle|Église|Source|Fontaine|Grotte|Cabane|Grange|Crête|Combe|Roche|Montagne|Tour|Aiguille|Cime|Forêt|Glacière|Maison|Bergerie|Baisse|Brèche|Porte|Petite|Grande)\b/i, 'alla '], [/^(Abbaye|Alpage|Oratoire|Ermitage|Observatoire|Étang|Ancien)\b/i, 'all’'],
+  [/^(Laghi|Piani|Monti|Colli|Prati|Tetti)\s/i, 'ai '], [/^(Grange|Grance|Baite|Cascate|Case|Casere|Malghe|Alpi|Miniere|Cave|Rocche)\b/i, 'alle '], [/^(Hospice|Hospiz|Alpe|Alpeggio|Abbazia|Oratorio|Eremo|Ospizio|Osservatorio)\b/i, 'all’'],
   [/^(Lago|Lac|Rifugio|Bivacco|Monte|Mont|Colle|Col|Passo|Pas|Pizzo|Piz|Pian|Piano|Plan|Santuario|Dosso|Sasso|Ponte|Mulino|Belvedere|Forte|Castello|Roccolo|Torrente|Rio|Bec|Corno|Colletto|Gias|Gouffre|Pilone|Tetto|Santuario|Cuore|Lac|Vallone|Sentiero|Ru|Rû|Canale|Poggio|Prato|Pra|Bric|Bosco|Villaggio|Borgo|Casone|Crot)\b/i, 'al '],
   [/^(Becca|Grangia|Prima|Colla|Barma|Cava|Balma|Tana|Cappelletta|Cascata|Baita|Malga|Casera|Cascina|Bocchetta|Forcella|Sella|Punta|Cima|Croce|Chiesa|Chiesetta|Cappella|Madonna|Torre|Grotta|Capanna|Fonte|Sorgente|Colma|Costa|Testa|Pietra|Rocca|Valle|Val|Conca|Piana|Pozza|Torbiera|Miniera|Casa|Cà|Ca')\b/i, 'alla '],
 ];
@@ -34,6 +35,7 @@ const aIt = n => { const m = /^(Il|I|Lo|Gli) (.+)$/.exec(n); return m ? LEAD[m[1
 const daNm = n => { const m = /^(Il|I|Lo|Gli) (.+)$/.exec(n); return m ? LEAD[m[1]][1] + m[2] : daIt(n) + n; };
 
 function pathLabel(f, it) {
+  if (f.pathName) return it ? `il sentiero ${f.pathName}` : `the ${f.pathName} path`;
   if (!f.ref) return it ? 'il sentiero segnato' : 'the waymarked path';
   if (/^GR/i.test(f.ref)) return it ? `il sentiero ${f.ref}` : `the ${f.ref}`;
   return it ? `il sentiero ${f.ref}` : `waymarked path ${f.ref}`;
@@ -113,10 +115,10 @@ function build(f, ctx) {
   if (f.mainm > 0) { hazards.push(`The path crosses or follows a road for about ${f.mainm * (f.loop ? 1 : 2)} m in all: lead on there`); hazardsIt.push(`Il sentiero attraversa o segue una strada per circa ${f.mainm * (f.loop ? 1 : 2)} m in tutto: lì tieni il cane al guinzaglio`); }
   if (!hazards.length) { hazards.push('Some stretches are steep or stony: watch your dog’s paws on the way down'); hazardsIt.push('Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane'); }
 
-  const startLabel = `${S}${commune && commune !== S ? `, ${commune}` : ''}, where ${P} starts`;
-  const startLabelIt = `${Si}${commune && commune !== Si ? `, ${commune}` : ''}, dove parte ${Pi}`;
-  const startG = `Start at ${S}${commune && commune !== S ? ` (${commune})` : ''}, at about ${fmtM(f.e0)} m${f.start.parking ? '; there is a car park' : ''}. The ${marks(f)} waymarks for ${P} start here.`;
-  const startGIt = `Parti ${daNm(Si)}${commune && commune !== Si ? ` (${commune})` : ''}, a circa ${fmtM(f.e0, true)} m${f.start.parking ? '; c’è un parcheggio' : ''}. Qui partono i segnavia ${marks(f, true)} del${Pi.replace(/^il /, ' ')}.`.replace(/’ /g, '’');
+  const startLabel = `${S}${commune && commune !== S ? `, ${commune}` : ''}, ${f.stretch ? `on ${P}` : `where ${P} starts`}`;
+  const startLabelIt = `${Si}${commune && commune !== Si ? `, ${commune}` : ''}, ${f.stretch ? `sul${Pi.replace(/^il /, ' ')}` : `dove parte ${Pi}`}`;
+  const startG = `Start at ${S}${commune && commune !== S ? ` (${commune})` : ''}, at about ${fmtM(f.e0)} m${f.start.parking ? '; there is a car park' : ''}. The ${marks(f)} waymarks for ${P} ${f.stretch ? 'pass' : 'start'} here.`;
+  const startGIt = `Parti ${daNm(Si)}${commune && commune !== Si ? ` (${commune})` : ''}, a circa ${fmtM(f.e0, true)} m${f.start.parking ? '; c’è un parcheggio' : ''}. Qui ${f.stretch ? 'passano' : 'partono'} i segnavia ${marks(f, true)} del${Pi.replace(/^il /, ' ')}.`.replace(/’ /g, '’');
   const seq = f.loop
     ? `Follow the signs for ${P} ${through(f)}${via.length ? `, past ${list(via)},` : ''} and round back to ${S}.`
     : `Follow the signs for ${P}${via.length ? ` past ${list(via)}` : ''} to ${D}.${via.length ? '' : climbTo(f, D)} Come back the same way.`;
@@ -132,16 +134,17 @@ function build(f, ctx) {
   const quote = [`OpenStreetMap hiking route ${f.rel}`, f.osmName && `name ${f.osmName}`, f.ref && `ref ${f.ref}`, f.from && `from ${f.from}`, f.to && `to ${f.to}`, f.op && `operator ${f.op}`, f.src && `source ${f.src}`, f.rei && `RPE/REI code ${f.rei}`, f.sc && `sac_scale ${f.sc}`, f.network && `network ${f.network}`].filter(Boolean).join(' · ');
   const shapeNote = f.loop
     ? `${f.ref ? `${cap(P)} is a waymarked loop` : 'A waymarked loop'} of ${km} km from ${S}${f.shape === 'lollipop' ? ' (a short stem out of the start is walked both ways)' : ''}, with ${fmtM(f.up)} m of climb, about ${time}, the length, climb and time measured by ORMA.`
+    : f.stretch ? `${cap(P)} is a longer route. ORMA walks the part from ${S} to ${D} (${km1} km) there and back on the same path: ${km} km with ${fmtM(f.up)} m of climb, about ${time}, the length, climb and time measured by ORMA.`
     : `${cap(P)} runs one way, from ${S} to ${D} (${km1} km). ORMA walks it there and back on the same path: ${km} km with ${fmtM(f.up)} m of climb, about ${time}, the length, climb and time measured by ORMA.`;
   const elevationText = f.loop
     ? `${cap(P)}: ${km} km round from ${S}, between about ${fmtM(f.emin)} m and ${fmtM(f.emax)} m${f.sc ? `, grade ${f.sc}` : ''}, with ${fmtM(f.up)} m of climb, about ${time}, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466).`
-    : `${cap(P)} one way: ${km1} km from ${S} (about ${fmtM(f.e0)} m) to ${D} (about ${fmtM(f.e1)} m)${f.sc ? `, grade ${f.sc}` : ''}. There and back on the same path: ${km} km with ${fmtM(f.up)} m of climb in all, about ${time}, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466).`;
+    : `${f.stretch ? `This part of ${P}, one way` : `${cap(P)} one way`}: ${km1} km from ${S} (about ${fmtM(f.e0)} m) to ${D} (about ${fmtM(f.e1)} m)${f.sc ? `, grade ${f.sc}` : ''}. There and back on the same path: ${km} km with ${fmtM(f.up)} m of climb in all, about ${time}, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466).`;
   const routeNumbers = f.loop
     ? `${f.ref ? `Follow the ${marks(f)} waymarks for ${P}` : `Follow the ${marks(f)} waymarks of the loop`} from ${S}${via.length ? `, past ${list(via.slice(0, 3))},` : ' all the way round'} and back to ${S}${f.ref ? ', as the waymarks number it' : ' on the same waymarked path'}.`
     : (f.ref ? `Follow the ${marks(f)} waymarks for ${P} from ${S} to ${D}, as the waymarks number it, and come back the same way.` : `Follow the ${marks(f)} waymarks from ${S} to ${D}, about ${km1} km each way, and come back the same way.`);
   const comment = [`Communes: ${communesEn} (${dog.communeNote}).`, dog.areaNote, `Roads: ${f.mainm ? `${f.mainm * (f.loop ? 1 : 2)} m on tertiary or bigger roads (under 300 m)` : 'none tertiary or bigger'}; lanes ${f.lanePct}%; ${f.t2m ? `${fmtKm(f.t2m / 1000 * (f.loop ? 1 : 2))} km OSM mountain_hiking (T2: caution line)` : 'no T2'}${f.t3m ? `; ${f.t3m} m T3 pitch (caution line)` : ''}.`,
-    `The line is OSM hiking route ${f.ref || ''} (relation ${f.rel}${f.op ? `, operator ${f.op}` : ''}${f.src ? `, source ${f.src}` : ''}${f.rei ? `, RPE code ${f.rei}` : ''}${f.sc ? `, sac_scale ${f.sc}` : ''}), ${km1} km ${f.loop ? 'round' : 'one way'}, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: ${fmtM(f.emin)}–${fmtM(f.emax)} m; DIN 33466).`,
-    `Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).`].join(' ').replace(/\s+/g, ' ');
+    `${f.stretch ? `The line is the ${S} to ${D} part of` : 'The line is'} OSM hiking route ${f.ref || ''} (relation ${f.rel}${f.op ? `, operator ${f.op}` : ''}${f.src ? `, source ${f.src}` : ''}${f.rei ? `, RPE code ${f.rei}` : ''}${f.sc ? `, sac_scale ${f.sc}` : ''}), ${km1} km ${f.loop ? 'round' : 'one way'}, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: ${fmtM(f.emin)}–${fmtM(f.emax)} m; DIN 33466).`,
+    `${f.startNote || 'Start reached by car (a public road or car park within about 200 m in OSM).'} No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).`].join(' ').replace(/\s+/g, ' ');
 
   const more = {};
   for (const n of [S, D, ...via, ...f.communes, ...(f.water || []).map(w => w.name).filter(Boolean)]) if (n && !/\b(fountain|spring|water|drinking|tap|trough|well|source|stream|point)\b/i.test(n)) more[n] = n;
@@ -153,7 +156,7 @@ function build(f, ctx) {
     hours: hours(f.timeMin), comment, startLabel, guidance: { mode: 'landmarks', start: startG, sequence: seq, switches: sw }, routeNumbers, shapeNote, elevationText,
     photo, shade: f.shade, heat, hazards, terrainType, shadeDesc, terrainDesc, waterDesc, dogNotes: dog.en, tips, desc,
     sources: dog.sources, links: [...dog.links, { label: `OpenStreetMap hiking route ${f.ref || ''} (relation ${f.rel}), the waymarked line`.replace('  ', ' '), url: REL(f.rel) }],
-    line: { guidefile: `${ctx.dir}/${f.rel}.gpx`, km: Math.round(f.km * 10) / 10, ascent: Math.round(f.up), time: colon(f.timeMin) },
+    line: { guidefile: `${ctx.dir}/${f.stretch ? f.slug : f.rel}.gpx`, km: Math.round(f.km * 10) / 10, ascent: Math.round(f.up), time: colon(f.timeMin) },
     itName: N.itName,
     it: { gloss: glossIt, desc: descIt, tips: tipsIt, terrainType: terrainTypeIt, shadeDesc: shadeDescIt, terrainDesc: terrainDescIt, waterDesc: waterDescIt,
       dogNotes: dog.it, startLabel: startLabelIt, start: startGIt, sequence: seqIt, switches: swIt, hazards: hazardsIt, more,

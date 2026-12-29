@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-madonna-dell-acero-cascate-del-dardagna-331",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 82,
+    "highestPointM": 1217,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 44.149368,
+    "lng": 10.824546,
+    "label": "Madonna dell’Acero, Lizzano in Belvedere, where CAI path 331 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Just over a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cascate del Dardagna from Madonna dell’Acero": "Dalla Madonna dell’Acero alle Cascate del Dardagna",
+    "Madonna dell’Acero, Lizzano in Belvedere, where CAI path 331 starts": "Madonna dell’Acero, Lizzano in Belvedere, dove parte il sentiero CAI 331",
+    "Just over a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Poco più di un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+  }
+}

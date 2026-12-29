@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fischbachau-path-672-taferlmoos",
+  "distanceKm": 8,
+  "ascentM": 349,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 741
+    },
+    {
+      "km": 0.6,
+      "elev": 771
+    },
+    {
+      "km": 1.2,
+      "elev": 803
+    },
+    {
+      "km": 1.8,
+      "elev": 815
+    },
+    {
+      "km": 2.4,
+      "elev": 860
+    },
+    {
+      "km": 3,
+      "elev": 941
+    },
+    {
+      "km": 3.7,
+      "elev": 1046
+    },
+    {
+      "km": 4,
+      "elev": 1090
+    },
+    {
+      "km": 4.2,
+      "elev": 1081
+    },
+    {
+      "km": 4.8,
+      "elev": 982
+    },
+    {
+      "km": 5.4,
+      "elev": 884
+    },
+    {
+      "km": 6,
+      "elev": 824
+    },
+    {
+      "km": 6.6,
+      "elev": 814
+    },
+    {
+      "km": 7.2,
+      "elev": 774
+    },
+    {
+      "km": 7.8,
+      "elev": 750
+    },
+    {
+      "km": 8,
+      "elev": 741
+    }
+  ]
+}

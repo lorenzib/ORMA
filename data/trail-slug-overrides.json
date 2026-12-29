@@ -26707,6 +26707,721 @@
       "slug": "arosa-and-ochsenalp-loop",
       "gloss": "a waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start"
     },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "name": "Bortelhütten from Wintrigmatta",
+      "slug": "swiss-bortelhuetten-from-wintrigmatta",
+      "gloss": "a high mountain walk to the Bortelhütten, mostly across open slopes, with some ups and downs on the way"
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "name": "La Vare from Pont de Nant",
+      "slug": "swiss-la-vare-from-pont-de-nant",
+      "gloss": "a climb from Pont de Nant to the mountain pastures of La Vare, below the Pierre qu’Abotse"
+    },
+    "swiss-anzeinde-from-derborence": {
+      "name": "Refuge Giacomini from Derborence",
+      "slug": "swiss-anzeinde-from-derborence",
+      "gloss": "a long climb from Derborence and its lake over the Pas de Cheville to the Refuge Giacomini, mostly across open slopes and pastures"
+    },
+    "swiss-dorbon-from-derborence": {
+      "name": "Dorbon from Derborence",
+      "slug": "swiss-dorbon-from-derborence",
+      "gloss": "a climb from Derborence and its lake to Dorbon, mostly across open slopes and pastures"
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "name": "Cabane des Clés from La Loue",
+      "slug": "swiss-cabane-des-cles-from-la-loue",
+      "gloss": "a climb on farm tracks and paths across open pastures to the Cabane des Clés, on the slopes of the Moléson"
+    },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "name": "Great St Bernard Hospice from L’Hospitalet",
+      "slug": "swiss-great-st-bernard-hospice-from-l-hospitalet",
+      "gloss": "a climb across open slopes, with no trees, to the hospice and the lake at the Great St Bernard Pass"
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "name": "Lac Chabloz from Solalex",
+      "slug": "swiss-lac-chabloz-from-solalex",
+      "gloss": "a climb from Solalex, with its view of Les Diablerets, to a small mountain lake"
+    },
+    "swiss-obere-euschels-from-jaun": {
+      "name": "Obere Euschels from Jaun",
+      "slug": "swiss-obere-euschels-from-jaun",
+      "gloss": "a climb from Jaun across open slopes and pastures to the alp of Obere Euschels"
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "name": "Lac Le Goilly from La Boveresse",
+      "slug": "swiss-lac-du-goilly-from-la-boveresse",
+      "gloss": "a walk through woods and clearings, past the pond at the Col du Lein, to the small lake of Le Goilly"
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "name": "Lac de Vernamiège from Nax",
+      "slug": "swiss-lac-de-vernamiege-from-nax",
+      "gloss": "a climb from Nax through woods and clearings to the small lake of Vernamiège"
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "name": "Cabane d’Essertze from Thyon",
+      "slug": "swiss-cabane-dessertze-from-thyon",
+      "gloss": "a high, open walk from Thyon to the huts of the Essertze alp, with ups and downs both ways"
+    },
+    "swiss-lac-noir-from-villars": {
+      "name": "Lac Noir from Villars-sur-Ollon",
+      "slug": "swiss-lac-noir-from-villars",
+      "gloss": "a long climb from Villars by the Col de Soud and Bretaye to Lac Noir, a mountain lake, with a view of the Aiguille Verte and Mont Blanc on the way"
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "name": "Lac de Derborence from Godey",
+      "slug": "swiss-lac-de-derborence-from-godey",
+      "gloss": "a walk to the mountain lake of Derborence, through woods and clearings, with some ups and downs"
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "name": "Lac Bleu from Arolla",
+      "slug": "swiss-lac-bleu-from-arolla",
+      "gloss": "a mountain path from Arolla, more than half of it in the woods, to the small Lac Bleu"
+    },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "name": "Sautodoz from Haut-de-Caux",
+      "slug": "swiss-sautodoz-from-haut-de-caux",
+      "gloss": "a long climb above Caux, through woods and clearings, to Sautodoz, with a view of the Rochers de Naye"
+    },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "name": "Binntalhütte from Brunnebiel",
+      "slug": "swiss-binntalhuette-from-brunnebiel",
+      "gloss": "a long mountain walk up the open Binn valley, past the Halsesee lake, to the Binntalhütte"
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "name": "Plan de l’Au from Champex d’en-Haut",
+      "slug": "swiss-plan-de-lau-from-champex-den-haut",
+      "gloss": "a walk down from Champex d’en-Haut through woods and clearings to Plan de l’Au"
+    },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "name": "Col de la Forclaz from Trient",
+      "slug": "swiss-col-de-la-forclaz-from-trient",
+      "gloss": "a short climb from Trient, half in the woods, to the Col de la Forclaz, with a view of the Croix de Fer and the Pointe du Van"
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "name": "Bistinepass from Simplon Pass",
+      "slug": "swiss-bistinepass-from-simplon-pass",
+      "gloss": "a high mountain walk across the open heath of the Simplon Pass, then up to the Bistinepass"
+    },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "name": "Pas des Chevaux from Great St Bernard Pass",
+      "slug": "swiss-pas-des-chevaux-from-great-st-bernard-pass",
+      "gloss": "a short, high climb across open slopes from the Great St Bernard Pass to the Pas des Chevaux"
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "name": "L’Encrène from Lac des Chavonnes",
+      "slug": "swiss-l-encrene-from-lac-des-chavonnes",
+      "gloss": "a walk from the Lac des Chavonnes across open pastures to L’Encrène"
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "name": "Col de Portalo from Col de la Forclaz",
+      "slug": "swiss-col-de-portalo-from-col-de-la-forclaz",
+      "gloss": "a mostly shaded mountain path from the Col de la Forclaz, by La Giète, to the Col de Portalo, with a view down to Martigny"
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "name": "Croix d’Incrène from Barme",
+      "slug": "swiss-croix-dincrene-from-barme",
+      "gloss": "a climb from the Barme plateau, more than half of it in the woods, to the Croix d’Incrène"
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "name": "Vasevay from Mauvoisin",
+      "slug": "swiss-vasevay-from-mauvoisin",
+      "gloss": "a mountain walk from Mauvoisin to Vasevay: down first, then a longer climb"
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "name": "L’Hospitalet from Lac des Toules",
+      "slug": "swiss-l-hospitalet-from-lac-des-toules",
+      "gloss": "a climb above the Lac des Toules reservoir, across open slopes and pastures, to L’Hospitalet on the old way to the Great St Bernard Pass"
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "name": "Le Château from Lac des Toules",
+      "slug": "swiss-le-chateau-from-lac-des-toules",
+      "gloss": "a walk down the valley on farm tracks, past the Bretemort alp, to Le Château above Bourg-Saint-Pierre"
+    },
+    "swiss-nava-from-ayer": {
+      "name": "Nava from Ayer",
+      "slug": "swiss-nava-from-ayer",
+      "gloss": "a steep climb from the village of Ayer to the mountain pastures of Nava"
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "name": "La Tseumette from Mauvoisin",
+      "slug": "swiss-la-tseumette-from-mauvoisin",
+      "gloss": "a steep mountain climb from Mauvoisin, with its dam, by Pazagnou to La Tseumette"
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "name": "Quin from Cabane Brunet",
+      "slug": "swiss-quin-from-cabane-brunet",
+      "gloss": "a high mountain walk across open slopes from the Cabane Brunet to Quin, with ups and downs both ways"
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "name": "Les Mayens de Veisivi from Arolla",
+      "slug": "swiss-les-mayens-de-veisivi-from-arolla",
+      "gloss": "a long walk down the valley from Arolla, past the hamlets of Pramousse and Satarma, then up to Les Mayens de Veisivi"
+    },
+    "swiss-gstaljini-from-gampel": {
+      "name": "Gstaljini from Gampel",
+      "slug": "swiss-gstaljini-from-gampel",
+      "gloss": "a long climb on forest tracks from Gampel, in the Rhone valley, to Gstaljini near Jeizinen"
+    },
+    "swiss-stafel-from-rosswald": {
+      "name": "Stafel from Rosswald",
+      "slug": "swiss-stafel-from-rosswald",
+      "gloss": "a short mountain walk from Rosswald, high above Brig, to the hamlet of Stafel"
+    },
+    "swiss-creusi-from-emosson-dam": {
+      "name": "Creusi from the Emosson dam",
+      "slug": "swiss-creusi-from-emosson-dam",
+      "gloss": "a long walk down from the Emosson dam, past the hamlet of Giétroz, to Creusi"
+    },
+    "swiss-hannigalp-from-graechen": {
+      "name": "Hannigalp from Grächen",
+      "slug": "swiss-hannigalp-from-graechen",
+      "gloss": "a climb on forest tracks from Grächen, past the small Greechersee lake, to the Hannigalp"
+    },
+    "swiss-larschy-from-leukerbad": {
+      "name": "Larschy from Leukerbad",
+      "slug": "swiss-larschy-from-leukerbad",
+      "gloss": "a walk from Leukerbad, below the rock walls of the Daubenhorn, to Larschy"
+    },
+    "swiss-les-voualans-from-vercorin": {
+      "name": "Les Voualans Dessous from Vercorin",
+      "slug": "swiss-les-voualans-from-vercorin",
+      "gloss": "a walk down from Vercorin, high above the Rhone valley, to Les Voualans Dessous"
+    },
+    "swiss-l-affe-from-champex-lac": {
+      "name": "L’Affe from Champex-Lac",
+      "slug": "swiss-l-affe-from-champex-lac",
+      "gloss": "a short walk along the Lac de Champex and down through L’Affe"
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "name": "Pierre du Moëllé from Les Fers",
+      "slug": "swiss-pierre-du-moelle-from-les-fers",
+      "gloss": "a mountain walk across open pastures below the Tour de Famelon, up from Les Fers and then down to the Pierre du Moëllé"
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "name": "Tewaldji from Saas-Grund",
+      "slug": "swiss-tewaldji-from-saas-grund",
+      "gloss": "a climb from Saas-Grund by Ziebel to the hamlet of Tewaldji"
+    },
+    "swiss-faeld-from-binn": {
+      "name": "Fäld from Binn",
+      "slug": "swiss-faeld-from-binn",
+      "gloss": "a walk up the Binn valley from Binn, past the hamlet of Holzerhiischere, to the hamlet of Fäld"
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "name": "Le Coeur from Bourg-Saint-Pierre",
+      "slug": "swiss-le-coeur-from-bourg-saint-pierre",
+      "gloss": "a long climb from Bourg-Saint-Pierre, by Creux du Mâ and Tsapi, to the stone huts of Le Coeur"
+    },
+    "swiss-arpette-from-champex-lac": {
+      "name": "Arpette from Champex-Lac",
+      "slug": "swiss-arpette-from-champex-lac",
+      "gloss": "a short climb from Champex-Lac, partly beside the Bisse de Champex water channel, to Arpette"
+    },
+    "swiss-la-remointse-from-arolla": {
+      "name": "La Remointse from Arolla",
+      "slug": "swiss-la-remointse-from-arolla",
+      "gloss": "a mountain climb from Arolla to the high pastures of La Remointse"
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "name": "Les Chargiaux from Château-d’Oex",
+      "slug": "swiss-les-chargiaux-from-chateau-d-oex",
+      "gloss": "a climb from Château-d’Oex through meadows and pastures to Les Chargiaux"
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "name": "Marecot from Van d’en Bas",
+      "slug": "swiss-marecot-from-van-d-en-bas",
+      "gloss": "a walk down from the Vallon de Van, past the village of Les Granges, to Marecot"
+    },
+    "swiss-sickerchaeller-from-binn": {
+      "name": "Sickerchäller from Binn",
+      "slug": "swiss-sickerchaeller-from-binn",
+      "gloss": "a long climb from Binn, past the small reservoir at Ze Binne, to the high hamlet of Sickerchäller"
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "name": "Mayen de la Cretha from Evolène",
+      "slug": "swiss-mayen-de-la-cretha-from-evolene",
+      "gloss": "a climb from Evolène, by La Possession, to the Mayen de la Cretha"
+    },
+    "swiss-volovron-from-evolene": {
+      "name": "Volovron from Evolène",
+      "slug": "swiss-volovron-from-evolene",
+      "gloss": "a climb from Evolène to the meadows of Volovron, above the village"
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "name": "Plan de la Chaux from Les Ars",
+      "slug": "swiss-plan-de-la-chaux-from-les-ars",
+      "gloss": "a short climb on farm tracks at the head of the Val Ferret, from Les Ars to the Plan de la Chaux"
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "name": "Les Frasses from Grimentz",
+      "slug": "swiss-les-frasses-from-grimentz",
+      "gloss": "a walk down the Val d’Anniviers from Grimentz, past Saint-Jean, to Les Frasses"
+    },
+    "swiss-varneralp-from-colombire": {
+      "name": "Varneralp Ost from Colombire",
+      "slug": "swiss-varneralp-from-colombire",
+      "gloss": "a long mountain walk from Colombire, first beside the Bisse de Tsittoret water channel, then up to the pastures of the Varneralp"
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "name": "Orrido dei Cupi di Fiamma from Cerreto",
+      "slug": "orrido-dei-cupi-di-fiamma-from-cerreto",
+      "gloss": "a walk through the woods to the waterfall of the Orrido dei Cupi di Fiamma, and back the same way"
+    },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "name": "Ca’ Budrio from Casetta del Corso",
+      "slug": "ca-budrio-from-casetta-del-corso",
+      "gloss": "a walk through woods and clearings, past the tops of Roncosole and Monte Battagliola, to Ca’ Budrio, and back the same way"
+    },
+    "apennines-bolognola-colle-ripe-314": {
+      "name": "Colle Ripe from Bolognola",
+      "slug": "colle-ripe-from-bolognola",
+      "gloss": "a climb through woods and clearings from the village of Bolognola to Colle Ripe, in the Monti Sibillini, and back the same way"
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "name": "Cascate del Dardagna from Madonna dell’Acero",
+      "slug": "cascate-del-dardagna-from-madonna-dell-acero",
+      "gloss": "a gentle walk through shady woods to just before the Dardagna waterfalls, and back the same way"
+    },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "name": "Lago Scaffaiolo from Cavone",
+      "slug": "lago-scaffaiolo-from-cavone",
+      "gloss": "a climb across open mountain pastures, mostly on tracks, to the Lago Scaffaiolo, and back the same way"
+    },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "name": "Campo Pianelli from Eremo di Bismantova",
+      "slug": "campo-pianelli-from-eremo-di-bismantova",
+      "gloss": "a shady walk below the cliffs of the Pietra di Bismantova to the archaeological site of Campo Pianelli, and back the same way"
+    },
+    "apennines-vologno-carnola-698": {
+      "name": "Carnola from Vologno",
+      "slug": "carnola-from-vologno",
+      "gloss": "a walk on country tracks through woods and clearings from Vologno to Carnola, and back the same way"
+    },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "name": "Bivacco Rosario from Cerreto Laghi",
+      "slug": "bivacco-rosario-from-cerreto-laghi",
+      "gloss": "a climb through the woods from Cerreto Laghi to Bivacco Rosario, a small mountain shelter, and back the same way"
+    },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "name": "La Testa from Ponte di Strettara",
+      "slug": "la-testa-from-ponte-di-strettara",
+      "gloss": "a long climb through the woods from Ponte di Strettara to La Testa, and back the same way"
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "name": "Grotte di Labante from Finocchia di Sotto",
+      "slug": "grotte-di-labante-from-finocchia-di-sotto",
+      "gloss": "a walk through the woods to the Labante caves and their waterfall, and back the same way"
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "name": "Sasso Letroso from Borgo Tossignano",
+      "slug": "sasso-letroso-from-borgo-tossignano",
+      "gloss": "a long walk through the woods to Sasso Letroso, in the gypsum hills of the Vena del Gesso, and back the same way"
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "name": "Bivacco Le Cadoniche from Ventasso Laghi",
+      "slug": "bivacco-le-cadoniche-from-ventasso-laghi",
+      "gloss": "a shady walk through the woods of Monte Ventasso to the Cadoniche bivouac, a small mountain shelter, and back the same way"
+    },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "name": "Passo Boccaia from Lago Santo Modenese",
+      "slug": "passo-boccaia-from-lago-santo-modenese",
+      "gloss": "a short, shady climb from the Lago Santo Modenese to Passo Boccaia, and back the same way"
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "name": "Rifugio Prato Bovi from San Benedetto in Alpe",
+      "slug": "rifugio-prato-bovi-from-san-benedetto-in-alpe",
+      "gloss": "a shady walk through the woods from San Benedetto in Alpe to the Rifugio Prato Bovi, and back the same way"
+    },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "name": "Monte delle Petrose from Molino Pratovecchio",
+      "slug": "monte-delle-petrose-from-molino-pratovecchio",
+      "gloss": "a climb on mountain paths through the woods of the Bidente valley to Monte delle Petrose, and back the same way"
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "name": "Rifugio Venusta from Borello",
+      "slug": "rifugio-venusta-from-borello",
+      "gloss": "a climb through woods and clearings, past the Lago Calamone and over the Pastorale hill, to the Rifugio Venusta, and back the same way"
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "name": "Monte Alto from Taviano",
+      "slug": "monte-alto-from-taviano",
+      "gloss": "a walk on country tracks through woods and fields from near Taviano to Monte Alto, and back the same way"
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "name": "La Caffa from Monteacuto delle Alpi",
+      "slug": "la-caffa-from-monteacuto-delle-alpi",
+      "gloss": "a shady climb through the woods from Monteacuto delle Alpi to the ruined hamlet of La Caffa, and back the same way"
+    },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "name": "Abbazia di Sassovivo from Scandolaro",
+      "slug": "abbazia-di-sassovivo-from-scandolaro",
+      "gloss": "a walk through olive groves and woods from Scandolaro to the abbey of Sassovivo, above Foligno, and back the same way"
+    },
+    "apennines-rotari-passo-di-annibale-515": {
+      "name": "Passo di Annibale from Rotari",
+      "slug": "passo-di-annibale-from-rotari",
+      "gloss": "a long climb from Rotari, near Fiumalbo, through woods and open slopes to the Passo di Annibale, and back the same way"
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "name": "Valico di Sparavalle from Cervarezza",
+      "slug": "valico-di-sparavalle-from-cervarezza",
+      "gloss": "a walk on country tracks through woods and fields from Cervarezza to the Sparavalle pass, and back the same way"
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "name": "Oratorio di Santa Maria Ausiliatrice from Montovolo",
+      "slug": "oratorio-di-santa-maria-ausiliatrice-from-montovolo",
+      "gloss": "a shady walk down through the woods of Montovolo to the small church of Santa Maria Ausiliatrice, and back up the same way"
+    },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "name": "Oratorio di San Rocco from Vedghella",
+      "slug": "oratorio-di-san-rocco-from-vedghella",
+      "gloss": "a short walk through woods and past the houses of Lustrola to the small church of San Rocco, and back the same way"
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "name": "Passo di Lama Lite from Presa Alta",
+      "slug": "passo-di-lama-lite-from-presa-alta",
+      "gloss": "a long mountain walk through shady woods, past the Rifugio Bargetana, to Passo di Lama Lite, and back the same way"
+    },
+    "tuscany-osm-casaglia-prati-piani": {
+      "name": "Casaglia to Prati Piani",
+      "slug": "casaglia-to-prati-piani",
+      "gloss": "a climb, mostly through the woods, from the village of Casaglia to Prati Piani, and back the same way"
+    },
+    "tuscany-osm-castagno-d-andrea-colla-di-castagno": {
+      "name": "Castagno d’Andrea to Colla di Castagno",
+      "slug": "castagno-d-andrea-to-colla-di-castagno",
+      "gloss": "a climb, mostly through the woods, from the village of Castagno d’Andrea to the Colla di Castagno pass, and back the same way"
+    },
+    "tuscany-osm-corezzo-poggio-valle": {
+      "name": "Corezzo to Poggio Valle",
+      "slug": "corezzo-to-poggio-valle",
+      "gloss": "a short climb from the village of Corezzo, in the Casentino, to Poggio Valle, partly in the woods and partly in the open, and back the same way"
+    },
+    "tuscany-osm-lierna-asqua": {
+      "name": "Lierna to Asqua",
+      "slug": "lierna-to-asqua",
+      "gloss": "a long walk, mostly through the woods of the Casentino, from Lierna past the village of Moggiona to Asqua, and back the same way"
+    },
+    "tuscany-osm-butale-passo-tre-termini": {
+      "name": "Butale to Passo Tre Termini",
+      "slug": "butale-to-passo-tre-termini",
+      "gloss": "a long climb, mostly in the open, from Butale to the mountain pass of Passo Tre Termini, in the Pistoia mountains, and back the same way"
+    },
+    "tuscany-osm-ponte-della-valle-gamogna": {
+      "name": "Ponte della Valle to Gamogna",
+      "slug": "ponte-della-valle-to-gamogna",
+      "gloss": "a climb from Ponte della Valle to Gamogna, where an old stone hermitage stands near the path. It is partly in the woods and partly in the open, and back the same way"
+    },
+    "tuscany-osm-via-del-polverificio-fonte-dei-seppi": {
+      "name": "Via del Polverificio to Fonte dei Seppi",
+      "slug": "via-del-polverificio-to-fonte-dei-seppi",
+      "gloss": "a shady climb on Monte Morello, above Florence, to the Fonte dei Seppi spring, and back the same way"
+    },
+    "tuscany-osm-bambocchia-il-poggiaccio": {
+      "name": "Bambocchia to Il Poggiaccio",
+      "slug": "bambocchia-to-il-poggiaccio",
+      "gloss": "a shady climb through the woods from Bambocchia, past the hamlet of Frassignoni, to Il Poggiaccio, and back the same way"
+    },
+    "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo": {
+      "name": "Palazzuolo sul Senio to Monte Prevaligo",
+      "slug": "palazzuolo-sul-senio-to-monte-prevaligo",
+      "gloss": "a long climb from Palazzuolo sul Senio to Monte Prevaligo, through woods and open meadows, and back the same way"
+    },
+    "tuscany-osm-casetta-di-tiara-lotro": {
+      "name": "Casetta di Tiara to Lotro",
+      "slug": "casetta-di-tiara-to-lotro",
+      "gloss": "a climb on a forest track from the village of Casetta di Tiara to Lotro, partly in the woods and partly in the open, and back the same way"
+    },
+    "tuscany-osm-coloretta-loop": {
+      "name": "Coloretta loop",
+      "slug": "coloretta-loop",
+      "gloss": "a loop from Coloretta, in the mountains of Zeri, on forest tracks and quiet lanes past small villages, woods and open slopes"
+    },
+    "tuscany-osm-strada-in-casentino-quorle": {
+      "name": "Strada in Casentino to Quorle",
+      "slug": "strada-in-casentino-to-quorle",
+      "gloss": "a long walk up from the village of Strada in Casentino to Quorle, mostly through the woods, and back the same way"
+    },
+    "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone": {
+      "name": "Capanna dei Pastori to Orto Botanico dell’Abetone",
+      "slug": "capanna-dei-pastori-to-orto-botanico-dell-abetone",
+      "gloss": "a walk down through the forest from near the Capanna dei Pastori hut to the edge of the Abetone botanical garden (Orto Botanico), and back the same way"
+    },
+    "tuscany-osm-poggio-fontanina-monte-favalto": {
+      "name": "Poggio Fontanina to Monte Favalto",
+      "slug": "poggio-fontanina-to-monte-favalto",
+      "gloss": "a long walk on forest tracks from Poggio Fontanina, south-east of Arezzo, to the top of Monte Favalto, partly in the woods and partly in the open, and back the same way"
+    },
+    "liguria-osm-catene-monte-branzi": {
+      "name": "Catene to Monte Branzi",
+      "slug": "catene-to-monte-branzi",
+      "gloss": "a climb through the woods above Lerici to the top of Monte Branzi, and back the same way"
+    },
+    "liguria-osm-barcola-redarca": {
+      "name": "Barcola to Redarca",
+      "slug": "barcola-to-redarca",
+      "gloss": "a path through the woods above Lerici, from the houses of Barcola to Redarca, and back the same way"
+    },
+    "liguria-osm-casarza-ligure-venino": {
+      "name": "Casarza Ligure to Venino",
+      "slug": "casarza-ligure-to-venino",
+      "gloss": "a walk over the wooded hills behind the coast, from Casarza Ligure to the hamlet of Venino, above Moneglia, and back the same way"
+    },
+    "liguria-osm-sestri-ponente-monte-gazzo": {
+      "name": "Sestri Ponente to Monte Gazzo",
+      "slug": "sestri-ponente-to-monte-gazzo",
+      "gloss": "a short, steep climb from the streets of Sestri Ponente to the sanctuary on Monte Gazzo, and back the same way"
+    },
+    "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena": {
+      "name": "Zuccarello to Castelvecchio di Rocca Barbena",
+      "slug": "zuccarello-to-castelvecchio-di-rocca-barbena",
+      "gloss": "a track from Zuccarello up the Val Neva, past the chapel of San Giuseppe, to the hill village of Castelvecchio di Rocca Barbena, and back the same way"
+    },
+    "liguria-osm-ponte-cornei-san-lorenzino": {
+      "name": "Ponte Cornei to San Lorenzino",
+      "slug": "ponte-cornei-to-san-lorenzino",
+      "gloss": "a shady path that follows the Rian Cornei stream up to the little church of San Lorenzino, and back the same way"
+    },
+    "tuscany-osm-lamole-san-michele": {
+      "name": "Lamole to San Michele",
+      "slug": "lamole-to-san-michele",
+      "gloss": "a track from the vineyards of Lamole up through the woods to San Michele, near the top of the Chianti hills, and back the same way"
+    },
+    "tuscany-osm-la-piazza-podere-san-silvestro": {
+      "name": "La Piazza to Podere San Silvestro",
+      "slug": "la-piazza-to-podere-san-silvestro",
+      "gloss": "a mix of farm tracks and paths from La Piazza to the old farm of San Silvestro, near a ruined church, and back the same way"
+    },
+    "tuscany-osm-mulino-di-san-casciano-volpaia": {
+      "name": "Mulino di San Casciano to Volpaia",
+      "slug": "mulino-di-san-casciano-to-volpaia",
+      "gloss": "a track past the church of Santa Maria Novella to the stone hamlet of Volpaia, through Chianti farmland and woods, and back the same way"
+    },
+    "tuscany-osm-badia-a-coltibuono-san-donato-in-perano": {
+      "name": "Badia a Coltibuono to San Donato in Perano",
+      "slug": "badia-a-coltibuono-to-san-donato-in-perano",
+      "gloss": "a forest track from the old abbey of Badia a Coltibuono, over a wooded hill to the estate of San Donato in Perano, and back the same way"
+    },
+    "tuscany-osm-san-giuliano-terme-loop": {
+      "name": "San Giuliano Terme loop",
+      "slug": "san-giuliano-terme-loop",
+      "gloss": "a loop on the hill above San Giuliano Terme, over the Passo di Dante and past the ruined Villa Belvedere"
+    },
+    "tuscany-osm-uzzano-castello-loop": {
+      "name": "Uzzano Castello loop",
+      "slug": "uzzano-castello-loop",
+      "gloss": "a shady loop above the hill village of Uzzano Castello, through woods and along quiet lanes"
+    },
+    "tuscany-osm-san-pancrazio-parco-di-cavriglia": {
+      "name": "San Pancrazio to Parco di Cavriglia",
+      "slug": "san-pancrazio-to-parco-di-cavriglia",
+      "gloss": "a climb on quiet lanes and forest tracks from San Pancrazio, through the hamlet of Casignano, to the edge of the Parco di Cavriglia, and back the same way"
+    },
+    "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli": {
+      "name": "San Lorenzo a Vaccoli to Croce a Vaccoli",
+      "slug": "san-lorenzo-a-vaccoli-to-croce-a-vaccoli",
+      "gloss": "a climb on the Via dei Bovi, the “ox road”, from the foot of Monte Pisano to the pass of Croce a Vaccoli, and back the same way"
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "name": "Zementwerk Litzldorf from Jenbachtal",
+      "slug": "zementwerk-litzldorf-jenbachtal",
+      "gloss": "the “Leiblweg” trail from Jenbachtal near Bad Feilnbach, below the Wendelstein, through the woods, past Malerwinkel, to Zementwerk Litzldorf, and back the same way"
+    },
+    "lenggries-path-473-brauneck": {
+      "name": "Brauneck from Wegscheid",
+      "slug": "brauneck-wegscheid",
+      "gloss": "path 473 from Wegscheid above Lenggries, in the Isarwinkel, up through woods and open meadows, past Brauneckalm (1,450 m), to Brauneck, and back the same way"
+    },
+    "fischbachau-path-661-bocksteinscharte": {
+      "name": "Bocksteinscharte from Birkenstein",
+      "slug": "bocksteinscharte-birkenstein",
+      "gloss": "path 661 from Birkenstein above Fischbachau, in the Leitzach valley, up through woods and clearings to Bocksteinscharte, and back the same way"
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "name": "Lehrpfad Zauberwald loop from Hintersee",
+      "slug": "lehrpfad-zauberwald-hintersee",
+      "gloss": "the “Lehrpfad Zauberwald” trail, a loop from Hintersee through woods and clearings and back to the start"
+    },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "name": "Hoher Kranzberg from Mittenwald",
+      "slug": "hoher-kranzberg-mittenwald",
+      "gloss": "path 830 from Mittenwald above Mittenwald, between the Karwendel and the Wetterstein, up through woods and open meadows, past Gerltafel-Kapelle, to Hoher Kranzberg, and back the same way"
+    },
+    "bad-feilnbach-path-bf13-bf13": {
+      "name": "BF13 loop from Jenbachparadies",
+      "slug": "bf13-jenbachparadies",
+      "gloss": "path BF13, a loop from Jenbachparadies through woods and clearings, past Marienkapelle and Malerwinkel, and back to the start"
+    },
+    "gmund-path-683a-neureuth": {
+      "name": "Neureuth from Oed",
+      "slug": "neureuth-oed",
+      "gloss": "path 683a from Oed above the Tegernsee, up through the woods to Neureuth, and back the same way"
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "name": "Biberrundweg loop from Brannenburg",
+      "slug": "biberrundweg-brannenburg",
+      "gloss": "path BR3, a loop from Brannenburg through woods and clearings, past Biber-Durchgangshöhle, and back to the start"
+    },
+    "schliersee-path-649-valepp": {
+      "name": "Valepp from Spitzingsee",
+      "slug": "valepp-spitzingsee",
+      "gloss": "path 649 from Spitzingsee by the Spitzingsee, above Schliersee, down through woods and open meadows, past Blecksteinhaus (1,022 m), to Valepp, and back the same way"
+    },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "name": "Moor-Erlebnis-Pfad loop from Schwarzberg",
+      "slug": "moor-erlebnis-pfad-schwarzberg",
+      "gloss": "the “Moor-Erlebnis-Pfad” trail, a loop from Schwarzberg through woods and open meadows and back to the start"
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "name": "Wendelsteiner Almen from Bayrischzell",
+      "slug": "wendelsteiner-almen-bayrischzell",
+      "gloss": "path 660b from Bayrischzell above Bayrischzell, below the Wendelstein, up through woods and open meadows to Wendelsteiner Almen, and back the same way"
+    },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "name": "Almerlebnispfad loop from Taubensee",
+      "slug": "almerlebnispfad-taubensee",
+      "gloss": "the “Almerlebnispfad” trail, a loop from Taubensee through woods and open meadows, past Mordau-Alm (1,200 m) and Schwarzbachwacht (868 m), and back to the start"
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "name": "Valepper-Almen-Rundweg loop from Spitzingsee",
+      "slug": "valepper-almen-rundweg-spitzingsee",
+      "gloss": "the “Valepper-Almen-Rundweg” trail, a loop from Spitzingsee through woods and open meadows and back to the start"
+    },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "name": "Winkelbergsee from Winklen",
+      "slug": "winkelbergsee-winklen",
+      "gloss": "the “Geolehrpfad Winkelberg” trail from Winklen near Längenfeld, in the Ötztal, up through the woods, past Hexen-Höhle, to Winkelbergsee, and back the same way"
+    },
+    "reutte-path-5-fort-claudia": {
+      "name": "Fort Claudia from Ehrenberg",
+      "slug": "fort-claudia-ehrenberg",
+      "gloss": "path 5 from Ehrenberg above Reutte, by the Ehrenberg castle ruins, up through woods and clearings to Fort Claudia, and back the same way"
+    },
+    "assling-path-20-herol": {
+      "name": "Herol from Mittewald",
+      "slug": "herol-mittewald",
+      "gloss": "path 20 from Mittewald above the Drava valley, in East Tyrol, up through woods and open meadows to Herol, and back the same way"
+    },
+    "gschnitz-path-52-gschnitz": {
+      "name": "Gschnitz from Krustner Hof",
+      "slug": "gschnitz-krustner-hof",
+      "gloss": "Alpenverein path 52 from Krustner Hof in the Gschnitz valley, off the Wipptal, through the woods, past Habichtblick, to Gschnitz, and back the same way"
+    },
+    "gschnitz-path-50-obertal": {
+      "name": "Obertal from Krustner Hof",
+      "slug": "obertal-krustner-hof",
+      "gloss": "Alpenverein path 50 from Krustner Hof in the Gschnitz valley, off the Wipptal, up through woods and clearings to Obertal, and back the same way"
+    },
+    "innsbruck-path-5-angeletal": {
+      "name": "Angeletal from Sonnenburgerhof",
+      "slug": "angeletal-sonnenburgerhof",
+      "gloss": "path 5 from Sonnenburgerhof above Innsbruck, near Natters, up through the woods to Angeletal, and back the same way"
+    },
+    "sillian-path-471-zubringer-pechplatz": {
+      "name": "Zubringer Pechplatz from Sillian",
+      "slug": "zubringer-pechplatz-sillian",
+      "gloss": "Alpenverein path 471 from Sillian above Sillian, in the Hochpustertal, up through woods and open meadows, past Gschwendter Kreuz (1,421 m), to Zubringer Pechplatz, and back the same way"
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "name": "Florianibrunnen from Mühlau",
+      "slug": "florianibrunnen-muhlau",
+      "gloss": "the “Amarellersteig” trail from Mühlau above Innsbruck, at the foot of the Nordkette, up through the woods to Florianibrunnen, and back the same way"
+    },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "name": "Pasterksattel from Seebergsattel",
+      "slug": "pasterksattel-seebergsattel",
+      "gloss": "path 627 from Seebergsattel on the border ridge of the Karawanks, up through woods and clearings to Pasterksattel, and back the same way"
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "name": "Trockenbachtal from Bruchfeld",
+      "slug": "trockenbachtal-bruchfeld",
+      "gloss": "path 215b from Bruchfeld on the south side of the Hochries, above the Samerberg, up through woods and open meadows to Trockenbachtal, and back the same way"
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "name": "Daffnerwald-Almen from Bruchfeld",
+      "slug": "daffnerwald-almen-bruchfeld",
+      "gloss": "path 223a from Bruchfeld below the Heuberg, above the Inn valley, up through the woods to Daffnerwald-Almen, and back the same way"
+    },
+    "samerberg-path-74-schwarzer-see": {
+      "name": "Schwarzer See from Grainbach",
+      "slug": "schwarzer-see-grainbach",
+      "gloss": "path 74 from Grainbach on the Samerberg, below the Hochries, up through woods and clearings, past Kräuterwiese and Glasenalm (900 m), to Schwarzer See, and back the same way"
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "name": "Taferlmoos from Achau",
+      "slug": "taferlmoos-achau",
+      "gloss": "path 672 from Achau between Fischbachau and Schliersee, up through woods and clearings to Taferlmoos, and back the same way"
+    },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "name": "Götschenkopf from Bischofswiesen",
+      "slug": "gotschenkopf-bischofswiesen",
+      "gloss": "path 81 from Bischofswiesen above Bischofswiesen, near Berchtesgaden, up through woods and open meadows to Götschenkopf, and back the same way"
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "name": "Tauernmoos from Enzingerboden",
+      "slug": "tauernmoos-enzingerboden",
+      "gloss": "the “Zirbenweg” trail from Enzingerboden in the Stubach valley, above Uttendorf, up through woods and clearings to Tauernmoos, and back the same way"
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "name": "Aineck-Rundweg loop from Katschberghöhe",
+      "slug": "aineck-rundweg-katschberghohe",
+      "gloss": "path 98, a loop from Katschberghöhe through woods and open meadows, past Aineck (2,210 m), and back to the start"
+    },
+    "krimml-path-16-hochkrimml": {
+      "name": "Hochkrimml from Oberkrimml",
+      "slug": "hochkrimml-oberkrimml",
+      "gloss": "path 16 from Oberkrimml above Krimml, in the Oberpinzgau, up through woods and clearings to Hochkrimml, and back the same way"
+    },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "name": "Wirtsalm from Seestube",
+      "slug": "wirtsalm-seestube",
+      "gloss": "the “Bachlehrweg” trail from Seestube in the Hollersbach valley, in the Oberpinzgau, up through woods and open meadows to Wirtsalm, and back the same way"
+    },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "name": "Deindlhütte loop from Gritschen",
+      "slug": "deindlhutte-gritschen",
+      "gloss": "path 12, a loop from Gritschen through woods and clearings, past Mariä Heimsuchung and Deindlhütte (1,050 m), and back to the start"
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "name": "Hofalm-Runde from Lederstube",
+      "slug": "hofalm-runde-lederstube",
+      "gloss": "path 53, a loop from Lederstube through woods and open meadows, past Frasdorfer Hütte and Hofalm (970 m), and back to the start"
+    },
+    "pill-path-316-kellerjochhutte": {
+      "name": "Kellerjochhütte from Loassattel",
+      "slug": "kellerjochhutte-loassattel",
+      "gloss": "path 316 from Loassattel in the Tux Alps, above Schwaz, up over open pastures and slopes to Kellerjochhütte, and back the same way"
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "name": "Markbachjoch from Niederau",
+      "slug": "markbachjoch-niederau",
+      "gloss": "path 21 from Niederau in the Wildschönau, up through woods and open meadows, past Norderbergalm, to Markbachjoch, and back the same way"
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "name": "Marienbergjoch from Arzkasten",
+      "slug": "marienbergjoch-arzkasten",
+      "gloss": "path 813 from Arzkasten above Obsteig, on the Mieming plateau, up through woods and clearings, past Marienbergalm, to Marienbergjoch, and back the same way"
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "name": "Rossalm from Tschemernitzen",
+      "slug": "rossalm-tschemernitzen",
+      "gloss": "path 679 from Tschemernitzen in the Rosental, below the Karawanks, up through woods and clearings to Rossalm, and back the same way"
+    },
+    "umhausen-path-frischmannhuette-schartle": {
+      "name": "Schartle from Köfels",
+      "slug": "schartle-kofels",
+      "gloss": "the “Köfels – Frischmannhütte” trail from Köfels above Umhausen, in the Ötztal, up through woods and clearings to Schartle, and back the same way"
+    },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "name": "Glorerhütte from Lucknerhaus",
+      "slug": "glorerhutte-lucknerhaus",
+      "gloss": "path 714 from Lucknerhaus above Kals am Großglockner, up over open pastures and slopes to Glorerhütte, and back the same way"
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "name": "Oberer Krimmler Wasserfall from WasserWunderWelt",
+      "slug": "oberer-krimmler-wasserfall-wasserwunderwelt",
+      "gloss": "the “Krimmler Wasserfallweg” trail from WasserWunderWelt at Krimml, in the Oberpinzgau, up through the woods, past Rieman Kanzel (1,110 m) and Jung Kanzel (1,215 m), to Oberer Krimmler Wasserfall, and back the same way"
+    },
     "swiss-stechelberg-from-schilthornbahn": {
       "name": "Stechelberg from Schilthornbahn",
       "slug": "stechelberg-from-schilthornbahn",

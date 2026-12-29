@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-pierre-du-moelle-from-les-fers",
+  "distanceKm": 9.4,
+  "ascentM": 664,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1672
+    },
+    {
+      "km": 0.7,
+      "elev": 1840
+    },
+    {
+      "km": 1.5,
+      "elev": 1976
+    },
+    {
+      "km": 1.6,
+      "elev": 2013
+    },
+    {
+      "km": 2.2,
+      "elev": 1894
+    },
+    {
+      "km": 2.9,
+      "elev": 1833
+    },
+    {
+      "km": 3.6,
+      "elev": 1783
+    },
+    {
+      "km": 4.3,
+      "elev": 1706
+    },
+    {
+      "km": 4.7,
+      "elev": 1670
+    },
+    {
+      "km": 4.9,
+      "elev": 1673
+    },
+    {
+      "km": 5.6,
+      "elev": 1771
+    },
+    {
+      "km": 6.3,
+      "elev": 1826
+    },
+    {
+      "km": 7,
+      "elev": 1881
+    },
+    {
+      "km": 7.7,
+      "elev": 1998
+    },
+    {
+      "km": 8.5,
+      "elev": 1923
+    },
+    {
+      "km": 9.2,
+      "elev": 1720
+    },
+    {
+      "km": 9.4,
+      "elev": 1672
+    }
+  ]
+}
