@@ -79733,6 +79733,23 @@
       }
     },
     {
+      "id": "swiss-alpweg-from-grutschalp",
+      "approvedReviewId": "commons-swiss-alpweg-from-grutschalp-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpweg-from-grutschalp.jpg",
+        "heroImage": "images/trails/alpweg-from-grutschalp.jpg",
+        "imageAlt": "A small brown and cream train crossing a green clearing between tall conifers",
+        "imageCredit": "The mountain railway across the pastures near Grütschalp",
+        "imageCreditText": "The mountain railway across the pastures near Grütschalp by Jan Uyttebroeck",
+        "imageCreator": "Jan Uyttebroeck",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B.L.M._-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-altstafelruns-from-grund",
       "approvedReviewId": "commons-swiss-altstafelruns-from-grund-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79835,6 +79852,23 @@
       }
     },
     {
+      "id": "swiss-beatenberg-from-fischbalme",
+      "approvedReviewId": "commons-swiss-beatenberg-from-fischbalme-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/beatenberg-from-fischbalme.jpg",
+        "heroImage": "images/trails/beatenberg-from-fischbalme.jpg",
+        "imageAlt": "A blue-green lake below dark trees, with villages on the far shore and rows of mountains behind",
+        "imageCredit": "Lake Thun and the mountains, seen from the slope below Beatenberg",
+        "imageCreditText": "Lake Thun and the mountains, seen from the slope below Beatenberg by Jasper.tm",
+        "imageCreator": "Jasper.tm",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:LakeThunSwissAlps.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-bemont-from-bovernier",
       "approvedReviewId": "commons-swiss-bemont-from-bovernier-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79903,6 +79937,57 @@
       }
     },
     {
+      "id": "swiss-blaseflue-from-waldhausern",
+      "approvedReviewId": "commons-swiss-blaseflue-from-waldhausern-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/blaseflue-from-waldhausern.jpg",
+        "heroImage": "images/trails/blaseflue-from-waldhausern.jpg",
+        "imageAlt": "Green rolling hills with farm lanes, single tall trees and a cloudy yellow sky",
+        "imageCredit": "Hills and farms at Moosegg, near the walk",
+        "imageCreditText": "Hills and farms at Moosegg, near the walk by Simon Waelti",
+        "imageCreator": "Simon Waelti",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Moosegg_(Lauperswil)_(bySimonWaelti).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-bodeli-from-buetschli",
+      "approvedReviewId": "commons-swiss-bodeli-from-buetschli-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bodeli-from-buetschli.jpg",
+        "heroImage": "images/trails/bodeli-from-buetschli.jpg",
+        "imageAlt": "A wooden plank bridge with metal railings leading to a dark conifer wood",
+        "imageCredit": "The wooden bridge over the Emme at Bumbach, near the walk",
+        "imageCreditText": "The wooden bridge over the Emme at Bumbach, near the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Loipen-Br%C3%BCcke_%C3%BCber_die_Emme,_Bumbach_BE_20210922-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-bort-from-unterer-lauchbuhl",
+      "approvedReviewId": "commons-swiss-bort-from-unterer-lauchbuhl-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bort-from-unterer-lauchbuhl.jpg",
+        "heroImage": "images/trails/bort-from-unterer-lauchbuhl.jpg",
+        "imageAlt": "Wooden chalets on green meadows between tall conifers, below a long wooded mountain",
+        "imageCredit": "Meadows and wooden houses above Grindelwald, on the walk",
+        "imageCreditText": "Meadows and wooden houses above Grindelwald, on the walk by Oleg Yunakov",
+        "imageCreator": "Oleg Yunakov",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2025-08-22_-_Grindelwald_-_109.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-bortelhuetten-from-wintrigmatta",
       "approvedReviewId": "commons-swiss-bortelhuetten-from-wintrigmatta-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -79967,6 +80052,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpage_Essertse_4.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-chaibenloch-from-eschen",
+      "approvedReviewId": "commons-swiss-chaibenloch-from-eschen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chaibenloch-from-eschen.jpg",
+        "heroImage": "images/trails/chaibenloch-from-eschen.jpg",
+        "imageAlt": "A long grey rock face above a dark wood and a green meadow under a clear blue sky",
+        "imageCredit": "The Wageten above the Zwingwald, from the valley above Niederurnen, on the walk",
+        "imageCreditText": "The Wageten above the Zwingwald, from the valley above Niederurnen, on the walk by Uwe Häntsch",
+        "imageCreator": "Uwe Häntsch",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wageten_Zwingwald.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -80294,6 +80396,40 @@
       }
     },
     {
+      "id": "swiss-feli-from-rutiplotsch",
+      "approvedReviewId": "commons-swiss-feli-from-rutiplotsch-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/feli-from-rutiplotsch.jpg",
+        "heroImage": "images/trails/feli-from-rutiplotsch.jpg",
+        "imageAlt": "A long covered wooden bridge over a stony stream, between autumn trees",
+        "imageCredit": "The covered Rütiplötsch bridge over the Schwarzwasser, at the start",
+        "imageCreditText": "The covered Rütiplötsch bridge over the Schwarzwasser, at the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%BCtipl%C3%B6tschbr%C3%BCcke_%C3%BCber_das_Schwarzwasser,_R%C3%BCschegg_BE_20211015-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-floschwald-from-grutschalp",
+      "approvedReviewId": "commons-swiss-floschwald-from-grutschalp-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/floschwald-from-grutschalp.jpg",
+        "heroImage": "images/trails/floschwald-from-grutschalp.jpg",
+        "imageAlt": "A chain of high snow-covered peaks above dark wooded slopes, under a deep blue sky",
+        "imageCredit": "Snowy peaks across the Lauterbrunnen valley, seen from the Mürren terrace",
+        "imageCreditText": "Snowy peaks across the Lauterbrunnen valley, seen from the Mürren terrace by Borcho Stefanovski",
+        "imageCreator": "Borcho Stefanovski",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_from_M%C3%BCrren_-_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-giw-gibidum-lake-loop",
       "approvedReviewId": "commons-swiss-giw-gibidum-lake-loop-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -80362,6 +80498,23 @@
       }
     },
     {
+      "id": "swiss-grosse-scheidegg-from-unterer-lauchbuhl",
+      "approvedReviewId": "commons-swiss-grosse-scheidegg-from-unterer-lauchbuhl-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/grosse-scheidegg-from-unterer-lauchbuhl.jpg",
+        "heroImage": "images/trails/grosse-scheidegg-from-unterer-lauchbuhl.jpg",
+        "imageAlt": "A group of dark wooden huts on green pastures, with snowy peaks and low clouds behind",
+        "imageCredit": "Huts and pastures at Grosse Scheidegg, looking down the Grindelwald valley",
+        "imageCreditText": "Huts and pastures at Grosse Scheidegg, looking down the Grindelwald valley by Marketa Wranova",
+        "imageCreator": "Marketa Wranova",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grindelwald_cottages.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-gstaljini-from-gampel",
       "approvedReviewId": "commons-swiss-gstaljini-from-gampel-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -80392,6 +80545,40 @@
         "imageLicence": "CC BY-SA 2.5",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B%C3%A4chi_Kamm2006.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-guggershorn-from-riffenmatt",
+      "approvedReviewId": "commons-swiss-guggershorn-from-riffenmatt-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/guggershorn-from-riffenmatt.jpg",
+        "heroImage": "images/trails/guggershorn-from-riffenmatt.jpg",
+        "imageAlt": "A rocky viewpoint above dark conifers, with green hills and low fog beyond",
+        "imageCredit": "The view east from the Guggershorn in late November",
+        "imageCreditText": "The view east from the Guggershorn in late November by Patrick Kurmann",
+        "imageCreator": "Patrick Kurmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:GuggersthornOstpanorama.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-haaregg-from-wengernalp",
+      "approvedReviewId": "commons-swiss-haaregg-from-wengernalp-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haaregg-from-wengernalp.jpg",
+        "heroImage": "images/trails/haaregg-from-wengernalp.jpg",
+        "imageAlt": "Green alpine slopes with a small train, a wooden house and hazy mountains across the valley",
+        "imageCredit": "A path across the slopes of the Wengernalp, by the railway",
+        "imageCreditText": "A path across the slopes of the Wengernalp, by the railway by Andrew Bossi",
+        "imageCreator": "Andrew Bossi",
+        "imageLicence": "CC BY-SA 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:5268_-_Wengernalp_-_Wengernalpbahn.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -80430,6 +80617,23 @@
       }
     },
     {
+      "id": "swiss-hasli-from-rickenbach",
+      "approvedReviewId": "commons-swiss-hasli-from-rickenbach-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hasli-from-rickenbach.jpg",
+        "heroImage": "images/trails/hasli-from-rickenbach.jpg",
+        "imageAlt": "Green meadows with fruit trees, a wood behind and a pale rocky peak under grey clouds",
+        "imageCredit": "The Grosser Mythen above the meadows of Rickenbach, on the walk",
+        "imageCreditText": "The Grosser Mythen above the meadows of Rickenbach, on the walk by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Canton_de_Schwytz_-_panoramio_(135).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-hinter-saggberg-from-weiden",
       "approvedReviewId": "commons-swiss-hinter-saggberg-from-weiden-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -80447,6 +80651,23 @@
       }
     },
     {
+      "id": "swiss-horbuelpass-from-suftene",
+      "approvedReviewId": "commons-swiss-horbuelpass-from-suftene-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/horbuelpass-from-suftene.jpg",
+        "heroImage": "images/trails/horbuelpass-from-suftene.jpg",
+        "imageAlt": "A brown wooded ridge with a pale track in the foreground and a line of snowy peaks on the horizon",
+        "imageCredit": "The Bernese Alps from the Pfyffe, on the walk, in mid-November",
+        "imageCreditText": "The Bernese Alps from the Pfyffe, on the walk, in mid-November by Ulrich Schaefer",
+        "imageCreator": "Ulrich Schaefer",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pfyffe03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-huttenberge-from-walenguflen",
       "approvedReviewId": "commons-swiss-huttenberge-from-walenguflen-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -80460,6 +80681,57 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-jetzloch-from-nuen",
+      "approvedReviewId": "commons-swiss-jetzloch-from-nuen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/jetzloch-from-nuen.jpg",
+        "heroImage": "images/trails/jetzloch-from-nuen.jpg",
+        "imageAlt": "Steep green and golden mountain slopes with a thin waterfall, above a dark conifer wood",
+        "imageCredit": "The Mattbach waterfall high above the valley near Elm, by the walk",
+        "imageCreditText": "The Mattbach waterfall high above the valley near Elm, by the walk by PantaRhei",
+        "imageCreator": "PantaRhei",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mattbachfall_bei_Elm_GL_-_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-kemmeribodenbad-from-bodeli",
+      "approvedReviewId": "commons-swiss-kemmeribodenbad-from-bodeli-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kemmeribodenbad-from-bodeli.jpg",
+        "heroImage": "images/trails/kemmeribodenbad-from-bodeli.jpg",
+        "imageAlt": "A covered wooden bridge with a tall shingle roof beside a small stream, among green trees",
+        "imageCredit": "The covered Schwand bridge over the Emme at Bumbach, near the walk",
+        "imageCreditText": "The covered Schwand bridge over the Emme at Bumbach, near the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schwandbr%C3%BCcke_%C3%BCber_die_Emme,_Bumbach_BE_20210922-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-kleine-scheidegg-from-wengernalp",
+      "approvedReviewId": "commons-swiss-kleine-scheidegg-from-wengernalp-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kleine-scheidegg-from-wengernalp.jpg",
+        "heroImage": "images/trails/kleine-scheidegg-from-wengernalp.jpg",
+        "imageAlt": "A gravel track over brown autumn grass, with a huge snow-covered mountain wall behind",
+        "imageCredit": "The track near Kleine Scheidegg below the snowy mountain walls",
+        "imageCreditText": "The track near Kleine Scheidegg below the snowy mountain walls by Patrick Nouhailler's…",
+        "imageCreator": "Patrick Nouhailler's…",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%A9gion_De_Jungfrau_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(49).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -80736,6 +81008,23 @@
       }
     },
     {
+      "id": "swiss-lauchera-gratli-from-schynige-platte",
+      "approvedReviewId": "commons-swiss-lauchera-gratli-from-schynige-platte-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lauchera-gratli-from-schynige-platte.jpg",
+        "heroImage": "images/trails/lauchera-gratli-from-schynige-platte.jpg",
+        "imageAlt": "Green alpine slopes with a few huts and paths, below dark pointed peaks and clouds",
+        "imageCredit": "Alpine pastures below the Laucherhorn, seen from the Schynige Platte",
+        "imageCreditText": "Alpine pastures below the Laucherhorn, seen from the Schynige Platte by Andrew Bossi",
+        "imageCreator": "Andrew Bossi",
+        "imageLicence": "CC BY-SA 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:5677_-_Schynige_Platte_-_Laucherhorn.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-le-chateau-from-lac-des-toules",
       "approvedReviewId": "commons-swiss-le-chateau-from-lac-des-toules-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -80906,6 +81195,40 @@
       }
     },
     {
+      "id": "swiss-lochegg-from-matt-schwandital",
+      "approvedReviewId": "commons-swiss-lochegg-from-matt-schwandital-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lochegg-from-matt-schwandital.jpg",
+        "heroImage": "images/trails/lochegg-from-matt-schwandital.jpg",
+        "imageAlt": "A dark wooden cross among pale rocks, with a high mountain ridge behind under a blue sky",
+        "imageCredit": "The summit cross on the Wageten, above the walk, with the Rautispitz beyond",
+        "imageCreditText": "The summit cross on the Wageten, above the walk, with the Rautispitz beyond by Uwe Häntsch",
+        "imageCreator": "Uwe Häntsch",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wageten_Gipfelkreuz.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-marchtliplanggen-from-nuen",
+      "approvedReviewId": "commons-swiss-marchtliplanggen-from-nuen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marchtliplanggen-from-nuen.jpg",
+        "heroImage": "images/trails/marchtliplanggen-from-nuen.jpg",
+        "imageAlt": "A thin waterfall down a steep wooded mountainside above a bright green meadow",
+        "imageCredit": "The Lauben waterfalls near Elm, across from the walk",
+        "imageCreditText": "The Lauben waterfalls near Elm, across from the walk by PantaRhei",
+        "imageCreator": "PantaRhei",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Laubenf%C3%A4lle_bei_Eim_GL.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-marecot-from-van-d-en-bas",
       "approvedReviewId": "commons-swiss-marecot-from-van-d-en-bas-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -80974,6 +81297,23 @@
       }
     },
     {
+      "id": "swiss-niesen-from-schwandegg",
+      "approvedReviewId": "commons-swiss-niesen-from-schwandegg-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/niesen-from-schwandegg.jpg",
+        "heroImage": "images/trails/niesen-from-schwandegg.jpg",
+        "imageAlt": "A long blue lake far below, with green shores and rows of mountains to the horizon",
+        "imageCredit": "The view from the Niesen over Lake Thun towards Interlaken",
+        "imageCreditText": "The view from the Niesen over Lake Thun towards Interlaken by Adrian Michael",
+        "imageCreator": "Adrian Michael",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niesen_nach_Interlaken.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-ober-murtschen-from-merlen",
       "approvedReviewId": "commons-swiss-ober-murtschen-from-merlen-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -81025,6 +81365,23 @@
       }
     },
     {
+      "id": "swiss-obstaldenegg-from-hasle",
+      "approvedReviewId": "commons-swiss-obstaldenegg-from-hasle-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/obstaldenegg-from-hasle.jpg",
+        "heroImage": "images/trails/obstaldenegg-from-hasle.jpg",
+        "imageAlt": "A long covered wooden bridge with a shingle roof over a calm river, below green fields and a wooded hill",
+        "imageCredit": "The covered bridge over the Kleine Emme at Hasle, near the start",
+        "imageCreditText": "The covered bridge over the Kleine Emme at Hasle, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grabenbr%C3%BCcke_Kleine_Emme_Hasle_LU_20170330-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-obstock-from-facht",
       "approvedReviewId": "commons-swiss-obstock-from-facht-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -81038,6 +81395,23 @@
         "imageLicence": "CC BY-SA 1.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:N%C3%A4fels_Oktober_2021.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-obstock-from-filzbach",
+      "approvedReviewId": "commons-swiss-obstock-from-filzbach-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/obstock-from-filzbach.jpg",
+        "heroImage": "images/trails/obstock-from-filzbach.jpg",
+        "imageAlt": "A turquoise lake below green terraces, cliffs and a long mountain, with woods in front",
+        "imageCredit": "The Walensee and the slopes of Amden, seen from Filzbach near the start",
+        "imageCreditText": "The Walensee and the slopes of Amden, seen from Filzbach near the start by Friedrich Böhringer",
+        "imageCreator": "Friedrich Böhringer",
+        "imageLicence": "CC BY-SA 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:AmdenWalensee1.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81161,6 +81535,23 @@
       }
     },
     {
+      "id": "swiss-pufel-from-wilerallmi",
+      "approvedReviewId": "commons-swiss-pufel-from-wilerallmi-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pufel-from-wilerallmi.jpg",
+        "heroImage": "images/trails/pufel-from-wilerallmi.jpg",
+        "imageAlt": "A long green valley between two walls of cliffs, with scattered conifers and huts far below",
+        "imageCredit": "The Justistal seen from above",
+        "imageCreditText": "The Justistal seen from above by Deborah Cordwell",
+        "imageCreator": "Deborah Cordwell",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Justistal_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-quin-from-cabane-brunet",
       "approvedReviewId": "commons-swiss-quin-from-cabane-brunet-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -81178,6 +81569,23 @@
       }
     },
     {
+      "id": "swiss-riedstettwald-from-schwandbachbrucke",
+      "approvedReviewId": "commons-swiss-riedstettwald-from-schwandbachbrucke-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/riedstettwald-from-schwandbachbrucke.jpg",
+        "heroImage": "images/trails/riedstettwald-from-schwandbachbrucke.jpg",
+        "imageAlt": "A slim curved grey concrete bridge on thin arches over a wooded ravine",
+        "imageCredit": "The Schwandbach bridge of 1933, at the start of the walk",
+        "imageCreditText": "The Schwandbach bridge of 1933, at the start of the walk by Хрюша",
+        "imageCreator": "Хрюша",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schwandbachbruecke_02_11.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-riom-from-lai-barnagn",
       "approvedReviewId": "commons-swiss-riom-from-lai-barnagn-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -81191,6 +81599,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riom_Br%C3%BCcke_%C3%BCber_die_Julia,_Savognin_GR_20190828-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-rolleren-from-mulenen",
+      "approvedReviewId": "commons-swiss-rolleren-from-mulenen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/rolleren-from-mulenen.jpg",
+        "heroImage": "images/trails/rolleren-from-mulenen.jpg",
+        "imageAlt": "A metal truss bridge over a fast grey-green river, with woods behind",
+        "imageCredit": "The bridge over the Kander at Mülenen, near the start",
+        "imageCreditText": "The bridge over the Kander at Mülenen, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:M%C3%BClenen-Br%C3%BCcke_%C3%BCber_die_Kander,_M%C3%BClenen_BE_20220718-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-safierberg-from-turrahus",
+      "approvedReviewId": "commons-swiss-safierberg-from-turrahus-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/safierberg-from-turrahus.jpg",
+        "heroImage": "images/trails/safierberg-from-turrahus.jpg",
+        "imageAlt": "A clear mountain stream winding through green slopes, with steep grey mountains and low clouds behind",
+        "imageCredit": "The Rabiusa at Thalkirch, near the start of the walk",
+        "imageCreditText": "The Rabiusa at Thalkirch, near the start of the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Auengebiet_Rabiusa_Engi,_Thalkirch_GR_20190814-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81263,6 +81705,23 @@
       }
     },
     {
+      "id": "swiss-saxetwald-from-ried",
+      "approvedReviewId": "commons-swiss-saxetwald-from-ried-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saxetwald-from-ried.jpg",
+        "heroImage": "images/trails/saxetwald-from-ried.jpg",
+        "imageAlt": "A covered wooden bridge with a red-brown roof over a rocky stream",
+        "imageCredit": "The covered bridge over the Saxetbach at Wilderswil, below the start",
+        "imageCreditText": "The covered bridge over the Saxetbach at Wilderswil, below the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Saxetenbr%C3%BCcke_%C3%BCber_den_Saxetbach,_Wilderswil_BE_20220723-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-schonboden-from-davos-wiesen",
       "approvedReviewId": "commons-swiss-schonboden-from-davos-wiesen-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -81276,6 +81735,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wiesener_Viadukt_nordost.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-schwadrei-from-oberwil-im-simmental",
+      "approvedReviewId": "commons-swiss-schwadrei-from-oberwil-im-simmental-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schwadrei-from-oberwil-im-simmental.jpg",
+        "heroImage": "images/trails/schwadrei-from-oberwil-im-simmental.jpg",
+        "imageAlt": "A grey covered wooden bridge with a shingle roof over a river, with green trees behind",
+        "imageCredit": "The covered Tächen bridge over the Simme at Oberwil",
+        "imageCreditText": "The covered Tächen bridge over the Simme at Oberwil by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:T%C3%A4chenbr%C3%BCcke_%C3%BCber_die_Simme,_Oberwil_im_Simmental_BE_20220604-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81365,6 +81841,91 @@
       }
     },
     {
+      "id": "swiss-stechelberg-from-schilthornbahn",
+      "approvedReviewId": "commons-swiss-stechelberg-from-schilthornbahn-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/stechelberg-from-schilthornbahn.jpg",
+        "heroImage": "images/trails/stechelberg-from-schilthornbahn.jpg",
+        "imageAlt": "A low bridge with metal railings over a milky mountain river, with a dark wooden barn and steep rocky slopes behind",
+        "imageCredit": "The Matte bridge over the Weisse Lütschine at Stechelberg, by the walk",
+        "imageCreditText": "The Matte bridge over the Weisse Lütschine at Stechelberg, by the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Matte-Br%C3%BCcke_%C3%BCber_die_Weisse_L%C3%BCtschine,_Stechelberg_BE_20240715-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-steinboden-from-schwandi",
+      "approvedReviewId": "commons-swiss-steinboden-from-schwandi-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/steinboden-from-schwandi.jpg",
+        "heroImage": "images/trails/steinboden-from-schwandi.jpg",
+        "imageAlt": "A narrow wooden footbridge over a stream towards green meadows, with wooded slopes behind",
+        "imageCredit": "The Äschen footbridge over the Sernf near Elm, close to the start",
+        "imageCreditText": "The Äschen footbridge over the Sernf near Elm, close to the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aeschen-Steg_%C3%BCber_den_Sernf,_Elm_GL_20230911-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-stopfweidleni-from-reudlenbrucke",
+      "approvedReviewId": "commons-swiss-stopfweidleni-from-reudlenbrucke-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/stopfweidleni-from-reudlenbrucke.jpg",
+        "heroImage": "images/trails/stopfweidleni-from-reudlenbrucke.jpg",
+        "imageAlt": "An old covered wooden bridge with a dark open entrance, under a clear blue sky",
+        "imageCredit": "The covered Reudlen bridge over the Kander, near the start",
+        "imageCreditText": "The covered Reudlen bridge over the Kander, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Reudlenbr%C3%BCcke_%C3%BCber_die_Kander,_Reichenbach_im_Kandertal_BE_20220718-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-stueffistein-from-niesen-kulm",
+      "approvedReviewId": "commons-swiss-stueffistein-from-niesen-kulm-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/stueffistein-from-niesen-kulm.jpg",
+        "heroImage": "images/trails/stueffistein-from-niesen-kulm.jpg",
+        "imageAlt": "Dry yellow grass and patches of snow on a mountain top, with a sea of white cloud below",
+        "imageCredit": "A sea of fog below the Niesen, with the Stockhorn in the distance",
+        "imageCreditText": "A sea of fog below the Niesen, with the Stockhorn in the distance by SmnBtschr",
+        "imageCreator": "SmnBtschr",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niesen_view_of_Stockhorn.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-taanwald-from-tavel-monument",
+      "approvedReviewId": "commons-swiss-taanwald-from-tavel-monument-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/taanwald-from-tavel-monument.jpg",
+        "heroImage": "images/trails/taanwald-from-tavel-monument.jpg",
+        "imageAlt": "Rolling yellow-brown meadows with a few trees on the skyline under a pale sky",
+        "imageCredit": "Dry meadows on the Längenberg in August 2026, near the walk",
+        "imageCreditText": "Dry meadows on the Längenberg in August 2026, near the walk by Hadi",
+        "imageCreator": "Hadi",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B%C3%BCtschelegg_-_Trockenheit_2026.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-tewaldji-from-saas-grund",
       "approvedReviewId": "commons-swiss-tewaldji-from-saas-grund-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -81416,6 +81977,40 @@
       }
     },
     {
+      "id": "swiss-ueblenberg-from-frutigen",
+      "approvedReviewId": "commons-swiss-ueblenberg-from-frutigen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ueblenberg-from-frutigen.jpg",
+        "heroImage": "images/trails/ueblenberg-from-frutigen.jpg",
+        "imageAlt": "A large house on a meadow, with a wooded hill and brown mountain slopes behind",
+        "imageCredit": "Frutigen and its mountains in November, near the start",
+        "imageCreditText": "Frutigen and its mountains in November, near the start by Abaddon1337",
+        "imageCreator": "Abaddon1337",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frutigen_Dorf.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-unteres-bortli-from-kies",
+      "approvedReviewId": "commons-swiss-unteres-bortli-from-kies-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/unteres-bortli-from-kies.jpg",
+        "heroImage": "images/trails/unteres-bortli-from-kies.jpg",
+        "imageAlt": "A deep blue mountain lake ringed by conifers, with a mountain range beyond",
+        "imageCredit": "The Garichti reservoir at Mettmen, near the turning point",
+        "imageCreditText": "The Garichti reservoir at Mettmen, near the turning point by Picasalab",
+        "imageCreator": "Picasalab",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stausee_Garichti_Glarus_S%C3%BCd.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-varneralp-from-colombire",
       "approvedReviewId": "commons-swiss-varneralp-from-colombire-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -81463,6 +82058,57 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_d'Herens_with_Evolene_and_Dent_Blanche_4357m_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-vordere-girsgrat-from-dieboldswil",
+      "approvedReviewId": "commons-swiss-vordere-girsgrat-from-dieboldswil-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vordere-girsgrat-from-dieboldswil.jpg",
+        "heroImage": "images/trails/vordere-girsgrat-from-dieboldswil.jpg",
+        "imageAlt": "A meadow of yellow flowers sloping to green hills with farms and woods",
+        "imageCredit": "Flower meadows at Vorder Girsgrat, near the turning point",
+        "imageCreditText": "Flower meadows at Vorder Girsgrat, near the turning point by Hanspeter Dolder",
+        "imageCreator": "Hanspeter Dolder",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vorder_Girsgrat,_Eggiwil.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-wachthubel-from-schangnau",
+      "approvedReviewId": "commons-swiss-wachthubel-from-schangnau-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wachthubel-from-schangnau.jpg",
+        "heroImage": "images/trails/wachthubel-from-schangnau.jpg",
+        "imageAlt": "A long steep grey rock mountain with bands of snow above dark woods",
+        "imageCredit": "The rock walls of the Hohgant, seen from the Schangnau side",
+        "imageCreditText": "The rock walls of the Hohgant, seen from the Schangnau side by René Edward Knupfer-Müller",
+        "imageCreator": "René Edward Knupfer-Müller",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hohgant-Nordwand_(Emmentalflanke),_%C3%B6stliches_Ende.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-wanigrat-from-matt-schwandital",
+      "approvedReviewId": "commons-swiss-wanigrat-from-matt-schwandital-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wanigrat-from-matt-schwandital.jpg",
+        "heroImage": "images/trails/wanigrat-from-matt-schwandital.jpg",
+        "imageAlt": "A pale limestone tower above green slopes and woods, with a wide plain in the distance",
+        "imageCredit": "The Brüggler seen from the ridge between the Wänifurggel and the Wageten, by the walk",
+        "imageCreditText": "The Brüggler seen from the ridge between the Wänifurggel and the Wageten, by the walk by Uwe Häntsch",
+        "imageCreator": "Uwe Häntsch",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCggler_Ost.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -90366,652 +91012,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Zuglio,_veduta_dalla_Pieve_di_San_Pietro_in_Carnia.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-alpweg-from-grutschalp",
-      "approvedReviewId": "commons-swiss-alpweg-from-grutschalp-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/alpweg-from-grutschalp.jpg",
-        "heroImage": "images/trails/alpweg-from-grutschalp.jpg",
-        "imageAlt": "A small brown and cream train crossing a green clearing between tall conifers",
-        "imageCredit": "The mountain railway across the pastures near Grütschalp",
-        "imageCreditText": "The mountain railway across the pastures near Grütschalp by Jan Uyttebroeck",
-        "imageCreator": "Jan Uyttebroeck",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B.L.M._-_panoramio.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-beatenberg-from-fischbalme",
-      "approvedReviewId": "commons-swiss-beatenberg-from-fischbalme-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/beatenberg-from-fischbalme.jpg",
-        "heroImage": "images/trails/beatenberg-from-fischbalme.jpg",
-        "imageAlt": "A blue-green lake below dark trees, with villages on the far shore and rows of mountains behind",
-        "imageCredit": "Lake Thun and the mountains, seen from the slope below Beatenberg",
-        "imageCreditText": "Lake Thun and the mountains, seen from the slope below Beatenberg by Jasper.tm",
-        "imageCreator": "Jasper.tm",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:LakeThunSwissAlps.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-blaseflue-from-waldhausern",
-      "approvedReviewId": "commons-swiss-blaseflue-from-waldhausern-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/blaseflue-from-waldhausern.jpg",
-        "heroImage": "images/trails/blaseflue-from-waldhausern.jpg",
-        "imageAlt": "Green rolling hills with farm lanes, single tall trees and a cloudy yellow sky",
-        "imageCredit": "Hills and farms at Moosegg, near the walk",
-        "imageCreditText": "Hills and farms at Moosegg, near the walk by Simon Waelti",
-        "imageCreator": "Simon Waelti",
-        "imageLicence": "CC0",
-        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Moosegg_(Lauperswil)_(bySimonWaelti).jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-bodeli-from-buetschli",
-      "approvedReviewId": "commons-swiss-bodeli-from-buetschli-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/bodeli-from-buetschli.jpg",
-        "heroImage": "images/trails/bodeli-from-buetschli.jpg",
-        "imageAlt": "A wooden plank bridge with metal railings leading to a dark conifer wood",
-        "imageCredit": "The wooden bridge over the Emme at Bumbach, near the walk",
-        "imageCreditText": "The wooden bridge over the Emme at Bumbach, near the walk by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Loipen-Br%C3%BCcke_%C3%BCber_die_Emme,_Bumbach_BE_20210922-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-bort-from-unterer-lauchbuhl",
-      "approvedReviewId": "commons-swiss-bort-from-unterer-lauchbuhl-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/bort-from-unterer-lauchbuhl.jpg",
-        "heroImage": "images/trails/bort-from-unterer-lauchbuhl.jpg",
-        "imageAlt": "Wooden chalets on green meadows between tall conifers, below a long wooded mountain",
-        "imageCredit": "Meadows and wooden houses above Grindelwald, on the walk",
-        "imageCreditText": "Meadows and wooden houses above Grindelwald, on the walk by Oleg Yunakov",
-        "imageCreator": "Oleg Yunakov",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2025-08-22_-_Grindelwald_-_109.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-chaibenloch-from-eschen",
-      "approvedReviewId": "commons-swiss-chaibenloch-from-eschen-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/chaibenloch-from-eschen.jpg",
-        "heroImage": "images/trails/chaibenloch-from-eschen.jpg",
-        "imageAlt": "A long grey rock face above a dark wood and a green meadow under a clear blue sky",
-        "imageCredit": "The Wageten above the Zwingwald, from the valley above Niederurnen, on the walk",
-        "imageCreditText": "The Wageten above the Zwingwald, from the valley above Niederurnen, on the walk by Uwe Häntsch",
-        "imageCreator": "Uwe Häntsch",
-        "imageLicence": "CC BY-SA 2.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wageten_Zwingwald.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-feli-from-rutiplotsch",
-      "approvedReviewId": "commons-swiss-feli-from-rutiplotsch-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/feli-from-rutiplotsch.jpg",
-        "heroImage": "images/trails/feli-from-rutiplotsch.jpg",
-        "imageAlt": "A long covered wooden bridge over a stony stream, between autumn trees",
-        "imageCredit": "The covered Rütiplötsch bridge over the Schwarzwasser, at the start",
-        "imageCreditText": "The covered Rütiplötsch bridge over the Schwarzwasser, at the start by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%BCtipl%C3%B6tschbr%C3%BCcke_%C3%BCber_das_Schwarzwasser,_R%C3%BCschegg_BE_20211015-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-floschwald-from-grutschalp",
-      "approvedReviewId": "commons-swiss-floschwald-from-grutschalp-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/floschwald-from-grutschalp.jpg",
-        "heroImage": "images/trails/floschwald-from-grutschalp.jpg",
-        "imageAlt": "A chain of high snow-covered peaks above dark wooded slopes, under a deep blue sky",
-        "imageCredit": "Snowy peaks across the Lauterbrunnen valley, seen from the Mürren terrace",
-        "imageCreditText": "Snowy peaks across the Lauterbrunnen valley, seen from the Mürren terrace by Borcho Stefanovski",
-        "imageCreator": "Borcho Stefanovski",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_from_M%C3%BCrren_-_2.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-grosse-scheidegg-from-unterer-lauchbuhl",
-      "approvedReviewId": "commons-swiss-grosse-scheidegg-from-unterer-lauchbuhl-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/grosse-scheidegg-from-unterer-lauchbuhl.jpg",
-        "heroImage": "images/trails/grosse-scheidegg-from-unterer-lauchbuhl.jpg",
-        "imageAlt": "A group of dark wooden huts on green pastures, with snowy peaks and low clouds behind",
-        "imageCredit": "Huts and pastures at Grosse Scheidegg, looking down the Grindelwald valley",
-        "imageCreditText": "Huts and pastures at Grosse Scheidegg, looking down the Grindelwald valley by Marketa Wranova",
-        "imageCreator": "Marketa Wranova",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grindelwald_cottages.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-guggershorn-from-riffenmatt",
-      "approvedReviewId": "commons-swiss-guggershorn-from-riffenmatt-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/guggershorn-from-riffenmatt.jpg",
-        "heroImage": "images/trails/guggershorn-from-riffenmatt.jpg",
-        "imageAlt": "A rocky viewpoint above dark conifers, with green hills and low fog beyond",
-        "imageCredit": "The view east from the Guggershorn in late November",
-        "imageCreditText": "The view east from the Guggershorn in late November by Patrick Kurmann",
-        "imageCreator": "Patrick Kurmann",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:GuggersthornOstpanorama.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-haaregg-from-wengernalp",
-      "approvedReviewId": "commons-swiss-haaregg-from-wengernalp-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/haaregg-from-wengernalp.jpg",
-        "heroImage": "images/trails/haaregg-from-wengernalp.jpg",
-        "imageAlt": "Green alpine slopes with a small train, a wooden house and hazy mountains across the valley",
-        "imageCredit": "A path across the slopes of the Wengernalp, by the railway",
-        "imageCreditText": "A path across the slopes of the Wengernalp, by the railway by Andrew Bossi",
-        "imageCreator": "Andrew Bossi",
-        "imageLicence": "CC BY-SA 2.5",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:5268_-_Wengernalp_-_Wengernalpbahn.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-hasli-from-rickenbach",
-      "approvedReviewId": "commons-swiss-hasli-from-rickenbach-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/hasli-from-rickenbach.jpg",
-        "heroImage": "images/trails/hasli-from-rickenbach.jpg",
-        "imageAlt": "Green meadows with fruit trees, a wood behind and a pale rocky peak under grey clouds",
-        "imageCredit": "The Grosser Mythen above the meadows of Rickenbach, on the walk",
-        "imageCreditText": "The Grosser Mythen above the meadows of Rickenbach, on the walk by Patrick Nouhailler",
-        "imageCreator": "Patrick Nouhailler",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Canton_de_Schwytz_-_panoramio_(135).jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-horbuelpass-from-suftene",
-      "approvedReviewId": "commons-swiss-horbuelpass-from-suftene-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/horbuelpass-from-suftene.jpg",
-        "heroImage": "images/trails/horbuelpass-from-suftene.jpg",
-        "imageAlt": "A brown wooded ridge with a pale track in the foreground and a line of snowy peaks on the horizon",
-        "imageCredit": "The Bernese Alps from the Pfyffe, on the walk, in mid-November",
-        "imageCreditText": "The Bernese Alps from the Pfyffe, on the walk, in mid-November by Ulrich Schaefer",
-        "imageCreator": "Ulrich Schaefer",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pfyffe03.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-jetzloch-from-nuen",
-      "approvedReviewId": "commons-swiss-jetzloch-from-nuen-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/jetzloch-from-nuen.jpg",
-        "heroImage": "images/trails/jetzloch-from-nuen.jpg",
-        "imageAlt": "Steep green and golden mountain slopes with a thin waterfall, above a dark conifer wood",
-        "imageCredit": "The Mattbach waterfall high above the valley near Elm, by the walk",
-        "imageCreditText": "The Mattbach waterfall high above the valley near Elm, by the walk by PantaRhei",
-        "imageCreator": "PantaRhei",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mattbachfall_bei_Elm_GL_-_1.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-kemmeribodenbad-from-bodeli",
-      "approvedReviewId": "commons-swiss-kemmeribodenbad-from-bodeli-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/kemmeribodenbad-from-bodeli.jpg",
-        "heroImage": "images/trails/kemmeribodenbad-from-bodeli.jpg",
-        "imageAlt": "A covered wooden bridge with a tall shingle roof beside a small stream, among green trees",
-        "imageCredit": "The covered Schwand bridge over the Emme at Bumbach, near the walk",
-        "imageCreditText": "The covered Schwand bridge over the Emme at Bumbach, near the walk by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schwandbr%C3%BCcke_%C3%BCber_die_Emme,_Bumbach_BE_20210922-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-kleine-scheidegg-from-wengernalp",
-      "approvedReviewId": "commons-swiss-kleine-scheidegg-from-wengernalp-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/kleine-scheidegg-from-wengernalp.jpg",
-        "heroImage": "images/trails/kleine-scheidegg-from-wengernalp.jpg",
-        "imageAlt": "A gravel track over brown autumn grass, with a huge snow-covered mountain wall behind",
-        "imageCredit": "The track near Kleine Scheidegg below the snowy mountain walls",
-        "imageCreditText": "The track near Kleine Scheidegg below the snowy mountain walls by Patrick Nouhailler's…",
-        "imageCreator": "Patrick Nouhailler's…",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%A9gion_De_Jungfrau_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(49).jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-lauchera-gratli-from-schynige-platte",
-      "approvedReviewId": "commons-swiss-lauchera-gratli-from-schynige-platte-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lauchera-gratli-from-schynige-platte.jpg",
-        "heroImage": "images/trails/lauchera-gratli-from-schynige-platte.jpg",
-        "imageAlt": "Green alpine slopes with a few huts and paths, below dark pointed peaks and clouds",
-        "imageCredit": "Alpine pastures below the Laucherhorn, seen from the Schynige Platte",
-        "imageCreditText": "Alpine pastures below the Laucherhorn, seen from the Schynige Platte by Andrew Bossi",
-        "imageCreator": "Andrew Bossi",
-        "imageLicence": "CC BY-SA 2.5",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:5677_-_Schynige_Platte_-_Laucherhorn.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-lochegg-from-matt-schwandital",
-      "approvedReviewId": "commons-swiss-lochegg-from-matt-schwandital-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lochegg-from-matt-schwandital.jpg",
-        "heroImage": "images/trails/lochegg-from-matt-schwandital.jpg",
-        "imageAlt": "A dark wooden cross among pale rocks, with a high mountain ridge behind under a blue sky",
-        "imageCredit": "The summit cross on the Wageten, above the walk, with the Rautispitz beyond",
-        "imageCreditText": "The summit cross on the Wageten, above the walk, with the Rautispitz beyond by Uwe Häntsch",
-        "imageCreator": "Uwe Häntsch",
-        "imageLicence": "CC BY-SA 2.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wageten_Gipfelkreuz.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-marchtliplanggen-from-nuen",
-      "approvedReviewId": "commons-swiss-marchtliplanggen-from-nuen-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/marchtliplanggen-from-nuen.jpg",
-        "heroImage": "images/trails/marchtliplanggen-from-nuen.jpg",
-        "imageAlt": "A thin waterfall down a steep wooded mountainside above a bright green meadow",
-        "imageCredit": "The Lauben waterfalls near Elm, across from the walk",
-        "imageCreditText": "The Lauben waterfalls near Elm, across from the walk by PantaRhei",
-        "imageCreator": "PantaRhei",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Laubenf%C3%A4lle_bei_Eim_GL.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-niesen-from-schwandegg",
-      "approvedReviewId": "commons-swiss-niesen-from-schwandegg-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/niesen-from-schwandegg.jpg",
-        "heroImage": "images/trails/niesen-from-schwandegg.jpg",
-        "imageAlt": "A long blue lake far below, with green shores and rows of mountains to the horizon",
-        "imageCredit": "The view from the Niesen over Lake Thun towards Interlaken",
-        "imageCreditText": "The view from the Niesen over Lake Thun towards Interlaken by Adrian Michael",
-        "imageCreator": "Adrian Michael",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niesen_nach_Interlaken.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-obstaldenegg-from-hasle",
-      "approvedReviewId": "commons-swiss-obstaldenegg-from-hasle-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/obstaldenegg-from-hasle.jpg",
-        "heroImage": "images/trails/obstaldenegg-from-hasle.jpg",
-        "imageAlt": "A long covered wooden bridge with a shingle roof over a calm river, below green fields and a wooded hill",
-        "imageCredit": "The covered bridge over the Kleine Emme at Hasle, near the start",
-        "imageCreditText": "The covered bridge over the Kleine Emme at Hasle, near the start by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grabenbr%C3%BCcke_Kleine_Emme_Hasle_LU_20170330-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-obstock-from-filzbach",
-      "approvedReviewId": "commons-swiss-obstock-from-filzbach-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/obstock-from-filzbach.jpg",
-        "heroImage": "images/trails/obstock-from-filzbach.jpg",
-        "imageAlt": "A turquoise lake below green terraces, cliffs and a long mountain, with woods in front",
-        "imageCredit": "The Walensee and the slopes of Amden, seen from Filzbach near the start",
-        "imageCreditText": "The Walensee and the slopes of Amden, seen from Filzbach near the start by Friedrich Böhringer",
-        "imageCreator": "Friedrich Böhringer",
-        "imageLicence": "CC BY-SA 2.5",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:AmdenWalensee1.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-pufel-from-wilerallmi",
-      "approvedReviewId": "commons-swiss-pufel-from-wilerallmi-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/pufel-from-wilerallmi.jpg",
-        "heroImage": "images/trails/pufel-from-wilerallmi.jpg",
-        "imageAlt": "A long green valley between two walls of cliffs, with scattered conifers and huts far below",
-        "imageCredit": "The Justistal seen from above",
-        "imageCreditText": "The Justistal seen from above by Deborah Cordwell",
-        "imageCreator": "Deborah Cordwell",
-        "imageLicence": "CC BY 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Justistal_-_panoramio.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-riedstettwald-from-schwandbachbrucke",
-      "approvedReviewId": "commons-swiss-riedstettwald-from-schwandbachbrucke-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/riedstettwald-from-schwandbachbrucke.jpg",
-        "heroImage": "images/trails/riedstettwald-from-schwandbachbrucke.jpg",
-        "imageAlt": "A slim curved grey concrete bridge on thin arches over a wooded ravine",
-        "imageCredit": "The Schwandbach bridge of 1933, at the start of the walk",
-        "imageCreditText": "The Schwandbach bridge of 1933, at the start of the walk by Хрюша",
-        "imageCreator": "Хрюша",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schwandbachbruecke_02_11.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-rolleren-from-mulenen",
-      "approvedReviewId": "commons-swiss-rolleren-from-mulenen-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/rolleren-from-mulenen.jpg",
-        "heroImage": "images/trails/rolleren-from-mulenen.jpg",
-        "imageAlt": "A metal truss bridge over a fast grey-green river, with woods behind",
-        "imageCredit": "The bridge over the Kander at Mülenen, near the start",
-        "imageCreditText": "The bridge over the Kander at Mülenen, near the start by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:M%C3%BClenen-Br%C3%BCcke_%C3%BCber_die_Kander,_M%C3%BClenen_BE_20220718-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-safierberg-from-turrahus",
-      "approvedReviewId": "commons-swiss-safierberg-from-turrahus-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/safierberg-from-turrahus.jpg",
-        "heroImage": "images/trails/safierberg-from-turrahus.jpg",
-        "imageAlt": "A clear mountain stream winding through green slopes, with steep grey mountains and low clouds behind",
-        "imageCredit": "The Rabiusa at Thalkirch, near the start of the walk",
-        "imageCreditText": "The Rabiusa at Thalkirch, near the start of the walk by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Auengebiet_Rabiusa_Engi,_Thalkirch_GR_20190814-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-saxetwald-from-ried",
-      "approvedReviewId": "commons-swiss-saxetwald-from-ried-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/saxetwald-from-ried.jpg",
-        "heroImage": "images/trails/saxetwald-from-ried.jpg",
-        "imageAlt": "A covered wooden bridge with a red-brown roof over a rocky stream",
-        "imageCredit": "The covered bridge over the Saxetbach at Wilderswil, below the start",
-        "imageCreditText": "The covered bridge over the Saxetbach at Wilderswil, below the start by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Saxetenbr%C3%BCcke_%C3%BCber_den_Saxetbach,_Wilderswil_BE_20220723-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-schwadrei-from-oberwil-im-simmental",
-      "approvedReviewId": "commons-swiss-schwadrei-from-oberwil-im-simmental-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/schwadrei-from-oberwil-im-simmental.jpg",
-        "heroImage": "images/trails/schwadrei-from-oberwil-im-simmental.jpg",
-        "imageAlt": "A grey covered wooden bridge with a shingle roof over a river, with green trees behind",
-        "imageCredit": "The covered Tächen bridge over the Simme at Oberwil",
-        "imageCreditText": "The covered Tächen bridge over the Simme at Oberwil by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:T%C3%A4chenbr%C3%BCcke_%C3%BCber_die_Simme,_Oberwil_im_Simmental_BE_20220604-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-stechelberg-from-schilthornbahn",
-      "approvedReviewId": "commons-swiss-stechelberg-from-schilthornbahn-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/stechelberg-from-schilthornbahn.jpg",
-        "heroImage": "images/trails/stechelberg-from-schilthornbahn.jpg",
-        "imageAlt": "A low bridge with metal railings over a milky mountain river, with a dark wooden barn and steep rocky slopes behind",
-        "imageCredit": "The Matte bridge over the Weisse Lütschine at Stechelberg, by the walk",
-        "imageCreditText": "The Matte bridge over the Weisse Lütschine at Stechelberg, by the walk by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Matte-Br%C3%BCcke_%C3%BCber_die_Weisse_L%C3%BCtschine,_Stechelberg_BE_20240715-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-steinboden-from-schwandi",
-      "approvedReviewId": "commons-swiss-steinboden-from-schwandi-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/steinboden-from-schwandi.jpg",
-        "heroImage": "images/trails/steinboden-from-schwandi.jpg",
-        "imageAlt": "A narrow wooden footbridge over a stream towards green meadows, with wooded slopes behind",
-        "imageCredit": "The Äschen footbridge over the Sernf near Elm, close to the start",
-        "imageCreditText": "The Äschen footbridge over the Sernf near Elm, close to the start by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aeschen-Steg_%C3%BCber_den_Sernf,_Elm_GL_20230911-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-stopfweidleni-from-reudlenbrucke",
-      "approvedReviewId": "commons-swiss-stopfweidleni-from-reudlenbrucke-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/stopfweidleni-from-reudlenbrucke.jpg",
-        "heroImage": "images/trails/stopfweidleni-from-reudlenbrucke.jpg",
-        "imageAlt": "An old covered wooden bridge with a dark open entrance, under a clear blue sky",
-        "imageCredit": "The covered Reudlen bridge over the Kander, near the start",
-        "imageCreditText": "The covered Reudlen bridge over the Kander, near the start by Jag9889",
-        "imageCreator": "Jag9889",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Reudlenbr%C3%BCcke_%C3%BCber_die_Kander,_Reichenbach_im_Kandertal_BE_20220718-jag9889.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-stueffistein-from-niesen-kulm",
-      "approvedReviewId": "commons-swiss-stueffistein-from-niesen-kulm-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/stueffistein-from-niesen-kulm.jpg",
-        "heroImage": "images/trails/stueffistein-from-niesen-kulm.jpg",
-        "imageAlt": "Dry yellow grass and patches of snow on a mountain top, with a sea of white cloud below",
-        "imageCredit": "A sea of fog below the Niesen, with the Stockhorn in the distance",
-        "imageCreditText": "A sea of fog below the Niesen, with the Stockhorn in the distance by SmnBtschr",
-        "imageCreator": "SmnBtschr",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niesen_view_of_Stockhorn.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-taanwald-from-tavel-monument",
-      "approvedReviewId": "commons-swiss-taanwald-from-tavel-monument-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/taanwald-from-tavel-monument.jpg",
-        "heroImage": "images/trails/taanwald-from-tavel-monument.jpg",
-        "imageAlt": "Rolling yellow-brown meadows with a few trees on the skyline under a pale sky",
-        "imageCredit": "Dry meadows on the Längenberg in August 2026, near the walk",
-        "imageCreditText": "Dry meadows on the Längenberg in August 2026, near the walk by Hadi",
-        "imageCreator": "Hadi",
-        "imageLicence": "CC0",
-        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B%C3%BCtschelegg_-_Trockenheit_2026.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-ueblenberg-from-frutigen",
-      "approvedReviewId": "commons-swiss-ueblenberg-from-frutigen-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/ueblenberg-from-frutigen.jpg",
-        "heroImage": "images/trails/ueblenberg-from-frutigen.jpg",
-        "imageAlt": "A large house on a meadow, with a wooded hill and brown mountain slopes behind",
-        "imageCredit": "Frutigen and its mountains in November, near the start",
-        "imageCreditText": "Frutigen and its mountains in November, near the start by Abaddon1337",
-        "imageCreator": "Abaddon1337",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frutigen_Dorf.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-unteres-bortli-from-kies",
-      "approvedReviewId": "commons-swiss-unteres-bortli-from-kies-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/unteres-bortli-from-kies.jpg",
-        "heroImage": "images/trails/unteres-bortli-from-kies.jpg",
-        "imageAlt": "A deep blue mountain lake ringed by conifers, with a mountain range beyond",
-        "imageCredit": "The Garichti reservoir at Mettmen, near the turning point",
-        "imageCreditText": "The Garichti reservoir at Mettmen, near the turning point by Picasalab",
-        "imageCreator": "Picasalab",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stausee_Garichti_Glarus_S%C3%BCd.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-vordere-girsgrat-from-dieboldswil",
-      "approvedReviewId": "commons-swiss-vordere-girsgrat-from-dieboldswil-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/vordere-girsgrat-from-dieboldswil.jpg",
-        "heroImage": "images/trails/vordere-girsgrat-from-dieboldswil.jpg",
-        "imageAlt": "A meadow of yellow flowers sloping to green hills with farms and woods",
-        "imageCredit": "Flower meadows at Vorder Girsgrat, near the turning point",
-        "imageCreditText": "Flower meadows at Vorder Girsgrat, near the turning point by Hanspeter Dolder",
-        "imageCreator": "Hanspeter Dolder",
-        "imageLicence": "CC0",
-        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vorder_Girsgrat,_Eggiwil.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-wachthubel-from-schangnau",
-      "approvedReviewId": "commons-swiss-wachthubel-from-schangnau-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/wachthubel-from-schangnau.jpg",
-        "heroImage": "images/trails/wachthubel-from-schangnau.jpg",
-        "imageAlt": "A long steep grey rock mountain with bands of snow above dark woods",
-        "imageCredit": "The rock walls of the Hohgant, seen from the Schangnau side",
-        "imageCreditText": "The rock walls of the Hohgant, seen from the Schangnau side by René Edward Knupfer-Müller",
-        "imageCreator": "René Edward Knupfer-Müller",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hohgant-Nordwand_(Emmentalflanke),_%C3%B6stliches_Ende.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "swiss-wanigrat-from-matt-schwandital",
-      "approvedReviewId": "commons-swiss-wanigrat-from-matt-schwandital-on-route",
-      "approvedAt": "2026-12-27T12:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/wanigrat-from-matt-schwandital.jpg",
-        "heroImage": "images/trails/wanigrat-from-matt-schwandital.jpg",
-        "imageAlt": "A pale limestone tower above green slopes and woods, with a wide plain in the distance",
-        "imageCredit": "The Brüggler seen from the ridge between the Wänifurggel and the Wageten, by the walk",
-        "imageCreditText": "The Brüggler seen from the ridge between the Wänifurggel and the Wageten, by the walk by Uwe Häntsch",
-        "imageCreator": "Uwe Häntsch",
-        "imageLicence": "CC BY-SA 2.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Br%C3%BCggler_Ost.jpg",
         "imageSourceType": "licensed-source"
       }
     }
