@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Font del Cars, Roccaforte Mondovì, where waymarked path G07 starts": "Font del Cars, Roccaforte Mondovì, dove parte il sentiero G07",
   "Route map of Monte Pigna from Font del Cars: its line and its climb, drawn by ORMA": "Mappa del percorso Da Font del Cars al Monte Pigna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Font del Cars (Roccaforte Mondovì), at about 1,510 m. The red and white signs for waymarked path G07 start here.": "Parti da Font del Cars (Roccaforte Mondovì), a circa 1.510 m. Qui partono i segnavia bianco-rossi del sentiero G07.",
   "Follow the signs for waymarked path G07 past Gias, Sella del Cars, Rifugio Comino and Casino del Cars to Monte Pigna. Come back the same way.": "Segui i segnavia del sentiero G07 passando per Gias, Sella del Cars, Rifugio Comino e Casino del Cars fino al Monte Pigna. Torna per la stessa via.",
   "Waymarked path G07 signs at Font del Cars; Gias; Sella del Cars; Rifugio Comino; Casino del Cars; Monte Pigna; back the same way.": "Segnavia del sentiero G07 a Font del Cars; Gias; Sella del Cars; Rifugio Comino; Casino del Cars; Monte Pigna; ritorno per la stessa via.",

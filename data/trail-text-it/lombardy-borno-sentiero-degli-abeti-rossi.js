@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Borno, where the path starts": "Borno, dove parte il sentiero",
   "Route map of Sentiero degli abeti rossi: its line and its climb, drawn by ORMA": "Mappa del percorso Sentiero degli abeti rossi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Borno, at about 889 m; there is a car park. The path starts here. It is not waymarked: follow the line on the map.": "Parti da Borno, a circa 889 m; c’è un parcheggio. Qui parte il sentiero. Non è segnalato: segui la linea sulla mappa.",
   "Follow the path on the map across open slopes and pastures, past Mo, Avendone, Sedulzo and Cappella di Sedulzo, and round back to Borno. The last 230 m or so go back to the start along the same way you set out on.": "Segui sulla mappa il sentiero su pendii aperti e pascoli, passando per Mo, Avendone, Sedulzo e Cappella di Sedulzo, e torna a Borno. Gli ultimi 230 m circa tornano alla partenza per la stessa via percorsa all’andata.",
   "The path at Borno; Mo; Avendone; Sedulzo; Cappella di Sedulzo; back to Borno.": "Sentiero a Borno; Mo; Avendone; Sedulzo; Cappella di Sedulzo; ritorno a Borno.",

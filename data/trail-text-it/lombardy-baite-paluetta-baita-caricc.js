@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Baite Paluetta, Valdidentro, where waymarked path 293 starts": "Baite Paluetta, Valdidentro, dove parte il sentiero 293",
   "A track across green pastures and larches in Val Viola, with snow-streaked peaks ahead": "Una strada che attraversa pascoli verdi e larici in Val Viola, con cime striate di neve davanti",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Baite Paluetta (Valdidentro), at about 1,896 m. The red and white signs for waymarked path 293 start here.": "Parti dalle Baite Paluetta (Valdidentro), a circa 1.896 m. Qui partono i segnavia bianco-rossi del sentiero 293.",
   "Follow the signs for waymarked path 293 to Baita Caricc. Come back the same way.": "Segui i segnavia del sentiero 293 fino alla Baita Caricc. Torna per la stessa via.",
   "Waymarked path 293 signs at Baite Paluetta; Baita Caricc; back the same way.": "Segnavia del sentiero 293 alle Baite Paluetta; Baita Caricc; ritorno per la stessa via.",

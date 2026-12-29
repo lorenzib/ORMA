@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schliersee-path-649-valepp",
+  "distanceKm": 12.9,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1098
+    },
+    {
+      "km": 0.3,
+      "elev": 1100
+    },
+    {
+      "km": 1,
+      "elev": 1089
+    },
+    {
+      "km": 2,
+      "elev": 1075
+    },
+    {
+      "km": 3,
+      "elev": 1018
+    },
+    {
+      "km": 3.9,
+      "elev": 958
+    },
+    {
+      "km": 4.9,
+      "elev": 930
+    },
+    {
+      "km": 5.9,
+      "elev": 929
+    },
+    {
+      "km": 6.5,
+      "elev": 898
+    },
+    {
+      "km": 6.7,
+      "elev": 909
+    },
+    {
+      "km": 7.7,
+      "elev": 925
+    },
+    {
+      "km": 8.7,
+      "elev": 949
+    },
+    {
+      "km": 9.7,
+      "elev": 983
+    },
+    {
+      "km": 10.6,
+      "elev": 1059
+    },
+    {
+      "km": 11.6,
+      "elev": 1083
+    },
+    {
+      "km": 12.6,
+      "elev": 1098
+    },
+    {
+      "km": 12.9,
+      "elev": 1098
+    }
+  ]
+}

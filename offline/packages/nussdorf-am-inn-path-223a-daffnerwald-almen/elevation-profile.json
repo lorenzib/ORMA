@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nussdorf-am-inn-path-223a-daffnerwald-almen",
+  "distanceKm": 5,
+  "ascentM": 168,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 0.4,
+      "elev": 893
+    },
+    {
+      "km": 0.5,
+      "elev": 882
+    },
+    {
+      "km": 0.8,
+      "elev": 889
+    },
+    {
+      "km": 1.2,
+      "elev": 890
+    },
+    {
+      "km": 1.6,
+      "elev": 958
+    },
+    {
+      "km": 1.9,
+      "elev": 985
+    },
+    {
+      "km": 2.3,
+      "elev": 1024
+    },
+    {
+      "km": 2.5,
+      "elev": 1060
+    },
+    {
+      "km": 2.6,
+      "elev": 1043
+    },
+    {
+      "km": 3,
+      "elev": 1005
+    },
+    {
+      "km": 3.4,
+      "elev": 961
+    },
+    {
+      "km": 3.8,
+      "elev": 886
+    },
+    {
+      "km": 4.2,
+      "elev": 887
+    },
+    {
+      "km": 4.5,
+      "elev": 883
+    },
+    {
+      "km": 4.9,
+      "elev": 893
+    },
+    {
+      "km": 5,
+      "elev": 888
+    }
+  ]
+}

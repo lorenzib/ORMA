@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee",
+  "distanceKm": 6.3,
+  "ascentM": 245,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1166
+    },
+    {
+      "km": 0.5,
+      "elev": 1178
+    },
+    {
+      "km": 1,
+      "elev": 1196
+    },
+    {
+      "km": 1.5,
+      "elev": 1231
+    },
+    {
+      "km": 1.9,
+      "elev": 1207
+    },
+    {
+      "km": 2.4,
+      "elev": 1276
+    },
+    {
+      "km": 2.9,
+      "elev": 1233
+    },
+    {
+      "km": 3.4,
+      "elev": 1232
+    },
+    {
+      "km": 3.8,
+      "elev": 1266
+    },
+    {
+      "km": 3.9,
+      "elev": 1279
+    },
+    {
+      "km": 4.3,
+      "elev": 1214
+    },
+    {
+      "km": 4.8,
+      "elev": 1231
+    },
+    {
+      "km": 5.3,
+      "elev": 1206
+    },
+    {
+      "km": 5.5,
+      "elev": 1160
+    },
+    {
+      "km": 5.7,
+      "elev": 1176
+    },
+    {
+      "km": 6.2,
+      "elev": 1169
+    },
+    {
+      "km": 6.3,
+      "elev": 1166
+    }
+  ]
+}

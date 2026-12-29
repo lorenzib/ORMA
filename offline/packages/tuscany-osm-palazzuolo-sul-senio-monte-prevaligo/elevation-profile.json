@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo",
+  "distanceKm": 9.8,
+  "ascentM": 518,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 438
+    },
+    {
+      "km": 0.7,
+      "elev": 527
+    },
+    {
+      "km": 1.5,
+      "elev": 595
+    },
+    {
+      "km": 2.3,
+      "elev": 697
+    },
+    {
+      "km": 3,
+      "elev": 744
+    },
+    {
+      "km": 3.7,
+      "elev": 818
+    },
+    {
+      "km": 4.6,
+      "elev": 870
+    },
+    {
+      "km": 4.9,
+      "elev": 929
+    },
+    {
+      "km": 5.1,
+      "elev": 888
+    },
+    {
+      "km": 5.9,
+      "elev": 849
+    },
+    {
+      "km": 6.6,
+      "elev": 759
+    },
+    {
+      "km": 7.4,
+      "elev": 700
+    },
+    {
+      "km": 8.1,
+      "elev": 630
+    },
+    {
+      "km": 8.8,
+      "elev": 551
+    },
+    {
+      "km": 9.6,
+      "elev": 454
+    },
+    {
+      "km": 9.8,
+      "elev": 438
+    }
+  ]
+}

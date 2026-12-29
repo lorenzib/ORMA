@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Canza, Formazza, where waymarked path G003 starts": "Canza, Formazza, dove parte il sentiero G003",
   "A tall waterfall drops over rock steps into a green mountain valley": "Un’alta cascata scende su gradoni di roccia in una verde valle di montagna",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Canza (Formazza), at about 1,465 m. The red and white signs for waymarked path G003 start here.": "Parti da Canza (Formazza), a circa 1.465 m. Qui partono i segnavia bianco-rossi del sentiero G003.",
   "Follow the signs for waymarked path G003 past Oratorio della Madonna delle Grazie, Cascata del Toce / Früttfall, Riale di sotto / Unterchärbäch and Riale / Chärbäch to Chiesa di Sant' Anna. Come back the same way.": "Segui i segnavia del sentiero G003 passando per Oratorio della Madonna delle Grazie, Cascata del Toce, Riale di sotto e Riale fino alla Chiesa di Sant' Anna. Torna per la stessa via.",
   "Waymarked path G003 signs at Canza; Oratorio della Madonna delle Grazie; Cascata del Toce / Früttfall; Riale di sotto / Unterchärbäch; Riale / Chärbäch; Chiesa di Sant' Anna; back the same way.": "Segnavia del sentiero G003 a Canza; Oratorio della Madonna delle Grazie; Cascata del Toce; Riale di sotto; Riale; Chiesa di Sant' Anna; ritorno per la stessa via.",

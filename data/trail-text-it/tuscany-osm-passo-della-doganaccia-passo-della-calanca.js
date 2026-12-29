@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Passo della Doganaccia, where path 276 starts": "Passo della Doganaccia, dove parte il sentiero 276",
   "A smooth grassy mountain under a clear blue sky with a small pale moon": "Una montagna erbosa e tondeggiante sotto un cielo azzurro limpido, con una piccola luna chiara",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Passo della Doganaccia. Path 276 starts here: follow its red and white waymarks.": "Parti dal Passo della Doganaccia. Il sentiero 276 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 276 to Passo della Calanca. Come back the same way.": "Segui i segnavia del sentiero 276 fino al Passo della Calanca. Torna per la stessa via.",
   "Path 276 waymarks from Passo della Doganaccia; Passo della Calanca; back the same way.": "Segnavia del sentiero 276 dal Passo della Doganaccia; Passo della Calanca; ritorno per la stessa via.",

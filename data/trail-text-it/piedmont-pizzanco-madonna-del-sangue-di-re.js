@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Pizzanco, Bognanco, where waymarked path D18C starts": "Pizzanco, Bognanco, dove parte il sentiero D18C",
   "Route map of Pizzanco to the path D98 junction near Alpe Oriaccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pizzanco al bivio col sentiero D98 presso l’Alpe Oriaccia: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pizzanco (Bognanco), at about 1,138 m. The red and white signs for waymarked path D18C start here.": "Parti da Pizzanco (Bognanco), a circa 1.138 m. Qui partono i segnavia bianco-rossi del sentiero D18C.",
   "Follow the signs for waymarked path D18C to the path D98 junction near Alpe Oriaccia. Come back the same way.": "Segui i segnavia del sentiero D18C fino al bivio col sentiero D98 presso l’Alpe Oriaccia. Torna per la stessa via.",
   "Waymarked path D18C signs at Pizzanco; the path D98 junction near Alpe Oriaccia; back the same way.": "Segnavia del sentiero D18C a Pizzanco; bivio col sentiero D98 presso l’Alpe Oriaccia; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Lignières, Glières-Val-de-Borne, where the waymarked path starts": "Lignières, Glières-Val-de-Borne, dove parte il sentiero segnato",
   "Route map of Morat from Lignières: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lignières a Morat: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Lignières (Glières-Val-de-Borne), at about 755 m. The yellow waymarks for the waymarked path start here.": "Parti da Lignières (Glières-Val-de-Borne), a circa 755 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Morat. The path climbs about 50 m to Morat, at about 807 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Morat. Si sale di circa 50 m fino a Morat, a circa 807 m. Torna per la stessa via.",
   "The waymarked path signs at Lignières; Morat; back the same way.": "Segnavia del sentiero segnato a Lignières; Morat; ritorno per la stessa via.",

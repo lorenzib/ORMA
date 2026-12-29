@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Plan de la Glaea, Valtournenche, where waymarked path 24 starts": "Plan de la Glaea, Valtournenche, dove parte il sentiero 24",
   "A white wayside shrine on a rock beside the path at Singlin, in Valtournenche": "Un’edicola votiva bianca su una roccia accanto al sentiero a Singlin, in Valtournenche",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Plan de la Glaea (Valtournenche), at about 1,566 m; there is a car park. The red and white signs for waymarked path 24 start here.": "Parti dal Plan de la Glaea (Valtournenche), a circa 1.566 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 24.",
   "Follow the signs for waymarked path 24 to Gouffre-des-Busserailles. Come back the same way.": "Segui i segnavia del sentiero 24 fino al Gouffre-des-Busserailles. Torna per la stessa via.",
   "Waymarked path 24 signs at Plan de la Glaea; Gouffre-des-Busserailles; back the same way.": "Segnavia del sentiero 24 al Plan de la Glaea; Gouffre-des-Busserailles; ritorno per la stessa via.",

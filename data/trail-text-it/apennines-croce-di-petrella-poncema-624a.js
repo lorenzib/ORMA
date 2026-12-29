@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Croce di Petrella, Carpineti, where CAI path 624A starts": "Croce di Petrella, Carpineti, dove parte il sentiero CAI 624A",
   "Route map of Poncema from Croce di Petrella: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Croce di Petrella a Poncema: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Croce di Petrella (Carpineti), at about 594 m. The red and white signs for CAI path 624A start here.": "Parti dalla Croce di Petrella (Carpineti), a circa 594 m. Qui partono i segnavia bianco-rossi del sentiero CAI 624A.",
   "Follow the signs for CAI path 624A past Chiesa Parr. di San Martino Vescovo in Pantano and Oratorio di Monteferrara to Poncema. Come back the same way.": "Segui i segnavia del sentiero CAI 624A passando per Chiesa Parr. di San Martino Vescovo in Pantano e Oratorio di Monteferrara fino a Poncema. Torna per la stessa via.",
   "CAI path 624A signs at Croce di Petrella; Chiesa Parr. di San Martino Vescovo in Pantano; Oratorio di Monteferrara; Poncema; back the same way.": "Segnavia del sentiero CAI 624A alla Croce di Petrella; Chiesa Parr. di San Martino Vescovo in Pantano; Oratorio di Monteferrara; Poncema; ritorno per la stessa via.",

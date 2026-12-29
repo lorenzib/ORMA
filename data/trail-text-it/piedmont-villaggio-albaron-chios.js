@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Villaggio Albaron, Balme, where CAI path 214C starts": "Villaggio Albaron, Balme, dove parte il sentiero CAI 214C",
   "Rocky mountain walls above a larch wood and a smooth slab of rock in the grass": "Pareti rocciose sopra un bosco di larici e una liscia placca di roccia nell’erba",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Villaggio Albaron (Balme), at about 1,413 m. The red and white signs for CAI path 214C start here.": "Parti dal Villaggio Albaron (Balme), a circa 1.413 m. Qui partono i segnavia bianco-rossi del sentiero CAI 214C.",
   "Follow the signs for CAI path 214C to Chios. Come back the same way.": "Segui i segnavia del sentiero CAI 214C fino a Chios. Torna per la stessa via.",
   "CAI path 214C signs at Villaggio Albaron; Chios; back the same way.": "Segnavia del sentiero CAI 214C al Villaggio Albaron; Chios; ritorno per la stessa via.",

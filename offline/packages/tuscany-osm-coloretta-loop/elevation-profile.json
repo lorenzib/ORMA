@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-coloretta-loop",
+  "distanceKm": 6,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 677
+    },
+    {
+      "km": 0.5,
+      "elev": 693
+    },
+    {
+      "km": 0.9,
+      "elev": 684
+    },
+    {
+      "km": 1.4,
+      "elev": 734
+    },
+    {
+      "km": 1.8,
+      "elev": 762
+    },
+    {
+      "km": 2.3,
+      "elev": 750
+    },
+    {
+      "km": 2.7,
+      "elev": 732
+    },
+    {
+      "km": 3.1,
+      "elev": 680
+    },
+    {
+      "km": 3.6,
+      "elev": 612
+    },
+    {
+      "km": 3.9,
+      "elev": 576
+    },
+    {
+      "km": 4,
+      "elev": 594
+    },
+    {
+      "km": 4.5,
+      "elev": 624
+    },
+    {
+      "km": 4.9,
+      "elev": 633
+    },
+    {
+      "km": 5.4,
+      "elev": 616
+    },
+    {
+      "km": 5.8,
+      "elev": 667
+    },
+    {
+      "km": 6,
+      "elev": 677
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-borgo-tossignano-sasso-letroso-705",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.1,
+    "ascentM": 526,
+    "highestPointM": 422,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 44.275399,
+    "lng": 11.595572,
+    "label": "Borgo Tossignano, where CAI path 705 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "One short stretch, about 25 m long, is steep and rough: take it slowly and keep your dog close.",
+    "About a fifth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sasso Letroso from Borgo Tossignano": "Da Borgo Tossignano a Sasso Letroso",
+    "Borgo Tossignano, where CAI path 705 starts": "Borgo Tossignano, dove parte il sentiero CAI 705",
+    "One short stretch, about 25 m long, is steep and rough: take it slowly and keep your dog close.": "Un breve tratto di circa 25 m è ripido e sconnesso: affrontalo con calma e tieni vicino il cane.",
+    "About a fifth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quinto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+  }
+}

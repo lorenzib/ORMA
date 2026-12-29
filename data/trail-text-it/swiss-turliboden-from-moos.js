@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Moos, Glarus, where the waymarks start": "Moos, Glarus, dove partono i segnavia",
   "A dark mountain lake between snowy slopes, below a high striped rock face": "Un lago di montagna scuro tra pendii innevati, sotto un’alta parete di roccia a strati",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Moos (Glarus), at about 1,088 m; there is a car park nearby. The bus stop “Klöntal, Schwändeli” is about 250 m away. The yellow waymarks start here.": "Parti da Moos (Glarus), a circa 1.088 m; c’è un parcheggio vicino. La fermata dell’autobus “Klöntal, Schwändeli” è a circa 250 m. Qui partono i segnavia gialli.",
   "Follow the waymarks past Ratlis and Chängel to Türliboden. Come back the same way.": "Segui i segnavia passando per Ratlis e Chängel fino a Türliboden. Torna per la stessa via.",
   "Waymarks at Moos; Ratlis; Chängel; Türliboden; back the same way.": "Segnavia a Moos; Ratlis; Chängel; Türliboden; ritorno per la stessa via.",

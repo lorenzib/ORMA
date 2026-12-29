@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Spiss, Macugnaga, where waymarked path B98 starts": "Spiss, Macugnaga, dove parte il sentiero B98",
   "A gravel path with a wooden fence runs beside a green lake between forested mountains.": "Un sentiero ghiaioso con una staccionata di legno costeggia un lago verde tra montagne boscose.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Spiss (Macugnaga), at about 1,213 m. The red and white signs for waymarked path B98 start here.": "Parti da Spiss (Macugnaga), a circa 1.213 m. Qui partono i segnavia bianco-rossi del sentiero B98.",
   "Follow the signs for waymarked path B98 past Oratorio di San Nicola - Quarazza, Lago delle Fate, Prà di Lanti and Alpe La Piana to Alpe Schena. Come back the same way.": "Segui i segnavia del sentiero B98 passando per Oratorio di San Nicola - Quarazza, Lago delle Fate, Prà di Lanti e Alpe La Piana fino all’Alpe Schena. Torna per la stessa via.",
   "Waymarked path B98 signs at Spiss; Oratorio di San Nicola - Quarazza; Lago delle Fate; Prà di Lanti; Alpe La Piana; Alpe Schena; back the same way.": "Segnavia del sentiero B98 a Spiss; Oratorio di San Nicola - Quarazza; Lago delle Fate; Prà di Lanti; Alpe La Piana; Alpe Schena; ritorno per la stessa via.",

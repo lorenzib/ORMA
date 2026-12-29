@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Rigi Staffel, Arth, where the waymarks start": "Rigi Staffel, Arth, dove partono i segnavia",
   "Brown autumn slopes with conifers in front of a long chain of snowy mountains": "Pendii autunnali bruni con abeti davanti a una lunga catena di montagne innevate",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Rigi Staffel (Arth), at about 1,605 m. Rigi Staffel is car-free: come up on the Rigi railway, which stops here. The yellow and white-red-white waymarks start here.": "Parti da Rigi Staffel (Arth), a circa 1.605 m. Rigi Staffel è senza auto: si sale con la ferrovia del Rigi, che ferma qui. Qui partono i segnavia gialli e bianco-rosso-bianchi.",
   "Follow the waymarks to Schwändi. The path drops about 130 m to Schwändi, at about 1,479 m. Come back the same way.": "Segui i segnavia fino a Schwändi. Si scende di circa 130 m fino a Schwändi, a circa 1.479 m. Torna per la stessa via.",
   "Waymarks at Rigi Staffel; Schwändi; back the same way.": "Segnavia a Rigi Staffel; Schwändi; ritorno per la stessa via.",

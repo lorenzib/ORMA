@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Cows grazing": "Mucche al pascolo",
   "Shady": "Ombreggiato",
-  "In Morgins village and near cows on the They pastures.": "Nel paese di Morgins e vicino alle mucche sui pascoli di They.",
+  "All year in the Lac de Morgins reserve (km 0.8–2.0 and on the way back), in the village and near cows.": "Tutto l’anno nella riserva del Lac de Morgins (km 0,8–2,0 e al ritorno), in paese e vicino alle mucche.",
   "Summer pastures: short lead, walk round the herds calmly.": "Pascoli estivi: guinzaglio corto, aggira le mandrie con calma.",
   "About two thirds of the walk.": "Circa due terzi della passeggiata.",
   "Best season": "Stagione migliore",

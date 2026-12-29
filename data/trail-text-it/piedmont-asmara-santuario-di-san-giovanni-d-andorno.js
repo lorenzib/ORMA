@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Asmara, Campiglia Cervo, where waymarked path E21 starts": "Asmara, Campiglia Cervo, dove parte il sentiero E21",
   "A few large old houses on terraces in a steep, densely wooded valley, with a stone bridge to one side": "Alcune grandi case antiche su terrazzamenti in una valle ripida e fitta di boschi, con un ponte in pietra a lato",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Asmara (Campiglia Cervo), at about 758 m. The red and white signs for waymarked path E21 start here.": "Parti da Asmara (Campiglia Cervo), a circa 758 m. Qui partono i segnavia bianco-rossi del sentiero E21.",
   "Follow the signs for waymarked path E21 past Oretto, Oratorio di Oretto, Chiesa di Santa Maria di Pediclosso and Santa Maria to Santuario di San Giovanni d'Andorno. Come back the same way.": "Segui i segnavia del sentiero E21 passando per Oretto, Oratorio di Oretto, Chiesa di Santa Maria di Pediclosso e Santa Maria fino al Santuario di San Giovanni d'Andorno. Torna per la stessa via.",
   "Waymarked path E21 signs at Asmara; Oretto; Oratorio di Oretto; Chiesa di Santa Maria di Pediclosso; Santa Maria; Santuario di San Giovanni d'Andorno; back the same way.": "Segnavia del sentiero E21 ad Asmara; Oretto; Oratorio di Oretto; Chiesa di Santa Maria di Pediclosso; Santa Maria; Santuario di San Giovanni d'Andorno; ritorno per la stessa via.",

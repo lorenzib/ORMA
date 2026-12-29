@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Valtournenche, where waymarked path 25 starts": "Valtournenche, dove parte il sentiero 25",
   "Route map of Lago di Loz from Valtournenche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valtournenche al Lago di Loz: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Valtournenche, at about 1,539 m; there is a car park. The red and white signs for waymarked path 25 start here.": "Parti da Valtournenche, a circa 1.539 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 25.",
   "Follow the signs for waymarked path 25 past Pessey to Lago di Loz. Come back the same way.": "Segui i segnavia del sentiero 25 passando per Pessey fino al Lago di Loz. Torna per la stessa via.",
   "Waymarked path 25 signs at Valtournenche; Pessey; Lago di Loz; back the same way.": "Segnavia del sentiero 25 a Valtournenche; Pessey; Lago di Loz; ritorno per la stessa via.",

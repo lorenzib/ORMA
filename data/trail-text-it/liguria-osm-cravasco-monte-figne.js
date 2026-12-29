@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Cravasco, where path 255C starts": "Cravasco, dove parte il sentiero 255C",
   "A bare rocky mountain above a grassy slope under a clear blue sky": "Una montagna rocciosa e spoglia sopra un pendio erboso sotto un cielo sereno",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cravasco. Path 255C starts here: look for its waymark, two red crosses as far as Prato Perseghin, then two yellow crosses. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Cravasco. Il sentiero 255C parte da qui: cerca il suo segnavia, due croci rosse fino al Prato Perseghin, poi due croci gialle. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 255C past Passo Mezzano to Monte Figne. Come back the same way.": "Segui i segnavia del sentiero 255C, passando Passo Mezzano, fino al Monte Figne. Torna per la stessa via.",
   "Path 255C waymarks from Cravasco; Passo Mezzano; Monte Figne; back the same way.": "Segnavia del sentiero 255C da Cravasco; Passo Mezzano; Monte Figne; ritorno per la stessa via.",

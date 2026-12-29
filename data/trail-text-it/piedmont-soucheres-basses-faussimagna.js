@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Soucheres Basses, Pragelato, where waymarked path 378B starts": "Soucheres Basses, Pragelato, dove parte il sentiero 378B",
   "Route map of Faussimagna from Soucheres Basses: its line and its climb, drawn by ORMA": "Mappa del percorso Da Soucheres Basses a Faussimagna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Soucheres Basses (Pragelato), at about 1,480 m; there is a car park. The red and white signs for waymarked path 378B start here.": "Parti da Soucheres Basses (Pragelato), a circa 1.480 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 378B.",
   "Follow the signs for waymarked path 378B to Faussimagna. Come back the same way.": "Segui i segnavia del sentiero 378B fino a Faussimagna. Torna per la stessa via.",
   "Waymarked path 378B signs at Soucheres Basses; Faussimagna; back the same way.": "Segnavia del sentiero 378B a Soucheres Basses; Faussimagna; ritorno per la stessa via.",

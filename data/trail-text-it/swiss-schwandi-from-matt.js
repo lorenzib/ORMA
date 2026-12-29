@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Matt, Glarus Süd, where the waymarks start": "Matt, Glarus Süd, dove partono i segnavia",
   "A narrow hanging footbridge with a wooden gate and frame over a stony river": "Una stretta passerella sospesa con cancello e telaio di legno su un fiume sassoso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Matt (Glarus Süd), at about 846 m; there is a car park nearby. The bus stop “Matt, Station” is here. The yellow waymarks start here.": "Parti da Matt (Glarus Süd), a circa 846 m; c’è un parcheggio vicino. La fermata dell’autobus “Matt, Station” è qui. Qui partono i segnavia gialli.",
   "Follow the waymarks past Brittern to Schwändi. Come back the same way.": "Segui i segnavia passando per Brittern fino a Schwändi. Torna per la stessa via.",
   "Waymarks at Matt; Brittern; Schwändi; back the same way.": "Segnavia a Matt; Brittern; Schwändi; ritorno per la stessa via.",

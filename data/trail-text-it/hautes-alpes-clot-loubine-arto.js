@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Arto, Ancelle, where the waymarked path starts": "Arto, Ancelle, dove parte il sentiero segnato",
   "Green mountain pasture and conifers below a ridge with a rocky point": "Pascoli verdi e conifere sotto una cresta con una punta rocciosa",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Arto (Ancelle), at about 1,563 m. The yellow waymarks for the waymarked path start here.": "Parti da Arto (Ancelle), a circa 1.563 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Clot Loubine. The path drops about 30 m to Clot Loubine, at about 1,530 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Clot Loubine. Si scende di circa 30 m fino a Clot Loubine, a circa 1.530 m. Torna per la stessa via.",
   "The waymarked path signs at Arto; Clot Loubine; back the same way.": "Segnavia del sentiero segnato ad Arto; Clot Loubine; ritorno per la stessa via.",

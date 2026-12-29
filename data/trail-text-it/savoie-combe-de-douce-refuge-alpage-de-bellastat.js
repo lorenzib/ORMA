@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Combe de Douce, Hauteluce, where the waymarked path starts": "Combe de Douce, Hauteluce, dove parte il sentiero segnato",
   "Green alpine pastures with a small lake and high mountains beyond": "Pascoli alpini verdi con un piccolo lago e alte montagne sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Combe de Douce (Hauteluce), at about 1,954 m. The yellow waymarks for the waymarked path start here.": "Parti dalla Combe de Douce (Hauteluce), a circa 1.954 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Refuge Alpage de Bellastat. The path drops about 30 m to Refuge Alpage de Bellastat, at about 1,923 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Refuge Alpage de Bellastat. Si scende di circa 30 m fino al Refuge Alpage de Bellastat, a circa 1.923 m. Torna per la stessa via.",
   "The waymarked path signs at Combe de Douce; Refuge Alpage de Bellastat; back the same way.": "Segnavia del sentiero segnato alla Combe de Douce; Refuge Alpage de Bellastat; ritorno per la stessa via.",

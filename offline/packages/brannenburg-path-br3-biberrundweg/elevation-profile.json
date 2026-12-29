@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brannenburg-path-br3-biberrundweg",
+  "distanceKm": 2.7,
+  "ascentM": 22,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 484
+    },
+    {
+      "km": 0.2,
+      "elev": 489
+    },
+    {
+      "km": 0.4,
+      "elev": 497
+    },
+    {
+      "km": 0.7,
+      "elev": 496
+    },
+    {
+      "km": 0.8,
+      "elev": 494
+    },
+    {
+      "km": 1,
+      "elev": 488
+    },
+    {
+      "km": 1.2,
+      "elev": 491
+    },
+    {
+      "km": 1.4,
+      "elev": 497
+    },
+    {
+      "km": 1.6,
+      "elev": 496
+    },
+    {
+      "km": 1.9,
+      "elev": 512
+    },
+    {
+      "km": 2,
+      "elev": 506
+    },
+    {
+      "km": 2.2,
+      "elev": 517
+    },
+    {
+      "km": 2.5,
+      "elev": 495
+    },
+    {
+      "km": 2.6,
+      "elev": 486
+    },
+    {
+      "km": 2.7,
+      "elev": 484
+    }
+  ]
+}

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Fornache, Valloire, where the waymarked path starts": "La Fornache, Valloire, dove parte il sentiero segnato",
   "Route map of Le Clot Albanel from La Fornache: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Fornache a Le Clot Albanel: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Fornache (Valloire), at about 1,696 m. The yellow waymarks for the waymarked path start here.": "Parti da La Fornache (Valloire), a circa 1.696 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Clot Albanel. The path climbs about 260 m to Le Clot Albanel, at about 1,954 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Clot Albanel. Si sale di circa 260 m fino a Le Clot Albanel, a circa 1.954 m. Torna per la stessa via.",
   "The waymarked path signs at La Fornache; Le Clot Albanel; back the same way.": "Segnavia del sentiero segnato a La Fornache; Le Clot Albanel; ritorno per la stessa via.",

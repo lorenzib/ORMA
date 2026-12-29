@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pian della Regina, Pietraporzio, where waymarked path P48 starts": "Pian della Regina, Pietraporzio, dove parte il sentiero P48",
   "Route map of Gias del Piz from Pian della Regina: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian della Regina al Gias del Piz: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pian della Regina (Pietraporzio), at about 1,490 m. The red and white signs for waymarked path P48 start here.": "Parti dal Pian della Regina (Pietraporzio), a circa 1.490 m. Qui partono i segnavia bianco-rossi del sentiero P48.",
   "Follow the signs for waymarked path P48 past Bastionata to Gias del Piz. Come back the same way.": "Segui i segnavia del sentiero P48 passando per Bastionata fino al Gias del Piz. Torna per la stessa via.",
   "Waymarked path P48 signs at Pian della Regina; Bastionata; Gias del Piz; back the same way.": "Segnavia del sentiero P48 al Pian della Regina; Bastionata; Gias del Piz; ritorno per la stessa via.",

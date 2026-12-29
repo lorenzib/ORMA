@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Faldello, where path 503 starts": "Faldello, dove parte il sentiero 503",
   "A metal cross on a rocky summit above mountain ridges": "Una croce di metallo su una cima rocciosa sopra le creste dei monti",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Faldello. Path 503 starts here: follow its red and white waymarks.": "Parti da Faldello. Il sentiero 503 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 503 to Monte Gomito. Come back the same way.": "Segui i segnavia del sentiero 503 fino al Monte Gomito. Torna per la stessa via.",
   "Path 503 waymarks from Faldello; Monte Gomito; back the same way.": "Segnavia del sentiero 503 da Faldello; Monte Gomito; ritorno per la stessa via.",

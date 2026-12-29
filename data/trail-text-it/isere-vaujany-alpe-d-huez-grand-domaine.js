@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Vaujany, where the waymarked path starts": "Vaujany, dove parte il sentiero segnato",
   "Route map of Alpe d'Huez Grand Domaine from Vaujany: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vaujany all’Alpe d'Huez Grand Domaine: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Vaujany, at about 1,244 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Vaujany, a circa 1.244 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Alpe d'Huez Grand Domaine. The path climbs about 130 m to Alpe d'Huez Grand Domaine, at about 1,377 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino all’Alpe d'Huez Grand Domaine. Si sale di circa 130 m fino all’Alpe d'Huez Grand Domaine, a circa 1.377 m. Torna per la stessa via.",
   "The waymarked path signs at Vaujany; Alpe d'Huez Grand Domaine; back the same way.": "Segnavia del sentiero segnato a Vaujany; Alpe d'Huez Grand Domaine; ritorno per la stessa via.",

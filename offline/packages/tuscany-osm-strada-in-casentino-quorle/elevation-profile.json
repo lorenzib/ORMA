@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-strada-in-casentino-quorle",
+  "distanceKm": 10.9,
+  "ascentM": 431,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 397
+    },
+    {
+      "km": 0.3,
+      "elev": 385
+    },
+    {
+      "km": 0.8,
+      "elev": 451
+    },
+    {
+      "km": 1.7,
+      "elev": 556
+    },
+    {
+      "km": 2.5,
+      "elev": 647
+    },
+    {
+      "km": 3.3,
+      "elev": 722
+    },
+    {
+      "km": 4.2,
+      "elev": 700
+    },
+    {
+      "km": 5,
+      "elev": 677
+    },
+    {
+      "km": 5.7,
+      "elev": 679
+    },
+    {
+      "km": 6.5,
+      "elev": 686
+    },
+    {
+      "km": 7.3,
+      "elev": 702
+    },
+    {
+      "km": 7.6,
+      "elev": 723
+    },
+    {
+      "km": 8.2,
+      "elev": 684
+    },
+    {
+      "km": 9,
+      "elev": 555
+    },
+    {
+      "km": 9.8,
+      "elev": 479
+    },
+    {
+      "km": 10.7,
+      "elev": 386
+    },
+    {
+      "km": 10.9,
+      "elev": 397
+    }
+  ]
+}

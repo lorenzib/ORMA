@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Bois des Amoureux, Molines-en-Queyras, where the waymarked path starts": "Bois des Amoureux, Molines-en-Queyras, dove parte il sentiero segnato",
   "A village of wooden houses spreads along a grassy mountain slope dotted with conifers.": "Un paese di case in legno si allunga su un pendio erboso punteggiato di conifere.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bois des Amoureux (Molines-en-Queyras), at about 1,970 m. The yellow waymarks for the waymarked path start here.": "Parti da Bois des Amoureux (Molines-en-Queyras), a circa 1.970 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pra-Mian. The path climbs about 120 m to Pra-Mian, at about 2,092 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pra-Mian. Si sale di circa 120 m fino al Pra-Mian, a circa 2.092 m. Torna per la stessa via.",
   "The waymarked path signs at Bois des Amoureux; Pra-Mian; back the same way.": "Segnavia del sentiero segnato a Bois des Amoureux; Pra-Mian; ritorno per la stessa via.",

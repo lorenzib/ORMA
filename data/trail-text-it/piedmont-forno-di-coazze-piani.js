@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Forno di Coazze, Coazze, where waymarked path 416 starts": "Forno di Coazze, Coazze, dove parte il sentiero 416",
   "Route map of Piani from Forno di Coazze: its line and its climb, drawn by ORMA": "Mappa del percorso Da Forno di Coazze a Piani: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Forno di Coazze (Coazze), at about 987 m. The red and white signs for waymarked path 416 start here.": "Parti da Forno di Coazze (Coazze), a circa 987 m. Qui partono i segnavia bianco-rossi del sentiero 416.",
   "Follow the signs for waymarked path 416 past Flizzo, Garida, Roce and Baisa to Piani. Come back the same way.": "Segui i segnavia del sentiero 416 passando per Flizzo, Garida, Roce e Baisa fino a Piani. Torna per la stessa via.",
   "Waymarked path 416 signs at Forno di Coazze; Flizzo; Garida; Roce; Baisa; Piani; back the same way.": "Segnavia del sentiero 416 a Forno di Coazze; Flizzo; Garida; Roce; Baisa; Piani; ritorno per la stessa via.",

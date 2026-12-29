@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 41,
+    "highestPointM": 811,
+    "expectedDuration": "35 min",
+    "difficulty": "Easy",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 47.605526,
+    "lng": 12.858379,
+    "label": "Hintersee, where the “Lehrpfad Zauberwald” trail begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lehrpfad Zauberwald loop from Hintersee": "Anello Lehrpfad Zauberwald da Hintersee",
+    "Hintersee, where the “Lehrpfad Zauberwald” trail begins": "Hintersee, dove inizia il percorso “Lehrpfad Zauberwald”",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso."
+  }
+}

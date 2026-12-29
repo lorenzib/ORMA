@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-cabane-dessertze-from-thyon",
+  "distanceKm": 9.2,
+  "ascentM": 468,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2101
+    },
+    {
+      "km": 0.1,
+      "elev": 2096
+    },
+    {
+      "km": 0.7,
+      "elev": 2123
+    },
+    {
+      "km": 1.5,
+      "elev": 2233
+    },
+    {
+      "km": 2.1,
+      "elev": 2331
+    },
+    {
+      "km": 2.7,
+      "elev": 2361
+    },
+    {
+      "km": 2.8,
+      "elev": 2356
+    },
+    {
+      "km": 3.5,
+      "elev": 2298
+    },
+    {
+      "km": 4.2,
+      "elev": 2248
+    },
+    {
+      "km": 4.8,
+      "elev": 2230
+    },
+    {
+      "km": 5.5,
+      "elev": 2287
+    },
+    {
+      "km": 6.2,
+      "elev": 2327
+    },
+    {
+      "km": 6.9,
+      "elev": 2330
+    },
+    {
+      "km": 7.6,
+      "elev": 2248
+    },
+    {
+      "km": 8.3,
+      "elev": 2129
+    },
+    {
+      "km": 9,
+      "elev": 2099
+    },
+    {
+      "km": 9.2,
+      "elev": 2101
+    }
+  ]
+}

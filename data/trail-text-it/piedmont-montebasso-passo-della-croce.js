@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Montebasso, Viù, where CAI path 151 starts": "Montebasso, Viù, dove parte il sentiero CAI 151",
   "A small white votive pillar with a cross on top, among green plants beside the path": "Un piccolo pilone votivo bianco con una croce in cima, tra piante verdi accanto al sentiero",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Montebasso (Viù), at about 776 m. The red and white signs for CAI path 151 start here.": "Parti da Montebasso (Viù), a circa 776 m. Qui partono i segnavia bianco-rossi del sentiero CAI 151.",
   "Follow the signs for CAI path 151 past San Pancrazio to Passo della Croce. Come back the same way.": "Segui i segnavia del sentiero CAI 151 passando per San Pancrazio fino al Passo della Croce. Torna per la stessa via.",
   "CAI path 151 signs at Montebasso; San Pancrazio; Passo della Croce; back the same way.": "Segnavia del sentiero CAI 151 a Montebasso; San Pancrazio; Passo della Croce; ritorno per la stessa via.",

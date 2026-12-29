@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Surrier, Valgrisenche, where waymarked path 9A starts": "Surrier, Valgrisenche, dove parte il sentiero 9A",
   "A stream winds down a green valley towards a lake between wooded mountains": "Un torrente scende serpeggiando in una valle verde verso un lago tra montagne boscose",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Surrier (Valgrisenche), at about 1,798 m; there is a car park. The red and white signs for waymarked path 9A start here.": "Parti da Surrier (Valgrisenche), a circa 1.798 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 9A.",
   "Follow the signs for waymarked path 9A past Alpe Monte Forclaz and L'Épée to Rifugio Chalet de L’Épée. Come back the same way.": "Segui i segnavia del sentiero 9A passando per Alpe Monte Forclaz e L'Épée fino al Rifugio Chalet de L’Épée. Torna per la stessa via.",
   "Waymarked path 9A signs at Surrier; Alpe Monte Forclaz; L'Épée; Rifugio Chalet de L’Épée; back the same way.": "Segnavia del sentiero 9A a Surrier; Alpe Monte Forclaz; L'Épée; Rifugio Chalet de L’Épée; ritorno per la stessa via.",

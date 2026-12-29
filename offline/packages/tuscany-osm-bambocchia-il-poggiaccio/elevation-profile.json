@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-bambocchia-il-poggiaccio",
+  "distanceKm": 5.4,
+  "ascentM": 430,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 644
+    },
+    {
+      "km": 0.4,
+      "elev": 714
+    },
+    {
+      "km": 0.8,
+      "elev": 749
+    },
+    {
+      "km": 1.2,
+      "elev": 811
+    },
+    {
+      "km": 1.7,
+      "elev": 902
+    },
+    {
+      "km": 2.1,
+      "elev": 977
+    },
+    {
+      "km": 2.5,
+      "elev": 1044
+    },
+    {
+      "km": 2.7,
+      "elev": 1059
+    },
+    {
+      "km": 2.8,
+      "elev": 1057
+    },
+    {
+      "km": 3.2,
+      "elev": 1005
+    },
+    {
+      "km": 3.7,
+      "elev": 934
+    },
+    {
+      "km": 4.1,
+      "elev": 842
+    },
+    {
+      "km": 4.5,
+      "elev": 740
+    },
+    {
+      "km": 4.9,
+      "elev": 732
+    },
+    {
+      "km": 5.3,
+      "elev": 670
+    },
+    {
+      "km": 5.4,
+      "elev": 644
+    }
+  ]
+}

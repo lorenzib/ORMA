@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Ronchellino, Foppolo, where CAI path 205 starts": "Ronchellino, Foppolo, dove parte il sentiero CAI 205",
   "Route map of Passo della Croce from Ronchellino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronchellino al Passo della Croce: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ronchellino (Foppolo), at about 1,645 m; there is a car park. The red and white signs for CAI path 205 start here.": "Parti da Ronchellino (Foppolo), a circa 1.645 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 205.",
   "Follow the signs for CAI path 205 to Passo della Croce. Come back the same way.": "Segui i segnavia del sentiero CAI 205 fino al Passo della Croce. Torna per la stessa via.",
   "CAI path 205 signs at Ronchellino; Passo della Croce; back the same way.": "Segnavia del sentiero CAI 205 a Ronchellino; Passo della Croce; ritorno per la stessa via.",

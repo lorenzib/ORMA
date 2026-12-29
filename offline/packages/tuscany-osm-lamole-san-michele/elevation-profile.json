@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-lamole-san-michele",
+  "distanceKm": 7.8,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 575
+    },
+    {
+      "km": 0.6,
+      "elev": 651
+    },
+    {
+      "km": 1.2,
+      "elev": 709
+    },
+    {
+      "km": 1.8,
+      "elev": 772
+    },
+    {
+      "km": 2.4,
+      "elev": 832
+    },
+    {
+      "km": 3,
+      "elev": 844
+    },
+    {
+      "km": 3.5,
+      "elev": 875
+    },
+    {
+      "km": 4.1,
+      "elev": 874
+    },
+    {
+      "km": 4.3,
+      "elev": 876
+    },
+    {
+      "km": 4.7,
+      "elev": 853
+    },
+    {
+      "km": 5.3,
+      "elev": 837
+    },
+    {
+      "km": 5.9,
+      "elev": 798
+    },
+    {
+      "km": 6.5,
+      "elev": 742
+    },
+    {
+      "km": 7.1,
+      "elev": 669
+    },
+    {
+      "km": 7.7,
+      "elev": 599
+    },
+    {
+      "km": 7.8,
+      "elev": 575
+    }
+  ]
+}

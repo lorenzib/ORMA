@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "La Chalp, Saint-Véran, where the waymarked path starts": "La Chalp, Saint-Véran, dove parte il sentiero segnato",
   "A round wooden fountain in front of a small chapel, with mountains behind": "Una fontana rotonda in legno davanti a una piccola cappella, con montagne dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Chalp (Saint-Véran), at about 1,761 m. The yellow waymarks for the waymarked path start here.": "Parti da La Chalp (Saint-Véran), a circa 1.761 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pont du Moulin. The path climbs about 100 m to Pont du Moulin, at about 1,858 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pont du Moulin. Si sale di circa 100 m fino al Pont du Moulin, a circa 1.858 m. Torna per la stessa via.",
   "The waymarked path signs at La Chalp; Pont du Moulin; back the same way.": "Segnavia del sentiero segnato a La Chalp; Pont du Moulin; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bois de Saint-Hippolyte, Névache, where the waymarked path starts": "Bois de Saint-Hippolyte, Névache, dove parte il sentiero segnato",
   "Route map of Le Mauvais Pas from Bois de Saint-Hippolyte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bois de Saint-Hippolyte a Le Mauvais Pas: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bois de Saint-Hippolyte (Névache), at about 1,775 m. The yellow waymarks for the waymarked path start here.": "Parti da Bois de Saint-Hippolyte (Névache), a circa 1.775 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Mauvais Pas. The path keeps roughly level to Le Mauvais Pas, at about 1,797 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Mauvais Pas. Il percorso resta più o meno in quota fino a Le Mauvais Pas, a circa 1.797 m. Torna per la stessa via.",
   "The waymarked path signs at Bois de Saint-Hippolyte; Le Mauvais Pas; back the same way.": "Segnavia del sentiero segnato a Bois de Saint-Hippolyte; Le Mauvais Pas; ritorno per la stessa via.",

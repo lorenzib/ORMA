@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Case Serre, Argentera, where waymarked path P35 starts": "Case Serre, Argentera, dove parte il sentiero P35",
   "Route map of Servagno from Case Serre: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Case Serre a Servagno: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Case Serre (Argentera), at about 1,455 m. The red and white signs for waymarked path P35 start here.": "Parti dalle Case Serre (Argentera), a circa 1.455 m. Qui partono i segnavia bianco-rossi del sentiero P35.",
   "Follow the signs for waymarked path P35 to Servagno. Come back the same way.": "Segui i segnavia del sentiero P35 fino a Servagno. Torna per la stessa via.",
   "Waymarked path P35 signs at Case Serre; Servagno; back the same way.": "Segnavia del sentiero P35 alle Case Serre; Servagno; ritorno per la stessa via.",

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "krimml-path-wasserfallweg-oberer-krimmler-wasserfall",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 511,
+    "highestPointM": 1469,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 47.213643,
+    "lng": 12.168784,
+    "label": "The car park at WasserWunderWelt"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 972 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Oberer Krimmler Wasserfall from WasserWunderWelt": "Oberer Krimmler Wasserfall da WasserWunderWelt",
+    "The car park at WasserWunderWelt": "Il parcheggio di WasserWunderWelt",
+    "Keep your dog on a lead for the whole walk and carry a muzzle.": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "About 972 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.": "Circa 972 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.": "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+  }
+}

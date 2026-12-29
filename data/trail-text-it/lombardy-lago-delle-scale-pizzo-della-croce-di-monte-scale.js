@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Lago delle Scale, Valdidentro, where waymarked path 197 starts": "Lago delle Scale, Valdidentro, dove parte il sentiero 197",
   "Calm lake with a rocky mountain and woods reflected in the water": "Lago calmo con una montagna rocciosa e boschi riflessi nell’acqua",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Lago delle Scale (Valdidentro), at about 1,949 m. The red and white signs for waymarked path 197 start here.": "Parti dal Lago delle Scale (Valdidentro), a circa 1.949 m. Qui partono i segnavia bianco-rossi del sentiero 197.",
   "Follow the signs for waymarked path 197 to Pizzo della Croce di Monte Scale. Come back the same way.": "Segui i segnavia del sentiero 197 fino al Pizzo della Croce di Monte Scale. Torna per la stessa via.",
   "Waymarked path 197 signs at Lago delle Scale; Pizzo della Croce di Monte Scale; back the same way.": "Segnavia del sentiero 197 al Lago delle Scale; Pizzo della Croce di Monte Scale; ritorno per la stessa via.",

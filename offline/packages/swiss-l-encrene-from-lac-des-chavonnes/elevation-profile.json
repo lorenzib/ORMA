@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-l-encrene-from-lac-des-chavonnes",
+  "distanceKm": 7.1,
+  "ascentM": 367,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1706
+    },
+    {
+      "km": 0.5,
+      "elev": 1707
+    },
+    {
+      "km": 1.1,
+      "elev": 1785
+    },
+    {
+      "km": 1.6,
+      "elev": 1775
+    },
+    {
+      "km": 2.2,
+      "elev": 1771
+    },
+    {
+      "km": 2.7,
+      "elev": 1819
+    },
+    {
+      "km": 3.2,
+      "elev": 1861
+    },
+    {
+      "km": 3.5,
+      "elev": 1931
+    },
+    {
+      "km": 3.7,
+      "elev": 1911
+    },
+    {
+      "km": 4.2,
+      "elev": 1823
+    },
+    {
+      "km": 4.8,
+      "elev": 1778
+    },
+    {
+      "km": 5.3,
+      "elev": 1755
+    },
+    {
+      "km": 5.8,
+      "elev": 1795
+    },
+    {
+      "km": 6.4,
+      "elev": 1728
+    },
+    {
+      "km": 6.8,
+      "elev": 1695
+    },
+    {
+      "km": 6.9,
+      "elev": 1704
+    },
+    {
+      "km": 7.1,
+      "elev": 1706
+    }
+  ]
+}

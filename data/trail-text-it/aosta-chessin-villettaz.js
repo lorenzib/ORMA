@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Chessin, Antey-Saint-André, where waymarked path 5 starts": "Chessin, Antey-Saint-André, dove parte il sentiero 5",
   "Route map of Villettaz from Chessin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chessin a Villettaz: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chessin (Antey-Saint-André), at about 862 m; there is a car park. The red and white signs for waymarked path 5 start here.": "Parti da Chessin (Antey-Saint-André), a circa 862 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 5.",
   "Follow the signs for waymarked path 5 past Cappella di San Giacomo and Petit Berzin to Villettaz. Come back the same way.": "Segui i segnavia del sentiero 5 passando per Cappella di San Giacomo e Piccolo Berzin fino a Villettaz. Torna per la stessa via.",
   "Waymarked path 5 signs at Chessin; Cappella di San Giacomo; Petit Berzin; Villettaz; back the same way.": "Segnavia del sentiero 5 a Chessin; Cappella di San Giacomo; Piccolo Berzin; Villettaz; ritorno per la stessa via.",

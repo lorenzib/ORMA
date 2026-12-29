@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ostolino, Pollone, where waymarked path C27 starts": "Ostolino, Pollone, dove parte il sentiero C27",
   "Route map of Cascina Bricheta from Ostolino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ostolino alla Cascina Bricheta: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ostolino (Pollone), at about 706 m. The red and white signs for waymarked path C27 start here.": "Parti da Ostolino (Pollone), a circa 706 m. Qui partono i segnavia bianco-rossi del sentiero C27.",
   "Follow the signs for waymarked path C27 to Cascina Bricheta. Come back the same way.": "Segui i segnavia del sentiero C27 fino alla Cascina Bricheta. Torna per la stessa via.",
   "Waymarked path C27 signs at Ostolino; Cascina Bricheta; back the same way.": "Segnavia del sentiero C27 a Ostolino; Cascina Bricheta; ritorno per la stessa via.",

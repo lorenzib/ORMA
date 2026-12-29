@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Chiappi, Castelmagno, where waymarked path R16 starts": "Chiappi, Castelmagno, dove parte il sentiero R16",
   "A large stone sanctuary with a bell tower on a green mountainside with a winding track above": "Un grande santuario in pietra con campanile su un versante verde con una strada sterrata che sale a tornanti",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chiappi (Castelmagno), at about 1,619 m. The red and white signs for waymarked path R16 start here.": "Parti da Chiappi (Castelmagno), a circa 1.619 m. Qui partono i segnavia bianco-rossi del sentiero R16.",
   "Follow the signs for waymarked path R16 to Passo Viridio. Come back the same way.": "Segui i segnavia del sentiero R16 fino al Passo Viridio. Torna per la stessa via.",
   "Waymarked path R16 signs at Chiappi; Passo Viridio; back the same way.": "Segnavia del sentiero R16 a Chiappi; Passo Viridio; ritorno per la stessa via.",

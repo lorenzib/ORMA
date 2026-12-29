@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Castello, Dervio, where waymarked path 618 starts": "Castello, Dervio, dove parte il sentiero 618",
   "A town on a green point in a deep blue lake, with mountains behind": "Una cittadina su una punta verde in un lago blu intenso, con montagne dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Castello (Dervio), at about 244 m. The red and white signs for waymarked path 618 start here.": "Parti dal Castello (Dervio), a circa 244 m. Qui partono i segnavia bianco-rossi del sentiero 618.",
   "Follow the signs for waymarked path 618 past Chiesa di San Leonardo, Vestreno, San Martino and Chiesa di San Bernardino to Monte Loco Tocco. Come back the same way.": "Segui i segnavia del sentiero 618 passando per Chiesa di San Leonardo, Vestreno, San Martino e Chiesa di San Bernardino fino al Monte Loco Tocco. Torna per la stessa via.",
   "Waymarked path 618 signs at Castello; Chiesa di San Leonardo; Vestreno; San Martino; Chiesa di San Bernardino; Monte Loco Tocco; back the same way.": "Segnavia del sentiero 618 al Castello; Chiesa di San Leonardo; Vestreno; San Martino; Chiesa di San Bernardino; Monte Loco Tocco; ritorno per la stessa via.",

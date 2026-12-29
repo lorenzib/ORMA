@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Frébouge, Courmayeur, where waymarked path 28A starts": "Frébouge, Courmayeur, dove parte il sentiero 28A",
   "Old stone alpine huts on a green slope, with the jagged peaks of the Mont Blanc range behind": "Vecchie baite in pietra su un pendio verde, con le cime frastagliate del Monte Bianco alle spalle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Frébouge (Courmayeur), at about 1,697 m. The red and white signs for waymarked path 28A start here.": "Parti da Frébouge (Courmayeur), a circa 1.697 m. Qui partono i segnavia bianco-rossi del sentiero 28A.",
   "Follow the signs for waymarked path 28A past Giué Desot to Giué Damon. Come back the same way.": "Segui i segnavia del sentiero 28A passando per Giué Desot fino a Giué Damon. Torna per la stessa via.",
   "Waymarked path 28A signs at Frébouge; Giué Desot; Giué Damon; back the same way.": "Segnavia del sentiero 28A a Frébouge; Giué Desot; Giué Damon; ritorno per la stessa via.",

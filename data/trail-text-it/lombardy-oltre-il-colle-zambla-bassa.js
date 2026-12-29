@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Oltre il Colle, where waymarked path H28 starts": "Oltre il Colle, dove parte il sentiero H28",
   "A small stone chapel with a gabled roof on a green lawn among trees": "Una piccola cappella in pietra con il tetto a capanna su un prato verde tra gli alberi",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Oltre il Colle, at about 918 m. The red and white signs for waymarked path H28 start here.": "Parti da Oltre il Colle, a circa 918 m. Qui partono i segnavia bianco-rossi del sentiero H28.",
   "Follow the signs for waymarked path H28 to Zambla Bassa. Come back the same way.": "Segui i segnavia del sentiero H28 fino a Zambla Bassa. Torna per la stessa via.",
   "Waymarked path H28 signs at Oltre il Colle; Zambla Bassa; back the same way.": "Segnavia del sentiero H28 a Oltre il Colle; Zambla Bassa; ritorno per la stessa via.",

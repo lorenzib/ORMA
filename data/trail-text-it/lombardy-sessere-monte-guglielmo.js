@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Sessere, Marone, where CAI path 393 starts": "Sessere, Marone, dove parte il sentiero CAI 393",
   "A pointed stone monument tops a green grassy hill with rocky cliffs on one side": "Un monumento a punta in cima a un’altura erbosa con rocce ripide su un lato",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sessere (Marone), at about 1,170 m. The red and white signs for CAI path 393 start here.": "Parti da Sessere (Marone), a circa 1.170 m. Qui partono i segnavia bianco-rossi del sentiero CAI 393.",
   "Follow the signs for CAI path 393 past Croce di Marone, Baita Pernice, Malga Guglielmo di Sopra and Chiesetta Almici to Monte Guglielmo. Come back the same way.": "Segui i segnavia del sentiero CAI 393 passando per Croce di Marone, Baita Pernice, Malga Guglielmo di Sopra e Chiesetta Almici fino al Monte Guglielmo. Torna per la stessa via.",
   "CAI path 393 signs at Sessere; Croce di Marone; Baita Pernice; Malga Guglielmo di Sopra; Chiesetta Almici; Monte Guglielmo; back the same way.": "Segnavia del sentiero CAI 393 a Sessere; Croce di Marone; Baita Pernice; Malga Guglielmo di Sopra; Chiesetta Almici; Monte Guglielmo; ritorno per la stessa via.",

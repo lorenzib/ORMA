@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Combe-Lagier, Ceillac, where the waymarked path starts": "Combe-Lagier, Ceillac, dove parte il sentiero segnato",
   "A group of stone and wood farm buildings stands on a grassy slope in a mountain valley": "Un gruppo di baite di pietra e legno su un pendio erboso in una valle di montagna",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Combe-Lagier (Ceillac), at about 1,987 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dalla Combe-Lagier (Ceillac), a circa 1.987 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Le Serre, Valentin, La Baraque and Le Passor to Chapelle Saint-Pierre et Saint-Paul. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Le Serre, Valentin, La Baraque e Le Passor fino alla Chapelle Saint-Pierre et Saint-Paul. Torna per la stessa via.",
   "The waymarked path signs at Combe-Lagier; Le Serre; Valentin; La Baraque; Le Passor; Chapelle Saint-Pierre et Saint-Paul; back the same way.": "Segnavia del sentiero segnato alla Combe-Lagier; Le Serre; Valentin; La Baraque; Le Passor; Chapelle Saint-Pierre et Saint-Paul; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cascina Ardivobi, Graglia, where waymarked path B34 starts": "Cascina Ardivobi, Graglia, dove parte il sentiero B34",
   "Route map of Alpe Fontana Fredda from Cascina Ardivobi: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cascina Ardivobi all’Alpe Fontana Fredda: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cascina Ardivobi (Graglia), at about 998 m. The red and white signs for waymarked path B34 start here.": "Parti dalla Cascina Ardivobi (Graglia), a circa 998 m. Qui partono i segnavia bianco-rossi del sentiero B34.",
   "Follow the signs for waymarked path B34 to Alpe Fontana Fredda. Come back the same way.": "Segui i segnavia del sentiero B34 fino all’Alpe Fontana Fredda. Torna per la stessa via.",
   "Waymarked path B34 signs at Cascina Ardivobi; Alpe Fontana Fredda; back the same way.": "Segnavia del sentiero B34 alla Cascina Ardivobi; Alpe Fontana Fredda; ritorno per la stessa via.",

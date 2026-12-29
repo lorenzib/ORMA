@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Etiez, Val de Bagnes, where the waymarked path starts": "Etiez, Val de Bagnes, dove parte il sentiero segnato",
   "A wide grey river with a gravel bank and a small footbridge, below a wooded mountain with autumn colours": "Un largo fiume grigio con un banco di ghiaia e un piccolo ponte, sotto una montagna boscosa con i colori dell’autunno",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Etiez (Val de Bagnes), at about 763 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Etiez (Val de Bagnes), a circa 763 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Moulins. The path drops about 40 m to Les Moulins, at about 727 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Moulins. Si scende di circa 40 m fino a Les Moulins, a circa 727 m. Torna per la stessa via.",
   "The waymarked path signs at Etiez; Les Moulins; back the same way.": "Segnavia del sentiero segnato a Etiez; Les Moulins; ritorno per la stessa via.",

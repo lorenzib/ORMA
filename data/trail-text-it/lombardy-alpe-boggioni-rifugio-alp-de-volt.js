@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Boggioni, Tremezzina, where path 872B starts": "Alpe Boggioni, Tremezzina, dove parte il sentiero 872B",
   "A track running along a grassy ridge under a wide sky, with far hills fading in the haze": "Una traccia che corre lungo un crinale erboso sotto un cielo ampio, con colline lontane che sfumano nella foschia",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Alpe Boggioni (Tremezzina), at about 1,563 m; there is a car park. Path 872B starts here. It is not waymarked: follow the line on the map.": "Parti dall’Alpe Boggioni (Tremezzina), a circa 1.563 m; c’è un parcheggio. Qui parte il sentiero 872B. Non è segnalato: segui la linea sulla mappa.",
   "Follow path 872B on the map past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt. Come back the same way.": "Segui sulla mappa il sentiero 872B passando per Selletta del Monte Calbiga, Rifugio Venini e Alpe Bene di Sopra fino al Rifugio Alp de Volt. Torna per la stessa via.",
   "Path 872B at Alpe Boggioni; Selletta del Monte Calbiga; Rifugio Venini; Alpe Bene di Sopra; Rifugio Alp de Volt; back the same way.": "Sentiero 872B all’Alpe Boggioni; Selletta del Monte Calbiga; Rifugio Venini; Alpe Bene di Sopra; Rifugio Alp de Volt; ritorno per la stessa via.",

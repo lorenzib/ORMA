@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-poggio-fontanina-monte-favalto",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 395,
+    "highestPointM": 1064,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 43.378588,
+    "lng": 12.021714,
+    "label": "Poggio Fontanina, where path 158 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.8 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "The top is open and exposed to the weather: turn back if there is a storm, strong wind or mist.",
+    "You cross the SP41 road below Monte Dogana: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Poggio Fontanina to Monte Favalto": "Dal Poggio Fontanina al Monte Favalto",
+    "Poggio Fontanina, where path 158 starts": "Poggio Fontanina, dove parte il sentiero 158",
+    "About 0.8 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "The top is open and exposed to the weather: turn back if there is a storm, strong wind or mist.": "La parte alta è esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia.",
+    "You cross the SP41 road below Monte Dogana: use a short lead there.": "Attraversi la strada SP41 sotto il Monte Dogana: lì usa il guinzaglio corto."
+  }
+}

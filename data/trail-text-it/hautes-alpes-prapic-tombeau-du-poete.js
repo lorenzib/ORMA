@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Prapic, Orcières, where the waymarked path starts": "Prapic, Orcières, dove parte il sentiero segnato",
   "A small village on the floor of a green mountain valley, between wooded and grassy slopes": "Un piccolo villaggio sul fondo di una verde valle di montagna, tra versanti boscosi e prati",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Prapic (Orcières), at about 1,558 m. The yellow waymarks for the waymarked path start here.": "Parti da Prapic (Orcières), a circa 1.558 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Tombeau du Poète. The path climbs about 60 m to Tombeau du Poète, at about 1,622 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Tombeau du Poète. Si sale di circa 60 m fino a Tombeau du Poète, a circa 1.622 m. Torna per la stessa via.",
   "The waymarked path signs at Prapic; Tombeau du Poète; back the same way.": "Segnavia del sentiero segnato a Prapic; Tombeau du Poète; ritorno per la stessa via.",

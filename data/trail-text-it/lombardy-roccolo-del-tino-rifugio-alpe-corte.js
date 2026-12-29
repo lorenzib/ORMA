@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Roccolo del Tino, Roncobello, where waymarked path 270A starts": "Roccolo del Tino, Roncobello, dove parte il sentiero 270A",
   "A mountain hut with wooden walls stands in a green clearing among conifers.": "Un rifugio con pareti in legno in una radura verde tra le conifere.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Roccolo del Tino (Roncobello), at about 1,616 m. The red and white signs for waymarked path 270A start here.": "Parti dal Roccolo del Tino (Roncobello), a circa 1.616 m. Qui partono i segnavia bianco-rossi del sentiero 270A.",
   "Follow the signs for waymarked path 270A past Passo della Marogella to Rifugio Alpe Corte. Come back the same way.": "Segui i segnavia del sentiero 270A passando per Passo della Marogella fino al Rifugio Alpe Corte. Torna per la stessa via.",
   "Waymarked path 270A signs at Roccolo del Tino; Passo della Marogella; Rifugio Alpe Corte; back the same way.": "Segnavia del sentiero 270A al Roccolo del Tino; Passo della Marogella; Rifugio Alpe Corte; ritorno per la stessa via.",

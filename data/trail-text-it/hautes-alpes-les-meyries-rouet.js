@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Meyries, Château-Ville-Vieille, where the waymarked path starts": "Les Meyries, Château-Ville-Vieille, dove parte il sentiero segnato",
   "Route map of Rouet from Les Meyries: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Meyries a Rouet: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Meyries (Château-Ville-Vieille), at about 1,712 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Meyries (Château-Ville-Vieille), a circa 1.712 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Rouet. The path climbs about 100 m to Rouet, at about 1,811 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Rouet. Si sale di circa 100 m fino a Rouet, a circa 1.811 m. Torna per la stessa via.",
   "The waymarked path signs at Les Meyries; Rouet; back the same way.": "Segnavia del sentiero segnato a Les Meyries; Rouet; ritorno per la stessa via.",

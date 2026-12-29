@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Noce, where path 145 starts": "Noce, dove parte il sentiero 145",
   "Ruined stone walls on a grassy hilltop overlook a wide plain and wooded hills.": "Mura di pietra in rovina su una cima erbosa, affacciate su un’ampia pianura e su colline boscose.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Noce. Path 145 starts here: follow its red and white waymarks.": "Parti da Noce. Il sentiero 145 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 145 to Prato a Ceccottino. Come back the same way.": "Segui i segnavia del sentiero 145 fino al Prato a Ceccottino. Torna per la stessa via.",
   "Path 145 waymarks from Noce; Prato a Ceccottino; back the same way.": "Segnavia del sentiero 145 da Noce; Prato a Ceccottino; ritorno per la stessa via.",

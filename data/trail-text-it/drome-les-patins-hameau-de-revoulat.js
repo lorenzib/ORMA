@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Patins, La Chapelle-en-Vercors, where the waymarked path starts": "Les Patins, La Chapelle-en-Vercors, dove parte il sentiero segnato",
   "Route map of Hameau de Revoulat from Les Patins: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Patins al Hameau de Revoulat: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Patins (La Chapelle-en-Vercors), at about 1,001 m. The yellow and green waymarks for the waymarked path start here.": "Parti da Les Patins (La Chapelle-en-Vercors), a circa 1.001 m. Qui partono i segnavia giallo-verdi del sentiero segnato.",
   "Follow the signs for the waymarked path to Hameau de Revoulat. The path climbs about 90 m to Hameau de Revoulat, at about 1,087 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Hameau de Revoulat. Si sale di circa 90 m fino al Hameau de Revoulat, a circa 1.087 m. Torna per la stessa via.",
   "The waymarked path signs at Les Patins; Hameau de Revoulat; back the same way.": "Segnavia del sentiero segnato a Les Patins; Hameau de Revoulat; ritorno per la stessa via.",

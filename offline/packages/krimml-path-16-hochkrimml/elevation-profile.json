@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "krimml-path-16-hochkrimml",
+  "distanceKm": 4.4,
+  "ascentM": 462,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1174
+    },
+    {
+      "km": 0.4,
+      "elev": 1280
+    },
+    {
+      "km": 0.7,
+      "elev": 1347
+    },
+    {
+      "km": 1,
+      "elev": 1412
+    },
+    {
+      "km": 1.3,
+      "elev": 1464
+    },
+    {
+      "km": 1.7,
+      "elev": 1562
+    },
+    {
+      "km": 2,
+      "elev": 1619
+    },
+    {
+      "km": 2.2,
+      "elev": 1640
+    },
+    {
+      "km": 2.3,
+      "elev": 1632
+    },
+    {
+      "km": 2.6,
+      "elev": 1572
+    },
+    {
+      "km": 3,
+      "elev": 1489
+    },
+    {
+      "km": 3.3,
+      "elev": 1414
+    },
+    {
+      "km": 3.6,
+      "elev": 1363
+    },
+    {
+      "km": 4,
+      "elev": 1297
+    },
+    {
+      "km": 4.3,
+      "elev": 1189
+    },
+    {
+      "km": 4.4,
+      "elev": 1174
+    }
+  ]
+}

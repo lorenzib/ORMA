@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Sassella, Albosaggia, where waymarked path 232 starts": "Sassella, Albosaggia, dove parte il sentiero 232",
   "A church with a bell tower beside vineyards and a grassy path, above a wide valley": "Una chiesa con campanile accanto a vigneti e un sentiero erboso, sopra un’ampia valle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sassella (Albosaggia), at about 282 m; there is a car park. The red and white signs for waymarked path 232 start here.": "Parti da Sassella (Albosaggia), a circa 282 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 232.",
   "Follow the signs for waymarked path 232 to Tarè. Come back the same way.": "Segui i segnavia del sentiero 232 fino a Tarè. Torna per la stessa via.",
   "Waymarked path 232 signs at Sassella; Tarè; back the same way.": "Segnavia del sentiero 232 a Sassella; Tarè; ritorno per la stessa via.",

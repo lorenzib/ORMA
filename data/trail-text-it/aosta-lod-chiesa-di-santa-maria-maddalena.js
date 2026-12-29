@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Lod, Antey-Saint-André, where waymarked path 8 starts": "Lod, Antey-Saint-André, dove parte il sentiero 8",
   "A small lake among green meadows, with snowy mountains behind": "Un piccolo lago tra prati verdi, con montagne innevate dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Lod (Antey-Saint-André), at about 1,461 m. The red and white signs for waymarked path 8 start here.": "Parti da Lod (Antey-Saint-André), a circa 1.461 m. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 past Rivaz-Vieille-Dessous and Brengon to Chiesa di Santa Maria Maddalena. Come back the same way.": "Segui i segnavia del sentiero 8 passando per Rivaz-Vieille-Dessous e Brengon fino alla Chiesa di Santa Maria Maddalena. Torna per la stessa via.",
   "Waymarked path 8 signs at Lod; Rivaz-Vieille-Dessous; Brengon; Chiesa di Santa Maria Maddalena; back the same way.": "Segnavia del sentiero 8 a Lod; Rivaz-Vieille-Dessous; Brengon; Chiesa di Santa Maria Maddalena; ritorno per la stessa via.",

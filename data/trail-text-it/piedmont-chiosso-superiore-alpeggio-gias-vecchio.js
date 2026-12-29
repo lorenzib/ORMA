@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chiosso Superiore, Elva, where waymarked path T05 starts": "Chiosso Superiore, Elva, dove parte il sentiero T05",
   "Route map of Alpeggio Gias Vecchio from Chiosso Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiosso Superiore all’Alpeggio Gias Vecchio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chiosso Superiore (Elva), at about 1,694 m. The red and white signs for waymarked path T05 start here.": "Parti da Chiosso Superiore (Elva), a circa 1.694 m. Qui partono i segnavia bianco-rossi del sentiero T05.",
   "Follow the signs for waymarked path T05 past Grange Costabella to Alpeggio Gias Vecchio. Come back the same way.": "Segui i segnavia del sentiero T05 passando per Grange Costabella fino all’Alpeggio Gias Vecchio. Torna per la stessa via.",
   "Waymarked path T05 signs at Chiosso Superiore; Grange Costabella; Alpeggio Gias Vecchio; back the same way.": "Segnavia del sentiero T05 a Chiosso Superiore; Grange Costabella; Alpeggio Gias Vecchio; ritorno per la stessa via.",

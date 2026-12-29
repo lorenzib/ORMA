@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Rifugio Chiesetta, Gualdo Tadino, where CAI path 207 starts": "Rifugio Chiesetta, Gualdo Tadino, dove parte il sentiero CAI 207",
   "Route map of Eremo di Serrasanta from Rifugio Chiesetta: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Rifugio Chiesetta all’Eremo di Serrasanta: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Rifugio Chiesetta (Gualdo Tadino), at about 1,013 m. The red and white signs for CAI path 207 start here.": "Parti dal Rifugio Chiesetta (Gualdo Tadino), a circa 1.013 m. Qui partono i segnavia bianco-rossi del sentiero CAI 207.",
   "Follow the signs for CAI path 207 past Madonnina, Monte Serra Santa - Cima Nord and Monte Serra Santa to Eremo di Serrasanta. Come back the same way.": "Segui i segnavia del sentiero CAI 207 passando per Madonnina, Monte Serra Santa - Cima Nord e Monte Serra Santa fino all’Eremo di Serrasanta. Torna per la stessa via.",
   "CAI path 207 signs at Rifugio Chiesetta; Madonnina; Monte Serra Santa - Cima Nord; Monte Serra Santa; Eremo di Serrasanta; back the same way.": "Segnavia del sentiero CAI 207 al Rifugio Chiesetta; Madonnina; Monte Serra Santa - Cima Nord; Monte Serra Santa; Eremo di Serrasanta; ritorno per la stessa via.",

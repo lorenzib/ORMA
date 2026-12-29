@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Leverogne, Arvier, where waymarked path 24 starts": "Leverogne, Arvier, dove parte il sentiero 24",
   "Pointed grey rock formations stand out of green woodland, with mountains behind.": "Formazioni rocciose grigie e appuntite emergono dal bosco verde, con le montagne sullo sfondo.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Leverogne (Arvier), at about 731 m. The red and white signs for waymarked path 24 start here.": "Parti da Leverogne (Arvier), a circa 731 m. Qui partono i segnavia bianco-rossi del sentiero 24.",
   "Follow the signs for waymarked path 24 to Saint-Nicolas. Come back the same way.": "Segui i segnavia del sentiero 24 fino a Saint-Nicolas. Torna per la stessa via.",
   "Waymarked path 24 signs at Leverogne; Saint-Nicolas; back the same way.": "Segnavia del sentiero 24 a Leverogne; Saint-Nicolas; ritorno per la stessa via.",

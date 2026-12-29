@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Felisa, Sant'Omobono Terme, where waymarked path 572A starts": "Felisa, Sant'Omobono Terme, dove parte il sentiero 572A",
   "A shallow river between autumn bushes and houses, with a rocky mountain behind": "Un fiume poco profondo tra cespugli autunnali e case, con una montagna rocciosa dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Felisa (Sant'Omobono Terme), at about 405 m. The red and white signs for waymarked path 572A start here.": "Parti da Felisa (Sant'Omobono Terme), a circa 405 m. Qui partono i segnavia bianco-rossi del sentiero 572A.",
   "Follow the signs for waymarked path 572A past Ca' Frosio, Caretti, Cepino and Cà Contaglio to Santuario della Madonna della Cornabusa. Come back the same way.": "Segui i segnavia del sentiero 572A passando per Ca' Frosio, Caretti, Cepino e Cà Contaglio fino al Santuario della Madonna della Cornabusa. Torna per la stessa via.",
   "Waymarked path 572A signs at Felisa; Ca' Frosio; Caretti; Cepino; Cà Contaglio; Santuario della Madonna della Cornabusa; back the same way.": "Segnavia del sentiero 572A a Felisa; Ca' Frosio; Caretti; Cepino; Cà Contaglio; Santuario della Madonna della Cornabusa; ritorno per la stessa via.",

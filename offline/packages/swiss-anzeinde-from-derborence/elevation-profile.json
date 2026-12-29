@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-anzeinde-from-derborence",
+  "distanceKm": 10.3,
+  "ascentM": 730,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1470
+    },
+    {
+      "km": 0.8,
+      "elev": 1649
+    },
+    {
+      "km": 1.6,
+      "elev": 1747
+    },
+    {
+      "km": 2.4,
+      "elev": 1964
+    },
+    {
+      "km": 2.9,
+      "elev": 2038
+    },
+    {
+      "km": 3.1,
+      "elev": 2035
+    },
+    {
+      "km": 3.9,
+      "elev": 1992
+    },
+    {
+      "km": 4.7,
+      "elev": 1924
+    },
+    {
+      "km": 5.4,
+      "elev": 1894
+    },
+    {
+      "km": 6.1,
+      "elev": 1979
+    },
+    {
+      "km": 6.9,
+      "elev": 2028
+    },
+    {
+      "km": 7.7,
+      "elev": 2015
+    },
+    {
+      "km": 8.5,
+      "elev": 1807
+    },
+    {
+      "km": 9.3,
+      "elev": 1684
+    },
+    {
+      "km": 10.1,
+      "elev": 1549
+    },
+    {
+      "km": 10.3,
+      "elev": 1470
+    }
+  ]
+}

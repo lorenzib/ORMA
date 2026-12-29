@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "La Clusaz, Avise, where waymarked path 21 starts": "La Clusaz, Avise, dove parte il sentiero 21",
   "A clear stream winding through green grass towards rocks and snow-covered peaks": "Un ruscello limpido tra l'erba verde, verso rocce e cime innevate",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Clusaz (Avise), at about 1,670 m; there is a car park. The red and white signs for waymarked path 21 start here.": "Parti da La Clusaz (Avise), a circa 1.670 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 21.",
   "Follow the signs for waymarked path 21 to Fond. Come back the same way.": "Segui i segnavia del sentiero 21 fino a Fond. Torna per la stessa via.",
   "Waymarked path 21 signs at La Clusaz; Fond; back the same way.": "Segnavia del sentiero 21 a La Clusaz; Fond; ritorno per la stessa via.",

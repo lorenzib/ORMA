@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Lische, Aprica, where waymarked path 327 starts": "Lische, Aprica, dove parte il sentiero 327",
   "Route map of Rifugio Valtellina from Lische: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lische al Rifugio Valtellina: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Lische (Aprica), at about 1,202 m. The red and white signs for waymarked path 327 start here.": "Parti da Lische (Aprica), a circa 1.202 m. Qui partono i segnavia bianco-rossi del sentiero 327.",
   "Follow the signs for waymarked path 327 to Rifugio Valtellina. Come back the same way.": "Segui i segnavia del sentiero 327 fino al Rifugio Valtellina. Torna per la stessa via.",
   "Waymarked path 327 signs at Lische; Rifugio Valtellina; back the same way.": "Segnavia del sentiero 327 a Lische; Rifugio Valtellina; ritorno per la stessa via.",
