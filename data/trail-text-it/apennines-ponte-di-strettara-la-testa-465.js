@@ -3,7 +3,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "a long climb through the woods from Ponte di Strettara to La Testa, and back the same way": "una lunga salita nel bosco da Ponte di Strettara a La Testa, e ritorno per la stessa via",
   "A long climb through the woods from Ponte di Strettara to La Testa, and back the same way.": "Una lunga salita nel bosco da Ponte di Strettara a La Testa, e ritorno per la stessa via.",
   "It is uphill all the way out. More than half of the walk is shaded. There is a car park at Ponte di Strettara.": "All’andata è tutta salita. Più di metà del percorso è all’ombra. A Ponte di Strettara c’è un parcheggio.",
-  "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+  "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
   "You cross or follow a road for about 50 m in all: put the lead on there.": "Attraversi o segui una strada per circa 50 m in tutto: lì metti il guinzaglio.",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponte di Strettara, Montecreto, where CAI path 465 starts": "Ponte di Strettara, Montecreto, dove parte il sentiero CAI 465",

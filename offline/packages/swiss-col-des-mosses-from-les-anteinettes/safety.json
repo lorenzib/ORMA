@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-col-des-mosses-from-les-anteinettes",
+  "generatedAt": "2026-12-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 230,
+    "highestPointM": 1515,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 18
+  },
+  "trailhead": {
+    "lat": 46.420114,
+    "lng": 7.098929,
+    "label": "Les Anteinettes, Ormont-Dessous, on waymarked path 46"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "The path crosses protected moorland: stay on the path with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col des Mosses from Les Anteinettes": "Da Les Anteinettes al Col des Mosses",
+    "Les Anteinettes, Ormont-Dessous, on waymarked path 46": "Les Anteinettes, Ormont-Dessous, sul sentiero 46",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "The path crosses protected moorland: stay on the path with your dog.": "Il sentiero attraversa una torbiera protetta: resta sul sentiero con il cane."
+  }
+}

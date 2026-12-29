@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-rosettaz-from-l-etivaz",
+  "generatedAt": "2026-12-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12,
+    "ascentM": 390,
+    "highestPointM": 1149,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.42363,
+    "lng": 7.146065,
+    "label": "L’Etivaz, Château-d’Oex, on waymarked path 1"
+  },
+  "waypoints": [],
+  "cautions": [
+    "You cross or follow a road for about 208 m in all: put the lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Rosettaz from L’Etivaz": "Da L’Etivaz a La Rosettaz",
+    "L’Etivaz, Château-d’Oex, on waymarked path 1": "L’Etivaz, Château-d’Oex, sul sentiero 1",
+    "You cross or follow a road for about 208 m in all: put the lead on there.": "Attraversi o segui una strada per circa 208 m in tutto: lì metti il guinzaglio."
+  }
+}

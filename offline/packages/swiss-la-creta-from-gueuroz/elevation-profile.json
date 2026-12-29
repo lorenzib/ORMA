@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-creta-from-gueuroz",
+  "distanceKm": 11,
+  "ascentM": 502,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 620
+    },
+    {
+      "km": 0.9,
+      "elev": 649
+    },
+    {
+      "km": 1.7,
+      "elev": 688
+    },
+    {
+      "km": 2.5,
+      "elev": 729
+    },
+    {
+      "km": 3.4,
+      "elev": 807
+    },
+    {
+      "km": 4.2,
+      "elev": 899
+    },
+    {
+      "km": 5,
+      "elev": 1011
+    },
+    {
+      "km": 5.5,
+      "elev": 1075
+    },
+    {
+      "km": 5.7,
+      "elev": 1056
+    },
+    {
+      "km": 6.6,
+      "elev": 933
+    },
+    {
+      "km": 7.4,
+      "elev": 809
+    },
+    {
+      "km": 8.2,
+      "elev": 757
+    },
+    {
+      "km": 9.1,
+      "elev": 695
+    },
+    {
+      "km": 9.9,
+      "elev": 658
+    },
+    {
+      "km": 10.8,
+      "elev": 650
+    },
+    {
+      "km": 11,
+      "elev": 620
+    }
+  ]
+}

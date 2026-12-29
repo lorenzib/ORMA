@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-refuge-de-bonavau-from-barme",
+  "distanceKm": 6.9,
+  "ascentM": 580,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1494
+    },
+    {
+      "km": 0.5,
+      "elev": 1525
+    },
+    {
+      "km": 1,
+      "elev": 1594
+    },
+    {
+      "km": 1.6,
+      "elev": 1653
+    },
+    {
+      "km": 2.1,
+      "elev": 1748
+    },
+    {
+      "km": 2.3,
+      "elev": 1781
+    },
+    {
+      "km": 2.6,
+      "elev": 1750
+    },
+    {
+      "km": 3.1,
+      "elev": 1628
+    },
+    {
+      "km": 3.6,
+      "elev": 1600
+    },
+    {
+      "km": 4.1,
+      "elev": 1735
+    },
+    {
+      "km": 4.6,
+      "elev": 1779
+    },
+    {
+      "km": 5.2,
+      "elev": 1678
+    },
+    {
+      "km": 5.7,
+      "elev": 1598
+    },
+    {
+      "km": 6.2,
+      "elev": 1551
+    },
+    {
+      "km": 6.7,
+      "elev": 1488
+    },
+    {
+      "km": 6.9,
+      "elev": 1494
+    }
+  ]
+}

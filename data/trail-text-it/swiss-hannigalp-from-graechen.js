@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A climb on forest tracks from Grächen, past the small Greechersee lake, to the Hannigalp. Come back the same way.": "Una salita su strade forestali da Grächen, oltre il piccolo lago Greechersee, fino alla Hannigalp. Ritorno per la stessa via.",
   "Go in summer or early autumn: the highest point is at about 2,121 m, where snow stays late. About half of the walk is in the shade.": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.121 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
   "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead": "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio",
-  "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+  "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
   "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
   "Forest track and path": "Strada forestale e sentiero",
   "Grächen, on waymarked path 27": "Grächen, sul sentiero 27",

@@ -1179,8 +1179,10 @@ describe('the existing-site verification boundary',()=>{
     // Carinthia, measured by ORMA on the OpenStreetMap line
     // Then 5460 and 5458 with 38 waymarked walks in northern Switzerland
     // (Swiss batch 2).
-    expect(catalogue).toHaveLength(5460);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5458);
+    // Then 5479 and 5477 with 19 waymarked walks in Valais, Vaud and
+    // Fribourg (Swiss batch 4).
+    expect(catalogue).toHaveLength(5479);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5477);
   });
 
   test('requires the artwork the public trail page needs',()=>{

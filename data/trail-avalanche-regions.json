@@ -18132,6 +18132,12 @@
       ],
       "highPoint": 1661
     },
+    "swiss-balcon-du-ciel-from-bramois": {
+      "regions": [
+        "CH-4122"
+      ],
+      "highPoint": 1260
+    },
     "swiss-beatenberg-from-fischbalme": {
       "regions": [
         "CH-1213"
@@ -18251,6 +18257,12 @@
       ],
       "highPoint": 1068
     },
+    "swiss-choruderri-from-ausserberg": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1284
+    },
     "swiss-chraje-from-eigenthal": {
       "regions": [
         "CH-2112"
@@ -18275,6 +18287,19 @@
         "CH-4112"
       ],
       "highPoint": 2047
+    },
+    "swiss-col-des-mosses-from-les-anteinettes": {
+      "regions": [
+        "CH-1112",
+        "CH-1113"
+      ],
+      "highPoint": 1515
+    },
+    "swiss-col-du-blancsex-from-col-de-taney": {
+      "regions": [
+        "CH-1311"
+      ],
+      "highPoint": 1552
     },
     "swiss-coude-du-rhone-from-dorenaz": {
       "regions": [
@@ -18421,6 +18446,12 @@
       ],
       "highPoint": 1117
     },
+    "swiss-heremence-from-euseigne": {
+      "regions": [
+        "CH-4122"
+      ],
+      "highPoint": 1221
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "regions": [
         "CH-3114"
@@ -18438,6 +18469,12 @@
         "CH-3223"
       ],
       "highPoint": 1031
+    },
+    "swiss-jaun-waterfall-from-im-fang": {
+      "regions": [
+        "CH-1121"
+      ],
+      "highPoint": 1009
     },
     "swiss-jetzloch-from-nuen": {
       "regions": [
@@ -18475,6 +18512,18 @@
       ],
       "highPoint": 2116
     },
+    "swiss-la-bourliandaz-from-im-fang": {
+      "regions": [
+        "CH-1121"
+      ],
+      "highPoint": 941
+    },
+    "swiss-la-creta-from-gueuroz": {
+      "regions": [
+        "CH-4111"
+      ],
+      "highPoint": 1075
+    },
     "swiss-la-crevasse-from-col-des-planches": {
       "regions": [
         "CH-4112",
@@ -18488,11 +18537,30 @@
       ],
       "highPoint": 912
     },
+    "swiss-la-palanche-from-les-diablerets": {
+      "regions": [
+        "CH-1114"
+      ],
+      "highPoint": 1271
+    },
+    "swiss-la-poprija-from-rumeling": {
+      "regions": [
+        "CH-4121",
+        "CH-4215"
+      ],
+      "highPoint": 1186
+    },
     "swiss-la-remointse-from-arolla": {
       "regions": [
         "CH-4123"
       ],
       "highPoint": 2430
+    },
+    "swiss-la-rosettaz-from-l-etivaz": {
+      "regions": [
+        "CH-1112"
+      ],
+      "highPoint": 1149
     },
     "swiss-la-tseumette-from-mauvoisin": {
       "regions": [
@@ -18573,6 +18641,12 @@
         "CH-4113"
       ],
       "highPoint": 2274
+    },
+    "swiss-le-reservoir-from-les-faverzes": {
+      "regions": [
+        "CH-4122"
+      ],
+      "highPoint": 1676
     },
     "swiss-leidboden-from-davos-wiesen": {
       "regions": [
@@ -18759,6 +18833,12 @@
       ],
       "highPoint": 2228
     },
+    "swiss-refuge-de-bonavau-from-barme": {
+      "regions": [
+        "CH-1312"
+      ],
+      "highPoint": 1781
+    },
     "swiss-riedstettwald-from-schwandbachbrucke": {
       "regions": [
         "CH-1211"
@@ -18771,11 +18851,24 @@
       ],
       "highPoint": 1258
     },
+    "swiss-ritzubode-from-hohtenn": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1090
+    },
     "swiss-rolleren-from-mulenen": {
       "regions": [
         "CH-1226"
       ],
       "highPoint": 1361
+    },
+    "swiss-rundsee-from-grimsel-pass": {
+      "regions": [
+        "CH-1247",
+        "CH-4243"
+      ],
+      "highPoint": 2551
     },
     "swiss-safierberg-from-turrahus": {
       "regions": [
@@ -18783,6 +18876,12 @@
         "CH-5223"
       ],
       "highPoint": 2474
+    },
+    "swiss-saflischpass-from-rosswald": {
+      "regions": [
+        "CH-4231"
+      ],
+      "highPoint": 2562
     },
     "swiss-saillon-from-la-cleusette": {
       "regions": [
@@ -18815,6 +18914,12 @@
       ],
       "highPoint": 1080
     },
+    "swiss-schallbett-from-simplon-pass": {
+      "regions": [
+        "CH-4231"
+      ],
+      "highPoint": 2016
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "regions": [
         "CH-5231"
@@ -18844,6 +18949,12 @@
         "CH-4242"
       ],
       "highPoint": 1936
+    },
+    "swiss-solalex-from-route-de-bovonne": {
+      "regions": [
+        "CH-1114"
+      ],
+      "highPoint": 1458
     },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "regions": [
@@ -18973,6 +19084,13 @@
         "CH-5231"
       ],
       "highPoint": 965
+    },
+    "swiss-zollhaus-from-schwarzsee": {
+      "regions": [
+        "CH-1121",
+        "CH-1122"
+      ],
+      "highPoint": 1050
     },
     "taleggio-avolasio-piani-artavaggio": {
       "regions": [

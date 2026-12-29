@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-bourliandaz-from-im-fang",
+  "distanceKm": 10.8,
+  "ascentM": 92,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 936
+    },
+    {
+      "km": 0.6,
+      "elev": 941
+    },
+    {
+      "km": 0.9,
+      "elev": 930
+    },
+    {
+      "km": 1.7,
+      "elev": 924
+    },
+    {
+      "km": 2.5,
+      "elev": 905
+    },
+    {
+      "km": 3.4,
+      "elev": 894
+    },
+    {
+      "km": 4.1,
+      "elev": 901
+    },
+    {
+      "km": 4.9,
+      "elev": 887
+    },
+    {
+      "km": 5.4,
+      "elev": 875
+    },
+    {
+      "km": 5.6,
+      "elev": 895
+    },
+    {
+      "km": 6.5,
+      "elev": 880
+    },
+    {
+      "km": 7.3,
+      "elev": 900
+    },
+    {
+      "km": 8.2,
+      "elev": 907
+    },
+    {
+      "km": 9,
+      "elev": 921
+    },
+    {
+      "km": 9.8,
+      "elev": 922
+    },
+    {
+      "km": 10.5,
+      "elev": 923
+    },
+    {
+      "km": 10.8,
+      "elev": 936
+    }
+  ]
+}

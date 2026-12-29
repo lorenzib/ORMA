@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-heremence-from-euseigne",
+  "generatedAt": "2026-12-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 490,
+    "highestPointM": 1221,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.170902,
+    "lng": 7.416134,
+    "label": "Euseigne, Hérémence, on waymarked path 58"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 14% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 252 m in all: put the lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Hérémence from Euseigne": "Da Euseigne a Hérémence",
+    "Euseigne, Hérémence, on waymarked path 58": "Euseigne, Hérémence, sul sentiero 58",
+    "About 14% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 14% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "You cross or follow a road for about 252 m in all: put the lead on there.": "Attraversi o segui una strada per circa 252 m in tutto: lì metti il guinzaglio."
+  }
+}

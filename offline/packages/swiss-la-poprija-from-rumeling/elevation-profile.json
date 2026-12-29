@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-poprija-from-rumeling",
+  "distanceKm": 14.8,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1106
+    },
+    {
+      "km": 0.6,
+      "elev": 1186
+    },
+    {
+      "km": 1.2,
+      "elev": 1066
+    },
+    {
+      "km": 2.3,
+      "elev": 1031
+    },
+    {
+      "km": 3.4,
+      "elev": 991
+    },
+    {
+      "km": 4.5,
+      "elev": 1008
+    },
+    {
+      "km": 5.6,
+      "elev": 1026
+    },
+    {
+      "km": 6.8,
+      "elev": 1041
+    },
+    {
+      "km": 7.7,
+      "elev": 1042
+    },
+    {
+      "km": 8.8,
+      "elev": 1033
+    },
+    {
+      "km": 9.9,
+      "elev": 1016
+    },
+    {
+      "km": 11.1,
+      "elev": 995
+    },
+    {
+      "km": 12,
+      "elev": 967
+    },
+    {
+      "km": 12.2,
+      "elev": 982
+    },
+    {
+      "km": 13.4,
+      "elev": 1154
+    },
+    {
+      "km": 14.4,
+      "elev": 1104
+    },
+    {
+      "km": 14.8,
+      "elev": 1106
+    }
+  ]
+}

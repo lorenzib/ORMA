@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-balcon-du-ciel-from-bramois",
+  "distanceKm": 8.4,
+  "ascentM": 793,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 507
+    },
+    {
+      "km": 0.7,
+      "elev": 517
+    },
+    {
+      "km": 1.3,
+      "elev": 621
+    },
+    {
+      "km": 1.9,
+      "elev": 744
+    },
+    {
+      "km": 2.6,
+      "elev": 882
+    },
+    {
+      "km": 3.2,
+      "elev": 1002
+    },
+    {
+      "km": 3.8,
+      "elev": 1195
+    },
+    {
+      "km": 4.2,
+      "elev": 1260
+    },
+    {
+      "km": 4.4,
+      "elev": 1209
+    },
+    {
+      "km": 5,
+      "elev": 1061
+    },
+    {
+      "km": 5.7,
+      "elev": 897
+    },
+    {
+      "km": 6.3,
+      "elev": 772
+    },
+    {
+      "km": 7,
+      "elev": 651
+    },
+    {
+      "km": 7.6,
+      "elev": 543
+    },
+    {
+      "km": 8.2,
+      "elev": 511
+    },
+    {
+      "km": 8.4,
+      "elev": 507
+    }
+  ]
+}

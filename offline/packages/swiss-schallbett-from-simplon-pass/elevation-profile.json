@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-schallbett-from-simplon-pass",
+  "distanceKm": 4.8,
+  "ascentM": 207,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1995
+    },
+    {
+      "km": 0.4,
+      "elev": 2007
+    },
+    {
+      "km": 0.7,
+      "elev": 2014
+    },
+    {
+      "km": 1.1,
+      "elev": 1957
+    },
+    {
+      "km": 1.5,
+      "elev": 1957
+    },
+    {
+      "km": 1.8,
+      "elev": 1934
+    },
+    {
+      "km": 1.9,
+      "elev": 1932
+    },
+    {
+      "km": 2.2,
+      "elev": 1970
+    },
+    {
+      "km": 2.6,
+      "elev": 1970
+    },
+    {
+      "km": 2.9,
+      "elev": 1937
+    },
+    {
+      "km": 3.3,
+      "elev": 1955
+    },
+    {
+      "km": 3.6,
+      "elev": 1963
+    },
+    {
+      "km": 4,
+      "elev": 2016
+    },
+    {
+      "km": 4.3,
+      "elev": 1994
+    },
+    {
+      "km": 4.7,
+      "elev": 1996
+    },
+    {
+      "km": 4.8,
+      "elev": 1995
+    }
+  ]
+}

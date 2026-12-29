@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-solalex-from-route-de-bovonne",
+  "distanceKm": 4.1,
+  "ascentM": 166,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1305
+    },
+    {
+      "km": 0.3,
+      "elev": 1327
+    },
+    {
+      "km": 0.6,
+      "elev": 1351
+    },
+    {
+      "km": 1,
+      "elev": 1373
+    },
+    {
+      "km": 1.3,
+      "elev": 1414
+    },
+    {
+      "km": 1.6,
+      "elev": 1430
+    },
+    {
+      "km": 1.9,
+      "elev": 1442
+    },
+    {
+      "km": 2.1,
+      "elev": 1458
+    },
+    {
+      "km": 2.2,
+      "elev": 1442
+    },
+    {
+      "km": 2.5,
+      "elev": 1434
+    },
+    {
+      "km": 2.8,
+      "elev": 1422
+    },
+    {
+      "km": 3.2,
+      "elev": 1374
+    },
+    {
+      "km": 3.5,
+      "elev": 1353
+    },
+    {
+      "km": 3.8,
+      "elev": 1330
+    },
+    {
+      "km": 4.1,
+      "elev": 1304
+    }
+  ]
+}

@@ -24011,6 +24011,11 @@
       "noSunShare": 0.5,
       "points": 20
     },
+    "swiss-balcon-du-ciel-from-bramois": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-beatenberg-from-fischbalme": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -24106,6 +24111,11 @@
       "noSunShare": 0.7,
       "points": 20
     },
+    "swiss-choruderri-from-ausserberg": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-chraje-from-eigenthal": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -24124,6 +24134,16 @@
     "swiss-col-de-portalo-from-col-de-la-forclaz": {
       "hours": 0.3,
       "noSunShare": 0.9,
+      "points": 20
+    },
+    "swiss-col-des-mosses-from-les-anteinettes": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-col-du-blancsex-from-col-de-taney": {
+      "hours": 2.7,
+      "noSunShare": 0.5,
       "points": 20
     },
     "swiss-coude-du-rhone-from-dorenaz": {
@@ -24241,6 +24261,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-heremence-from-euseigne": {
+      "hours": 2.4,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "hours": 0,
       "noSunShare": 1,
@@ -24255,6 +24280,11 @@
       "hours": 1.6,
       "noSunShare": 0,
       "points": 18
+    },
+    "swiss-jaun-waterfall-from-im-fang": {
+      "hours": 0.2,
+      "noSunShare": 0.7,
+      "points": 20
     },
     "swiss-jetzloch-from-nuen": {
       "hours": 0.2,
@@ -24286,6 +24316,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-la-bourliandaz-from-im-fang": {
+      "hours": 1,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "swiss-la-creta-from-gueuroz": {
+      "hours": 1.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "swiss-la-crevasse-from-col-des-planches": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -24296,8 +24336,23 @@
       "noSunShare": 0,
       "points": 17
     },
+    "swiss-la-palanche-from-les-diablerets": {
+      "hours": 3.4,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "swiss-la-poprija-from-rumeling": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-la-remointse-from-arolla": {
       "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-la-rosettaz-from-l-etivaz": {
+      "hours": 3.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -24364,6 +24419,11 @@
     "swiss-le-coeur-from-bourg-saint-pierre": {
       "hours": 4.6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-le-reservoir-from-les-faverzes": {
+      "hours": 1.8,
+      "noSunShare": 0.2,
       "points": 20
     },
     "swiss-leidboden-from-davos-wiesen": {
@@ -24516,6 +24576,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-refuge-de-bonavau-from-barme": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
     "swiss-riedstettwald-from-schwandbachbrucke": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -24526,14 +24591,29 @@
       "noSunShare": 0,
       "points": 15
     },
+    "swiss-ritzubode-from-hohtenn": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-rolleren-from-mulenen": {
       "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-rundsee-from-grimsel-pass": {
+      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },
     "swiss-safierberg-from-turrahus": {
       "hours": 1.4,
       "noSunShare": 0.5,
+      "points": 20
+    },
+    "swiss-saflischpass-from-rosswald": {
+      "hours": 7.1,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-saillon-from-la-cleusette": {
@@ -24561,6 +24641,11 @@
       "noSunShare": 0.13,
       "points": 15
     },
+    "swiss-schallbett-from-simplon-pass": {
+      "hours": 1.4,
+      "noSunShare": 0.5,
+      "points": 20
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "hours": 2.4,
       "noSunShare": 0.1,
@@ -24585,6 +24670,11 @@
       "hours": 2.3,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "swiss-solalex-from-route-de-bovonne": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 18
     },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "hours": 4.8,
@@ -24689,6 +24779,11 @@
     "swiss-zinols-from-surava": {
       "hours": 0.1,
       "noSunShare": 0.9,
+      "points": 20
+    },
+    "swiss-zollhaus-from-schwarzsee": {
+      "hours": 4.8,
+      "noSunShare": 0,
       "points": 20
     },
     "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {

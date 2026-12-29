@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-poprija-from-rumeling",
+  "generatedAt": "2026-12-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.8,
+    "ascentM": 543,
+    "highestPointM": 1186,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 64
+  },
+  "trailhead": {
+    "lat": 46.334128,
+    "lng": 7.618716,
+    "label": "Rumeling, Varen, on waymarked path 187"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.5 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Poprija from Rumeling": "Da Rumeling a La Poprija",
+    "Rumeling, Varen, on waymarked path 187": "Rumeling, Varen, sul sentiero 187",
+    "About 0.5 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 0,5 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane."
+  }
+}

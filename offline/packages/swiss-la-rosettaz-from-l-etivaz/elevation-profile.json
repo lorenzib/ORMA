@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-rosettaz-from-l-etivaz",
+  "distanceKm": 11.9,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1147
+    },
+    {
+      "km": 0.2,
+      "elev": 1149
+    },
+    {
+      "km": 0.9,
+      "elev": 1113
+    },
+    {
+      "km": 1.8,
+      "elev": 1117
+    },
+    {
+      "km": 2.7,
+      "elev": 1073
+    },
+    {
+      "km": 3.6,
+      "elev": 1093
+    },
+    {
+      "km": 4.6,
+      "elev": 1082
+    },
+    {
+      "km": 5.5,
+      "elev": 1026
+    },
+    {
+      "km": 6,
+      "elev": 972
+    },
+    {
+      "km": 6.2,
+      "elev": 997
+    },
+    {
+      "km": 7.1,
+      "elev": 1050
+    },
+    {
+      "km": 8,
+      "elev": 1072
+    },
+    {
+      "km": 8.9,
+      "elev": 1063
+    },
+    {
+      "km": 9.8,
+      "elev": 1091
+    },
+    {
+      "km": 10.7,
+      "elev": 1119
+    },
+    {
+      "km": 11.6,
+      "elev": 1144
+    },
+    {
+      "km": 11.9,
+      "elev": 1147
+    }
+  ]
+}
