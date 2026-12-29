@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-scandolaro-abbazia-di-sassovivo-s-u",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.7,
+    "ascentM": 449,
+    "highestPointM": 578,
+    "expectedDuration": "3 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 42.934577,
+    "lng": 12.751335,
+    "label": "Scandolaro, Foligno, where waymarked path S.U. starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Abbazia di Sassovivo from Scandolaro": "Da Scandolaro all’Abbazia di Sassovivo",
+    "Scandolaro, Foligno, where waymarked path S.U. starts": "Scandolaro, Foligno, dove parte il sentiero S.U.",
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un terzo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+  }
+}

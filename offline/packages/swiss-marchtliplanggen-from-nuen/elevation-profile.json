@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-marchtliplanggen-from-nuen",
+  "distanceKm": 6.8,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1004
+    },
+    {
+      "km": 0.5,
+      "elev": 1061
+    },
+    {
+      "km": 1,
+      "elev": 1077
+    },
+    {
+      "km": 1.6,
+      "elev": 1147
+    },
+    {
+      "km": 2.1,
+      "elev": 1262
+    },
+    {
+      "km": 2.6,
+      "elev": 1384
+    },
+    {
+      "km": 3.1,
+      "elev": 1512
+    },
+    {
+      "km": 3.4,
+      "elev": 1595
+    },
+    {
+      "km": 3.5,
+      "elev": 1550
+    },
+    {
+      "km": 4.1,
+      "elev": 1416
+    },
+    {
+      "km": 4.6,
+      "elev": 1288
+    },
+    {
+      "km": 5.1,
+      "elev": 1186
+    },
+    {
+      "km": 5.6,
+      "elev": 1081
+    },
+    {
+      "km": 6.1,
+      "elev": 1095
+    },
+    {
+      "km": 6.6,
+      "elev": 1010
+    },
+    {
+      "km": 6.8,
+      "elev": 1004
+    }
+  ]
+}

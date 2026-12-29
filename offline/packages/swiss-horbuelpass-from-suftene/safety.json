@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-horbuelpass-from-suftene",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 255,
+    "highestPointM": 1650,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 46.738353,
+    "lng": 7.392697,
+    "label": "Süftene, Rüschegg, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Gäggersteg on the way is a raised wooden boardwalk, up to 8 m above the ground: keep your dog close.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Horbüelpass from Süftene": "Da Süftene a Horbüelpass",
+    "Süftene, Rüschegg, where the waymarks start": "Süftene, Rüschegg, dove partono i segnavia",
+    "The Gäggersteg on the way is a raised wooden boardwalk, up to 8 m above the ground: keep your dog close.": "Il Gäggersteg lungo il percorso è una passerella di legno rialzata, fino a 8 m da terra: tieni il cane vicino.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

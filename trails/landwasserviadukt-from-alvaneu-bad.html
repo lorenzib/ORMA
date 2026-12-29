@@ -237,6 +237,7 @@
               </div>
             </details>
             <div class="td-share-pop" id="tdSharePop" hidden>
+              <div class="td-share-head"><strong id="tdShareTitle"></strong><button type="button" class="td-share-close" id="tdShareClose">×</button></div>
               <button type="button" id="tdCopyLink" data-i18n="page.trail.copyLink">Copy link</button>
               <a id="tdShareSms" href="#" data-i18n="page.trail.messageAWalkingBuddy">Message a walking buddy</a>
               <a id="tdShareMail" href="#" data-i18n="page.trail.emailThisTrail">Email this trail</a>
@@ -375,10 +376,10 @@
 <h2>How to follow this route</h2>
     
     <p><b>Start</b> at Alvaneu Bad (Albula/Alvra), at about 957 m; there is a car park nearby. The bus stop “Alvaneu Bad, Dorfplatz” is here. The yellow and white-red-white waymarks start here.</p>
-    <p><b>Route:</b> Follow the waymarks to Landwasserviadukt. The path climbs about 30 m to Landwasserviadukt, at about 990 m. Come back the same way.</p>
+    <p><b>Route:</b> Follow the waymarks to Landwasserviadukt. Landwasserviadukt is about 30 m higher than the start, at about 990 m. Come back the same way.</p>
     <p><b>Key turns:</b> Waymarks at Alvaneu Bad; Landwasserviadukt; back the same way.</p>
 <h2>Good to know</h2>
-    <p>Start at Alvaneu Bad: 3.1 km and about 86 m up to Landwasserviadukt, then the same way back, about 1 h 55 in all, measured by ORMA. There is little shade: start early on hot days.</p>
+    <p>Start at Alvaneu Bad: 3.1 km to Landwasserviadukt, with about 86 m of climbing and 53 m of descent on the way out. Come back the same way, about 1 h 55 in all, measured by ORMA. There is little shade: start early on hot days.</p>
             </div>
             <p id="matchDescription" style="margin-top:0;"></p>
             <ul id="td2AboutRows" class="tp-about-rows" hidden></ul>
@@ -409,7 +410,7 @@
         <!-- PHOTOS AND REVIEWS: one card (owner, 10 Dec). Guests see a log-in
              line instead of the rating paws and the two buttons. -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Reviews</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Write a review</span></button></span></div>
+          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Reviews</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button><button id="addReviewBtn" type="button" class="add-review-btn" hidden><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Write a review</span></button></span></div>
           <p class="tp-guest-review" id="tpGuestReview" hidden><span data-i18n="page.trail.reviewGuestLine">Log in to rate this walk, write a review or add a photo.</span> <button type="button" class="tp-guest-review__btn" id="tpGuestReviewBtn" data-i18n="nav.login">Log in</button></p>
           <div class="tp-rate" data-member-only hidden>
             <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">How was this walk with your dog?</span>

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427",
+  "distanceKm": 5.4,
+  "ascentM": 201,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 498
+    },
+    {
+      "km": 0.4,
+      "elev": 534
+    },
+    {
+      "km": 0.7,
+      "elev": 550
+    },
+    {
+      "km": 0.9,
+      "elev": 515
+    },
+    {
+      "km": 1.2,
+      "elev": 494
+    },
+    {
+      "km": 1.6,
+      "elev": 494
+    },
+    {
+      "km": 2.1,
+      "elev": 486
+    },
+    {
+      "km": 2.5,
+      "elev": 488
+    },
+    {
+      "km": 2.7,
+      "elev": 460
+    },
+    {
+      "km": 2.8,
+      "elev": 465
+    },
+    {
+      "km": 3.2,
+      "elev": 502
+    },
+    {
+      "km": 3.6,
+      "elev": 476
+    },
+    {
+      "km": 4.1,
+      "elev": 501
+    },
+    {
+      "km": 4.5,
+      "elev": 498
+    },
+    {
+      "km": 4.9,
+      "elev": 534
+    },
+    {
+      "km": 5.3,
+      "elev": 499
+    },
+    {
+      "km": 5.4,
+      "elev": 498
+    }
+  ]
+}

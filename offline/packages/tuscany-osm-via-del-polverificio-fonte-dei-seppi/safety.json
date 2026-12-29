@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-via-del-polverificio-fonte-dei-seppi",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.1,
+    "ascentM": 406,
+    "highestPointM": 599,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 43.854306,
+    "lng": 11.214713,
+    "label": "Via del Polverificio, where path 602C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "You cross or follow a road for about 50 m each way: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Via del Polverificio to Fonte dei Seppi": "Da Via del Polverificio alla Fonte dei Seppi",
+    "Via del Polverificio, where path 602C starts": "Via del Polverificio, dove parte il sentiero 602C",
+    "You cross or follow a road for about 50 m each way: use a short lead there.": "Attraversi o segui una strada per circa 50 m per ogni senso: lì usa il guinzaglio corto."
+  }
+}

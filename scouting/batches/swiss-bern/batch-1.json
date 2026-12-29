@@ -1,0 +1,1683 @@
+[
+ {
+  "id": "swiss-stechelberg-from-schilthornbahn",
+  "slug": "stechelberg-from-schilthornbahn",
+  "rel": "1722728",
+  "ref": null,
+  "osmName": "Stechelberg / Rütti - Schilthornbahn",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.03,
+  "km": 4.06,
+  "up1": 82,
+  "up": 114,
+  "e0": 861,
+  "e1": 911,
+  "emin": 861,
+  "emax": 943,
+  "timeMin": 79,
+  "lanePct": 19,
+  "trackPct": 41,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Lauterbrunnen"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Schilthornbahn",
+   "parking": true,
+   "stopEn": "The bus stop “Stechelberg, Schilthornbahn” is here.",
+   "stopIt": "La fermata dell’autobus “Stechelberg, Schilthornbahn” è qui."
+  },
+  "dest": {
+   "name": "Stechelberg"
+  },
+  "valley": "Lauterbrunnen valley",
+  "valleyIt": "valle di Lauterbrunnen",
+  "via": [
+   {
+    "name": "Pfang"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Lauterbrunnen – Stechelberg",
+  "overlap": 0,
+  "shade": 28,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Stechelberg, Schilthornbahn, 22 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Matte-Brücke über die Weisse Lütschine, Stechelberg BE 20240715-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matte-Brücke_über_die_Weisse_Lütschine,_Stechelberg_BE_20240715-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2024-07-15",
+   "distance": 7,
+   "credit": "The Matte bridge over the Weisse Lütschine at Stechelberg, by the walk",
+   "creditIt": "Il ponte Matte sulla Weisse Lütschine a Stechelberg, lungo il percorso",
+   "alt": "A low bridge with metal railings over a milky mountain river, with a dark wooden barn and steep rocky slopes behind",
+   "altIt": "Un ponte basso con ringhiere di metallo su un fiume di montagna lattiginoso, con un fienile di legno scuro e ripidi pendii rocciosi sullo sfondo"
+  },
+  "zones": [],
+  "seasonMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seasonWhy": "avalanche"
+ },
+ {
+  "id": "swiss-grosse-scheidegg-from-unterer-lauchbuhl",
+  "slug": "grosse-scheidegg-from-unterer-lauchbuhl",
+  "rel": "2407584",
+  "ref": null,
+  "osmName": null,
+  "op": "Berner Wanderwege",
+  "from": "Grosse Scheidegg",
+  "to": "unterer Lauchbühl",
+  "loop": false,
+  "km1": 2.74,
+  "km": 5.48,
+  "up1": 518,
+  "up": 518,
+  "e0": 1440,
+  "e1": 1960,
+  "emin": 1440,
+  "emax": 1960,
+  "timeMin": 207,
+  "lanePct": 10,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 2452,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Grindelwald"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Unterer Lauchbühl",
+   "parking": false,
+   "stopEn": "The bus stop “Grindelwald, Unterer Lauchbühl” is about 50 m away.",
+   "stopIt": "La fermata dell’autobus “Grindelwald, Unterer Lauchbühl” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Grosse Scheidegg"
+  },
+  "valley": "Grindelwald valley",
+  "valleyIt": "valle di Grindelwald",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Grindelwald – Grosse Scheidegg",
+  "overlap": 0,
+  "shade": 21,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Grindelwald, Unterer Lauchbühl, 59 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Grindelwald cottages.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grindelwald_cottages.jpg",
+   "creator": "Marketa Wranova",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-07-04",
+   "distance": 10,
+   "credit": "Huts and pastures at Grosse Scheidegg, looking down the Grindelwald valley",
+   "creditIt": "Baite e pascoli alla Grosse Scheidegg, verso la valle di Grindelwald",
+   "alt": "A group of dark wooden huts on green pastures, with snowy peaks and low clouds behind",
+   "altIt": "Un gruppo di baite di legno scuro su pascoli verdi, con cime innevate e nuvole basse sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-rolleren-from-mulenen",
+  "slug": "rolleren-from-mulenen",
+  "rel": "3047765",
+  "ref": null,
+  "osmName": "Mülenen - Rölleren",
+  "op": "Berner Wanderwege",
+  "from": "Mülenen",
+  "to": "Rölleren",
+  "loop": false,
+  "km1": 3.01,
+  "km": 6.02,
+  "up1": 651,
+  "up": 651,
+  "e0": 691,
+  "e1": 1344,
+  "emin": 691,
+  "emax": 1344,
+  "timeMin": 253,
+  "lanePct": 10,
+  "trackPct": 10,
+  "mainm": 0,
+  "t2m": 2693,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Aeschi bei Spiez",
+   "Reichenbach im Kandertal"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Mülenen",
+   "parking": true,
+   "stopEn": "The train stop “Mülenen (Niesenbahn)” is about 50 m away.",
+   "stopIt": "La fermata del treno “Mülenen (Niesenbahn)” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Rölleren"
+  },
+  "valley": "Niesen",
+  "valleyIt": "Niesen",
+  "via": [],
+  "water": [],
+  "area": "Niesen – Mülenen",
+  "overlap": 0,
+  "shade": 77,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Mülenen (Niesenbahn), 66 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Mülenen-Brücke über die Kander, Mülenen BE 20220718-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mülenen-Brücke_über_die_Kander,_Mülenen_BE_20220718-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2022-07-18",
+   "distance": 34,
+   "credit": "The bridge over the Kander at Mülenen, near the start",
+   "creditIt": "Il ponte sul Kander a Mülenen, vicino alla partenza",
+   "alt": "A metal truss bridge over a fast grey-green river, with woods behind",
+   "altIt": "Un ponte a travatura metallica su un fiume veloce grigio-verde, con il bosco sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-niesen-from-schwandegg",
+  "slug": "niesen-from-schwandegg",
+  "rel": "3047779",
+  "ref": null,
+  "osmName": "Schwandegg - Niesen",
+  "op": "Berner Wanderwege",
+  "from": "Schwandegg",
+  "to": "Niesen",
+  "loop": false,
+  "km1": 2.88,
+  "km": 5.76,
+  "up1": 666,
+  "up": 666,
+  "e0": 1668,
+  "e1": 2338,
+  "emin": 1668,
+  "emax": 2338,
+  "timeMin": 256,
+  "lanePct": 0,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 2881,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Reichenbach im Kandertal"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Schwandegg",
+   "parking": false,
+   "stopEn": "No road comes up here: take the Niesen funicular from Mülenen, which runs from late April to mid-November.",
+   "stopIt": "Qui non arriva nessuna strada: si sale con la funicolare del Niesen da Mülenen, in servizio da fine aprile a metà novembre."
+  },
+  "dest": {
+   "name": "Niesen"
+  },
+  "valley": "Niesen",
+  "valleyIt": "Niesen",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Niesen",
+  "overlap": 0,
+  "shade": 42,
+  "region": "CH-BE",
+  "startWhy": "Start reached by mountain railway (no public road).",
+  "photo": {
+   "platform": "commons",
+   "file": "Niesen nach Interlaken.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Niesen_nach_Interlaken.JPG",
+   "creator": "Adrian Michael",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2022-07-11",
+   "distance": 5,
+   "credit": "The view from the Niesen over Lake Thun towards Interlaken",
+   "creditIt": "La vista dal Niesen sul lago di Thun verso Interlaken",
+   "alt": "A long blue lake far below, with green shores and rows of mountains to the horizon",
+   "altIt": "Un lungo lago blu in basso, con rive verdi e file di montagne fino all’orizzonte"
+  },
+  "zones": [],
+  "seasonMonths": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "niesen"
+ },
+ {
+  "id": "swiss-stueffistein-from-niesen-kulm",
+  "slug": "stueffistein-from-niesen-kulm",
+  "rel": "3047789",
+  "ref": null,
+  "osmName": "Niesen - Stueffistein",
+  "op": "Berner Wanderwege",
+  "from": "Niesen",
+  "to": "Stueffistein",
+  "loop": false,
+  "km1": 2.05,
+  "km": 4.1,
+  "up1": 11,
+  "up": 494,
+  "e0": 2338,
+  "e1": 1865,
+  "emin": 1865,
+  "emax": 2340,
+  "timeMin": 189,
+  "lanePct": 0,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 2048,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Reichenbach im Kandertal",
+   "Wimmis"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Niesen Kulm",
+   "parking": false,
+   "stopEn": "No road comes up here: take the Niesen funicular from Mülenen, which runs from late April to mid-November.",
+   "stopIt": "Qui non arriva nessuna strada: si sale con la funicolare del Niesen da Mülenen, in servizio da fine aprile a metà novembre."
+  },
+  "dest": {
+   "name": "Stueffistein"
+  },
+  "valley": "Niesen",
+  "valleyIt": "Niesen",
+  "via": [],
+  "water": [],
+  "area": "Niesen",
+  "overlap": 0,
+  "shade": 8,
+  "region": "CH-BE",
+  "startWhy": "Start reached by mountain railway (no public road).",
+  "photo": {
+   "platform": "commons",
+   "file": "Niesen view of Stockhorn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niesen_view_of_Stockhorn.jpg",
+   "creator": "SmnBtschr",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-11-29",
+   "distance": 16,
+   "credit": "A sea of fog below the Niesen, with the Stockhorn in the distance",
+   "creditIt": "Un mare di nebbia sotto il Niesen, con lo Stockhorn in lontananza",
+   "alt": "Dry yellow grass and patches of snow on a mountain top, with a sea of white cloud below",
+   "altIt": "Erba secca gialla e chiazze di neve in cima a una montagna, con un mare di nuvole bianche sotto"
+  },
+  "zones": [],
+  "seasonMonths": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "niesen"
+ },
+ {
+  "id": "swiss-taanwald-from-tavel-monument",
+  "slug": "taanwald-from-tavel-monument",
+  "rel": "3617876",
+  "ref": null,
+  "osmName": "Tavelgedenkstätte - Taanwald",
+  "op": "Berner Wanderwege",
+  "from": "Tavelgedenkstätte",
+  "to": "Taanwald",
+  "loop": false,
+  "km1": 1.5,
+  "km": 3.0,
+  "up1": 23,
+  "up": 45,
+  "e0": 955,
+  "e1": 956,
+  "emin": 943,
+  "emax": 966,
+  "timeMin": 52,
+  "lanePct": 0,
+  "trackPct": 55,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Rüeggisberg",
+   "Riggisberg"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Tavel monument",
+   "it": "Il monumento Tavel",
+   "parking": true
+  },
+  "dest": {
+   "name": "Taanwald"
+  },
+  "valley": "Längenberg",
+  "valleyIt": "Längenberg",
+  "via": [
+   {
+    "name": "Leueberg"
+   }
+  ],
+  "water": [],
+  "area": "Längenberg – Bütschelegg",
+  "overlap": 0,
+  "shade": 79,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Bütschelegg - Trockenheit 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bütschelegg_-_Trockenheit_2026.jpg",
+   "creator": "Hadi",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "date": "2026-08-15",
+   "distance": 49,
+   "credit": "Dry meadows on the Längenberg in August 2026, near the walk",
+   "creditIt": "Prati secchi sul Längenberg nell’agosto 2026, vicino al percorso",
+   "alt": "Rolling yellow-brown meadows with a few trees on the skyline under a pale sky",
+   "altIt": "Prati ondulati giallo-bruni con pochi alberi all’orizzonte sotto un cielo chiaro"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-riedstettwald-from-schwandbachbrucke",
+  "slug": "riedstettwald-from-schwandbachbrucke",
+  "rel": "3618871",
+  "ref": null,
+  "osmName": "Riedstettwald - Schwandbachbrücke",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.54,
+  "km": 5.08,
+  "up1": 290,
+  "up": 307,
+  "e0": 707,
+  "e1": 984,
+  "emin": 707,
+  "emax": 984,
+  "timeMin": 136,
+  "lanePct": 20,
+  "trackPct": 18,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Rüeggisberg"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Schwandbachbrücke",
+   "parking": true
+  },
+  "dest": {
+   "name": "Riedstettwald"
+  },
+  "valley": "Schwarzwasser hills",
+  "valleyIt": "colline dello Schwarzwasser",
+  "via": [],
+  "water": [],
+  "area": "Schwarzenburg – Hinterfultigen",
+  "overlap": 0,
+  "shade": 37,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Schwandbachbruecke 02 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwandbachbruecke_02_11.jpg",
+   "creator": "Хрюша",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2011-04-10",
+   "distance": 3,
+   "credit": "The Schwandbach bridge of 1933, at the start of the walk",
+   "creditIt": "Il ponte Schwandbach del 1933, alla partenza del percorso",
+   "alt": "A slim curved grey concrete bridge on thin arches over a wooded ravine",
+   "altIt": "Un sottile ponte curvo di cemento grigio su archi snelli sopra un burrone boscoso"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-wachthubel-from-schangnau",
+  "slug": "wachthubel-from-schangnau",
+  "rel": "3650963",
+  "ref": null,
+  "osmName": null,
+  "op": "Berner Wanderwege",
+  "from": "Wachthubel",
+  "to": "Schangnau",
+  "loop": false,
+  "km1": 3.01,
+  "km": 6.02,
+  "up1": 484,
+  "up": 484,
+  "e0": 930,
+  "e1": 1414,
+  "emin": 930,
+  "emax": 1414,
+  "timeMin": 200,
+  "lanePct": 13,
+  "trackPct": 48,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Schangnau",
+   "Eggiwil",
+   "Escholzmatt-Marbach"
+  ],
+  "cantons": [
+   "BE",
+   "LU"
+  ],
+  "start": {
+   "name": "Schangnau",
+   "parking": true,
+   "stopEn": "The bus stop “Schangnau, Dorf” is about 50 m away.",
+   "stopIt": "La fermata dell’autobus “Schangnau, Dorf” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Wachthubel"
+  },
+  "valley": "Upper Emmental",
+  "valleyIt": "alto Emmental",
+  "via": [
+   {
+    "name": "Stössli"
+   }
+  ],
+  "water": [],
+  "area": "Schangnau – Wachthubel",
+  "overlap": 0,
+  "shade": 38,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Schangnau, Dorf, 51 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Hohgant-Nordwand (Emmentalflanke), östliches Ende.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hohgant-Nordwand_(Emmentalflanke),_östliches_Ende.jpg",
+   "creator": "René Edward Knupfer-Müller",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2015-05-10",
+   "distance": 455,
+   "credit": "The rock walls of the Hohgant, seen from the Schangnau side",
+   "creditIt": "Le pareti rocciose dell’Hohgant, viste dal lato di Schangnau",
+   "alt": "A long steep grey rock mountain with bands of snow above dark woods",
+   "altIt": "Una lunga e ripida montagna di roccia grigia con fasce di neve sopra boschi scuri"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-stopfweidleni-from-reudlenbrucke",
+  "slug": "stopfweidleni-from-reudlenbrucke",
+  "rel": "3881848",
+  "ref": null,
+  "osmName": "Reudlenbrücke - Stöpfweidleni",
+  "op": "Berner Wanderwege",
+  "from": "Reudlenbrücke",
+  "to": "Stöpfweidleni",
+  "loop": false,
+  "km1": 2.57,
+  "km": 5.14,
+  "up1": 453,
+  "up": 453,
+  "e0": 712,
+  "e1": 1166,
+  "emin": 712,
+  "emax": 1166,
+  "timeMin": 184,
+  "lanePct": 47,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Reichenbach im Kandertal"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Reudlenbrücke",
+   "parking": true
+  },
+  "dest": {
+   "name": "Stöpfweidleni"
+  },
+  "valley": "Kander valley",
+  "valleyIt": "valle del Kander",
+  "via": [],
+  "water": [],
+  "area": "Kandertal – Reichenbach",
+  "overlap": 0,
+  "shade": 77,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Reudlenbrücke über die Kander, Reichenbach im Kandertal BE 20220718-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reudlenbrücke_über_die_Kander,_Reichenbach_im_Kandertal_BE_20220718-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2022-07-18",
+   "distance": 40,
+   "credit": "The covered Reudlen bridge over the Kander, near the start",
+   "creditIt": "Il ponte coperto di Reudlen sul Kander, vicino alla partenza",
+   "alt": "An old covered wooden bridge with a dark open entrance, under a clear blue sky",
+   "altIt": "Un vecchio ponte coperto di legno con l’ingresso scuro e aperto, sotto un cielo azzurro"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-schwadrei-from-oberwil-im-simmental",
+  "slug": "schwadrei-from-oberwil-im-simmental",
+  "rel": "3901213",
+  "ref": null,
+  "osmName": "Schwadrei - Oberwil",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 3.69,
+  "km": 7.38,
+  "up1": 791,
+  "up": 791,
+  "e0": 837,
+  "e1": 1629,
+  "emin": 837,
+  "emax": 1629,
+  "timeMin": 308,
+  "lanePct": 13,
+  "trackPct": 5,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Oberwil im Simmental"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Oberwil im Simmental",
+   "parking": false,
+   "stopEn": "The bus stop “Oberwil i.S., Bahnhof” is here.",
+   "stopIt": "La fermata dell’autobus “Oberwil i.S., Bahnhof” è qui."
+  },
+  "dest": {
+   "name": "Schwadrei"
+  },
+  "valley": "Simmental",
+  "valleyIt": "Simmental",
+  "via": [
+   {
+    "name": "Gassen"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Simmental – Oberwil",
+  "overlap": 0,
+  "shade": 50,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Oberwil i.S., Bahnhof, 8 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Tächenbrücke über die Simme, Oberwil im Simmental BE 20220604-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tächenbrücke_über_die_Simme,_Oberwil_im_Simmental_BE_20220604-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2022-06-04",
+   "distance": 300,
+   "credit": "The covered Tächen bridge over the Simme at Oberwil",
+   "creditIt": "Il ponte coperto Tächen sulla Simme a Oberwil",
+   "alt": "A grey covered wooden bridge with a shingle roof over a river, with green trees behind",
+   "altIt": "Un ponte coperto di legno grigio con tetto di scandole su un fiume, con alberi verdi sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-blaseflue-from-waldhausern",
+  "slug": "blaseflue-from-waldhausern",
+  "rel": "3947258",
+  "ref": null,
+  "osmName": "Blaseflue - Waldhaüsern",
+  "op": "Berner Wanderwege",
+  "from": "Blaseflue",
+  "to": "Waldhaüsern",
+  "loop": false,
+  "km1": 1.64,
+  "km": 3.28,
+  "up1": 144,
+  "up": 144,
+  "e0": 970,
+  "e1": 1114,
+  "emin": 970,
+  "emax": 1114,
+  "timeMin": 72,
+  "lanePct": 22,
+  "trackPct": 28,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Lauperswil",
+   "Oberthal"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Waldhäusern",
+   "parking": true,
+   "stopEn": "The bus stop “Waldhäusern BE, Kurhaus” is here.",
+   "stopIt": "La fermata dell’autobus “Waldhäusern BE, Kurhaus” è qui."
+  },
+  "dest": {
+   "name": "Blaseflue"
+  },
+  "valley": "Emmental",
+  "valleyIt": "Emmental",
+  "via": [],
+  "water": [],
+  "area": "Emmental – Moosegg",
+  "overlap": 0,
+  "shade": 83,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Waldhäusern BE, Kurhaus, 35 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Moosegg (Lauperswil) (bySimonWaelti).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moosegg_(Lauperswil)_(bySimonWaelti).jpg",
+   "creator": "Simon Waelti",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "date": "Uploaded on 2014-03-01",
+   "distance": 355,
+   "credit": "Hills and farms at Moosegg, near the walk",
+   "creditIt": "Colline e fattorie a Moosegg, vicino al percorso",
+   "alt": "Green rolling hills with farm lanes, single tall trees and a cloudy yellow sky",
+   "altIt": "Verdi colline ondulate con stradine agricole, alti alberi isolati e un cielo giallo e nuvoloso"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-ueblenberg-from-frutigen",
+  "slug": "ueblenberg-from-frutigen",
+  "rel": "4073127",
+  "ref": null,
+  "osmName": "Frutigen - Ueblenberg",
+  "op": "Berner Wanderwege",
+  "from": "Frutigen",
+  "to": "Ueblenberg",
+  "loop": false,
+  "km1": 2.4,
+  "km": 4.8,
+  "up1": 456,
+  "up": 456,
+  "e0": 805,
+  "e1": 1263,
+  "emin": 805,
+  "emax": 1263,
+  "timeMin": 182,
+  "lanePct": 7,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 1479,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Frutigen"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Frutigen",
+   "parking": true,
+   "stopEn": "The bus stop “Frutigen, Kreuzgasse” is about 150 m away.",
+   "stopIt": "La fermata dell’autobus “Frutigen, Kreuzgasse” è a circa 150 m."
+  },
+  "dest": {
+   "name": "Ueblenberg"
+  },
+  "valley": "Kander valley",
+  "valleyIt": "valle del Kander",
+  "via": [
+   {
+    "name": "Leimbach"
+   }
+  ],
+  "water": [],
+  "area": "Kandertal – Frutigen",
+  "overlap": 0,
+  "shade": 83,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Frutigen, Kreuzgasse, 167 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Frutigen Dorf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frutigen_Dorf.jpg",
+   "creator": "Abaddon1337",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2013-11-02",
+   "distance": 129,
+   "credit": "Frutigen and its mountains in November, near the start",
+   "creditIt": "Frutigen e le sue montagne a novembre, vicino alla partenza",
+   "alt": "A large house on a meadow, with a wooded hill and brown mountain slopes behind",
+   "altIt": "Una grande casa su un prato, con una collina boscosa e pendii montani bruni sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-lauchera-gratli-from-schynige-platte",
+  "slug": "lauchera-gratli-from-schynige-platte",
+  "rel": "4238705",
+  "ref": null,
+  "osmName": "Schynige Platte-Lauchera Grätli",
+  "op": "Berner Wanderwege",
+  "from": "Schynige Platte",
+  "to": "Lauchera Grätli",
+  "loop": false,
+  "km1": 2.54,
+  "km": 5.08,
+  "up1": 113,
+  "up": 176,
+  "e0": 1968,
+  "e1": 2020,
+  "emin": 1910,
+  "emax": 2020,
+  "timeMin": 104,
+  "lanePct": 1,
+  "trackPct": 20,
+  "mainm": 0,
+  "t2m": 2197,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Gündlischwand"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Schynige Platte",
+   "parking": false,
+   "stopEn": "No road comes up here: take the Schynige Platte railway from Wilderswil, which runs in summer and early autumn.",
+   "stopIt": "Qui non arriva nessuna strada: si sale con la ferrovia della Schynige Platte da Wilderswil, in servizio d’estate e a inizio autunno."
+  },
+  "dest": {
+   "name": "Lauchera Grätli"
+  },
+  "valley": "Schynige Platte",
+  "valleyIt": "Schynige Platte",
+  "via": [],
+  "water": [],
+  "area": "Schynige Platte",
+  "overlap": 0,
+  "shade": 0,
+  "region": "CH-BE",
+  "startWhy": "Start reached by mountain railway (no public road).",
+  "photo": {
+   "platform": "commons",
+   "file": "5677 - Schynige Platte - Laucherhorn.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:5677_-_Schynige_Platte_-_Laucherhorn.JPG",
+   "creator": "Andrew Bossi",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "date": "2007-07-25",
+   "distance": 56,
+   "credit": "Alpine pastures below the Laucherhorn, seen from the Schynige Platte",
+   "creditIt": "Pascoli alpini sotto il Laucherhorn, visti dalla Schynige Platte",
+   "alt": "Green alpine slopes with a few huts and paths, below dark pointed peaks and clouds",
+   "altIt": "Verdi pendii alpini con qualche baita e sentieri, sotto cime scure appuntite e nuvole"
+  },
+  "zones": [],
+  "seasonMonths": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "schynige"
+ },
+ {
+  "id": "swiss-kleine-scheidegg-from-wengernalp",
+  "slug": "kleine-scheidegg-from-wengernalp",
+  "rel": "4261118",
+  "ref": null,
+  "osmName": "Kleine Scheidegg - Wengernalp",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.0,
+  "km": 4.0,
+  "up1": 175,
+  "up": 175,
+  "e0": 1883,
+  "e1": 2061,
+  "emin": 1883,
+  "emax": 2061,
+  "timeMin": 88,
+  "lanePct": 0,
+  "trackPct": 100,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Lauterbrunnen"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Wengernalp",
+   "parking": false,
+   "stopEn": "No public road comes up here: the Wengernalp railway stops about 250 m away.",
+   "stopIt": "Qui non arrivano strade pubbliche: la ferrovia della Wengernalp ferma a circa 250 m."
+  },
+  "dest": {
+   "name": "Kleine Scheidegg"
+  },
+  "valley": "Jungfrau region",
+  "valleyIt": "regione della Jungfrau",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Wengen – Kleine Scheidegg",
+  "overlap": 0,
+  "shade": 0,
+  "region": "CH-BE",
+  "startWhy": "Start reached by mountain railway (no public road).",
+  "photo": {
+   "platform": "commons",
+   "file": "Région De Jungfrau - panoramio - Patrick Nouhailler's… (49).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Région_De_Jungfrau_-_panoramio_-_Patrick_Nouhailler's…_(49).jpg",
+   "creator": "Patrick Nouhailler's…",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 24 October 2015",
+   "distance": 13,
+   "credit": "The track near Kleine Scheidegg below the snowy mountain walls",
+   "creditIt": "La strada sterrata vicino a Kleine Scheidegg sotto le pareti innevate",
+   "alt": "A gravel track over brown autumn grass, with a huge snow-covered mountain wall behind",
+   "altIt": "Una strada sterrata sull’erba bruna d’autunno, con un’enorme parete montana innevata sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-haaregg-from-wengernalp",
+  "slug": "haaregg-from-wengernalp",
+  "rel": "4261120",
+  "ref": null,
+  "osmName": "Wengernalp - Haaregg",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 1.58,
+  "km": 3.16,
+  "up1": 126,
+  "up": 148,
+  "e0": 1882,
+  "e1": 1988,
+  "emin": 1857,
+  "emax": 1988,
+  "timeMin": 71,
+  "lanePct": 0,
+  "trackPct": 34,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Lauterbrunnen"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Wengernalp",
+   "parking": false,
+   "stopEn": "No public road comes up here: the Wengernalp railway stops about 250 m away.",
+   "stopIt": "Qui non arrivano strade pubbliche: la ferrovia della Wengernalp ferma a circa 250 m."
+  },
+  "dest": {
+   "name": "Haaregg"
+  },
+  "valley": "Jungfrau region",
+  "valleyIt": "regione della Jungfrau",
+  "via": [
+   {
+    "name": "Eggplätz"
+   }
+  ],
+  "water": [],
+  "area": "Wengen – Wengernalp",
+  "overlap": 0,
+  "shade": 10,
+  "region": "CH-BE",
+  "startWhy": "Start reached by mountain railway (no public road).",
+  "photo": {
+   "platform": "commons",
+   "file": "5268 - Wengernalp - Wengernalpbahn.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:5268_-_Wengernalp_-_Wengernalpbahn.JPG",
+   "creator": "Andrew Bossi",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "date": "2007-07-23",
+   "distance": 3,
+   "credit": "A path across the slopes of the Wengernalp, by the railway",
+   "creditIt": "Un sentiero sui pendii della Wengernalp, accanto alla ferrovia",
+   "alt": "Green alpine slopes with a small train, a wooden house and hazy mountains across the valley",
+   "altIt": "Verdi pendii alpini con un piccolo treno, una casa di legno e montagne velate oltre la valle"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-feli-from-rutiplotsch",
+  "slug": "feli-from-rutiplotsch",
+  "rel": "4589050",
+  "ref": null,
+  "osmName": "Feli - Rüschegg / Rütiplötsch",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.52,
+  "km": 5.04,
+  "up1": 212,
+  "up": 212,
+  "e0": 754,
+  "e1": 967,
+  "emin": 750,
+  "emax": 967,
+  "timeMin": 110,
+  "lanePct": 37,
+  "trackPct": 42,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Rüschegg",
+   "Rüeggisberg"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Rütiplötsch",
+   "parking": false,
+   "stopEn": "The bus stop “Rüschegg Graben, Rütiplötsch” is here.",
+   "stopIt": "La fermata dell’autobus “Rüschegg Graben, Rütiplötsch” è qui."
+  },
+  "dest": {
+   "name": "Feli"
+  },
+  "valley": "Schwarzwasser hills",
+  "valleyIt": "colline dello Schwarzwasser",
+  "via": [
+   {
+    "name": "Giebelegg"
+   },
+   {
+    "name": "Güggern"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Rüschegg",
+  "overlap": 0,
+  "shade": 23,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Rüschegg Graben, Rütiplötsch, 29 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Rütiplötschbrücke über das Schwarzwasser, Rüschegg BE 20211015-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rütiplötschbrücke_über_das_Schwarzwasser,_Rüschegg_BE_20211015-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-10-15",
+   "distance": 32,
+   "credit": "The covered Rütiplötsch bridge over the Schwarzwasser, at the start",
+   "creditIt": "Il ponte coperto Rütiplötsch sullo Schwarzwasser, alla partenza",
+   "alt": "A long covered wooden bridge over a stony stream, between autumn trees",
+   "altIt": "Un lungo ponte coperto di legno su un torrente sassoso, tra alberi autunnali"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-beatenberg-from-fischbalme",
+  "slug": "beatenberg-from-fischbalme",
+  "rel": "5149857",
+  "ref": null,
+  "osmName": "Fischbalme - Beatenberg",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.48,
+  "km": 4.96,
+  "up1": 485,
+  "up": 485,
+  "e0": 632,
+  "e1": 1121,
+  "emin": 632,
+  "emax": 1123,
+  "timeMin": 192,
+  "lanePct": 12,
+  "trackPct": 2,
+  "mainm": 45,
+  "t2m": 1266,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Sigriswil",
+   "Beatenberg"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Fischbalme",
+   "parking": true,
+   "stopEn": "The bus stop “Beatenbucht (See)” is about 100 m away.",
+   "stopIt": "La fermata dell’autobus “Beatenbucht (See)” è a circa 100 m."
+  },
+  "dest": {
+   "name": "Beatenberg"
+  },
+  "valley": "Lake Thun",
+  "valleyIt": "lago di Thun",
+  "via": [
+   {
+    "name": "Birchi"
+   }
+  ],
+  "water": [],
+  "area": "Lake Thun – Beatenberg",
+  "overlap": 0,
+  "shade": 77,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Beatenbucht (See), 122 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "LakeThunSwissAlps.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LakeThunSwissAlps.jpg",
+   "creator": "Jasper.tm",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2022-06-03",
+   "distance": 14,
+   "credit": "Lake Thun and the mountains, seen from the slope below Beatenberg",
+   "creditIt": "Il lago di Thun e le montagne, visti dal pendio sotto Beatenberg",
+   "alt": "A blue-green lake below dark trees, with villages on the far shore and rows of mountains behind",
+   "altIt": "Un lago verde-azzurro sotto alberi scuri, con paesi sulla riva opposta e file di montagne sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-saxetwald-from-ried",
+  "slug": "saxetwald-from-ried",
+  "rel": "5272436",
+  "ref": null,
+  "osmName": "Ried - Saxetwald",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 1.68,
+  "km": 3.36,
+  "up1": 347,
+  "up": 347,
+  "e0": 740,
+  "e1": 1087,
+  "emin": 740,
+  "emax": 1087,
+  "timeMin": 136,
+  "lanePct": 0,
+  "trackPct": 11,
+  "mainm": 45,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Wilderswil",
+   "Saxeten"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Ried",
+   "parking": false,
+   "stopEn": "The bus stop “Wilderswil, Ried” is here.",
+   "stopIt": "La fermata dell’autobus “Wilderswil, Ried” è qui."
+  },
+  "dest": {
+   "name": "Saxetwald"
+  },
+  "valley": "Saxettal",
+  "valleyIt": "Saxettal",
+  "via": [],
+  "water": [],
+  "area": "Wilderswil – Saxettal",
+  "overlap": 0,
+  "shade": 94,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Wilderswil, Ried, 33 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Saxetenbrücke über den Saxetbach, Wilderswil BE 20220723-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saxetenbrücke_über_den_Saxetbach,_Wilderswil_BE_20220723-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2022-07-23",
+   "distance": 298,
+   "credit": "The covered bridge over the Saxetbach at Wilderswil, below the start",
+   "creditIt": "Il ponte coperto sul Saxetbach a Wilderswil, sotto la partenza",
+   "alt": "A covered wooden bridge with a red-brown roof over a rocky stream",
+   "altIt": "Un ponte coperto di legno con tetto rosso-bruno su un torrente roccioso"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-floschwald-from-grutschalp",
+  "slug": "floschwald-from-grutschalp",
+  "rel": "5272538",
+  "ref": null,
+  "osmName": "Floschwald/Sausmatten - Grütschalp",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.89,
+  "km": 5.78,
+  "up1": 295,
+  "up": 394,
+  "e0": 1492,
+  "e1": 1683,
+  "emin": 1490,
+  "emax": 1773,
+  "timeMin": 169,
+  "lanePct": 0,
+  "trackPct": 6,
+  "mainm": 0,
+  "t2m": 2545,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Lauterbrunnen"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Grütschalp",
+   "parking": false,
+   "stopEn": "The train stop “Grütschalp” is about 50 m away.",
+   "stopIt": "La fermata del treno “Grütschalp” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Floschwald"
+  },
+  "valley": "Lauterbrunnen valley",
+  "valleyIt": "valle di Lauterbrunnen",
+  "via": [
+   {
+    "name": "Alpiglenläger"
+   }
+  ],
+  "water": [],
+  "area": "Mürren – Grütschalp",
+  "overlap": 0,
+  "shade": 65,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Grütschalp, 50 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "View from Mürren - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_Mürren_-_2.jpg",
+   "creator": "Borcho Stefanovski",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2018-08-26",
+   "distance": 42,
+   "credit": "Snowy peaks across the Lauterbrunnen valley, seen from the Mürren terrace",
+   "creditIt": "Cime innevate oltre la valle di Lauterbrunnen, viste dalla terrazza di Mürren",
+   "alt": "A chain of high snow-covered peaks above dark wooded slopes, under a deep blue sky",
+   "altIt": "Una catena di alte cime innevate sopra scuri pendii boscosi, sotto un cielo blu intenso"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-alpweg-from-grutschalp",
+  "slug": "alpweg-from-grutschalp",
+  "rel": "5272540",
+  "ref": null,
+  "osmName": null,
+  "op": "Berner Wanderwege",
+  "from": "Grütschalp",
+  "to": "Alpweg",
+  "loop": false,
+  "km1": 1.99,
+  "km": 3.98,
+  "up1": 0,
+  "up": 421,
+  "e0": 1492,
+  "e1": 1070,
+  "emin": 1070,
+  "emax": 1493,
+  "timeMin": 165,
+  "lanePct": 0,
+  "trackPct": 19,
+  "mainm": 0,
+  "t2m": 211,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Lauterbrunnen"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Grütschalp",
+   "parking": false,
+   "stopEn": "The train stop “Grütschalp” is about 50 m away.",
+   "stopIt": "La fermata del treno “Grütschalp” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Alpweg"
+  },
+  "valley": "Lauterbrunnen valley",
+  "valleyIt": "valle di Lauterbrunnen",
+  "via": [],
+  "water": [],
+  "area": "Mürren – Grütschalp",
+  "overlap": 0,
+  "shade": 71,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Grütschalp, 50 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "B.L.M. - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:B.L.M._-_panoramio.jpg",
+   "creator": "Jan Uyttebroeck",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 5 September 2013",
+   "distance": 108,
+   "credit": "The mountain railway across the pastures near Grütschalp",
+   "creditIt": "La ferrovia di montagna tra i pascoli vicino a Grütschalp",
+   "alt": "A small brown and cream train crossing a green clearing between tall conifers",
+   "altIt": "Un piccolo treno marrone e crema attraversa una radura verde tra alti abeti"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-bort-from-unterer-lauchbuhl",
+  "slug": "bort-from-unterer-lauchbuhl",
+  "rel": "10189379",
+  "ref": null,
+  "osmName": null,
+  "op": "Berner Wanderwege",
+  "from": "unterer Lauchbühl",
+  "to": "Bort",
+  "loop": false,
+  "km1": 4.22,
+  "km": 8.44,
+  "up1": 257,
+  "up": 395,
+  "e0": 1440,
+  "e1": 1561,
+  "emin": 1440,
+  "emax": 1647,
+  "timeMin": 190,
+  "lanePct": 19,
+  "trackPct": 54,
+  "mainm": 0,
+  "t2m": 315,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Grindelwald"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Unterer Lauchbühl",
+   "parking": false,
+   "stopEn": "The bus stop “Grindelwald, Unterer Lauchbühl” is about 50 m away.",
+   "stopIt": "La fermata dell’autobus “Grindelwald, Unterer Lauchbühl” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Bort"
+  },
+  "valley": "Grindelwald valley",
+  "valleyIt": "valle di Grindelwald",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Grindelwald – Bort",
+  "overlap": 0,
+  "shade": 29,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Grindelwald, Unterer Lauchbühl, 59 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "2025-08-22 - Grindelwald - 109.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-08-22_-_Grindelwald_-_109.jpg",
+   "creator": "Oleg Yunakov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2025-08-22",
+   "distance": 3,
+   "credit": "Meadows and wooden houses above Grindelwald, on the walk",
+   "creditIt": "Prati e case di legno sopra Grindelwald, lungo il percorso",
+   "alt": "Wooden chalets on green meadows between tall conifers, below a long wooded mountain",
+   "altIt": "Chalet di legno su prati verdi tra alti abeti, sotto una lunga montagna boscosa"
+  },
+  "zones": [],
+  "seasonMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seasonWhy": "zone"
+ },
+ {
+  "id": "swiss-vordere-girsgrat-from-dieboldswil",
+  "slug": "vordere-girsgrat-from-dieboldswil",
+  "rel": "12607186",
+  "ref": null,
+  "osmName": "Dieboldswil - Vordere Girsgrat",
+  "op": "Berner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 3.37,
+  "km": 6.74,
+  "up1": 341,
+  "up": 341,
+  "e0": 719,
+  "e1": 1060,
+  "emin": 719,
+  "emax": 1060,
+  "timeMin": 160,
+  "lanePct": 7,
+  "trackPct": 73,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Eggiwil"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Dieboldswil",
+   "parking": false,
+   "stopEn": "The bus stop “Eggiwil, Neuhof” is about 150 m away.",
+   "stopIt": "La fermata dell’autobus “Eggiwil, Neuhof” è a circa 150 m."
+  },
+  "dest": {
+   "name": "Vordere Girsgrat"
+  },
+  "valley": "Upper Emmental",
+  "valleyIt": "alto Emmental",
+  "via": [
+   {
+    "name": "Finstergraben"
+   }
+  ],
+  "water": [],
+  "area": "Eggiwil",
+  "overlap": 0,
+  "shade": 42,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Eggiwil, Neuhof, 136 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Vorder Girsgrat, Eggiwil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vorder_Girsgrat,_Eggiwil.jpg",
+   "creator": "Hanspeter Dolder",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "date": "2025-06-13",
+   "distance": 226,
+   "credit": "Flower meadows at Vorder Girsgrat, near the turning point",
+   "creditIt": "Prati fioriti a Vorder Girsgrat, vicino al punto in cui si torna indietro",
+   "alt": "A meadow of yellow flowers sloping to green hills with farms and woods",
+   "altIt": "Un prato di fiori gialli che scende verso colline verdi con fattorie e boschi"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-bodeli-from-buetschli",
+  "slug": "bodeli-from-buetschli",
+  "rel": "15345093",
+  "ref": null,
+  "osmName": null,
+  "op": "Luzerner Wanderwege",
+  "from": "Büetschli",
+  "to": "Bödeli",
+  "loop": false,
+  "km1": 1.8,
+  "km": 3.6,
+  "up1": 61,
+  "up": 97,
+  "e0": 915,
+  "e1": 939,
+  "emin": 914,
+  "emax": 978,
+  "timeMin": 70,
+  "lanePct": 25,
+  "trackPct": 68,
+  "mainm": 15,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Schangnau"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Büetschli",
+   "parking": true,
+   "stopEn": "The bus stop “Bumbach, Skilift” is about 150 m away.",
+   "stopIt": "La fermata dell’autobus “Bumbach, Skilift” è a circa 150 m."
+  },
+  "dest": {
+   "name": "Bödeli"
+  },
+  "valley": "Upper Emmental",
+  "valleyIt": "alto Emmental",
+  "via": [
+   {
+    "name": "Schwändeli"
+   }
+  ],
+  "water": [],
+  "area": "Schangnau – Bumbach",
+  "overlap": 0,
+  "shade": 44,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Bumbach, Skilift, 148 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Loipen-Brücke über die Emme, Bumbach BE 20210922-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loipen-Brücke_über_die_Emme,_Bumbach_BE_20210922-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-09-22",
+   "distance": 63,
+   "credit": "The wooden bridge over the Emme at Bumbach, near the walk",
+   "creditIt": "Il ponte di legno sull’Emme a Bumbach, vicino al percorso",
+   "alt": "A wooden plank bridge with metal railings leading to a dark conifer wood",
+   "altIt": "Un ponte di assi di legno con ringhiere di metallo verso un bosco scuro di abeti"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-kemmeribodenbad-from-bodeli",
+  "slug": "kemmeribodenbad-from-bodeli",
+  "rel": "15345469",
+  "ref": null,
+  "osmName": null,
+  "op": "Luzerner Wanderwege",
+  "from": "Bödeli",
+  "to": "Kemmeribodenbad",
+  "loop": false,
+  "km1": 2.75,
+  "km": 5.5,
+  "up1": 52,
+  "up": 75,
+  "e0": 944,
+  "e1": 977,
+  "emin": 944,
+  "emax": 989,
+  "timeMin": 94,
+  "lanePct": 0,
+  "trackPct": 85,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Schangnau"
+  ],
+  "cantons": [
+   "BE"
+  ],
+  "start": {
+   "name": "Bödeli",
+   "parking": true,
+   "stopEn": "The bus stop “Bumbach, Bödeli” is about 300 m away.",
+   "stopIt": "La fermata dell’autobus “Bumbach, Bödeli” è a circa 300 m."
+  },
+  "dest": {
+   "name": "Kemmeribodenbad"
+  },
+  "valley": "Upper Emmental",
+  "valleyIt": "alto Emmental",
+  "via": [
+   {
+    "name": "Schwand"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Schangnau – Kemmeriboden",
+  "overlap": 0,
+  "shade": 8,
+  "region": "CH-BE",
+  "startWhy": "Start checked on the official map: official stop Bumbach, Bödeli, 281 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Schwandbrücke über die Emme, Bumbach BE 20210922-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwandbrücke_über_die_Emme,_Bumbach_BE_20210922-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-09-22",
+   "distance": 40,
+   "credit": "The covered Schwand bridge over the Emme at Bumbach, near the walk",
+   "creditIt": "Il ponte coperto di Schwand sull’Emme a Bumbach, vicino al percorso",
+   "alt": "A covered wooden bridge with a tall shingle roof beside a small stream, among green trees",
+   "altIt": "Un ponte coperto di legno con un alto tetto di scandole accanto a un ruscello, tra alberi verdi"
+  },
+  "zones": []
+ }
+]

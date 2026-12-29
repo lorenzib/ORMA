@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-mayen-de-la-cretha-from-evolene",
+  "distanceKm": 8,
+  "ascentM": 631,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1372
+    },
+    {
+      "km": 0.4,
+      "elev": 1344
+    },
+    {
+      "km": 0.6,
+      "elev": 1351
+    },
+    {
+      "km": 1.2,
+      "elev": 1505
+    },
+    {
+      "km": 1.8,
+      "elev": 1629
+    },
+    {
+      "km": 2.4,
+      "elev": 1764
+    },
+    {
+      "km": 3,
+      "elev": 1782
+    },
+    {
+      "km": 3.6,
+      "elev": 1833
+    },
+    {
+      "km": 4,
+      "elev": 1911
+    },
+    {
+      "km": 4.1,
+      "elev": 1877
+    },
+    {
+      "km": 4.8,
+      "elev": 1773
+    },
+    {
+      "km": 5.3,
+      "elev": 1774
+    },
+    {
+      "km": 5.9,
+      "elev": 1679
+    },
+    {
+      "km": 6.6,
+      "elev": 1543
+    },
+    {
+      "km": 7.2,
+      "elev": 1403
+    },
+    {
+      "km": 7.8,
+      "elev": 1349
+    },
+    {
+      "km": 8,
+      "elev": 1372
+    }
+  ]
+}

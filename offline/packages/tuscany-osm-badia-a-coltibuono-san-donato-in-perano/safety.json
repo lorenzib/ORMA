@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-badia-a-coltibuono-san-donato-in-perano",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.66,
+    "ascentM": 445,
+    "highestPointM": 778,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 43.494638,
+    "lng": 11.450399,
+    "label": "Badia a Coltibuono, where path 308 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The track crosses the SR429 road about halfway: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Badia a Coltibuono to San Donato in Perano": "Dalla Badia a Coltibuono a San Donato in Perano",
+    "Badia a Coltibuono, where path 308 starts": "Badia a Coltibuono, dove parte il sentiero 308",
+    "The track crosses the SR429 road about halfway: use a short lead there.": "La strada forestale attraversa la SR429 circa a metà: lì usa il guinzaglio corto."
+  }
+}

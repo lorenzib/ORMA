@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kals-am-grossglockner-path-714-glorerhutte",
+  "distanceKm": 8,
+  "ascentM": 715,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1936
+    },
+    {
+      "km": 0.6,
+      "elev": 2037
+    },
+    {
+      "km": 1.2,
+      "elev": 2139
+    },
+    {
+      "km": 1.8,
+      "elev": 2217
+    },
+    {
+      "km": 2.4,
+      "elev": 2345
+    },
+    {
+      "km": 3.1,
+      "elev": 2472
+    },
+    {
+      "km": 3.7,
+      "elev": 2591
+    },
+    {
+      "km": 4,
+      "elev": 2653
+    },
+    {
+      "km": 4.2,
+      "elev": 2627
+    },
+    {
+      "km": 4.8,
+      "elev": 2506
+    },
+    {
+      "km": 5.4,
+      "elev": 2382
+    },
+    {
+      "km": 6,
+      "elev": 2254
+    },
+    {
+      "km": 6.6,
+      "elev": 2163
+    },
+    {
+      "km": 7.2,
+      "elev": 2063
+    },
+    {
+      "km": 7.8,
+      "elev": 1963
+    },
+    {
+      "km": 8,
+      "elev": 1936
+    }
+  ]
+}

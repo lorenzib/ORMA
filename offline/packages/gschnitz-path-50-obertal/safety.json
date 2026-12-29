@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gschnitz-path-50-obertal",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 187,
+    "highestPointM": 1300,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 47.049965,
+    "lng": 11.370208,
+    "label": "The car park at Krustner Hof"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "You cross or briefly follow a main road, about 104 m in all: keep your dog on a short lead there.",
+    "About 676 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Obertal from Krustner Hof": "Obertal da Krustner Hof",
+    "The car park at Krustner Hof": "Il parcheggio di Krustner Hof",
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "You cross or briefly follow a main road, about 104 m in all: keep your dog on a short lead there.": "Attraversi o segui per breve tratto una strada principale, circa 104 m in tutto: lì tieni il cane al guinzaglio corto.",
+    "About 676 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.": "Circa 676 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

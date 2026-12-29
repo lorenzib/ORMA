@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-stueffistein-from-niesen-kulm",
+  "distanceKm": 4,
+  "ascentM": 494,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2314
+    },
+    {
+      "km": 0.3,
+      "elev": 2263
+    },
+    {
+      "km": 0.6,
+      "elev": 2228
+    },
+    {
+      "km": 0.9,
+      "elev": 2179
+    },
+    {
+      "km": 1.2,
+      "elev": 2105
+    },
+    {
+      "km": 1.5,
+      "elev": 1989
+    },
+    {
+      "km": 1.8,
+      "elev": 1895
+    },
+    {
+      "km": 2,
+      "elev": 1849
+    },
+    {
+      "km": 2.1,
+      "elev": 1872
+    },
+    {
+      "km": 2.4,
+      "elev": 1959
+    },
+    {
+      "km": 2.7,
+      "elev": 2063
+    },
+    {
+      "km": 3,
+      "elev": 2156
+    },
+    {
+      "km": 3.3,
+      "elev": 2220
+    },
+    {
+      "km": 3.6,
+      "elev": 2252
+    },
+    {
+      "km": 3.9,
+      "elev": 2309
+    },
+    {
+      "km": 4,
+      "elev": 2317
+    }
+  ]
+}

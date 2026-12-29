@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 27% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Chapelles, Pallud, where the waymarked path starts": "Les Chapelles, Pallud, dove parte il sentiero segnato",
-  "Route map of Les Batteries from Les Chapelles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Chapelles a Les Batteries: il tracciato e la salita, disegnati da ORMA",
+  "A meadow and trees, with a village below a wooded mountain": "Un prato e alberi, con un paese ai piedi di una montagna boscosa",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Chapelles (Pallud), at about 504 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Chapelles (Pallud), a circa 504 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Batteries. The path climbs about 210 m to Les Batteries, at about 715 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Batteries. Si sale di circa 210 m fino a Les Batteries, a circa 715 m. Torna per la stessa via.",
   "The waymarked path signs at Les Chapelles; Les Batteries; back the same way.": "Segnavia del sentiero segnato a Les Chapelles; Les Batteries; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Venthon seen from Pallud, near the walk": "Venthon visto da Pallud, vicino al percorso"
 });

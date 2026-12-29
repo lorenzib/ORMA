@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-bodeli-from-buetschli",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 97,
+    "highestPointM": 996,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 46.813063,
+    "lng": 7.892517,
+    "label": "Büetschli, Schangnau, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 25% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 30 m in all: put the lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bödeli from Büetschli": "Da Büetschli a Bödeli",
+    "Büetschli, Schangnau, where the waymarks start": "Büetschli, Schangnau, dove partono i segnavia",
+    "About 25% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 25% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "You cross or follow a road for about 30 m in all: put the lead on there.": "Attraversi o segui una strada per circa 30 m in tutto: lì metti il guinzaglio al cane."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-finocchia-di-sotto-grotte-di-labante-152",
+  "distanceKm": 8.9,
+  "ascentM": 444,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 545
+    },
+    {
+      "km": 0.7,
+      "elev": 614
+    },
+    {
+      "km": 1.4,
+      "elev": 620
+    },
+    {
+      "km": 2,
+      "elev": 678
+    },
+    {
+      "km": 2.7,
+      "elev": 748
+    },
+    {
+      "km": 3.4,
+      "elev": 745
+    },
+    {
+      "km": 3.5,
+      "elev": 761
+    },
+    {
+      "km": 4.1,
+      "elev": 682
+    },
+    {
+      "km": 4.6,
+      "elev": 660
+    },
+    {
+      "km": 5.3,
+      "elev": 758
+    },
+    {
+      "km": 6,
+      "elev": 756
+    },
+    {
+      "km": 6.6,
+      "elev": 719
+    },
+    {
+      "km": 7.3,
+      "elev": 644
+    },
+    {
+      "km": 8,
+      "elev": 641
+    },
+    {
+      "km": 8.7,
+      "elev": 576
+    },
+    {
+      "km": 8.9,
+      "elev": 545
+    }
+  ]
+}

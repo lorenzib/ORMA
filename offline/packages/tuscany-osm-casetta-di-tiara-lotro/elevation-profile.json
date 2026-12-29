@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-casetta-di-tiara-lotro",
+  "distanceKm": 4.9,
+  "ascentM": 319,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 634
+    },
+    {
+      "km": 0.4,
+      "elev": 719
+    },
+    {
+      "km": 0.8,
+      "elev": 782
+    },
+    {
+      "km": 1.2,
+      "elev": 813
+    },
+    {
+      "km": 1.5,
+      "elev": 836
+    },
+    {
+      "km": 1.9,
+      "elev": 907
+    },
+    {
+      "km": 2.3,
+      "elev": 947
+    },
+    {
+      "km": 2.4,
+      "elev": 984
+    },
+    {
+      "km": 2.6,
+      "elev": 978
+    },
+    {
+      "km": 3,
+      "elev": 938
+    },
+    {
+      "km": 3.3,
+      "elev": 851
+    },
+    {
+      "km": 3.7,
+      "elev": 831
+    },
+    {
+      "km": 4.1,
+      "elev": 797
+    },
+    {
+      "km": 4.4,
+      "elev": 736
+    },
+    {
+      "km": 4.9,
+      "elev": 643
+    }
+  ]
+}

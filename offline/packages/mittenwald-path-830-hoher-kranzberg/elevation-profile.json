@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mittenwald-path-830-hoher-kranzberg",
+  "distanceKm": 6.2,
+  "ascentM": 453,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 918
+    },
+    {
+      "km": 0.5,
+      "elev": 1017
+    },
+    {
+      "km": 1,
+      "elev": 1076
+    },
+    {
+      "km": 1.4,
+      "elev": 1118
+    },
+    {
+      "km": 1.9,
+      "elev": 1199
+    },
+    {
+      "km": 2.4,
+      "elev": 1260
+    },
+    {
+      "km": 2.9,
+      "elev": 1360
+    },
+    {
+      "km": 3,
+      "elev": 1375
+    },
+    {
+      "km": 3.2,
+      "elev": 1371
+    },
+    {
+      "km": 3.7,
+      "elev": 1294
+    },
+    {
+      "km": 4.2,
+      "elev": 1218
+    },
+    {
+      "km": 4.6,
+      "elev": 1140
+    },
+    {
+      "km": 5.1,
+      "elev": 1085
+    },
+    {
+      "km": 5.6,
+      "elev": 1039
+    },
+    {
+      "km": 6,
+      "elev": 959
+    },
+    {
+      "km": 6.2,
+      "elev": 918
+    }
+  ]
+}

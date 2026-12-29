@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-barcola-redarca",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 161,
+    "highestPointM": 260,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 79
+  },
+  "trailhead": {
+    "lat": 44.082413,
+    "lng": 9.914294,
+    "label": "Barcola, where path 471 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road (Via Barcola) for about 40 m each way: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Barcola to Redarca": "Da Barcola a Redarca",
+    "Barcola, where path 471 starts": "Barcola, dove parte il sentiero 471",
+    "About 0.6 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "You cross or follow a road (Via Barcola) for about 40 m each way: use a short lead there.": "Attraversi o segui una strada (Via Barcola) per circa 40 m per ogni senso: lì usa il guinzaglio corto."
+  }
+}

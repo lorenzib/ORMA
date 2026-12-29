@@ -42041,6 +42041,1454 @@
       "quote": "OpenStreetMap hiking route 19714646 · name Arosa-Ochsenalp Rundtour · from Arosa, Bahnhof · to Arosa, Bahnhof · operator Wanderland Schweiz",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "url": "https://www.openstreetmap.org/relation/4070330",
+      "publisher": "via-alpina.org, as mapped on OpenStreetMap",
+      "name": "Via Alpina Blue D5",
+      "quote": "OpenStreetMap hiking route 4070330 · name Via Alpina Blue D5 · operator via-alpina.org · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "url": "https://www.openstreetmap.org/relation/241670",
+      "publisher": "Association du Tour des Muverans; line as mapped on OpenStreetMap",
+      "name": "Tour des Muverans",
+      "quote": "OpenStreetMap hiking route 241670 · name Tour des Muverans · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-anzeinde-from-derborence": {
+      "url": "https://www.openstreetmap.org/relation/20133451",
+      "publisher": "via-alpina.org, as mapped on OpenStreetMap",
+      "name": "Via Alpina Stage 76: Auberge du Godey - Anzeinde",
+      "quote": "OpenStreetMap hiking route 20133451 · name Via Alpina Stage 76: Auberge du Godey - Anzeinde · from Auberge du Godey · to Anzeinde · operator via-alpina.org · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-dorbon-from-derborence": {
+      "url": "https://www.openstreetmap.org/relation/3931537",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Sanetsch-Muveran-Weg",
+      "quote": "OpenStreetMap hiking route 3931537 · name Sanetsch-Muveran-Weg · ref 82 · from Gsteig · to Ovronnaz · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "url": "https://www.openstreetmap.org/relation/10963801",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Chemin panorama alpin",
+      "quote": "OpenStreetMap hiking route 10963801 · name Chemin panorama alpin · ref 3 · from Gruyères · to Les Paccots · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "url": "https://www.openstreetmap.org/relation/18581581",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "33-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581581 · name 33-Chemin des cols alpins · ref 6 · from Bourg-Saint-Pierre · to Col du Grand Saint-Bernard · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "url": "https://www.openstreetmap.org/relation/20031892",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 7",
+      "quote": "OpenStreetMap hiking route 20031892 · name Tour des Alpes Vaudoises Étape 7 · ref 46 · from Villars-sur-Ollon · to Gryon · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-obere-euschels-from-jaun": {
+      "url": "https://www.openstreetmap.org/relation/10962521",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Alpenpanorama-Weg",
+      "quote": "OpenStreetMap hiking route 10962521 · name Alpenpanorama-Weg · ref 3 · from Schwarzsee · to Jaun · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "url": "https://www.openstreetmap.org/relation/19743016",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "01-Chemin des Bisses",
+      "quote": "OpenStreetMap hiking route 19743016 · name 01-Chemin des Bisses · ref 58 · from Martigny (Col des Planches) · to Le Tzoumaz · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "url": "https://www.openstreetmap.org/relation/19743012",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "05-Chemin des Bisses",
+      "quote": "OpenStreetMap hiking route 19743012 · name 05-Chemin des Bisses · ref 58 · from St. Martin (Arêt de bus) · to Nax centre (Arrêt de bus) · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "url": "https://www.openstreetmap.org/relation/19744839",
+      "publisher": "Val d'Hérens and Valrando, as mapped on OpenStreetMap",
+      "name": "01-Tour pédestre du Val d'Hérens",
+      "quote": "OpenStreetMap hiking route 19744839 · name 01-Tour pédestre du Val d'Hérens · from Thyon 2000 · to Barrage de Dixence · operator Val d'Hérens and Valrando · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-lac-noir-from-villars": {
+      "url": "https://www.openstreetmap.org/relation/20031893",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 6",
+      "quote": "OpenStreetMap hiking route 20031893 · name Tour des Alpes Vaudoises Étape 6 · ref 46 · from Les Diablerets · to Villars-sur-Ollon · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "url": "https://www.openstreetmap.org/relation/20133451",
+      "publisher": "via-alpina.org, as mapped on OpenStreetMap",
+      "name": "Via Alpina Stage 76: Auberge du Godey - Anzeinde",
+      "quote": "OpenStreetMap hiking route 20133451 · name Via Alpina Stage 76: Auberge du Godey - Anzeinde · from Auberge du Godey · to Anzeinde · operator via-alpina.org · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "url": "https://www.openstreetmap.org/relation/18581238",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "26-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581238 · name 26-Chemin des cols alpins · ref 6 · from Evolène · to Arolla · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "url": "https://www.openstreetmap.org/relation/14249124",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Via Alpina",
+      "quote": "OpenStreetMap hiking route 14249124 · name Via Alpina · ref 1 · from Rochers de Naye · to Montreux · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "url": "https://www.openstreetmap.org/relation/19758370",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "15-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 19758370 · name 15-Chemin des cols alpins · ref 6 · from Rifugio Margaroli · to Binn · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "url": "https://www.openstreetmap.org/relation/18582362",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "36-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18582362 · name 36-Chemin des cols alpins · ref 6 · from Champex-Lac · to Trient · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "url": "https://www.openstreetmap.org/relation/18582362",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "36-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18582362 · name 36-Chemin des cols alpins · ref 6 · from Champex-Lac · to Trient · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "url": "https://www.openstreetmap.org/relation/18576363",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "18-Alpenpässe-Weg",
+      "quote": "OpenStreetMap hiking route 18576363 · name 18-Alpenpässe-Weg · ref 6 · from Simplon Hospiz · to Gspon · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "url": "https://www.openstreetmap.org/relation/18581583",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "34-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581583 · name 34-Chemin des cols alpins · ref 6 · from 34-Col du Grand Saint-Bernard · to La Fouly · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "url": "https://www.openstreetmap.org/relation/20031893",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 6",
+      "quote": "OpenStreetMap hiking route 20031893 · name Tour des Alpes Vaudoises Étape 6 · ref 46 · from Les Diablerets · to Villars-sur-Ollon · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "url": "https://www.openstreetmap.org/relation/18582362",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "36-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18582362 · name 36-Chemin des cols alpins · ref 6 · from Champex-Lac · to Trient · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "url": "https://www.openstreetmap.org/relation/18584999",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "40-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18584999 · name 40-Chemin des cols alpins · ref 6 · from Barme · to Morgins · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "url": "https://www.openstreetmap.org/relation/18581239",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "30-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581239 · name 30-Chemin des cols alpins · ref 6 · from Cabane de Louvie · to Mauvoisin · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "url": "https://www.openstreetmap.org/relation/18581581",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "33-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581581 · name 33-Chemin des cols alpins · ref 6 · from Bourg-Saint-Pierre · to Col du Grand Saint-Bernard · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "url": "https://www.openstreetmap.org/relation/18581581",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "33-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581581 · name 33-Chemin des cols alpins · ref 6 · from Bourg-Saint-Pierre · to Col du Grand Saint-Bernard · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-nava-from-ayer": {
+      "url": "https://www.openstreetmap.org/relation/19346601",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "23-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 19346601 · name 23-Chemin des cols alpins · ref 6 · from Hotel Weisshorn · to Grimentz · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "url": "https://www.openstreetmap.org/relation/14520986",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "31-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 14520986 · name 31-Chemin des cols alpins · ref 6 · from Mauvoisin · to Cabane de Brunet · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "url": "https://www.openstreetmap.org/relation/14520986",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "31-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 14520986 · name 31-Chemin des cols alpins · ref 6 · from Mauvoisin · to Cabane de Brunet · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "url": "https://www.openstreetmap.org/relation/19746602",
+      "publisher": "Val d'Hérens and Valrando, as mapped on OpenStreetMap",
+      "name": "03-Tour pédestre du Val d'Hérens",
+      "quote": "OpenStreetMap hiking route 19746602 · name 03-Tour pédestre du Val d'Hérens · from Arolla · to Evolène · operator Val d'Hérens and Valrando · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-gstaljini-from-gampel": {
+      "url": "https://www.openstreetmap.org/relation/19702381",
+      "publisher": "Wanderland Schweiz and Valrando, as mapped on OpenStreetMap",
+      "name": "Walliser Sonnenweg Etappe 2",
+      "quote": "OpenStreetMap hiking route 19702381 · name Walliser Sonnenweg Etappe 2 · ref 61 · from Leukerbad Dorfplatz · to Gampel Brücke · operator Wanderland Schweiz and Valrando · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-stafel-from-rosswald": {
+      "url": "https://www.openstreetmap.org/relation/18576364",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "17-Alpenpässe-Weg",
+      "quote": "OpenStreetMap hiking route 18576364 · name 17-Alpenpässe-Weg · ref 6 · from Rosswald · to Simplon Hospiz · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-creusi-from-emosson-dam": {
+      "url": "https://www.openstreetmap.org/relation/18582364",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "37-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18582364 · name 37-Chemin des cols alpins · ref 6 · from Trient · to Lac d'Emosson · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-hannigalp-from-graechen": {
+      "url": "https://www.openstreetmap.org/relation/1610155",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Swiss Tour Monte Rosa",
+      "quote": "OpenStreetMap hiking route 1610155 · name Swiss Tour Monte Rosa · ref 27 · from Saas Fee · to Zermatt · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-larschy-from-leukerbad": {
+      "url": "https://www.openstreetmap.org/relation/7167185",
+      "publisher": "Wanderland Schweiz and Valrando, as mapped on OpenStreetMap",
+      "name": "Walliser Sonnenweg Etappe 1",
+      "quote": "OpenStreetMap hiking route 7167185 · name Walliser Sonnenweg Etappe 1 · ref 61 · from Crans-Montana Bushaltestelle Crans-s.-S., Scandia · to Leukerbad Dorfplatz · operator Wanderland Schweiz and Valrando · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-les-voualans-from-vercorin": {
+      "url": "https://www.openstreetmap.org/relation/19743010",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "07-Chemin des Bisses",
+      "quote": "OpenStreetMap hiking route 19743010 · name 07-Chemin des Bisses · ref 58 · from Vercorin · to Grimentz · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-l-affe-from-champex-lac": {
+      "url": "https://www.openstreetmap.org/relation/18582363",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18582363 · name Chemin des cols alpins · ref 6 · from La Fouly · to Champex-Lac · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "url": "https://www.openstreetmap.org/relation/20031897",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Tour des Alpes Vaudoises Étape 2",
+      "quote": "OpenStreetMap hiking route 20031897 · name Tour des Alpes Vaudoises Étape 2 · ref 46 · from Leysin · to Les Mosses · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "url": "https://www.openstreetmap.org/relation/18576365",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "19-Alpenpässe-Weg",
+      "quote": "OpenStreetMap hiking route 18576365 · name 19-Alpenpässe-Weg · ref 6 · from Gspon · to Saas-Fee · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-faeld-from-binn": {
+      "url": "https://www.openstreetmap.org/relation/19758370",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "15-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 19758370 · name 15-Chemin des cols alpins · ref 6 · from Rifugio Margaroli · to Binn · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "url": "https://www.openstreetmap.org/relation/18581582",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "32-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581582 · name 32-Chemin des cols alpins · ref 6 · from Cabane de Brunet · to Bourge-Saint-Pierre · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-arpette-from-champex-lac": {
+      "url": "https://www.openstreetmap.org/relation/20133690",
+      "publisher": "via-alpina.org, as mapped on OpenStreetMap",
+      "name": "Via Alpina Stage 80: Trient - Champex-Lac",
+      "quote": "OpenStreetMap hiking route 20133690 · name Via Alpina Stage 80: Trient - Champex-Lac · from Trient · to Champex-Lac · operator via-alpina.org · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-la-remointse-from-arolla": {
+      "url": "https://www.openstreetmap.org/relation/18581237",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "27-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581237 · name 27-Chemin des cols alpins · ref 6 · from Arolla · to Cabane des Dix · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "url": "https://www.openstreetmap.org/relation/1514742",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "Freiburger Voralpenweg",
+      "quote": "OpenStreetMap hiking route 1514742 · name Freiburger Voralpenweg · ref 78 · from Fribourg · to Châteu-d'Oex · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "url": "https://www.openstreetmap.org/relation/5825143",
+      "publisher": "Salvan - Randonnées thématiques, as mapped on OpenStreetMap",
+      "name": "Géoglyphe de Grande Tête",
+      "quote": "OpenStreetMap hiking route 5825143 · name Géoglyphe de Grande Tête · operator Salvan - Randonnées thématiques · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-sickerchaeller-from-binn": {
+      "url": "https://www.openstreetmap.org/relation/19758369",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "16-Alpenpässe-Weg",
+      "quote": "OpenStreetMap hiking route 19758369 · name 16-Alpenpässe-Weg · ref 6 · from Binn · to Rosswald · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "url": "https://www.openstreetmap.org/relation/18581238",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "26-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581238 · name 26-Chemin des cols alpins · ref 6 · from Evolène · to Arolla · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-volovron-from-evolene": {
+      "url": "https://www.openstreetmap.org/relation/19346548",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "25-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 19346548 · name 25-Chemin des cols alpins · ref 6 · from Cabane des Becs de Bosson · to Evolène · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "url": "https://www.openstreetmap.org/relation/18581583",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "34-Chemin des cols alpins",
+      "quote": "OpenStreetMap hiking route 18581583 · name 34-Chemin des cols alpins · ref 6 · from 34-Col du Grand Saint-Bernard · to La Fouly · operator Wanderland Schweiz · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "url": "https://www.openstreetmap.org/relation/19743010",
+      "publisher": "SchweizMobil (Wanderland Schweiz), as mapped on OpenStreetMap",
+      "name": "07-Chemin des Bisses",
+      "quote": "OpenStreetMap hiking route 19743010 · name 07-Chemin des Bisses · ref 58 · from Vercorin · to Grimentz · operator Wanderland Schweiz · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "swiss-varneralp-from-colombire": {
+      "url": "https://www.openstreetmap.org/relation/7167185",
+      "publisher": "Wanderland Schweiz and Valrando, as mapped on OpenStreetMap",
+      "name": "Walliser Sonnenweg Etappe 1",
+      "quote": "OpenStreetMap hiking route 7167185 · name Walliser Sonnenweg Etappe 1 · ref 61 · from Crans-Montana Bushaltestelle Crans-s.-S., Scandia · to Leukerbad Dorfplatz · operator Wanderland Schweiz and Valrando · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T12:00:00.000Z"
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "url": "https://www.openstreetmap.org/relation/7459952",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Cerreto – Orrido dei Cupi di Fiamma",
+      "quote": "OpenStreetMap hiking route 7459952 · ref 24B · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "url": "https://www.openstreetmap.org/relation/7752694",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Casetta del Corso – Ca’ Budrio",
+      "quote": "OpenStreetMap hiking route 7752694 · ref 709 · to Passo del Prugno · operator CAI Imola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-bolognola-colle-ripe-314": {
+      "url": "https://www.openstreetmap.org/relation/11162025",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Bolognola – Colle Ripe",
+      "quote": "OpenStreetMap hiking route 11162025 · ref 314 · to Colle Ripe · operator CAI Sezione di Macerata · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "url": "https://www.openstreetmap.org/relation/3853653",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Madonna dell’Acero – Cascate del Dardagna",
+      "quote": "OpenStreetMap hiking route 3853653 · ref 331 · to Percorso 333 (Cascate del Dardagna) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "url": "https://www.openstreetmap.org/relation/5336010",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Cavone – Lago Scaffaiolo",
+      "quote": "OpenStreetMap hiking route 5336010 · ref 329 · to Rif. Duca degli Abruzzi al Lago Scaffaiolo · operator CAI Porretta Terme · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "url": "https://www.openstreetmap.org/relation/8004440",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "L'Eremo - Campo Pianelli - Pietra di Bismantova - L'Eremo",
+      "quote": "OpenStreetMap hiking route 8004440 · name L'Eremo - Campo Pianelli - Pietra di Bismantova - L'Eremo · ref 697 · to Sommità Pietra di Bismantova · operator CAI Castelnovo Ne' Monti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-vologno-carnola-698": {
+      "url": "https://www.openstreetmap.org/relation/10191112",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero Natura dei Gessi Triassici",
+      "quote": "OpenStreetMap hiking route 10191112 · name Sentiero Natura dei Gessi Triassici · ref 698 · to Carnola · operator CAI Castelnovo Ne' Monti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "url": "https://www.openstreetmap.org/relation/15826259",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso Viola",
+      "quote": "OpenStreetMap hiking route 15826259 · name Percorso Viola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "url": "https://www.openstreetmap.org/relation/21142710",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Ponte di Strettara – La Testa",
+      "quote": "OpenStreetMap hiking route 21142710 · ref 465 · to Percorso 579 Via Vandelli (La Santona) · operator CAI Modena · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "url": "https://www.openstreetmap.org/relation/10443487",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Finocchia di Sotto – Grotte di Labante",
+      "quote": "OpenStreetMap hiking route 10443487 · ref 152 · to San Cristoforo di Labante · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "url": "https://www.openstreetmap.org/relation/1288903",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Borgo Tossignano – Sasso Letroso",
+      "quote": "OpenStreetMap hiking route 1288903 · ref 705 · to Borgo Tossignano · operator CAI Imola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "url": "https://www.openstreetmap.org/relation/6547874",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Ventasso Laghi – Bivacco Le Cadoniche",
+      "quote": "OpenStreetMap hiking route 6547874 · ref 665 · to Parcheggio Ventasso Lago · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "url": "https://www.openstreetmap.org/relation/358900",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Lago Santo Modenese – Passo Boccaia",
+      "quote": "OpenStreetMap hiking route 358900 · ref 529 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "url": "https://www.openstreetmap.org/relation/4851076",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "San Benedetto in Alpe – Rifugio Prato Bovi",
+      "quote": "OpenStreetMap hiking route 4851076 · ref 427 · to San Benedetto in Alpe · operator Parco Nazionale Foreste Casentinesi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "url": "https://www.openstreetmap.org/relation/19688132",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Anello \"Nella valle di Rio Petroso\"",
+      "quote": "OpenStreetMap hiking route 19688132 · name Anello \"Nella valle di Rio Petroso\" · ref VBT5 · to Rio Petroso · operator Comune di Bagno di Romagna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "url": "https://www.openstreetmap.org/relation/6644459",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Borello – Rifugio Venusta",
+      "quote": "OpenStreetMap hiking route 6644459 · ref 667 · to Alpe di Succiso · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "url": "https://www.openstreetmap.org/relation/11979330",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero dei Ducati Tappa 05",
+      "quote": "OpenStreetMap hiking route 11979330 · name Sentiero dei Ducati Tappa 05 · ref SD05 · to Castagneto · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "url": "https://www.openstreetmap.org/relation/7623534",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Monteacuto delle Alpi – La Caffa",
+      "quote": "OpenStreetMap hiking route 7623534 · ref 111 · to Percorso CAI n. 205 · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "url": "https://www.openstreetmap.org/relation/7572163",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero degli Ulivi - Tappa 3",
+      "quote": "OpenStreetMap hiking route 7572163 · name Sentiero degli Ulivi - Tappa 3 · ref S.U. · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-rotari-passo-di-annibale-515": {
+      "url": "https://www.openstreetmap.org/relation/6610905",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Rotari – Passo di Annibale",
+      "quote": "OpenStreetMap hiking route 6610905 · ref 515 · to Passo D'Annibale · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "url": "https://www.openstreetmap.org/relation/16610740",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero Partigiani 8 - sentiero dei disertori",
+      "quote": "OpenStreetMap hiking route 16610740 · name Sentiero Partigiani 8 - sentiero dei disertori · ref SP8 · to Cervarezza · operator Istoreco · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "url": "https://www.openstreetmap.org/relation/5469952",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 039",
+      "quote": "OpenStreetMap hiking route 5469952 · name Percorso CAI 039 · ref 039 · to La Guardata · operator CAI Bologna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "url": "https://www.openstreetmap.org/relation/7766959",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Vedghella – Oratorio di San Rocco",
+      "quote": "OpenStreetMap hiking route 7766959 · ref 103A · to Tre Querce (bivio 103/103A) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "url": "https://www.openstreetmap.org/relation/2239303",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Presa Alta – Passo di Lama Lite",
+      "quote": "OpenStreetMap hiking route 2239303 · ref 633 · to Bocca di Massa · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "tuscany-osm-casaglia-prati-piani": {
+      "url": "https://www.openstreetmap.org/relation/9891065",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "551A: Casaglia – Prati Piani",
+      "quote": "551A · Casaglia – Prati Piani · difficoltà E · codice LFIE551A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-castagno-d-andrea-colla-di-castagno": {
+      "url": "https://www.openstreetmap.org/relation/4030327",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "918: Castagno d’Andrea – Colla di Castagno",
+      "quote": "918 · Castagno d’Andrea – Colla di Castagno · difficoltà E · 3.3 km · salita 550 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-corezzo-poggio-valle": {
+      "url": "https://www.openstreetmap.org/relation/5321518",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "096: Corezzo – Poggio Valle",
+      "quote": "096 · Corezzo – Poggio Valle · difficoltà E · codice LARE0960",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-lierna-asqua": {
+      "url": "https://www.openstreetmap.org/relation/5325447",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "92: Lierna – Asqua",
+      "quote": "92 · Lierna – Asqua · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-butale-passo-tre-termini": {
+      "url": "https://www.openstreetmap.org/relation/357958",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "284: Butale – Passo Tre Termini",
+      "quote": "284 · Butale – Passo Tre Termini · difficoltà E · tempo 3:00 · codice LPTN2840",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-ponte-della-valle-gamogna": {
+      "url": "https://www.openstreetmap.org/relation/7654133",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "521A: Ponte della Valle – Gamogna",
+      "quote": "521A · Ponte della Valle – Gamogna · difficoltà E · codice LFIE521A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-via-del-polverificio-fonte-dei-seppi": {
+      "url": "https://www.openstreetmap.org/relation/1999046",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "602C: Via del Polverificio – Fonte dei Seppi",
+      "quote": "602C · Via del Polverificio – Fonte dei Seppi · difficoltà E · salita 450 m · codice LFIC602C",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-bambocchia-il-poggiaccio": {
+      "url": "https://www.openstreetmap.org/relation/7773637",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "177: Bambocchia – Il Poggiaccio",
+      "quote": "177 · Bambocchia – Il Poggiaccio · difficoltà E · 2.7 km · salita 460 m · tempo 1:20 · codice LPTN1770",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo": {
+      "url": "https://www.openstreetmap.org/relation/5978021",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "685: Palazzuolo sul Senio – Monte Prevaligo",
+      "quote": "685 · Palazzuolo sul Senio – Monte Prevaligo · difficoltà E · codice LFIE6850",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-casetta-di-tiara-lotro": {
+      "url": "https://www.openstreetmap.org/relation/8358528",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "607A: Casetta di Tiara – Lotro",
+      "quote": "607A · Casetta di Tiara – Lotro · difficoltà E · codice LFIE607A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-coloretta-loop": {
+      "url": "https://www.openstreetmap.org/relation/11683733",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "Zeri No 3: Coloretta – Coloretta",
+      "quote": "Zeri 3 · Coloretta – Coloretta · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-strada-in-casentino-quorle": {
+      "url": "https://www.openstreetmap.org/relation/15054387",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "956: Strada in Casentino – Quorle",
+      "quote": "956 · Strada in Casentino – Quorle · difficoltà E · codice LARC9560",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone": {
+      "url": "https://www.openstreetmap.org/relation/12794471",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "508: Capanna dei Pastori – Orto Botanico dell’Abetone",
+      "quote": "508 · Capanna dei Pastori – Orto Botanico dell’Abetone · difficoltà E · codice LPTN5080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-poggio-fontanina-monte-favalto": {
+      "url": "https://www.openstreetmap.org/relation/14907107",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Alto Mugello, Casentino, Monte Morello, the Pistoia mountains, Lunigiana and the hills east of Arezzo, as mapped on OpenStreetMap",
+      "name": "158: Poggio Fontanina – Monte Favalto",
+      "quote": "158 · Poggio Fontanina – Monte Favalto · difficoltà E · codice LARE1580",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "liguria-osm-catene-monte-branzi": {
+      "url": "https://www.openstreetmap.org/relation/4564448",
+      "publisher": "Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap",
+      "name": "462: Catene – Monte Branzi",
+      "quote": "462 · Catene – Monte Branzi · difficoltà E · 2.9 km · salita 280 m · tempo 1:30 · codice GSPA46216PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "liguria-osm-barcola-redarca": {
+      "url": "https://www.openstreetmap.org/relation/12993787",
+      "publisher": "Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap",
+      "name": "471: Barcola – Redarca",
+      "quote": "471 · Barcola – Redarca · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "liguria-osm-casarza-ligure-venino": {
+      "url": "https://www.openstreetmap.org/relation/6816633",
+      "publisher": "Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap",
+      "name": "415: Casarza Ligure – Venino",
+      "quote": "415 · Casarza Ligure – Venino · difficoltà E · codice GGEB41507PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "liguria-osm-sestri-ponente-monte-gazzo": {
+      "url": "https://www.openstreetmap.org/relation/7365308",
+      "publisher": "Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap",
+      "name": "212: Sestri Ponente – Monte Gazzo",
+      "quote": "212 · Sestri Ponente – Monte Gazzo · difficoltà E · 1.867 km · salita 349 m · tempo 0:45 · codice GGEA212A2PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena": {
+      "url": "https://www.openstreetmap.org/relation/7388634",
+      "publisher": "Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap",
+      "name": "304: Zuccarello – Castelvecchio di Rocca Barbena",
+      "quote": "304 · Zuccarello – Castelvecchio di Rocca Barbena · difficoltà T · 2.5 km · salita 318 m · tempo 1:15 · codice GSVA30403PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "liguria-osm-ponte-cornei-san-lorenzino": {
+      "url": "https://www.openstreetmap.org/relation/7571734",
+      "publisher": "Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap",
+      "name": "420: Ponte Cornei – San Lorenzino",
+      "quote": "420 · Ponte Cornei – San Lorenzino · difficoltà E · 3.19 km · salita 288 m · tempo 1:30 · codice GSVA42004PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-lamole-san-michele": {
+      "url": "https://www.openstreetmap.org/relation/2553510",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "430: Lamole – San Michele",
+      "quote": "430 · Lamole – San Michele · difficoltà T · codice LFIC4300",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-la-piazza-podere-san-silvestro": {
+      "url": "https://www.openstreetmap.org/relation/11564816",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "349: La Piazza – Podere San Silvestro",
+      "quote": "349 · La Piazza – Podere San Silvestro · difficoltà E · codice LSIC3490",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-mulino-di-san-casciano-volpaia": {
+      "url": "https://www.openstreetmap.org/relation/16030150",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "321: Mulino di San Casciano – Volpaia",
+      "quote": "321 · Mulino di San Casciano – Volpaia · difficoltà E · codice LSIC3210",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-badia-a-coltibuono-san-donato-in-perano": {
+      "url": "https://www.openstreetmap.org/relation/18827646",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "308: Badia a Coltibuono – San Donato in Perano",
+      "quote": "308 · Badia a Coltibuono – San Donato in Perano · difficoltà T · codice LSIC3080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-san-giuliano-terme-loop": {
+      "url": "https://www.openstreetmap.org/relation/4436169",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "115: San Giuliano Terme – San Giuliano Terme",
+      "quote": "115 · San Giuliano Terme – San Giuliano Terme · difficoltà E · 5.0 km · salita 385 m · codice LPIO1150",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-uzzano-castello-loop": {
+      "url": "https://www.openstreetmap.org/relation/8162282",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "249: Uzzano Castello – Uzzano Castello",
+      "quote": "249 · Uzzano Castello – Uzzano Castello · difficoltà E · tempo 2:30 · codice LPTN2490",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-san-pancrazio-parco-di-cavriglia": {
+      "url": "https://www.openstreetmap.org/relation/3440727",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "329: San Pancrazio – Parco di Cavriglia",
+      "quote": "329 · San Pancrazio – Parco di Cavriglia · difficoltà T · codice LARC3290",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli": {
+      "url": "https://www.openstreetmap.org/relation/4483152",
+      "publisher": "Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap",
+      "name": "114: San Lorenzo a Vaccoli – Croce a Vaccoli",
+      "quote": "114 · San Lorenzo a Vaccoli – Croce a Vaccoli · difficoltà E · 2.8 km · salita 400 m · codice LLUO1140",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T18:00:00.000Z"
+    },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "url": "https://www.openstreetmap.org/relation/13829129",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Winklen – Winkelbergsee",
+      "quote": "Ötztal Tourismus · Weg Geolehrpfad Winkelberg · Geolehrpfad Winkelberg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "reutte-path-5-fort-claudia": {
+      "url": "https://www.openstreetmap.org/relation/14884794",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ehrenberg – Fort Claudia",
+      "quote": "Tourismusverband Ferienregion Reutte · Weg 5 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "assling-path-20-herol": {
+      "url": "https://www.openstreetmap.org/relation/16448210",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mittewald – Herol",
+      "quote": "Tourismusverband Assling · Weg 20 · Herolerweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "gschnitz-path-52-gschnitz": {
+      "url": "https://www.openstreetmap.org/relation/16465645",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Krustner Hof – Gschnitz",
+      "quote": "ÖAV · Weg 52 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "gschnitz-path-50-obertal": {
+      "url": "https://www.openstreetmap.org/relation/16465780",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Krustner Hof – Obertal",
+      "quote": "ÖAV · Weg 50 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "innsbruck-path-5-angeletal": {
+      "url": "https://www.openstreetmap.org/relation/17238710",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sonnenburgerhof – Angeletal",
+      "quote": "Innsbruck Tourismus · Weg 5 · Andreas-Hofer-Weg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "sillian-path-471-zubringer-pechplatz": {
+      "url": "https://www.openstreetmap.org/relation/4524781",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sillian – Zubringer Pechplatz",
+      "quote": "ÖAV Sillian · Weg 471 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "url": "https://www.openstreetmap.org/relation/9854721",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mühlau – Florianibrunnen",
+      "quote": "Verschönerungsverein Innsbruck · Weg Amarellersteig · Amarellersteig",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "url": "https://www.openstreetmap.org/relation/14622662",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Seebergsattel – Pasterksattel",
+      "quote": "ÖTK Sektion Südkärten · Weg 627 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "pill-path-316-kellerjochhutte": {
+      "url": "https://www.openstreetmap.org/relation/15766346",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Loassattel – Kellerjochhütte",
+      "quote": "ÖAV Schwaz · Weg 316 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "url": "https://www.openstreetmap.org/relation/21069433",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Niederau – Markbachjoch",
+      "quote": "Tourismus Wildschönau · Weg 21 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "url": "https://www.openstreetmap.org/relation/273524",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Arzkasten – Marienbergjoch",
+      "quote": "Alpenverein · Weg 813 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "url": "https://www.openstreetmap.org/relation/3823790",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tschemernitzen – Rossalm",
+      "quote": "ÖAV Villach · Weg 679 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "umhausen-path-frischmannhuette-schartle": {
+      "url": "https://www.openstreetmap.org/relation/13827667",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol, and the Hohe Tauern National Park, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Köfels – Schartle",
+      "quote": "ÖTK Österreichischer Touristenklub · Weg Frischmannhuette · Köfels – Frischmannhütte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T00:00:00.000Z"
+    },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "url": "https://www.openstreetmap.org/relation/6032670",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol, and the Hohe Tauern National Park, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Lucknerhaus – Glorerhütte",
+      "quote": "ÖAV Heiligenblut · Weg 714 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T00:00:00.000Z"
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "url": "https://www.openstreetmap.org/relation/1951071",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol, and the Hohe Tauern National Park, waymarked path network, as mapped in OpenStreetMap",
+      "name": "WasserWunderWelt – Oberer Krimmler Wasserfall",
+      "quote": "Nationalpark Hohe Tauern · Weg Wasserfallweg · Krimmler Wasserfallweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T00:00:00.000Z"
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "url": "https://www.openstreetmap.org/relation/1844566",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Jenbachtal – Zementwerk Litzldorf",
+      "quote": "Gemeinde Bad Feilnbach · Weg Leiblweg · Leiblweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "lenggries-path-473-brauneck": {
+      "url": "https://www.openstreetmap.org/relation/19967908",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wegscheid – Brauneck",
+      "quote": "Deutscher Alpenverein · Weg 473 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "fischbachau-path-661-bocksteinscharte": {
+      "url": "https://www.openstreetmap.org/relation/20018299",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Birkenstein – Bocksteinscharte",
+      "quote": "Gemeinde Fischbachau; Gemeinde Bayrischzell · Weg 661 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "url": "https://www.openstreetmap.org/relation/3186269",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hintersee",
+      "quote": "Gemeinde Ramsau · Weg Lehrpfad Zauberwald · Lehrpfad Zauberwald",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "url": "https://www.openstreetmap.org/relation/3928909",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mittenwald – Hoher Kranzberg",
+      "quote": "Deutscher Alpenverein Sektion Mittenwald · Weg 830 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "bad-feilnbach-path-bf13-bf13": {
+      "url": "https://www.openstreetmap.org/relation/3932228",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Jenbachparadies",
+      "quote": "Gemeinde Bad Feilnbach · Weg BF13 · BF13",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "gmund-path-683a-neureuth": {
+      "url": "https://www.openstreetmap.org/relation/6250517",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oed – Neureuth",
+      "quote": "Gemeinde Gmund · Weg 683a ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "url": "https://www.openstreetmap.org/relation/6417262",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Brannenburg",
+      "quote": "Gemeinde Brannenburg · Weg BR3 · Biberrundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "schliersee-path-649-valepp": {
+      "url": "https://www.openstreetmap.org/relation/9378947",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Spitzingsee – Valepp",
+      "quote": "Markt Schliersee · Weg 649 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "url": "https://www.openstreetmap.org/relation/15436756",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schwarzberg",
+      "quote": "Gemeinde Inzell · Weg Moor-Erlebnis-Pfad · Moor-Erlebnis-Pfad",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "url": "https://www.openstreetmap.org/relation/3405699",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bayrischzell – Wendelsteiner Almen",
+      "quote": "Gemeinde Bayrischzell · Weg 660b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "url": "https://www.openstreetmap.org/relation/3972098",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Taubensee",
+      "quote": "Gemeinde Ramsau · Weg Almerlebnispfad · Almerlebnispfad",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/9379281",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Spitzingsee",
+      "quote": "Markt Schliersee · Weg Valepper-Almen-Rundweg · Valepper-Almen-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "url": "https://www.openstreetmap.org/relation/1240959",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bruchfeld – Trockenbachtal",
+      "quote": "DAV Sektion Rosenheim · Weg 215b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "url": "https://www.openstreetmap.org/relation/2125398",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bruchfeld – Daffnerwald-Almen",
+      "quote": "DAV Sektion Mühldorf am Inn · Weg 223a ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "samerberg-path-74-schwarzer-see": {
+      "url": "https://www.openstreetmap.org/relation/2314968",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Grainbach – Schwarzer See",
+      "quote": "Gemeinden Neubeuern, Nußdorf, Samerberg · Weg 74 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "url": "https://www.openstreetmap.org/relation/3674482",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Achau – Taferlmoos",
+      "quote": "Gemeinde Fischbachau;Markt Schliersee · Weg 672 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "url": "https://www.openstreetmap.org/relation/3972583",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bischofswiesen – Götschenkopf",
+      "quote": "Gemeinde Bischofswiesen · Weg 81 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "url": "https://www.openstreetmap.org/relation/1926373",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gritschen",
+      "quote": "Gemeinden Neubeuern, Nußdorf, Samerberg · Weg 12 · Deindlhütte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "url": "https://www.openstreetmap.org/relation/11162704",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Lederstube",
+      "quote": "Gemeinde Frasdorf · Weg 53 · Hofalm-Runde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "url": "https://www.openstreetmap.org/relation/15476550",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Enzingerboden – Tauernmoos",
+      "quote": "ÖAV · Weg Zirbenweg · Zirbenweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/5464646",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Katschberghöhe",
+      "quote": "TVB St. Michael im Lungau · Weg 98 · Aineck-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "krimml-path-16-hochkrimml": {
+      "url": "https://www.openstreetmap.org/relation/5525862",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oberkrimml – Hochkrimml",
+      "quote": "Tourismusverband / Gemeinde Krimml · Weg 16 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "url": "https://www.openstreetmap.org/relation/1951067",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Seestube – Wirtsalm",
+      "quote": "Nationalpark Hohe Tauern · Weg Bachlehrweg · Bachlehrweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "url": "https://www.openstreetmap.org/relation/1722728",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Stechelberg / Rütti - Schilthornbahn",
+      "quote": "OpenStreetMap hiking route 1722728 · name Stechelberg / Rütti - Schilthornbahn · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "url": "https://www.openstreetmap.org/relation/2407584",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Unterer Lauchbühl – Grosse Scheidegg",
+      "quote": "OpenStreetMap hiking route 2407584 · from Grosse Scheidegg · to unterer Lauchbühl · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-rolleren-from-mulenen": {
+      "url": "https://www.openstreetmap.org/relation/3047765",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Mülenen - Rölleren",
+      "quote": "OpenStreetMap hiking route 3047765 · name Mülenen - Rölleren · from Mülenen · to Rölleren · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-niesen-from-schwandegg": {
+      "url": "https://www.openstreetmap.org/relation/3047779",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwandegg - Niesen",
+      "quote": "OpenStreetMap hiking route 3047779 · name Schwandegg - Niesen · from Schwandegg · to Niesen · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "url": "https://www.openstreetmap.org/relation/3047789",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Niesen - Stueffistein",
+      "quote": "OpenStreetMap hiking route 3047789 · name Niesen - Stueffistein · from Niesen · to Stueffistein · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "url": "https://www.openstreetmap.org/relation/3617876",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Tavelgedenkstätte - Taanwald",
+      "quote": "OpenStreetMap hiking route 3617876 · name Tavelgedenkstätte - Taanwald · from Tavelgedenkstätte · to Taanwald · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "url": "https://www.openstreetmap.org/relation/3618871",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Riedstettwald - Schwandbachbrücke",
+      "quote": "OpenStreetMap hiking route 3618871 · name Riedstettwald - Schwandbachbrücke · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "url": "https://www.openstreetmap.org/relation/3650963",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schangnau – Wachthubel",
+      "quote": "OpenStreetMap hiking route 3650963 · from Wachthubel · to Schangnau · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "url": "https://www.openstreetmap.org/relation/3881848",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Reudlenbrücke - Stöpfweidleni",
+      "quote": "OpenStreetMap hiking route 3881848 · name Reudlenbrücke - Stöpfweidleni · from Reudlenbrücke · to Stöpfweidleni · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "url": "https://www.openstreetmap.org/relation/3901213",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwadrei - Oberwil",
+      "quote": "OpenStreetMap hiking route 3901213 · name Schwadrei - Oberwil · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "url": "https://www.openstreetmap.org/relation/3947258",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Blaseflue - Waldhaüsern",
+      "quote": "OpenStreetMap hiking route 3947258 · name Blaseflue - Waldhaüsern · from Blaseflue · to Waldhaüsern · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-ueblenberg-from-frutigen": {
+      "url": "https://www.openstreetmap.org/relation/4073127",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Frutigen - Ueblenberg",
+      "quote": "OpenStreetMap hiking route 4073127 · name Frutigen - Ueblenberg · from Frutigen · to Ueblenberg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "url": "https://www.openstreetmap.org/relation/4238705",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schynige Platte-Lauchera Grätli",
+      "quote": "OpenStreetMap hiking route 4238705 · name Schynige Platte-Lauchera Grätli · from Schynige Platte · to Lauchera Grätli · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "url": "https://www.openstreetmap.org/relation/4261118",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Kleine Scheidegg - Wengernalp",
+      "quote": "OpenStreetMap hiking route 4261118 · name Kleine Scheidegg - Wengernalp · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "url": "https://www.openstreetmap.org/relation/4261120",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Wengernalp - Haaregg",
+      "quote": "OpenStreetMap hiking route 4261120 · name Wengernalp - Haaregg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-feli-from-rutiplotsch": {
+      "url": "https://www.openstreetmap.org/relation/4589050",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Feli - Rüschegg / Rütiplötsch",
+      "quote": "OpenStreetMap hiking route 4589050 · name Feli - Rüschegg / Rütiplötsch · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-beatenberg-from-fischbalme": {
+      "url": "https://www.openstreetmap.org/relation/5149857",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Fischbalme - Beatenberg",
+      "quote": "OpenStreetMap hiking route 5149857 · name Fischbalme - Beatenberg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-saxetwald-from-ried": {
+      "url": "https://www.openstreetmap.org/relation/5272436",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Ried - Saxetwald",
+      "quote": "OpenStreetMap hiking route 5272436 · name Ried - Saxetwald · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "url": "https://www.openstreetmap.org/relation/5272538",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Floschwald/Sausmatten - Grütschalp",
+      "quote": "OpenStreetMap hiking route 5272538 · name Floschwald/Sausmatten - Grütschalp · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-alpweg-from-grutschalp": {
+      "url": "https://www.openstreetmap.org/relation/5272540",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Grütschalp – Alpweg",
+      "quote": "OpenStreetMap hiking route 5272540 · from Grütschalp · to Alpweg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "url": "https://www.openstreetmap.org/relation/10189379",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Unterer Lauchbühl – Bort",
+      "quote": "OpenStreetMap hiking route 10189379 · from unterer Lauchbühl · to Bort · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "url": "https://www.openstreetmap.org/relation/12607186",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Dieboldswil - Vordere Girsgrat",
+      "quote": "OpenStreetMap hiking route 12607186 · name Dieboldswil - Vordere Girsgrat · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-bodeli-from-buetschli": {
+      "url": "https://www.openstreetmap.org/relation/15345093",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Büetschli – Bödeli",
+      "quote": "OpenStreetMap hiking route 15345093 · from Büetschli · to Bödeli · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "url": "https://www.openstreetmap.org/relation/15345469",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Bödeli – Kemmeribodenbad",
+      "quote": "OpenStreetMap hiking route 15345469 · from Bödeli · to Kemmeribodenbad · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-horbuelpass-from-suftene": {
+      "url": "https://www.openstreetmap.org/relation/3931261",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Süftene – Horbüelpass",
+      "quote": "OpenStreetMap hiking route 3931261 · from Süftene · to Horbüelpass · operator Berner Wanderwege · joined end to end with relations 3931262, 3931181",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "url": "https://www.openstreetmap.org/relation/9661695",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Matt Schwändital – Wänigrat",
+      "quote": "OpenStreetMap hiking route 9661695 · from Matt Schwändital · to Wänigrat · operator Verein Glarner Wanderwege · joined end to end with relations 12440189, 9661693",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-obstock-from-filzbach": {
+      "url": "https://www.openstreetmap.org/relation/11347318",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Filzbach – Obstock",
+      "quote": "OpenStreetMap hiking route 11347318 · from Sesselbahn Talstation · to Obstock · operator Verein Glarner Wanderwege · joined end to end with relations 12458229, 11347295",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "url": "https://www.openstreetmap.org/relation/1833243",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Riffenmatt – Guggershorn",
+      "quote": "OpenStreetMap hiking route 1833243 · from Riffenmatt / Post · to Guggershorn · operator Berner Wanderwege · joined end to end with relation 1833244",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-safierberg-from-turrahus": {
+      "url": "https://www.openstreetmap.org/relation/167871",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Turrahus – Safierberg",
+      "quote": "OpenStreetMap hiking route 167871 · from Turrahus · to Safierberg · operator BAW Bündner Wanderwege · joined end to end with relation 167872",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-lochegg-from-matt-schwandital": {
+      "url": "https://www.openstreetmap.org/relation/12436749",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Matt Schwändital – Lochegg",
+      "quote": "OpenStreetMap hiking route 12436749 · from Matt Schwändital · to Lochegg · operator Verein Glarner Wanderwege · joined end to end with relation 12440188",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-steinboden-from-schwandi": {
+      "url": "https://www.openstreetmap.org/relation/12341848",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwändi – Steinboden",
+      "quote": "OpenStreetMap hiking route 12341848 · from Schwändi · to Steinboden · operator Verein Glarner Wanderwege · joined end to end with relation 12341846",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "url": "https://www.openstreetmap.org/relation/12334928",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Nüen – Märchtliplanggen",
+      "quote": "OpenStreetMap hiking route 12334928 · from Nüen · to Märchtliplanggen · operator Verein Glarner Wanderwege · joined end to end with relation 12334927",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-obstaldenegg-from-hasle": {
+      "url": "https://www.openstreetmap.org/relation/7470022",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Hasle – Obstaldenegg",
+      "quote": "OpenStreetMap hiking route 7470022 · from Hasle · to Obstaldenegg · operator Luzerner Wanderwege · joined end to end with relation 7448013",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-jetzloch-from-nuen": {
+      "url": "https://www.openstreetmap.org/relation/8642321",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Nüen – Jetzloch",
+      "quote": "OpenStreetMap hiking route 8642321 · from Nüen · to Jetzloch · operator Verein Glarner Wanderwege · joined end to end with relations 12335258, 8642322, 12335257",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-hasli-from-rickenbach": {
+      "url": "https://www.openstreetmap.org/relation/5274093",
+      "publisher": "Schwyzer Wanderwege, as mapped on OpenStreetMap",
+      "name": "Rickenbach – Hasli",
+      "quote": "OpenStreetMap hiking route 5274093 · from Rickenbach · to Hasli · operator Schwyzer Wanderwege · joined end to end with relation 5274224",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "url": "https://www.openstreetmap.org/relation/8535598",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Kies – Unteres Börtli",
+      "quote": "OpenStreetMap hiking route 8535598 · from Kies · to Unteres Börtli · operator Verein Glarner Wanderwege · joined end to end with relations 8535599, 8535600",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-pufel-from-wilerallmi": {
+      "url": "https://www.openstreetmap.org/relation/6624095",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Wilerallmi – Püfel",
+      "quote": "OpenStreetMap hiking route 6624095 · from Wilerallmi · to Püfel · operator Berner Wanderwege · joined end to end with relation 6624094",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "url": "https://www.openstreetmap.org/relation/11131367",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Eschen – Chaibenloch",
+      "quote": "OpenStreetMap hiking route 11131367 · from Eschen · to Chaibenloch · operator Verein Glarner Wanderwege · joined end to end with relation 9052618",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
     }
   }
 }

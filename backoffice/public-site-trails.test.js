@@ -1169,8 +1169,18 @@ describe('the existing-site verification boundary',()=>{
     // line
     // Then 5279 and 5277 with 33 waymarked walks in northern Switzerland
     // (Swiss north batch 1).
-    expect(catalogue).toHaveLength(5279);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5277);
+    // Then 5330 and 5328 with 51 waymarked walks in Valais, Vaud and
+    // Fribourg (Swiss batches 2 and 3).
+    // Then 5354 and 5352 with 24 walks on waymarked OSM/CAI paths in the
+    // northern and central Apennines (Apennines OSM batches 8 and 9).
+    // Then 5382 and 5380 with walks on the waymarked paths of Liguria and
+    // Tuscany.
+    // Then 5422 and 5420 with 9 walks on waymarked paths in the Tyrol and
+    // Carinthia, measured by ORMA on the OpenStreetMap line
+    // Then 5460 and 5458 with 38 waymarked walks in northern Switzerland
+    // (Swiss batch 2).
+    expect(catalogue).toHaveLength(5460);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5458);
   });
 
   test('requires the artwork the public trail page needs',()=>{

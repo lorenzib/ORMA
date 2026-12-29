@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "inzell-path-moorerlebnispfad-moor-erlebnis-pfad",
+  "distanceKm": 4.8,
+  "ascentM": 21,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 700
+    },
+    {
+      "km": 0.4,
+      "elev": 689
+    },
+    {
+      "km": 0.7,
+      "elev": 685
+    },
+    {
+      "km": 1.1,
+      "elev": 679
+    },
+    {
+      "km": 1.5,
+      "elev": 681
+    },
+    {
+      "km": 1.8,
+      "elev": 682
+    },
+    {
+      "km": 2.2,
+      "elev": 687
+    },
+    {
+      "km": 2.5,
+      "elev": 685
+    },
+    {
+      "km": 2.9,
+      "elev": 688
+    },
+    {
+      "km": 3.3,
+      "elev": 686
+    },
+    {
+      "km": 3.6,
+      "elev": 688
+    },
+    {
+      "km": 4,
+      "elev": 686
+    },
+    {
+      "km": 4.3,
+      "elev": 690
+    },
+    {
+      "km": 4.7,
+      "elev": 695
+    },
+    {
+      "km": 4.8,
+      "elev": 700
+    }
+  ]
+}

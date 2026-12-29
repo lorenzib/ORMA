@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-riedstettwald-from-schwandbachbrucke",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 307,
+    "highestPointM": 976,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 46.829085,
+    "lng": 7.402584,
+    "label": "Schwandbachbrücke, Rüeggisberg, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 20% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Riedstettwald from Schwandbachbrücke": "Da Schwandbachbrücke a Riedstettwald",
+    "Schwandbachbrücke, Rüeggisberg, where the waymarks start": "Schwandbachbrücke, Rüeggisberg, dove partono i segnavia",
+    "About 20% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 20% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+  }
+}

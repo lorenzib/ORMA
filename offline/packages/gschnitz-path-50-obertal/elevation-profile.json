@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gschnitz-path-50-obertal",
+  "distanceKm": 9.6,
+  "ascentM": 187,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1232
+    },
+    {
+      "km": 0.8,
+      "elev": 1240
+    },
+    {
+      "km": 1.5,
+      "elev": 1242
+    },
+    {
+      "km": 2.2,
+      "elev": 1277
+    },
+    {
+      "km": 2.9,
+      "elev": 1272
+    },
+    {
+      "km": 3.7,
+      "elev": 1263
+    },
+    {
+      "km": 4.4,
+      "elev": 1288
+    },
+    {
+      "km": 4.8,
+      "elev": 1300
+    },
+    {
+      "km": 5,
+      "elev": 1295
+    },
+    {
+      "km": 5.7,
+      "elev": 1267
+    },
+    {
+      "km": 6.5,
+      "elev": 1278
+    },
+    {
+      "km": 7.2,
+      "elev": 1253
+    },
+    {
+      "km": 8,
+      "elev": 1249
+    },
+    {
+      "km": 8.7,
+      "elev": 1245
+    },
+    {
+      "km": 9.4,
+      "elev": 1249
+    },
+    {
+      "km": 9.6,
+      "elev": 1232
+    }
+  ]
+}

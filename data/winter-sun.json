@@ -1451,6 +1451,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-bolognola-colle-ripe-314": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-buggiano-s-p-20-il-convento-575": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -1606,6 +1621,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-casetta-san-benedetto-in-alpe-417": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -1641,6 +1661,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-cedrecchia-madonna-dei-fornelli-923": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -1651,8 +1676,23 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-cerreto-laghi-round-15917036": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -1841,6 +1881,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-falaschier-valico-di-castelletta-108": {
       "hours": 5.4,
       "noSunShare": 0.2,
@@ -1848,6 +1893,11 @@
     },
     "apennines-fellicarolo-passo-del-colombino-427": {
       "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -2011,6 +2061,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 14
+    },
     "apennines-le-valcelle-round-405": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -2030,6 +2085,11 @@
       "hours": 4.1,
       "noSunShare": 0.11,
       "points": 19
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 15
     },
     "apennines-madonna-delle-grazie-montefiorino-19": {
       "hours": 6.1,
@@ -2076,6 +2136,16 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 19
+    },
     "apennines-montecchio-santa-restituta-745": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -2090,6 +2160,11 @@
       "hours": 4.4,
       "noSunShare": 0.2,
       "points": 20
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 17
     },
     "apennines-monumento-ai-caduti-monte-maggio-124": {
       "hours": 3.3,
@@ -2236,6 +2311,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-prati-di-sopra-round-vbt14": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -2244,6 +2324,11 @@
     "apennines-premilcuore-ca-petriccio-gorgolaio-317": {
       "hours": 3.6,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "hours": 3.1,
+      "noSunShare": 0.3,
       "points": 20
     },
     "apennines-presa-alta-rifugio-cesare-battisti-629": {
@@ -2336,9 +2421,19 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-rotari-passo-di-annibale-515": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-rullato-monte-mescolino-113": {
       "hours": 8.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "hours": 3.3,
+      "noSunShare": 0.1,
       "points": 20
     },
     "apennines-san-cassiano-sella-monte-pratiozzo-127a": {
@@ -2451,6 +2546,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-scheggino-sant-anatolia-di-narco-550": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -2473,6 +2573,11 @@
     },
     "apennines-stele-del-soldato-ripetitore-vvf-212": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2546,6 +2651,16 @@
       "noSunShare": 0.32,
       "points": 19
     },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "apennines-verano-san-lorenzo-155": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -2559,6 +2674,11 @@
     "apennines-vinano-rastia-163": {
       "hours": 7.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-vologno-carnola-698": {
+      "hours": 7.3,
+      "noSunShare": 0.1,
       "points": 20
     },
     "apuane-osm-azzano-cava-delle-cervaiole": {
@@ -2821,6 +2941,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "assling-path-20-herol": {
+      "hours": 0.6,
+      "noSunShare": 0.78,
+      "points": 18
+    },
     "assling-path-21-assling": {
       "hours": 1.5,
       "noSunShare": 0.21,
@@ -2936,6 +3061,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bad-feilnbach-path-bf13-bf13": {
+      "hours": 3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "hours": 2,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "bad-hindelang-path-georgs-geowelt-forscherpfad": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -2974,6 +3109,11 @@
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
       "noSunShare": 0.25,
+      "points": 20
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "hours": 6.1,
+      "noSunShare": 0,
       "points": 20
     },
     "bayrischzell-path-660c-bergcafe-siglhof": {
@@ -3091,6 +3231,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bisegna-osmcai-w5-vicenna": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -3205,6 +3350,11 @@
       "hours": 5.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 12
     },
     "breggia-gole-castel-san-pietro-morbio": {
       "hours": 7.3,
@@ -4481,6 +4631,11 @@
       "noSunShare": 0,
       "points": 10
     },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "eisenkappel-vellach-path-627-zingerc": {
       "hours": 3.9,
       "noSunShare": 0.1,
@@ -5311,8 +5466,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fischbachau-path-661-bocksteinscharte": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "fischbachau-path-665-breitenstein": {
       "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "hours": 6.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -5408,6 +5573,11 @@
     },
     "foza-osmcai-860-meletta": {
       "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "hours": 4.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -5836,6 +6006,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "gmund-path-683a-neureuth": {
+      "hours": 1.4,
+      "noSunShare": 0.5,
+      "points": 20
+    },
     "goldegg-path-3-hohenrundweg-um-goldegg": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -5879,6 +6054,16 @@
     "grossarl-path-65b-saukaralm": {
       "hours": 2.4,
       "noSunShare": 0.3,
+      "points": 20
+    },
+    "gschnitz-path-50-obertal": {
+      "hours": 0.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "gschnitz-path-52-gschnitz": {
+      "hours": 0.3,
+      "noSunShare": 0.5,
       "points": 20
     },
     "guarcino-osmcai-603-campocatino": {
@@ -6961,6 +7146,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "huttenberg-path-g-geierkogel": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -7001,6 +7191,16 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "innsbruck-path-5-angeletal": {
+      "hours": 2.3,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 14
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "hours": 0.8,
       "noSunShare": 0.6,
@@ -7033,6 +7233,11 @@
     },
     "interlaken-wilerallmi-oberbaergli": {
       "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -8116,6 +8321,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "kartitsch-path-463-oberer-stuckensee": {
       "hours": 2.1,
       "noSunShare": 0.2,
@@ -8184,6 +8394,16 @@
     "krimml-finkau-leitenkammerklamm-plattenkogel": {
       "hours": 3,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "krimml-path-16-hochkrimml": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "hours": 0.3,
+      "noSunShare": 0.7,
       "points": 20
     },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
@@ -8304,6 +8524,11 @@
     "lago-sorapis": {
       "hours": 0.7,
       "noSunShare": 0.7,
+      "points": 20
+    },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "hours": 3.9,
+      "noSunShare": 0,
       "points": 20
     },
     "lanzo-anello-mulino-turcin": {
@@ -8428,6 +8653,11 @@
     },
     "ledro-trek-low-pieve-mezzolago": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lenggries-path-473-brauneck": {
+      "hours": 6.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -8651,6 +8881,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-barcola-redarca": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 19
+    },
     "liguria-osm-bardineto-bric-agnellino": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -8836,6 +9071,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-casarza-ligure-venino": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-cascina-gargassina-monte-calvo": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -8885,6 +9125,11 @@
       "hours": 6.2,
       "noSunShare": 0,
       "points": 11
+    },
+    "liguria-osm-catene-monte-branzi": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "liguria-osm-cerisola-lago-delle-lame": {
       "hours": 6.1,
@@ -9316,6 +9561,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-ponte-cornei-san-lorenzino": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-ponteacqua-fumeri": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -9556,6 +9806,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-sestri-ponente-monte-gazzo": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 15
+    },
     "liguria-osm-sottocolle-bragalla": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -9725,6 +9980,11 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 12
+    },
+    "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
@@ -13531,6 +13791,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "mm-91036": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -13676,6 +13941,21 @@
       "noSunShare": 0,
       "points": 19
     },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "hours": 3.2,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "nussdorf-debant-path-lienzer-hutte": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -13699,6 +13979,11 @@
     "obermaiselstein-path-pwb-beslerrunde": {
       "hours": 2.7,
       "noSunShare": 0.6,
+      "points": 20
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "hours": 5.6,
+      "noSunShare": 0,
       "points": 20
     },
     "obwalden-haldimattstock": {
@@ -19601,6 +19886,11 @@
       "noSunShare": 0.53,
       "points": 19
     },
+    "pill-path-316-kellerjochhutte": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "pine-bedollo-cros-del-cuc": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -21621,6 +21911,16 @@
       "noSunShare": 0,
       "points": 16
     },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 9
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "hours": 3.4,
       "noSunShare": 0,
@@ -21670,6 +21970,11 @@
       "hours": 4.1,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "reutte-path-5-fort-claudia": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 11
     },
     "revine-lago-osmcai-1032-pian-de-le-femene": {
       "hours": 5.4,
@@ -21901,6 +22206,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "samerberg-path-74-schwarzer-see": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -21965,6 +22275,11 @@
       "hours": 5.4,
       "noSunShare": 0,
       "points": 17
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "hours": 5.3,
+      "noSunShare": 0.15,
+      "points": 20
     },
     "sankt-paul-im-lavanttal-path-335-eis": {
       "hours": 5.6,
@@ -23231,6 +23546,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "schliersee-path-649-valepp": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 19
+    },
     "schmirn-path-64-schmirner-berg": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -23481,6 +23806,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "sillian-path-471-zubringer-pechplatz": {
+      "hours": 1.6,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "smarano-passeggiata-della-merlonga": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -23524,6 +23854,11 @@
     "spitzingsee-stuempfling": {
       "hours": 5.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "hours": 1.3,
+      "noSunShare": 0.6,
       "points": 20
     },
     "steinegg-kreuzweg": {
@@ -23641,6 +23976,11 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "swiss-alpweg-from-grutschalp": {
+      "hours": 2.8,
+      "noSunShare": 0,
+      "points": 17
+    },
     "swiss-altstafelruns-from-grund": {
       "hours": 3.7,
       "noSunShare": 0,
@@ -23649,6 +23989,11 @@
     "swiss-anzegg-from-luthern-bad": {
       "hours": 4.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-anzeinde-from-derborence": {
+      "hours": 4.5,
+      "noSunShare": 0.1,
       "points": 20
     },
     "swiss-ardeve-from-grugnay": {
@@ -23661,6 +24006,16 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "swiss-arpette-from-champex-lac": {
+      "hours": 1.3,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "swiss-beatenberg-from-fischbalme": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-bemont-from-bovernier": {
       "hours": 0.1,
       "noSunShare": 0.67,
@@ -23671,9 +24026,54 @@
       "noSunShare": 0.69,
       "points": 13
     },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "hours": 0.6,
+      "noSunShare": 0.7,
+      "points": 20
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "swiss-bodeli-from-buetschli": {
+      "hours": 0.1,
+      "noSunShare": 0.75,
+      "points": 16
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "hours": 1.5,
+      "noSunShare": 0.5,
+      "points": 20
+    },
     "swiss-bovine-from-plan-de-lau": {
       "hours": 1.2,
       "noSunShare": 0.6,
+      "points": 20
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "hours": 0.2,
+      "noSunShare": 0.8,
       "points": 20
     },
     "swiss-champex-ladray-champex-den-bas": {
@@ -23716,6 +24116,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "hours": 0.3,
+      "noSunShare": 0.9,
+      "points": 20
+    },
     "swiss-coude-du-rhone-from-dorenaz": {
       "hours": 5,
       "noSunShare": 0,
@@ -23726,10 +24136,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-creusi-from-emosson-dam": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "hours": 1.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "swiss-dachli-from-krabel": {
       "hours": 0.1,
       "noSunShare": 0.88,
       "points": 16
+    },
+    "swiss-dorbon-from-derborence": {
+      "hours": 0.7,
+      "noSunShare": 0.4,
+      "points": 20
     },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "hours": 0,
@@ -23739,6 +24164,21 @@
     "swiss-euschblanggen-from-chnu": {
       "hours": 3.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-faeld-from-binn": {
+      "hours": 1.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-feli-from-rutiplotsch": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "hours": 2.7,
+      "noSunShare": 0.2,
       "points": 20
     },
     "swiss-giw-gibidum-lake-loop": {
@@ -23756,14 +24196,49 @@
       "noSunShare": 1,
       "points": 20
     },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "hours": 1.6,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-gstaljini-from-gampel": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-gubel-from-brulaui": {
       "hours": 0.4,
       "noSunShare": 0.53,
       "points": 15
     },
+    "swiss-guggershorn-from-riffenmatt": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "hours": 1.5,
+      "noSunShare": 0,
+      "points": 14
+    },
     "swiss-habergschwand-from-fronalp": {
       "hours": 3.5,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-hannigalp-from-graechen": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-hasli-from-rickenbach": {
+      "hours": 6.6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-hinter-saggberg-from-weiden": {
@@ -23771,10 +24246,45 @@
       "noSunShare": 1,
       "points": 15
     },
+    "swiss-horbuelpass-from-suftene": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-huttenberge-from-walenguflen": {
       "hours": 1.6,
       "noSunShare": 0,
       "points": 18
+    },
+    "swiss-jetzloch-from-nuen": {
+      "hours": 0.2,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "hours": 0,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "swiss-l-affe-from-champex-lac": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "hours": 3.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "swiss-la-crevasse-from-col-des-planches": {
       "hours": 5.7,
@@ -23786,9 +24296,74 @@
       "noSunShare": 0,
       "points": 17
     },
+    "swiss-la-remointse-from-arolla": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "hours": 0.1,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "hours": 0.8,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "hours": 5.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "hours": 3.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-lac-noir-from-villars": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-landwasserviadukt-from-alvaneu-bad": {
       "hours": 2.9,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-larschy-from-leukerbad": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "hours": 4.6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-leidboden-from-davos-wiesen": {
@@ -23798,6 +24373,21 @@
     },
     "swiss-les-avants-narcissus-path": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "hours": 3.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -23811,9 +24401,44 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-les-voualans-from-vercorin": {
+      "hours": 2.1,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "swiss-lochegg-from-matt-schwandital": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "hours": 4.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-menzberg-from-gutenegg": {
       "hours": 5.2,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-nava-from-ayer": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "swiss-niesen-from-schwandegg": {
+      "hours": 7.1,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-ober-murtschen-from-merlen": {
@@ -23821,9 +24446,19 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "swiss-obere-euschels-from-jaun": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-obersee-and-nafels-berg-loop": {
       "hours": 2.1,
       "noSunShare": 0.35,
+      "points": 20
+    },
+    "swiss-obstaldenegg-from-hasle": {
+      "hours": 7,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-obstock-from-facht": {
@@ -23831,9 +24466,34 @@
       "noSunShare": 0,
       "points": 16
     },
+    "swiss-obstock-from-filzbach": {
+      "hours": 1.4,
+      "noSunShare": 0.7,
+      "points": 20
+    },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 18
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "hours": 5.6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "hours": 1.9,
+      "noSunShare": 0.1,
       "points": 20
     },
     "swiss-planajeur-from-les-granges": {
@@ -23846,10 +24506,35 @@
       "noSunShare": 0,
       "points": 19
     },
+    "swiss-pufel-from-wilerallmi": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "hours": 2.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-riom-from-lai-barnagn": {
       "hours": 5.2,
       "noSunShare": 0,
       "points": 15
+    },
+    "swiss-rolleren-from-mulenen": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-safierberg-from-turrahus": {
+      "hours": 1.4,
+      "noSunShare": 0.5,
+      "points": 20
     },
     "swiss-saillon-from-la-cleusette": {
       "hours": 5.3,
@@ -23866,9 +24551,24 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-saxetwald-from-ried": {
+      "hours": 0.9,
+      "noSunShare": 0.13,
+      "points": 15
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "hours": 2.4,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "hours": 6.6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-schwandi-from-matt": {
@@ -23881,10 +24581,50 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-sickerchaeller-from-binn": {
+      "hours": 2.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "hours": 4.8,
       "noSunShare": 0,
       "points": 18
+    },
+    "swiss-stafel-from-rosswald": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "hours": 0.4,
+      "noSunShare": 0.56,
+      "points": 18
+    },
+    "swiss-steinboden-from-schwandi": {
+      "hours": 2.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "swiss-turliboden-from-moos": {
       "hours": 4.7,
@@ -23894,6 +24634,46 @@
     "swiss-turtmanntal-gruben-holustei-loop": {
       "hours": 2.7,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "swiss-ueblenberg-from-frutigen": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "hours": 2.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "swiss-varneralp-from-colombire": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "hours": 2.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-volovron-from-evolene": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "hours": 6.3,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-wildspitz-from-halsegg": {
@@ -24361,6 +25141,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "tuscany-osm-badia-a-coltibuono-san-donato-in-perano": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -24374,6 +25159,11 @@
     "tuscany-osm-badia-di-susinana-bacero": {
       "hours": 6,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-bambocchia-il-poggiaccio": {
+      "hours": 4.7,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-belvedere-la-verginetta": {
@@ -24393,6 +25183,11 @@
     },
     "tuscany-osm-biforco-ponte-di-camurano": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-butale-passo-tre-termini": {
+      "hours": 8.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -24436,6 +25231,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone": {
+      "hours": 2.6,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "tuscany-osm-capannaccia-sella-delle-colline": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -24453,6 +25253,11 @@
     },
     "tuscany-osm-casaglia-poggio-degli-allocchi": {
       "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-casaglia-prati-piani": {
+      "hours": 7,
       "noSunShare": 0.1,
       "points": 20
     },
@@ -24476,9 +25281,19 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-casetta-di-tiara-lotro": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-casoli-lucchio": {
       "hours": 2,
       "noSunShare": 0.3,
+      "points": 20
+    },
+    "tuscany-osm-castagno-d-andrea-colla-di-castagno": {
+      "hours": 2.5,
+      "noSunShare": 0.2,
       "points": 20
     },
     "tuscany-osm-castagno-d-andrea-il-casone": {
@@ -24545,6 +25360,16 @@
       "hours": 8.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "tuscany-osm-coloretta-loop": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-corezzo-poggio-valle": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 16
     },
     "tuscany-osm-covigliaio-monte-beni": {
       "hours": 7.9,
@@ -24691,8 +25516,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-la-piazza-podere-san-silvestro": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-la-vetricia-basserella": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-lamole-san-michele": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -24704,6 +25539,11 @@
     "tuscany-osm-le-mulina-sella-degli-scollini": {
       "hours": 5.6,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-lierna-asqua": {
+      "hours": 7.1,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-londa-pieve-vecchia": {
@@ -24801,6 +25641,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-mulino-di-san-casciano-volpaia": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-noce-prato-a-ceccottino": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -24818,6 +25663,11 @@
     },
     "tuscany-osm-palazzo-del-pero-crocina": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -24886,6 +25736,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-poggio-fontanina-monte-favalto": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-polcanto-monte-rotondo": {
       "hours": 4.2,
       "noSunShare": 0.1,
@@ -24908,6 +25763,11 @@
     },
     "tuscany-osm-ponte-a-rigoli-bal-di-carnevale": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-ponte-della-valle-gamogna": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -25016,6 +25876,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-san-giuliano-terme-loop": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-san-giusto-spuntone-di-santallago": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -25026,6 +25891,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli": {
+      "hours": 4.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "tuscany-osm-san-marcello-monticelli": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -25034,6 +25904,11 @@
     "tuscany-osm-san-martino-a-scopeto-tamburino": {
       "hours": 6.2,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-san-pancrazio-parco-di-cavriglia": {
+      "hours": 6.6,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
@@ -25116,6 +25991,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-strada-in-casentino-quorle": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-tabernacolo-della-tavoletta-gavigno": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -25156,6 +26036,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-uzzano-castello-loop": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani": {
       "hours": 7,
       "noSunShare": 0,
@@ -25181,6 +26066,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-via-del-polverificio-fonte-dei-seppi": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-vorno-campo-di-croce": {
       "hours": 3.9,
       "noSunShare": 0,
@@ -25188,6 +26078,11 @@
     },
     "tuscany-osm-vorno-monte-zano": {
       "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "umhausen-path-frischmannhuette-schartle": {
+      "hours": 4,
       "noSunShare": 0,
       "points": 20
     },
@@ -25228,6 +26123,11 @@
     },
     "untertilliach-path-457-mitterkar-biwak": {
       "hours": 0.9,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "hours": 0.8,
       "noSunShare": 0.6,
       "points": 20
     },
@@ -26299,6 +27199,11 @@
     "wildschonau-path-19-rosskopfhutte": {
       "hours": 2.7,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "hours": 1.4,
+      "noSunShare": 0.7,
       "points": 20
     },
     "winter-carezza-baita-haeusler-sam": {

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bayrischzell-path-660b-wendelsteiner-almen",
+  "distanceKm": 6.7,
+  "ascentM": 588,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 836
+    },
+    {
+      "km": 0.5,
+      "elev": 950
+    },
+    {
+      "km": 1,
+      "elev": 992
+    },
+    {
+      "km": 1.5,
+      "elev": 1069
+    },
+    {
+      "km": 2,
+      "elev": 1168
+    },
+    {
+      "km": 2.6,
+      "elev": 1288
+    },
+    {
+      "km": 3,
+      "elev": 1377
+    },
+    {
+      "km": 3.3,
+      "elev": 1419
+    },
+    {
+      "km": 3.5,
+      "elev": 1402
+    },
+    {
+      "km": 4,
+      "elev": 1331
+    },
+    {
+      "km": 4.5,
+      "elev": 1194
+    },
+    {
+      "km": 5,
+      "elev": 1102
+    },
+    {
+      "km": 5.5,
+      "elev": 1009
+    },
+    {
+      "km": 6,
+      "elev": 967
+    },
+    {
+      "km": 6.5,
+      "elev": 850
+    },
+    {
+      "km": 6.7,
+      "elev": 836
+    }
+  ]
+}

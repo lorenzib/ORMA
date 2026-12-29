@@ -1666,6 +1666,12 @@
       ],
       "highPoint": 1937
     },
+    "assling-path-20-herol": {
+      "regions": [
+        "AT-07-27"
+      ],
+      "highPoint": 1152
+    },
     "assling-path-21-assling": {
       "regions": [
         "AT-07-27"
@@ -1806,6 +1812,20 @@
       ],
       "highPoint": 1502
     },
+    "bad-feilnbach-path-bf13-bf13": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 669
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 672
+    },
     "bad-hindelang-path-georgs-geowelt-forscherpfad": {
       "regions": [
         "DE-BY-10",
@@ -1839,6 +1859,13 @@
         "DE-BY-43"
       ],
       "highPoint": 1225
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 1419
     },
     "bayrischzell-path-660c-bergcafe-siglhof": {
       "regions": [
@@ -1985,6 +2012,12 @@
       ],
       "highPoint": 1066
     },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 1286
+    },
     "bocenago-cascata-masanel": {
       "regions": [
         "IT-32-TN-05"
@@ -2077,6 +2110,13 @@
         "DE-BY-43"
       ],
       "highPoint": 800
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 517
     },
     "breggia-gole-castel-san-pietro-morbio": {
       "regions": [
@@ -3210,6 +3250,12 @@
       ],
       "highPoint": 845
     },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "regions": [
+        "AT-02-19"
+      ],
+      "highPoint": 1414
+    },
     "eisenkappel-vellach-path-627-zingerc": {
       "regions": [
         "AT-02-19"
@@ -3748,12 +3794,26 @@
       ],
       "highPoint": 1200
     },
+    "fischbachau-path-661-bocksteinscharte": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 1570
+    },
     "fischbachau-path-665-breitenstein": {
       "regions": [
         "DE-BY-40",
         "DE-BY-43"
       ],
       "highPoint": 1582
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1090
     },
     "folgaria-giro-dell-orrido": {
       "regions": [
@@ -3858,6 +3918,13 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1772
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 973
     },
     "fregona-osmcai-982a-passo-crosetta": {
       "regions": [
@@ -4184,6 +4251,13 @@
       ],
       "highPoint": 1242
     },
+    "gmund-path-683a-neureuth": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1254
+    },
     "goldegg-path-3-hohenrundweg-um-goldegg": {
       "regions": [
         "AT-05-13"
@@ -4231,6 +4305,18 @@
         "AT-05-08"
       ],
       "highPoint": 1811
+    },
+    "gschnitz-path-50-obertal": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1300
+    },
+    "gschnitz-path-52-gschnitz": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1455
     },
     "guardia-monte-finonchio": {
       "regions": [
@@ -4406,6 +4492,12 @@
       ],
       "highPoint": 661
     },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "regions": [
+        "AT-05-11"
+      ],
+      "highPoint": 1083
+    },
     "huttenberg-path-g-geierkogel": {
       "regions": [
         "AT-02-06",
@@ -4458,6 +4550,20 @@
       ],
       "highPoint": 999
     },
+    "innsbruck-path-5-angeletal": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-04"
+      ],
+      "highPoint": 836
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 953
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "regions": [
         "CH-1241"
@@ -4501,6 +4607,13 @@
       ],
       "highPoint": 1848
     },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-52"
+      ],
+      "highPoint": 700
+    },
     "iseo-colmi": {
       "regions": [
         "IT-25-BS-02"
@@ -4530,6 +4643,14 @@
         "IT-32-TN-03"
       ],
       "highPoint": 1372
+    },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "regions": [
+        "AT-07-26",
+        "AT-07-26-01",
+        "AT-07-28"
+      ],
+      "highPoint": 2653
     },
     "kartitsch-path-463-oberer-stuckensee": {
       "regions": [
@@ -4608,6 +4729,18 @@
         "AT-05-11"
       ],
       "highPoint": 2030
+    },
+    "krimml-path-16-hochkrimml": {
+      "regions": [
+        "AT-05-11"
+      ],
+      "highPoint": 1640
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "regions": [
+        "AT-05-11"
+      ],
+      "highPoint": 1469
     },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "regions": [
@@ -4748,6 +4881,13 @@
         "IT-34-BL-02"
       ],
       "highPoint": 1935
+    },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-02"
+      ],
+      "highPoint": 1279
     },
     "lanzo-anello-mulino-turcin": {
       "regions": [
@@ -4890,6 +5030,13 @@
         "IT-32-TN-18"
       ],
       "highPoint": 851
+    },
+    "lenggries-path-473-brauneck": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-41"
+      ],
+      "highPoint": 1479
     },
     "lesachtal-obergail-steineckenalm": {
       "regions": [
@@ -9528,6 +9675,12 @@
       ],
       "highPoint": 2289
     },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "regions": [
+        "DE-BY-30"
+      ],
+      "highPoint": 1375
+    },
     "moena-sat-e519-passo-carezza": {
       "regions": [
         "IT-32-TN-09"
@@ -9614,6 +9767,28 @@
       ],
       "highPoint": 1166
     },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 1060
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "regions": [
+        "AT-07-06",
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 1042
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 1060
+    },
     "nussdorf-debant-path-lienzer-hutte": {
       "regions": [
         "AT-07-28"
@@ -9646,6 +9821,12 @@
         "DE-BY-11"
       ],
       "highPoint": 1652
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1810
     },
     "obwalden-haldimattstock": {
       "regions": [
@@ -16726,6 +16907,12 @@
       ],
       "highPoint": 1207
     },
+    "pill-path-316-kellerjochhutte": {
+      "regions": [
+        "AT-07-16"
+      ],
+      "highPoint": 2192
+    },
     "pine-bedollo-cros-del-cuc": {
       "regions": [
         "IT-32-TN-15"
@@ -17062,6 +17249,18 @@
       ],
       "highPoint": 1019
     },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 1529
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 811
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "regions": [
         "AT-05-05",
@@ -17130,6 +17329,14 @@
         "IT-36-UD-05"
       ],
       "highPoint": 1180
+    },
+    "reutte-path-5-fort-claudia": {
+      "regions": [
+        "AT-07-02",
+        "AT-07-02-01",
+        "AT-07-02-02"
+      ],
+      "highPoint": 1098
     },
     "revine-lago-osmcai-1032-pian-de-le-femene": {
       "regions": [
@@ -17304,6 +17511,13 @@
       ],
       "highPoint": 1546
     },
+    "samerberg-path-74-schwarzer-see": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 919
+    },
     "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
       "regions": [
         "IT-32-TN-16"
@@ -17353,6 +17567,17 @@
         "AT-05-19"
       ],
       "highPoint": 798
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "regions": [
+        "AT-02-03",
+        "AT-02-03-02",
+        "AT-02-04",
+        "AT-02-04-01",
+        "AT-05-01",
+        "AT-05-03"
+      ],
+      "highPoint": 2204
     },
     "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": {
       "regions": [
@@ -17446,6 +17671,20 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1586
+    },
+    "schliersee-path-649-valepp": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1100
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1107
     },
     "schmirn-path-64-schmirner-berg": {
       "regions": [
@@ -17695,6 +17934,13 @@
       ],
       "highPoint": 1032
     },
+    "sillian-path-471-zubringer-pechplatz": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-01"
+      ],
+      "highPoint": 1730
+    },
     "smarano-passeggiata-della-merlonga": {
       "regions": [
         "IT-32-TN-17"
@@ -17739,6 +17985,12 @@
         "DE-BY-42"
       ],
       "highPoint": 1499
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "regions": [
+        "AT-02-17"
+      ],
+      "highPoint": 1080
     },
     "steinegg-kreuzweg": {
       "regions": [
@@ -17836,6 +18088,12 @@
       ],
       "highPoint": 1578
     },
+    "swiss-alpweg-from-grutschalp": {
+      "regions": [
+        "CH-1233"
+      ],
+      "highPoint": 1508
+    },
     "swiss-altstafelruns-from-grund": {
       "regions": [
         "CH-3113"
@@ -17847,6 +18105,13 @@
         "CH-9211"
       ],
       "highPoint": 1024
+    },
+    "swiss-anzeinde-from-derborence": {
+      "regions": [
+        "CH-1114",
+        "CH-4114"
+      ],
+      "highPoint": 2038
     },
     "swiss-ardeve-from-grugnay": {
       "regions": [
@@ -17860,6 +18125,19 @@
       ],
       "highPoint": 2135
     },
+    "swiss-arpette-from-champex-lac": {
+      "regions": [
+        "CH-4112",
+        "CH-4113"
+      ],
+      "highPoint": 1661
+    },
+    "swiss-beatenberg-from-fischbalme": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 1139
+    },
     "swiss-bemont-from-bovernier": {
       "regions": [
         "CH-4112"
@@ -17872,11 +18150,69 @@
       ],
       "highPoint": 1366
     },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "regions": [
+        "CH-4242"
+      ],
+      "highPoint": 2254
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "regions": [
+        "CH-4221",
+        "CH-4232"
+      ],
+      "highPoint": 2422
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "regions": [
+        "CH-1212",
+        "CH-9211"
+      ],
+      "highPoint": 1109
+    },
+    "swiss-bodeli-from-buetschli": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 996
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "regions": [
+        "CH-1242",
+        "CH-1243"
+      ],
+      "highPoint": 1645
+    },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "regions": [
+        "CH-4231"
+      ],
+      "highPoint": 2124
+    },
     "swiss-bovine-from-plan-de-lau": {
       "regions": [
         "CH-4112"
       ],
       "highPoint": 1965
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "regions": [
+        "CH-1121"
+      ],
+      "highPoint": 1334
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "regions": [
+        "CH-4115",
+        "CH-4122"
+      ],
+      "highPoint": 2361
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1129
     },
     "swiss-champex-ladray-champex-den-bas": {
       "regions": [
@@ -17927,6 +18263,19 @@
       ],
       "highPoint": 1331
     },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "regions": [
+        "CH-4111"
+      ],
+      "highPoint": 1538
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "regions": [
+        "CH-4111",
+        "CH-4112"
+      ],
+      "highPoint": 2047
+    },
     "swiss-coude-du-rhone-from-dorenaz": {
       "regions": [
         "CH-1114",
@@ -17942,11 +18291,29 @@
       ],
       "highPoint": 1265
     },
+    "swiss-creusi-from-emosson-dam": {
+      "regions": [
+        "CH-4111"
+      ],
+      "highPoint": 1971
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "regions": [
+        "CH-1312"
+      ],
+      "highPoint": 1791
+    },
     "swiss-dachli-from-krabel": {
       "regions": [
         "CH-2131"
       ],
       "highPoint": 920
+    },
+    "swiss-dorbon-from-derborence": {
+      "regions": [
+        "CH-4114"
+      ],
+      "highPoint": 1954
     },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "regions": [
@@ -17959,6 +18326,25 @@
         "CH-3113"
       ],
       "highPoint": 1380
+    },
+    "swiss-faeld-from-binn": {
+      "regions": [
+        "CH-4242"
+      ],
+      "highPoint": 1538
+    },
+    "swiss-feli-from-rutiplotsch": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 961
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "regions": [
+        "CH-1233",
+        "CH-1234"
+      ],
+      "highPoint": 1772
     },
     "swiss-giw-gibidum-lake-loop": {
       "regions": [
@@ -17978,11 +18364,43 @@
       ],
       "highPoint": 1360
     },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 2463
+    },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "regions": [
+        "CH-1242",
+        "CH-1243"
+      ],
+      "highPoint": 1953
+    },
+    "swiss-gstaljini-from-gampel": {
+      "regions": [
+        "CH-4215"
+      ],
+      "highPoint": 1465
+    },
     "swiss-gubel-from-brulaui": {
       "regions": [
         "CH-3112"
       ],
       "highPoint": 1330
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 1281
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "regions": [
+        "CH-1233",
+        "CH-1234"
+      ],
+      "highPoint": 1980
     },
     "swiss-habergschwand-from-fronalp": {
       "regions": [
@@ -17991,17 +18409,71 @@
       ],
       "highPoint": 1437
     },
+    "swiss-hannigalp-from-graechen": {
+      "regions": [
+        "CH-4221"
+      ],
+      "highPoint": 2123
+    },
+    "swiss-hasli-from-rickenbach": {
+      "regions": [
+        "CH-2133"
+      ],
+      "highPoint": 1117
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "regions": [
         "CH-3114"
       ],
       "highPoint": 1069
     },
+    "swiss-horbuelpass-from-suftene": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 1650
+    },
     "swiss-huttenberge-from-walenguflen": {
       "regions": [
         "CH-3223"
       ],
       "highPoint": 1031
+    },
+    "swiss-jetzloch-from-nuen": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1372
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 988
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "regions": [
+        "CH-1233"
+      ],
+      "highPoint": 2060
+    },
+    "swiss-l-affe-from-champex-lac": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 1485
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "regions": [
+        "CH-1114"
+      ],
+      "highPoint": 1931
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 2116
     },
     "swiss-la-crevasse-from-col-des-planches": {
       "regions": [
@@ -18016,11 +18488,91 @@
       ],
       "highPoint": 912
     },
+    "swiss-la-remointse-from-arolla": {
+      "regions": [
+        "CH-4123"
+      ],
+      "highPoint": 2430
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "regions": [
+        "CH-4116"
+      ],
+      "highPoint": 2285
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "regions": [
+        "CH-1114"
+      ],
+      "highPoint": 1780
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "regions": [
+        "CH-4123"
+      ],
+      "highPoint": 2144
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "regions": [
+        "CH-1114"
+      ],
+      "highPoint": 1818
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "regions": [
+        "CH-4114"
+      ],
+      "highPoint": 1534
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "regions": [
+        "CH-4122"
+      ],
+      "highPoint": 1751
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "regions": [
+        "CH-4115"
+      ],
+      "highPoint": 1718
+    },
+    "swiss-lac-noir-from-villars": {
+      "regions": [
+        "CH-1114"
+      ],
+      "highPoint": 1809
+    },
     "swiss-landwasserviadukt-from-alvaneu-bad": {
       "regions": [
         "CH-5231"
       ],
       "highPoint": 1054
+    },
+    "swiss-larschy-from-leukerbad": {
+      "regions": [
+        "CH-4211",
+        "CH-4215"
+      ],
+      "highPoint": 1578
+    },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "regions": [
+        "CH-1241",
+        "CH-1242"
+      ],
+      "highPoint": 2000
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 1835
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 2274
     },
     "swiss-leidboden-from-davos-wiesen": {
       "regions": [
@@ -18033,6 +18585,24 @@
         "CH-1111"
       ],
       "highPoint": 1198
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "regions": [
+        "CH-1112"
+      ],
+      "highPoint": 1410
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 1548
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "regions": [
+        "CH-4123"
+      ],
+      "highPoint": 2113
     },
     "swiss-les-moulins-from-etiez": {
       "regions": [
@@ -18047,11 +18617,55 @@
       ],
       "highPoint": 1955
     },
+    "swiss-les-voualans-from-vercorin": {
+      "regions": [
+        "CH-4122",
+        "CH-4124"
+      ],
+      "highPoint": 1310
+    },
+    "swiss-lochegg-from-matt-schwandital": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1532
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1595
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "regions": [
+        "CH-1312",
+        "CH-4111"
+      ],
+      "highPoint": 1422
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "regions": [
+        "CH-4122"
+      ],
+      "highPoint": 1911
+    },
     "swiss-menzberg-from-gutenegg": {
       "regions": [
         "CH-2112"
       ],
       "highPoint": 1015
+    },
+    "swiss-nava-from-ayer": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 2149
+    },
+    "swiss-niesen-from-schwandegg": {
+      "regions": [
+        "CH-1226"
+      ],
+      "highPoint": 2310
     },
     "swiss-ober-murtschen-from-merlen": {
       "regions": [
@@ -18059,11 +18673,23 @@
       ],
       "highPoint": 1730
     },
+    "swiss-obere-euschels-from-jaun": {
+      "regions": [
+        "CH-1121"
+      ],
+      "highPoint": 1569
+    },
     "swiss-obersee-and-nafels-berg-loop": {
       "regions": [
         "CH-3111"
       ],
       "highPoint": 1468
+    },
+    "swiss-obstaldenegg-from-hasle": {
+      "regions": [
+        "CH-2112"
+      ],
+      "highPoint": 1085
     },
     "swiss-obstock-from-facht": {
       "regions": [
@@ -18071,11 +18697,43 @@
       ],
       "highPoint": 902
     },
+    "swiss-obstock-from-filzbach": {
+      "regions": [
+        "CH-3111",
+        "CH-3223"
+      ],
+      "highPoint": 992
+    },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 2695
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "regions": [
         "CH-4114"
       ],
       "highPoint": 832
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "regions": [
+        "CH-1112",
+        "CH-1113"
+      ],
+      "highPoint": 2013
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 2030
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "regions": [
+        "CH-4112"
+      ],
+      "highPoint": 1485
     },
     "swiss-planajeur-from-les-granges": {
       "regions": [
@@ -18089,11 +18747,42 @@
       ],
       "highPoint": 1523
     },
+    "swiss-pufel-from-wilerallmi": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 1307
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "regions": [
+        "CH-4116"
+      ],
+      "highPoint": 2228
+    },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 976
+    },
     "swiss-riom-from-lai-barnagn": {
       "regions": [
         "CH-5232"
       ],
       "highPoint": 1258
+    },
+    "swiss-rolleren-from-mulenen": {
+      "regions": [
+        "CH-1226"
+      ],
+      "highPoint": 1361
+    },
+    "swiss-safierberg-from-turrahus": {
+      "regions": [
+        "CH-5214",
+        "CH-5223"
+      ],
+      "highPoint": 2474
     },
     "swiss-saillon-from-la-cleusette": {
       "regions": [
@@ -18113,11 +18802,30 @@
       ],
       "highPoint": 986
     },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "regions": [
+        "CH-1111"
+      ],
+      "highPoint": 1785
+    },
+    "swiss-saxetwald-from-ried": {
+      "regions": [
+        "CH-1233",
+        "CH-1241"
+      ],
+      "highPoint": 1080
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "regions": [
         "CH-5231"
       ],
       "highPoint": 1254
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "regions": [
+        "CH-1221"
+      ],
+      "highPoint": 1634
     },
     "swiss-schwandi-from-matt": {
       "regions": [
@@ -18131,12 +18839,62 @@
       ],
       "highPoint": 1656
     },
+    "swiss-sickerchaeller-from-binn": {
+      "regions": [
+        "CH-4242"
+      ],
+      "highPoint": 1936
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "regions": [
         "CH-4111",
         "CH-4115"
       ],
       "highPoint": 746
+    },
+    "swiss-stafel-from-rosswald": {
+      "regions": [
+        "CH-4231"
+      ],
+      "highPoint": 1986
+    },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "regions": [
+        "CH-1233"
+      ],
+      "highPoint": 932
+    },
+    "swiss-steinboden-from-schwandi": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1470
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "regions": [
+        "CH-1226",
+        "CH-1231"
+      ],
+      "highPoint": 1175
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "regions": [
+        "CH-1221",
+        "CH-1226"
+      ],
+      "highPoint": 2317
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 972
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1834
     },
     "swiss-turliboden-from-moos": {
       "regions": [
@@ -18149,6 +18907,54 @@
         "CH-4212"
       ],
       "highPoint": 2352
+    },
+    "swiss-ueblenberg-from-frutigen": {
+      "regions": [
+        "CH-1226"
+      ],
+      "highPoint": 1264
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1665
+    },
+    "swiss-varneralp-from-colombire": {
+      "regions": [
+        "CH-4121"
+      ],
+      "highPoint": 2232
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "regions": [
+        "CH-4116"
+      ],
+      "highPoint": 2151
+    },
+    "swiss-volovron-from-evolene": {
+      "regions": [
+        "CH-4122"
+      ],
+      "highPoint": 1742
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1062
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1386
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1701
     },
     "swiss-wildspitz-from-halsegg": {
       "regions": [
@@ -18646,6 +19452,13 @@
       ],
       "highPoint": 1704
     },
+    "umhausen-path-frischmannhuette-schartle": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-02"
+      ],
+      "highPoint": 2075
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "regions": [
         "CH-7123"
@@ -18695,6 +19508,12 @@
         "AT-07-29-01"
       ],
       "highPoint": 1943
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "regions": [
+        "AT-05-06"
+      ],
+      "highPoint": 2065
     },
     "val-campelle-rifugio-caldenave": {
       "regions": [
@@ -19951,6 +20770,13 @@
         "AT-07-17-01"
       ],
       "highPoint": 1478
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1459
     },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [

@@ -238,6 +238,7 @@
               </div>
             </details>
             <div class="td-share-pop" id="tdSharePop" hidden>
+              <div class="td-share-head"><strong id="tdShareTitle"></strong><button type="button" class="td-share-close" id="tdShareClose">×</button></div>
               <button type="button" id="tdCopyLink" data-i18n="page.trail.copyLink">Copia link</button>
               <a id="tdShareSms" href="/it/trails/chlustalden-from-richisau.html#" data-i18n="page.trail.messageAWalkingBuddy">Invia a un compagno di passeggiate</a>
               <a id="tdShareMail" href="/it/trails/chlustalden-from-richisau.html#" data-i18n="page.trail.emailThisTrail">Invia questo sentiero via email</a>
@@ -378,10 +379,10 @@
 <h2>Come seguire questo percorso</h2>
     
     <p><b>Partenza:</b> Parti da Richisau (Glarus), a circa 1.101 m; c’è un parcheggio vicino. La fermata dell’autobus “Klöntal, Richisau” è qui. Qui partono i segnavia gialli e bianco-rosso-bianchi.</p>
-    <p><b>Percorso:</b> Segui i segnavia fino a Chlüstalden. Si scende di circa 40 m fino a Chlüstalden, a circa 1.063 m. Torna per la stessa via.</p>
+    <p><b>Percorso:</b> Segui i segnavia fino a Chlüstalden. Chlüstalden è circa 40 m più in basso della partenza, a circa 1.063 m. Torna per la stessa via.</p>
     <p><b>Svolte principali:</b> Segnavia a Richisau; Chlüstalden; ritorno per la stessa via.</p>
 <h2>Da sapere</h2>
-    <p>Parti da Richisau: 2,3 km e circa 135 m di discesa fino a Chlüstalden, poi ritorno per la stessa via, circa 1 h 45 in tutto. In parte all’ombra, in parte scoperto.</p>
+    <p>Parti da Richisau: 2,3 km fino a Chlüstalden, con circa 135 m di discesa e 92 m di salita all’andata. Poi ritorno per la stessa via, circa 1 h 45 in tutto. In parte all’ombra, in parte scoperto.</p>
             </div>
             <p id="matchDescription" style="margin-top:0;"></p>
             <ul id="td2AboutRows" class="tp-about-rows" hidden></ul>
@@ -412,7 +413,7 @@
         <!-- PHOTOS AND REVIEWS: one card (owner, 10 Dec). Guests see a log-in
              line instead of the rating paws and the two buttons. -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Recensioni</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Aggiungi una foto</span></button><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Scrivi una recensione</span></button></span></div>
+          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Recensioni</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Aggiungi una foto</span></button><button id="addReviewBtn" type="button" class="add-review-btn" hidden><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Scrivi una recensione</span></button></span></div>
           <p class="tp-guest-review" id="tpGuestReview" hidden><span data-i18n="page.trail.reviewGuestLine">Accedi per valutare questa passeggiata, scrivere una recensione o aggiungere una foto.</span> <button type="button" class="tp-guest-review__btn" id="tpGuestReviewBtn" data-i18n="nav.login">Accedi</button></p>
           <div class="tp-rate" data-member-only hidden>
             <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">Com’è andata questa passeggiata con il tuo cane?</span>

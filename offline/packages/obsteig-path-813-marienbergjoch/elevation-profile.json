@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "obsteig-path-813-marienbergjoch",
+  "distanceKm": 10,
+  "ascentM": 638,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1151
+    },
+    {
+      "km": 0.8,
+      "elev": 1230
+    },
+    {
+      "km": 1.5,
+      "elev": 1384
+    },
+    {
+      "km": 2.3,
+      "elev": 1440
+    },
+    {
+      "km": 3,
+      "elev": 1489
+    },
+    {
+      "km": 3.8,
+      "elev": 1634
+    },
+    {
+      "km": 4.6,
+      "elev": 1754
+    },
+    {
+      "km": 5,
+      "elev": 1810
+    },
+    {
+      "km": 5.2,
+      "elev": 1786
+    },
+    {
+      "km": 6,
+      "elev": 1662
+    },
+    {
+      "km": 6.7,
+      "elev": 1531
+    },
+    {
+      "km": 7.5,
+      "elev": 1440
+    },
+    {
+      "km": 8.2,
+      "elev": 1405
+    },
+    {
+      "km": 9,
+      "elev": 1299
+    },
+    {
+      "km": 9.8,
+      "elev": 1170
+    },
+    {
+      "km": 10,
+      "elev": 1151
+    }
+  ]
+}

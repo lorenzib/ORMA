@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-stopfweidleni-from-reudlenbrucke",
+  "distanceKm": 5.1,
+  "ascentM": 453,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.4,
+      "elev": 774
+    },
+    {
+      "km": 0.8,
+      "elev": 856
+    },
+    {
+      "km": 1.2,
+      "elev": 919
+    },
+    {
+      "km": 1.5,
+      "elev": 1030
+    },
+    {
+      "km": 1.9,
+      "elev": 1113
+    },
+    {
+      "km": 2.3,
+      "elev": 1154
+    },
+    {
+      "km": 2.5,
+      "elev": 1175
+    },
+    {
+      "km": 2.6,
+      "elev": 1167
+    },
+    {
+      "km": 3,
+      "elev": 1088
+    },
+    {
+      "km": 3.4,
+      "elev": 1053
+    },
+    {
+      "km": 3.8,
+      "elev": 943
+    },
+    {
+      "km": 4.2,
+      "elev": 888
+    },
+    {
+      "km": 4.6,
+      "elev": 786
+    },
+    {
+      "km": 5,
+      "elev": 727
+    },
+    {
+      "km": 5.1,
+      "elev": 719
+    }
+  ]
+}
