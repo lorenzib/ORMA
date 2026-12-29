@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-castiglione-chiavarese-santuario-di-velva",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 9.1,
-    "ascentM": 402,
-    "highestPointM": 616,
-    "expectedDuration": "3 h 20 min",
+    "ascentM": 322,
+    "highestPointM": 603,
+    "expectedDuration": "3 h 10 min",
     "difficulty": "Hard",
     "shadePercent": 54
   },
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],

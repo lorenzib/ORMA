@@ -7,8 +7,8 @@
       "properties": {
         "name": "Acquabianca to Ca’ Batin",
         "distanceKm": 3.75,
-        "ascentM": 144,
-        "durationHours": 1.33,
+        "ascentM": 201,
+        "durationHours": 1.5,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

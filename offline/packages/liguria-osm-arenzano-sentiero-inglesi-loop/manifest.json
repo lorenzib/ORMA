@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-arenzano-sentiero-inglesi-loop",
   "name": "Sentiero degli Inglesi loop from Arenzano",
-  "version": "2026.12.26-beta.3",
-  "generatedAt": "2026-12-26T13:25:12.955Z",
+  "version": "2026.12.29-beta.4",
+  "generatedAt": "2026-12-29T12:23:34.908Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1319505,
+  "packageBytes": 1320011,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.40167,
@@ -37,7 +37,7 @@
     "strategy": "route-profile-v1",
     "pointCount": 15,
     "distanceKm": 5.1,
-    "ascentM": 283,
+    "ascentM": 231,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentiero degli Inglesi loop from Arenzano OSM offline map",
       "url": "map.svg",
-      "bytes": 732169,
-      "sha256": "7dc1b2405a65bdb5b76c809656a166a575dcebe6f0a56a898710481e0b87e83a"
+      "bytes": 732673,
+      "sha256": "7f1bb9305f7d582eceec5859c96bf9a2a1f78115da47979fac3a7b84e3a208bd"
     },
     {
       "role": "route",
@@ -209,7 +209,7 @@
       "label": "Sentiero degli Inglesi loop from Arenzano route",
       "url": "route.geojson",
       "bytes": 36896,
-      "sha256": "c9cd1ef0f8f54f2b7cd3c944f13f12ac71abb9d4efed60eb75a8b9ed125f954b"
+      "sha256": "d50b20da454c88cecde108f061009a77b48e2cb434a344a1e15c08b34f2d1f10"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Sentiero degli Inglesi loop from Arenzano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 426256,
-      "sha256": "c93735b0829a13dc467dc4196fdb116f54ed9d2f2222fd07f688b88ad6b82637"
+      "sha256": "b4531e656ffad0781fcae1e9b0e035ae56ac74252e0edcfbbb19bf671b1d012a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero degli Inglesi loop from Arenzano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "96bae7ec1635a0993cf24ae862a686b7ddc9acda6f437539e47d831fcd99d278"
+      "bytes": 883,
+      "sha256": "90d9a89c88f64a53422a804819a460fd903f0b96147fd19512d22c6fe4af01b5"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Sentiero degli Inglesi loop from Arenzano safety information",
       "url": "safety.json",
-      "bytes": 2066,
-      "sha256": "dc694dac91e010d8dbb614d6a1fa7888d9bd466da8a77cbc1a746b7dfa3721e0"
+      "bytes": 2070,
+      "sha256": "a8a572f32f0e4bb1fce19b8d1b9157d292fc357a88a0d6f07632c5e5aa154978"
     }
   ]
 }

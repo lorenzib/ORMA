@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-petrognano-monte-quercia-del-papa",
-  "generatedAt": "2026-12-26T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.28,
-    "ascentM": 628,
-    "highestPointM": 735,
-    "expectedDuration": "4 h 25 min",
+    "ascentM": 440,
+    "highestPointM": 737,
+    "expectedDuration": "3 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 75
   },
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-26",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
