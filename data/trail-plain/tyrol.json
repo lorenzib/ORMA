@@ -79,6 +79,26 @@
    ]
   }
  },
+ "assling-path-20-herol": {
+  "en": {
+   "summary": "A short climb through woods and open meadows to Herol, above the Drava valley.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Path 20 is only partly signposted: follow the line on the map, above all at junctions."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita tra boschi e prati aperti fino a Herol, sopra la valle della Drava.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "Il sentiero 20 è segnalato solo in parte: segui la linea sulla mappa, soprattutto ai bivi."
+   ]
+  }
+ },
  "assling-path-21-assling": {
   "en": {
    "summary": "A climb through woods and clearings to Assling. Come back the same way.",
@@ -250,6 +270,24 @@
     "Circa 1,4 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "eisenkappel-vellach-path-627-pasterksattel": {
+  "en": {
+   "summary": "A walk through woods and clearings to Pasterksattel, on the border ridge of the Karawanks.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata tra boschi e radure fino a Pasterksattel, sulla cresta di confine delle Caravanche.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
    ]
   }
  },
@@ -609,6 +647,48 @@
    ]
   }
  },
+ "gschnitz-path-50-obertal": {
+  "en": {
+   "summary": "A long, gentle walk through woods and clearings to Obertal, in the Gschnitz valley.",
+   "tips": "There is some climbing in both directions, so save some energy for the way back.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "You cross or briefly follow a main road, about 104 m in all: keep your dog on a short lead there.",
+    "About 676 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga passeggiata dolce tra boschi e radure fino a Obertal, nella valle di Gschnitz.",
+   "tips": "C’è salita in entrambe le direzioni, quindi tieni da parte un po’ di energie per il ritorno.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Attraversi o segui per breve tratto una strada principale, circa 104 m in tutto: lì tieni il cane al guinzaglio corto.",
+    "Circa 676 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "gschnitz-path-52-gschnitz": {
+  "en": {
+   "summary": "A walk up and down through shady woods to Gschnitz, on mountain path almost all the way.",
+   "tips": "There is some climbing in both directions, so save some energy for the way back.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 6.1 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Un saliscendi nel bosco ombroso fino a Gschnitz, quasi tutto su sentiero di montagna.",
+   "tips": "C’è salita in entrambe le direzioni, quindi tieni da parte un po’ di energie per il ritorno.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 6,1 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
  "hall-wattens-besinnungsweg-absam-gnadenwald": {
   "en": {
    "summary": "A quiet reflection path with nine stations along the forest edge from Absam to the convent of St. Martin in Gnadenwald, and back.",
@@ -837,6 +917,32 @@
    ]
   }
  },
+ "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+  "en": {
+   "summary": "A walk up the Hollersbach valley to Wirtsalm, from the reservoir through woods and open meadows.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 4.4 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 1.5 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "Cows may graze around Wirtsalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Dogs are not allowed on Hollersbach’s winter walking paths: come outside the snow season."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata lungo la valle di Hollersbach fino a Wirtsalm, dal bacino tra boschi e prati aperti.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "Circa 4,4 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 1,5 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Wirtsalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "Sui sentieri invernali di Hollersbach i cani sono vietati: vieni fuori dalla stagione della neve."
+   ]
+  }
+ },
  "huttenberg-path-g-geierkogel": {
   "en": {
    "summary": "A climb through woods and clearings to Geierkogel. Come back the same way.",
@@ -908,6 +1014,66 @@
     "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
     "Circa 1,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "innsbruck-path-5-angeletal": {
+  "en": {
+   "summary": "A walk through shady woods to Angeletal, above Innsbruck.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 0.7 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata nel bosco ombroso fino ad Angeletal, sopra Innsbruck.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 0,7 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa."
+   ]
+  }
+ },
+ "innsbruck-path-amarellersteig-florianibrunnen": {
+  "en": {
+   "summary": "A short climb through shady woods to Florianibrunnen, above Innsbruck.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 3.0 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita nel bosco ombroso fino a Florianibrunnen, sopra Innsbruck.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 3,0 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa."
+   ]
+  }
+ },
+ "kals-am-grossglockner-path-714-glorerhutte": {
+  "en": {
+   "summary": "A long climb over open pastures and slopes from Lucknerhaus to Glorerhütte, in the mountains around the Großglockner.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 2.1 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita su pascoli e pendii aperti da Lucknerhaus a Glorerhütte, tra le montagne attorno al Großglockner.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 2,1 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
    ]
   }
  },
@@ -1057,6 +1223,66 @@
   "it": {
    "summary": "Un’escursione di montagna nel parco nazionale dal Gasthof Finkau attraverso la Leitenkammerklamm fino alla Trisslalm e su per il sentiero 542 fino al Plattenkogel. Ritorno per la stessa via.",
    "tips": "Parti dal Gasthof Finkau nella Wildgerlostal. Vai da giugno a settembre. La Trisslalm è un buon punto per tornare indietro prima."
+  }
+ },
+ "krimml-path-16-hochkrimml": {
+  "en": {
+   "summary": "A steady climb through the woods from Oberkrimml to Hochkrimml.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 150 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una salita continua nel bosco da Oberkrimml a Hochkrimml.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "Circa 150 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
+ "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+  "en": {
+   "summary": "A shady climb beside the Krimml waterfalls, past a row of viewpoints, up to the highest of the falls.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 972 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "This is a famous place and the path can be crowded in summer: go early in the day, and keep your dog close at the viewpoints."
+   ]
+  },
+  "it": {
+   "summary": "Una salita ombrosa accanto alle cascate di Krimml, lungo una serie di punti panoramici, fino alla cascata più alta.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "Circa 972 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "È un luogo famoso e d’estate il sentiero può essere affollato: vai presto e tieni il cane vicino ai punti panoramici."
+   ]
+  }
+ },
+ "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+  "en": {
+   "summary": "A walk through shady woods to Winkelbergsee, near Längenfeld.",
+   "tips": "There is some climbing in both directions, so save some energy for the way back.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata nel bosco ombroso fino a Winkelbergsee, vicino a Längenfeld.",
+   "tips": "C’è salita in entrambe le direzioni, quindi tieni da parte un po’ di energie per il ritorno.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
   }
  },
  "lesachtal-obergail-steineckenalm": {
@@ -1487,6 +1713,28 @@
    ]
   }
  },
+ "obsteig-path-813-marienbergjoch": {
+  "en": {
+   "summary": "A long climb through the forest to Marienbergalm, then over open slopes to the pass of Marienbergjoch.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 7.0 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "Cows may graze around Marienbergalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita nel bosco fino a Marienbergalm, poi su pendii aperti fino al passo di Marienbergjoch.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 7,0 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "D’estate possono pascolare mucche intorno a Marienbergalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
  "oetztal-sattele-runde-ochsengarten": {
   "en": {
    "summary": "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm.",
@@ -1609,6 +1857,32 @@
    ]
   }
  },
+ "pill-path-316-kellerjochhutte": {
+  "en": {
+   "summary": "A steep mountain walk over open slopes to Kellerjochhütte, high in the Tux Alps above Schwaz.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 5.7 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "The gravel road up to Loassattel can close when snow is melting or avalanches threaten: check that it is open before you drive up."
+   ]
+  },
+  "it": {
+   "summary": "Una ripida camminata di montagna su pendii aperti fino a Kellerjochhütte, in alto nelle Alpi di Tux sopra Schwaz.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 5,7 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "La strada sterrata per Loassattel può chiudere durante il disgelo o con pericolo di valanghe: controlla che sia aperta prima di salire in auto."
+   ]
+  }
+ },
  "reichenau-path-seebachrunde-seebachrunde": {
   "en": {
    "summary": "A loop from Waidach through woods and open meadows.",
@@ -1633,6 +1907,26 @@
    ]
   }
  },
+ "reutte-path-5-fort-claudia": {
+  "en": {
+   "summary": "A short climb through woods and clearings to Fort Claudia, by the Ehrenberg castle ruins.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 934 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita tra boschi e radure fino a Fort Claudia, presso le rovine del castello di Ehrenberg.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 934 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
  "sankt-gilgen-path-17-steinklufte": {
   "en": {
    "summary": "A loop from Mozartplatz through woods and clearings.",
@@ -1654,6 +1948,28 @@
     "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
     "Circa 1,3 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Circa 1,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+  "en": {
+   "summary": "A long loop with plenty of climbing on forest tracks, up to the open pastures of the Aineck and back to the Katschberg pass.",
+   "tips": "The climbing adds up, so give your dog a few rests along the way.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 717 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd and walk calmly past."
+   ]
+  },
+  "it": {
+   "summary": "Un lungo anello con molta salita su strade forestali, fino ai pascoli aperti dell’Aineck e ritorno al passo Katschberg.",
+   "tips": "La salita si fa sentire, quindi concedi al cane qualche pausa lungo il percorso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "Circa 717 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire.",
+    "D’estate sui pascoli possono esserci mucche: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
    ]
   }
  },
@@ -1921,6 +2237,26 @@
    ]
   }
  },
+ "sillian-path-471-zubringer-pechplatz": {
+  "en": {
+   "summary": "A long climb through woods and open meadows to Zubringer Pechplatz, a signpost above Sillian.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 2.4 km is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e prati aperti fino a Zubringer Pechplatz, un cartello segnavia sopra Sillian.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 2,4 km sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
  "soelden-path-brunnenbergalm": {
   "en": {
    "summary": "A climb through the woods to Brunnenbergalm. Come back the same way.",
@@ -1944,6 +2280,26 @@
     "Circa 132 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "D’estate possono pascolare mucche intorno a Stabelealm e a Brunnenbergalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "st-jakob-im-rosental-path-679-rossalm": {
+  "en": {
+   "summary": "A steady climb through the woods to Rossalm, a flowering meadow with two small wooden huts below the Karawanks.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.",
+    "Cows may graze around Rossalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una salita continua nel bosco fino a Rossalm, un prato fiorito con due piccole baite di legno sotto le Caravanche.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
+    "D’estate possono pascolare mucche intorno a Rossalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
    ]
   }
  },
@@ -1995,6 +2351,28 @@
    ]
   }
  },
+ "umhausen-path-frischmannhuette-schartle": {
+  "en": {
+   "summary": "A steep climb through the forest from Köfels to the saddle of Schartle, among big boulders and pines, with a view of the Fundusfeiler.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 4.4 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "About 816 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una salita ripida nel bosco da Köfels fino alla sella di Schartle, tra grandi massi e pini, con vista sul Fundusfeiler.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 4,4 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Circa 816 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
+   ]
+  }
+ },
  "untertilliach-path-457-mitterkar-biwak": {
   "en": {
    "summary": "A long climb through woods and open meadows to Mitterkar-Biwak. Come back the same way.",
@@ -2014,6 +2392,26 @@
    "care": [
     "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "uttendorf-path-zirbenweg-tauernmoos": {
+  "en": {
+   "summary": "A long climb on mountain path through woods and clearings to Tauernmoos, in the Stubach valley.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 8.8 km is mountain path, stony or rooty in places. Go slowly, keep your dog close where it is narrow and take care on the way down.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita su sentiero di montagna tra boschi e radure fino a Tauernmoos, nella valle Stubachtal.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "Circa 8,8 km sono su sentiero di montagna, a tratti sassoso o con radici. Vai piano, tieni il cane vicino dove è stretto e fai attenzione in discesa.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
    ]
   }
  },
@@ -2316,6 +2714,28 @@
     "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
     "Circa 1,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "wildschonau-path-21-markbachjoch": {
+  "en": {
+   "summary": "A long climb from Niederau through woods and meadows, past Norderbergalm, to the open pastures of Markbachjoch.",
+   "tips": "Almost all the climbing is on the way out, so the way back is easier on the legs.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 130 m is on quiet paved lanes or service roads where cars may pass: keep your dog on a short lead there.",
+    "Cows may graze around Norderbergalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring there can be snow and ice on the path: check conditions before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Niederau tra boschi e prati, oltre Norderbergalm, fino ai pascoli aperti di Markbachjoch.",
+   "tips": "Quasi tutta la salita è all’andata, quindi il ritorno è meno faticoso.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 130 m sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate possono pascolare mucche intorno a Norderbergalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Dal tardo autunno alla primavera sul sentiero possono esserci neve e ghiaccio: controlla le condizioni prima di partire."
    ]
   }
  },

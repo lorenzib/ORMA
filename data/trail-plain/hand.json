@@ -8489,5 +8489,30 @@
   "it": {
    "summary": "Una passeggiata facile da Kreuth Klamm su per la tranquilla valle dello Schwarzenbach, su una strada forestale fino alla Schwarzentenn-Alm, e ritorno per la stessa strada. Va bene tutto l’anno: d’inverno la strada viene sgomberata con i mezzi."
   }
+ },
+ "liguria-osm-ponte-cornei-san-lorenzino": {
+  "from": "8d841d761c0e",
+  "en": {
+   "summary": "A shady path along the Rian Cornei stream to the little church of San Lorenzino. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 1.3 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 0.3 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "A short stretch of about 50 m is rougher and steeper: go slowly and help your dog.",
+    "The path crosses the stream several times: turn back if the water is high after rain.",
+    "There are cliffs beside parts of the path: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero ombroso lungo il Rian Cornei fino alla chiesetta di San Lorenzino. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 1,3 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Un breve tratto di circa 50 m è più ripido e sconnesso: vai piano e aiuta il cane.",
+    "Il sentiero attraversa più volte il torrente: torna indietro se l’acqua è alta dopo la pioggia.",
+    "In alcuni tratti ci sono pareti di roccia accanto al sentiero: lì tieni il cane al guinzaglio corto."
+   ]
+  }
  }
 }

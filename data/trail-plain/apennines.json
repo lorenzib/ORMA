@@ -569,6 +569,56 @@
    ]
   }
  },
+ "apennines-bolognola-colle-ripe-314": {
+  "en": {
+   "summary": "A climb through woods and clearings from the village of Bolognola to Colle Ripe, in the Monti Sibillini. Come back the same way.",
+   "tips": "There is a car park in Bolognola. About half of the walk is in the shade.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e radure dal paese di Bolognola a Colle Ripe, nei Monti Sibillini. Ritorno per la stessa via.",
+   "tips": "A Bolognola c’è un parcheggio. Circa metà del percorso è all’ombra.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "apennines-borello-rifugio-venusta-667": {
+  "en": {
+   "summary": "A climb through woods and clearings, past the Lago Calamone and over the Pastorale hill, to the Rifugio Venusta. Come back the same way.",
+   "tips": "You go over the high point on the way, then down to the refuge, so there is a climb in both directions. About half of the walk is in the shade.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e radure, passando per il Lago Calamone e il colle del Pastorale, fino al Rifugio Venusta. Ritorno per la stessa via.",
+   "tips": "Lungo il percorso si passa dal punto più alto, poi si scende al rifugio, quindi c’è salita sia all’andata sia al ritorno. Circa metà del percorso è all’ombra.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "apennines-borgo-tossignano-sasso-letroso-705": {
+  "en": {
+   "summary": "A long walk through the woods to Sasso Letroso, in the gypsum hills of the Vena del Gesso. Come back the same way.",
+   "tips": "Most of the walk is shaded. The path goes up and down, so you climb on the way back too. There is a car park in Borgo Tossignano.",
+   "care": [
+    "One short stretch, about 25 m long, is steep and rough: take it slowly and keep your dog close.",
+    "About a fifth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata nel bosco fino a Sasso Letroso, tra le colline di gesso della Vena del Gesso. Ritorno per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Il sentiero sale e scende, quindi c’è salita anche al ritorno. A Borgo Tossignano c’è un parcheggio.",
+   "care": [
+    "Un breve tratto di circa 25 m è ripido e sconnesso: affrontalo con calma e tieni vicino il cane.",
+    "Circa un quinto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+   ]
+  }
+ },
  "apennines-buggiano-s-p-20-il-convento-575": {
   "en": {
    "summary": "A climb through woods and clearings to Fruzzi. Come back the same way.",
@@ -1203,6 +1253,22 @@
    ]
   }
  },
+ "apennines-casetta-del-corso-ca-budrio-709": {
+  "en": {
+   "summary": "A walk through woods and clearings, past the tops of Roncosole and Monte Battagliola, to Ca’ Budrio. Come back the same way.",
+   "tips": "There is little shade, so start early on hot days. The path goes up and down, so you climb on the way back too.",
+   "care": [
+    "Some stretches are steep or stony: take care on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata tra boschi e radure, passando per le cime di Roncosole e Monte Battagliola, fino a Ca’ Budrio. Ritorno per la stessa via.",
+   "tips": "C’è poca ombra, quindi nelle giornate calde parti presto. Il sentiero sale e scende, quindi c’è salita anche al ritorno.",
+   "care": [
+    "Alcuni tratti sono ripidi o sassosi: fai attenzione in discesa."
+   ]
+  }
+ },
  "apennines-casetta-san-benedetto-in-alpe-417": {
   "en": {
    "summary": "A climb through the woods to Pian delle Tavole. Come back the same way.",
@@ -1325,6 +1391,24 @@
    ]
   }
  },
+ "apennines-cavone-lago-scaffaiolo-329": {
+  "en": {
+   "summary": "A climb across open mountain pastures, mostly on tracks, to the Lago Scaffaiolo. Come back the same way.",
+   "tips": "Go in summer or early autumn: the lake is at about 1,780 m, where snow stays late. There is little shade. There is a car park at Cavone.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 50 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra pascoli aperti, per lo più su strade sterrate, fino al Lago Scaffaiolo. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il lago è a circa 1.780 m, dove la neve resta a lungo. C’è poca ombra. A Cavone c’è un parcheggio.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 50 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
  "apennines-cedrecchia-madonna-dei-fornelli-923": {
   "en": {
    "summary": "A climb through woods and clearings to Madonna dei Fornelli. Come back the same way.",
@@ -1369,6 +1453,24 @@
    ]
   }
  },
+ "apennines-cerreto-laghi-bivacco-rosario-viola": {
+  "en": {
+   "summary": "A climb through the woods from Cerreto Laghi to Bivacco Rosario, a small mountain shelter. Come back the same way.",
+   "tips": "Go in summer or early autumn: the shelter is at about 1,608 m, where snow stays late. Most of the walk is shaded. There is a car park at Cerreto Laghi.",
+   "care": [
+    "About 2.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco da Cerreto Laghi al Bivacco Rosario, un piccolo riparo di montagna. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il bivacco è a circa 1.608 m, dove la neve resta a lungo. Gran parte del percorso è all’ombra. A Cerreto Laghi c’è un parcheggio.",
+   "care": [
+    "Circa 2,9 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "apennines-cerreto-laghi-round-15917036": {
   "en": {
    "summary": "A signed loop from Cerreto Laghi through the woods past Passo Crocetta, Monte Zuccalone and Lago Vivaio, back to the start.",
@@ -1386,6 +1488,38 @@
     "Circa 0,3 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.",
     "Attraversi o segui una strada per circa 250 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+  "en": {
+   "summary": "A walk through the woods to the waterfall of the Orrido dei Cupi di Fiamma. Come back the same way.",
+   "tips": "Most of the walk is shaded. The path goes up and down, so you climb on the way back too.",
+   "care": [
+    "The whole walk is on mountain path, steep or rough in places: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata nel bosco fino alla cascata dell’Orrido dei Cupi di Fiamma. Ritorno per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Il sentiero sale e scende, quindi c’è salita anche al ritorno.",
+   "care": [
+    "Tutta la camminata è su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "apennines-cervarezza-valico-di-sparavalle-sp8": {
+  "en": {
+   "summary": "A walk on country tracks through woods and fields from Cervarezza to the Sparavalle pass. Come back the same way.",
+   "tips": "There is a car park in Cervarezza. More than half of the walk is shaded. You go down first, then up to the pass, so there is a climb in both directions.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata su strade sterrate tra boschi e campi da Cervarezza al Valico di Sparavalle. Ritorno per la stessa via.",
+   "tips": "A Cervarezza c’è un parcheggio. Più di metà del percorso è all’ombra. Prima si scende, poi si sale al valico, quindi c’è salita sia all’andata sia al ritorno.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
    ]
   }
  },
@@ -2161,6 +2295,22 @@
    ]
   }
  },
+ "apennines-eremo-di-bismantova-campo-pianelli-697": {
+  "en": {
+   "summary": "A shady walk below the cliffs of the Pietra di Bismantova to the archaeological site of Campo Pianelli. Come back the same way.",
+   "tips": "You go up first, then down to Campo Pianelli, so there is a climb on the way back. There is a car park at the Eremo di Bismantova.",
+   "care": [
+    "About 1.3 km is mountain path, steep or rough in places: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata ombrosa sotto le pareti della Pietra di Bismantova fino al sito archeologico di Campo Pianelli. Ritorno per la stessa via.",
+   "tips": "Prima si sale, poi si scende a Campo Pianelli, quindi al ritorno c’è una salita. All’Eremo di Bismantova c’è un parcheggio.",
+   "care": [
+    "Circa 1,3 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
  "apennines-falaschier-valico-di-castelletta-108": {
   "en": {
    "summary": "A walk through the woods to Gola della Rossa. Come back the same way.",
@@ -2200,6 +2350,22 @@
    "care": [
     "Circa 4,9 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+  "en": {
+   "summary": "A walk through the woods to the Labante caves and their waterfall. Come back the same way.",
+   "tips": "Most of the walk is shaded. You go over higher ground on the way, so there is a climb in both directions.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata nel bosco fino alle Grotte di Labante e alla loro cascata. Ritorno per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Lungo il percorso si passa più in alto, quindi c’è salita sia all’andata sia al ritorno.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
    ]
   }
  },
@@ -2863,6 +3029,24 @@
    ]
   }
  },
+ "apennines-lago-santo-modenese-passo-boccaia-529": {
+  "en": {
+   "summary": "A short, shady climb from the Lago Santo Modenese to Passo Boccaia. Come back the same way.",
+   "tips": "Go in summer or early autumn: the pass is at about 1,584 m, where snow stays late. There is a car park near the lake, and you pass two mountain huts.",
+   "care": [
+    "About 0.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita ombrosa dal Lago Santo Modenese a Passo Boccaia. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il passo è a circa 1.584 m, dove la neve resta a lungo. Vicino al lago c’è un parcheggio, e si passa per due rifugi.",
+   "care": [
+    "Circa 0,5 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+   ]
+  }
+ },
  "apennines-le-valcelle-round-405": {
   "en": {
    "summary": "A loop from Le Valcelle through the woods.",
@@ -2922,6 +3106,22 @@
    "start": "Parti da Località Bussi (Fiuminata), a circa 476 m.",
    "care": [
     "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+  "en": {
+   "summary": "A gentle walk through shady woods to just before the Dardagna waterfalls. Come back the same way.",
+   "tips": "Path 331 ends where it meets path 333; the falls are about 250 m further on. There is a car park at Madonna dell’Acero.",
+   "care": [
+    "Just over a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dolce in un bosco ombroso fin quasi alle Cascate del Dardagna. Ritorno per la stessa via.",
+   "tips": "Il sentiero 331 finisce dove incontra il 333; le cascate sono circa 250 m più avanti. Alla Madonna dell’Acero c’è un parcheggio.",
+   "care": [
+    "Poco più di un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
    ]
   }
  },
@@ -3107,6 +3307,40 @@
    ]
   }
  },
+ "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+  "en": {
+   "summary": "A climb on mountain paths through the woods of the Bidente valley to Monte delle Petrose. Come back the same way.",
+   "tips": "There is a small car park near the start. More than half of the walk is shaded.",
+   "care": [
+    "About 2.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una salita su sentieri di montagna nei boschi della valle del Bidente fino a Monte delle Petrose. Ritorno per la stessa via.",
+   "tips": "Vicino alla partenza c’è un piccolo parcheggio. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Circa 2,9 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "apennines-monteacuto-delle-alpi-la-caffa-111": {
+  "en": {
+   "summary": "A shady climb through the woods from Monteacuto delle Alpi to the ruined hamlet of La Caffa. Come back the same way.",
+   "tips": "Almost all of the walk is shaded. There is a car park in Monteacuto delle Alpi.",
+   "care": [
+    "About 2.6 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita ombrosa nel bosco da Monteacuto delle Alpi alle rovine del borgo della Caffa. Ritorno per la stessa via.",
+   "tips": "Quasi tutto il percorso è all’ombra. A Monteacuto delle Alpi c’è un parcheggio.",
+   "care": [
+    "Circa 2,6 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+   ]
+  }
+ },
  "apennines-montecchio-santa-restituta-745": {
   "en": {
    "summary": "A long climb through woods and clearings to Santa Restituta. Come back the same way.",
@@ -3170,6 +3404,24 @@
    "care": [
     "Circa un quinto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
     "Attraversi o segui una strada per circa 100 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+  "en": {
+   "summary": "A shady walk down through the woods of Montovolo to the small church of Santa Maria Ausiliatrice. Come back the same way.",
+   "tips": "Most of the climb is on the way back, so save some energy. There is a car park near the start.",
+   "care": [
+    "About 2.4 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata ombrosa in discesa nei boschi di Montovolo fino al piccolo Oratorio di Santa Maria Ausiliatrice. Ritorno per la stessa via.",
+   "tips": "Gran parte della salita è al ritorno, quindi risparmia le forze. Vicino alla partenza c’è un parcheggio.",
+   "care": [
+    "Circa 2,4 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
    ]
   }
  },
@@ -3775,6 +4027,24 @@
    ]
   }
  },
+ "apennines-ponte-di-strettara-la-testa-465": {
+  "en": {
+   "summary": "A long climb through the woods from Ponte di Strettara to La Testa. Come back the same way.",
+   "tips": "It is uphill all the way out. More than half of the walk is shaded. There is a car park at Ponte di Strettara.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 50 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita nel bosco da Ponte di Strettara a La Testa. Ritorno per la stessa via.",
+   "tips": "All’andata è tutta salita. Più di metà del percorso è all’ombra. A Ponte di Strettara c’è un parcheggio.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "Attraversi o segui una strada per circa 50 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
  "apennines-prati-di-sopra-round-vbt14": {
   "en": {
    "summary": "A loop from Prati di Sopra through woods and clearings.",
@@ -3814,6 +4084,22 @@
    "start": "Parti da Premilcuore, a circa 463 m.",
    "care": [
     "Circa il 16% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "apennines-presa-alta-passo-di-lama-lite-633": {
+  "en": {
+   "summary": "A long mountain walk through shady woods, past the Rifugio Bargetana, to Passo di Lama Lite. Come back the same way.",
+   "tips": "Go in summer or early autumn: the pass is at almost 1,800 m, where snow stays late. Most of the walk is shaded. There is a car park near the start.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata di montagna in boschi ombrosi, passando per il Rifugio Bargetana, fino al Passo di Lama Lite. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il passo è a quasi 1.800 m, dove la neve resta a lungo. Gran parte del percorso è all’ombra. Vicino alla partenza c’è un parcheggio.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -4195,6 +4481,26 @@
    ]
   }
  },
+ "apennines-rotari-passo-di-annibale-515": {
+  "en": {
+   "summary": "A long climb from Rotari, near Fiumalbo, through woods and open slopes to the Passo di Annibale. Come back the same way.",
+   "tips": "Go in summer or early autumn: the pass is at almost 1,800 m, where snow stays late. It is uphill all the way out. More than half of the walk is shaded.",
+   "care": [
+    "About 1.3 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Rotari, vicino a Fiumalbo, tra boschi e pendii aperti fino al Passo di Annibale. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il passo è a quasi 1.800 m, dove la neve resta a lungo. All’andata è tutta salita. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Circa 1,3 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+   ]
+  }
+ },
  "apennines-rullato-monte-mescolino-113": {
   "en": {
    "summary": "A long climb through the woods to Monte Mescolino. Come back the same way.",
@@ -4212,6 +4518,22 @@
    "start": "Parti da Rullato (Sarsina), a circa 697 m.",
    "care": [
     "Circa il 15% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+  "en": {
+   "summary": "A shady walk through the woods from San Benedetto in Alpe to the Rifugio Prato Bovi. Come back the same way.",
+   "tips": "There are car parks in San Benedetto in Alpe. The path goes up and down, so you climb on the way back too.",
+   "care": [
+    "About 4.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata ombrosa nel bosco da San Benedetto in Alpe al Rifugio Prato Bovi. Ritorno per la stessa via.",
+   "tips": "A San Benedetto in Alpe ci sono parcheggi. Il sentiero sale e scende, quindi c’è salita anche al ritorno.",
+   "care": [
+    "Circa 4,5 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
    ]
   }
  },
@@ -4663,6 +4985,22 @@
    ]
   }
  },
+ "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+  "en": {
+   "summary": "A walk through olive groves and woods from Scandolaro to the abbey of Sassovivo, above Foligno. Come back the same way.",
+   "tips": "There is a car park in Scandolaro. More than half of the walk is shaded. The way goes up and down, so you climb on the way back too.",
+   "care": [
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata tra uliveti e boschi da Scandolaro all’Abbazia di Sassovivo, sopra Foligno. Ritorno per la stessa via.",
+   "tips": "A Scandolaro c’è un parcheggio. Più di metà del percorso è all’ombra. Si sale e si scende, quindi c’è salita anche al ritorno.",
+   "care": [
+    "Circa un terzo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+   ]
+  }
+ },
  "apennines-scheggino-sant-anatolia-di-narco-550": {
   "en": {
    "summary": "A climb through woods and clearings to Sant'Anatolia di Narco. Come back the same way.",
@@ -4760,6 +5098,22 @@
    "start": "Parti da Stele del Soldato (Gualdo Tadino), a circa 586 m.",
    "care": [
     "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "apennines-taviano-monte-alto-sd05": {
+  "en": {
+   "summary": "A walk on country tracks through woods and fields from near Taviano to Monte Alto. Come back the same way.",
+   "tips": "About half of the walk is in the shade. The way goes up and down, so you climb on the way back too.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata su strade sterrate tra boschi e campi da vicino a Taviano fino a Monte Alto. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Si sale e si scende, quindi c’è salita anche al ritorno.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
    ]
   }
  },
@@ -5025,6 +5379,40 @@
    ]
   }
  },
+ "apennines-vedghella-oratorio-di-san-rocco-103a": {
+  "en": {
+   "summary": "A short walk through woods and past the houses of Lustrola to the small church of San Rocco. Come back the same way.",
+   "tips": "There is a car park near the start. More than half of the walk is shaded.",
+   "care": [
+    "About 0.8 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve camminata tra i boschi e le case di Lustrola fino al piccolo Oratorio di San Rocco. Ritorno per la stessa via.",
+   "tips": "Vicino alla partenza c’è un parcheggio. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Circa 0,8 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+   ]
+  }
+ },
+ "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+  "en": {
+   "summary": "A shady walk through the woods of Monte Ventasso to the Cadoniche bivouac, a small mountain shelter. Come back the same way.",
+   "tips": "There is a car park at Ventasso Laghi. The path goes up and down, so you climb on the way back too. The Lago Calamone is close to the path.",
+   "care": [
+    "About 1.0 km is mountain path, steep or rough in places: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata ombrosa nei boschi del Monte Ventasso fino al Bivacco Le Cadoniche, un piccolo riparo di montagna. Ritorno per la stessa via.",
+   "tips": "A Ventasso Laghi c’è un parcheggio. Il sentiero sale e scende, quindi c’è salita anche al ritorno. Il Lago Calamone è vicino al sentiero.",
+   "care": [
+    "Circa 1,0 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
  "apennines-verano-san-lorenzo-155": {
   "en": {
    "summary": "A climb across open slopes and pastures to San Lorenzo. Come back the same way.",
@@ -5084,6 +5472,22 @@
    "start": "Parti da Vinano (Matelica), a circa 529 m.",
    "care": [
     "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "apennines-vologno-carnola-698": {
+  "en": {
+   "summary": "A walk on country tracks through woods and clearings from Vologno to Carnola. Come back the same way.",
+   "tips": "A little under half of the walk is shaded. The way goes up and down, so you climb on the way back too.",
+   "care": [
+    "You cross or follow a road for about 50 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata su strade sterrate tra boschi e radure da Vologno a Carnola. Ritorno per la stessa via.",
+   "tips": "Poco meno di metà del percorso è all’ombra. Si sale e si scende, quindi c’è salita anche al ritorno.",
+   "care": [
+    "Attraversi o segui una strada per circa 50 m in tutto: lì metti il guinzaglio."
    ]
   }
  },
@@ -5556,6 +5960,28 @@
    "start": "Parti da Pascoso.",
    "care": [
     "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
+ "apuane-osm-piagna-loop": {
+  "en": {
+   "summary": "A loop from Piagna through the woods and open slopes of the Lunigiana.",
+   "tips": "You can usually walk it in winter too, except after snowfall. In summer, start early. Shady woods and open slopes take turns along the way.",
+   "directions": "Start at Piagna and follow the red and white signs round the loop, back to the start.",
+   "start": "Start at Piagna.",
+   "care": [
+    "About 2.3 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Un giro ad anello da Piagna tra i boschi e i pendii aperti della Lunigiana.",
+   "tips": "Di solito si può fare anche d’inverno, tranne dopo una nevicata. D’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
+   "directions": "Parti da Piagna e segui i segnavia bianco-rossi lungo tutto l’anello, fino a tornare alla partenza.",
+   "start": "Parti da Piagna.",
+   "care": [
+    "Circa 2,3 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
    ]
   }
  },
@@ -8745,50 +9171,6 @@
    ]
   }
  },
- "liguria-osm-fornola-santa-maria": {
-  "en": {
-   "summary": "A short walk through the woods and open slopes of the lower Val di Vara to Santa Maria. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. There is little shade.",
-   "directions": "Start at Fornola and follow the line on the map to Santa Maria. Path 201C probably has no signs on the ground. Come back the same way.",
-   "start": "Start at Fornola.",
-   "care": [
-    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
-    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.",
-    "Little shade and hot in summer: walk early or late, and carry water for your dog."
-   ]
-  },
-  "it": {
-   "summary": "Una breve camminata tra i boschi e i pendii aperti della bassa Val di Vara fino a Santa Maria. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. C’è poca ombra.",
-   "directions": "Parti da Fornola e segui la linea sulla mappa fino a Santa Maria. Il sentiero 201C probabilmente non ha segnavia sul terreno. Torna per la stessa via.",
-   "start": "Parti da Fornola.",
-   "care": [
-    "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
-    "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto.",
-    "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
-   ]
-  }
- },
- "liguria-osm-la-serra-campo-di-gia": {
-  "en": {
-   "summary": "A short walk through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Campo di Già. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
-   "directions": "Start at La Serra and follow the red and white signs for path 426 to Campo di Già. Come back the same way.",
-   "start": "Start at La Serra.",
-   "care": [
-    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass."
-   ]
-  },
-  "it": {
-   "summary": "Una breve camminata tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino al Campo di Già. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da La Serra e segui i segnavia bianco-rossi del sentiero 426 fino al Campo di Già. Torna per la stessa via.",
-   "start": "Parti da La Serra.",
-   "care": [
-    "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
-   ]
-  }
- },
  "liguria-osm-molino-del-piano-vallecchia": {
   "en": {
    "summary": "A climb through the woods and open slopes of the hills of the Val di Magra to Vallecchia. Come back the same way.",
@@ -8806,26 +9188,6 @@
    "start": "Parti da Molino del Piano.",
    "care": [
     "Circa 1,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
-   ]
-  }
- },
- "liguria-osm-montemarcello-monte-marana-loop": {
-  "en": {
-   "summary": "A short loop from Montemarcello through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets.",
-   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
-   "directions": "Start at Montemarcello and follow the red and white signs for path 423 round the loop, back to the start.",
-   "start": "Start at Montemarcello.",
-   "care": [
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
-   ]
-  },
-  "it": {
-   "summary": "Un breve giro ad anello da Montemarcello tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da Montemarcello e segui i segnavia bianco-rossi del sentiero 423 lungo tutto l’anello, fino a tornare alla partenza.",
-   "start": "Parti da Montemarcello.",
-   "care": [
-    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
    ]
   }
  },
@@ -8849,46 +9211,6 @@
    ]
   }
  },
- "liguria-osm-romito-magra-san-lorenzo": {
-  "en": {
-   "summary": "A short climb through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to San Lorenzo. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
-   "directions": "Start at Romito Magra and follow the red and white signs for path 415 to San Lorenzo. Come back the same way.",
-   "start": "Start at Romito Magra.",
-   "care": [
-    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass."
-   ]
-  },
-  "it": {
-   "summary": "Una breve salita tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino a San Lorenzo. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da Romito Magra e segui i segnavia bianco-rossi del sentiero 415 fino a San Lorenzo. Torna per la stessa via.",
-   "start": "Parti da Romito Magra.",
-   "care": [
-    "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
-   ]
-  }
- },
- "liguria-osm-san-lorenzo-cambia": {
-  "en": {
-   "summary": "A walk through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to San Lorenzo. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
-   "directions": "Start at Cambia and follow the red and white signs for path 417 to San Lorenzo. Come back the same way.",
-   "start": "Start at Cambia.",
-   "care": [
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
-   ]
-  },
-  "it": {
-   "summary": "Una camminata tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino a San Lorenzo. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da Cambia e segui i segnavia bianco-rossi del sentiero 417 fino a San Lorenzo. Torna per la stessa via.",
-   "start": "Parti da Cambia.",
-   "care": [
-    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
-   ]
-  }
- },
  "liguria-osm-valico-dei-solini-passo-alpicella": {
   "en": {
    "summary": "A walk through the woods and open slopes of the Lunigiana to a mountain pass, Passo Alpicella. Come back the same way.",
@@ -8906,26 +9228,6 @@
    "start": "Parti da Valico dei Solini.",
    "care": [
     "Il sentiero attraversa o segue per poco una strada (circa 40 m): lì tieni il cane al guinzaglio corto."
-   ]
-  }
- },
- "liguria-osm-zanego-ameglia": {
-  "en": {
-   "summary": "A short walk through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Ameglia. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Shady woods and open slopes take turns along the way.",
-   "directions": "Start at Zanego and follow the red and white signs for path 424 to Ameglia. Come back the same way.",
-   "start": "Start at Zanego.",
-   "care": [
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
-   ]
-  },
-  "it": {
-   "summary": "Una breve camminata tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino ad Ameglia. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
-   "directions": "Parti da Zanego e segui i segnavia bianco-rossi del sentiero 424 fino ad Ameglia. Torna per la stessa via.",
-   "start": "Parti da Zanego.",
-   "care": [
-    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
    ]
   }
  },
@@ -11245,6 +11547,22 @@
    ]
   }
  },
+ "tuscany-osm-badia-a-coltibuono-san-donato-in-perano": {
+  "en": {
+   "summary": "A forest track from the old abbey of Badia a Coltibuono, over a wooded hill to the estate of San Donato in Perano. Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "The track crosses the SR429 road about halfway: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una strada forestale dall’antica abbazia di Badia a Coltibuono, oltre un’altura boscosa, fino alla tenuta di San Donato in Perano. Si torna per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi gran parte della salita è al ritorno. Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "La strada forestale attraversa la SR429 circa a metà: lì usa il guinzaglio corto."
+   ]
+  }
+ },
  "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
   "en": {
    "summary": "A long walk through the woods and open slopes of the Pistoia mountains to Santo Stefano a Monachino. Come back the same way.",
@@ -11304,6 +11622,22 @@
    "start": "Parti dalla Badia di Susinana.",
    "care": [
     "Circa 2,8 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "tuscany-osm-bambocchia-il-poggiaccio": {
+  "en": {
+   "summary": "A shady climb through the woods from Bambocchia, past the hamlet of Frassignoni, to Il Poggiaccio. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 0.8 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una salita ombrosa nel bosco da Bambocchia, passando per il borgo di Frassignoni, a Il Poggiaccio. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 0,8 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro."
    ]
   }
  },
@@ -11390,6 +11724,24 @@
    "care": [
     "Circa 0,6 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
+ "tuscany-osm-butale-passo-tre-termini": {
+  "en": {
+   "summary": "A long climb, mostly in the open, from Butale to the mountain pass of Passo Tre Termini, in the Pistoia mountains. Come back the same way.",
+   "tips": "There is little shade. Best from late spring to autumn: snow is likely in the highest part in winter.",
+   "care": [
+    "About 1.2 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "The top is open and exposed to the weather: turn back if there is a storm, strong wind or mist."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita, per lo più allo scoperto, da Butale al Passo Tre Termini, nella Montagna Pistoiese. Si torna per la stessa via.",
+   "tips": "C’è poca ombra. Meglio dalla tarda primavera all’autunno: d’inverno nella parte più alta è probabile la neve.",
+   "care": [
+    "Circa 1,2 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "La parte alta è esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
    ]
   }
  },
@@ -11555,6 +11907,22 @@
    ]
   }
  },
+ "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone": {
+  "en": {
+   "summary": "A walk down through the forest from near the Capanna dei Pastori hut to the edge of the Abetone botanical garden (Orto Botanico). Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. The walk is in the shade almost all the way. Best from late spring to autumn: snow is likely in the highest part in winter. The walk ends at the edge of the garden: ask there before taking your dog in.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it chase them."
+   ]
+  },
+  "it": {
+   "summary": "Una discesa nella foresta da vicino al rifugio Capanna dei Pastori al margine dell’Orto Botanico dell’Abetone. Si torna per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi gran parte della salita è al ritorno. Il percorso è quasi tutto all’ombra. Meglio dalla tarda primavera all’autunno: d’inverno nella parte più alta è probabile la neve. Il percorso finisce al margine dell’orto: chiedi lì prima di entrare con il cane.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo inseguire gli animali."
+   ]
+  }
+ },
  "tuscany-osm-capannaccia-sella-delle-colline": {
   "en": {
    "summary": "A climb through the woods and open slopes of Monte Morello and the hills above Florence to a mountain pass, Sella delle Colline. Come back the same way.",
@@ -11632,6 +12000,22 @@
    "start": "Parti da Casaglia.",
    "care": [
     "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+   ]
+  }
+ },
+ "tuscany-osm-casaglia-prati-piani": {
+  "en": {
+   "summary": "A climb, mostly through the woods, from the village of Casaglia to Prati Piani. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 2.7 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una salita, per lo più nel bosco, dal paese di Casaglia ai Prati Piani. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 2,7 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro."
    ]
   }
  },
@@ -11717,6 +12101,22 @@
    ]
   }
  },
+ "tuscany-osm-casetta-di-tiara-lotro": {
+  "en": {
+   "summary": "A climb on a forest track from the village of Casetta di Tiara to Lotro, partly in the woods and partly in the open. Come back the same way.",
+   "tips": "Some of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it chase them."
+   ]
+  },
+  "it": {
+   "summary": "Una salita su strada forestale dal paese di Casetta di Tiara a Lotro, in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Una parte del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo inseguire gli animali."
+   ]
+  }
+ },
  "tuscany-osm-casoli-lucchio": {
   "en": {
    "summary": "A climb through the woods and open slopes of the Val di Lima and the Serchio valley to Lucchio. Come back the same way.",
@@ -11734,6 +12134,26 @@
    "start": "Parti da Casoli.",
    "care": [
     "Circa 3,9 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "tuscany-osm-castagno-d-andrea-colla-di-castagno": {
+  "en": {
+   "summary": "A climb, mostly through the woods, from the village of Castagno d’Andrea to the Colla di Castagno pass. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 1.5 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 0.7 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 60 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita, per lo più nel bosco, dal paese di Castagno d’Andrea al passo della Colla di Castagno. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 1,5 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada per circa 60 m per ogni senso: lì usa il guinzaglio corto."
    ]
   }
  },
@@ -12002,6 +12422,40 @@
    "start": "Parti da Colonnata.",
    "care": [
     "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
+ "tuscany-osm-coloretta-loop": {
+  "en": {
+   "summary": "A loop from Coloretta, in the mountains of Zeri, on forest tracks and quiet lanes past small villages, woods and open slopes.",
+   "tips": "About half of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "Almost half of the walk is on quiet lanes: keep your dog close, as cars may pass.",
+    "Cows, sheep or goats may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello da Coloretta, tra le montagne di Zeri, su strade forestali e stradine tranquille tra piccoli borghi, boschi e pendii aperti.",
+   "tips": "Circa metà del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Quasi metà del percorso è su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Qui possono pascolare mucche, pecore o capre. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "tuscany-osm-corezzo-poggio-valle": {
+  "en": {
+   "summary": "A short climb from the village of Corezzo, in the Casentino, to Poggio Valle, partly in the woods and partly in the open. Come back the same way.",
+   "tips": "About half of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "You cross or follow a road for about 50 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita dal paese di Corezzo, nel Casentino, al Poggio Valle, in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Attraversi o segui una strada per circa 50 m per ogni senso: lì usa il guinzaglio corto."
    ]
   }
  },
@@ -12605,6 +13059,22 @@
    ]
   }
  },
+ "tuscany-osm-la-piazza-podere-san-silvestro": {
+  "en": {
+   "summary": "A mix of farm tracks and paths from La Piazza to the old farm of San Silvestro, near a ruined church. Come back the same way.",
+   "tips": "Some of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "You cross or follow a road (SP76/b) for about 250 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un percorso su sterrate di campagna e sentieri da La Piazza al podere di San Silvestro, vicino a una chiesa in rovina. Si torna per la stessa via.",
+   "tips": "Una parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Attraversi o segui una strada (SP76/b) per circa 250 m per ogni senso: lì usa il guinzaglio corto."
+   ]
+  }
+ },
  "tuscany-osm-la-vetricia-basserella": {
   "en": {
    "summary": "A climb through the woods and open slopes of the Val di Lima and the Serchio valley to Basserella. Come back the same way.",
@@ -12622,6 +13092,22 @@
    "start": "Parti da La Vetricia.",
    "care": [
     "Circa 1,7 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "tuscany-osm-lamole-san-michele": {
+  "en": {
+   "summary": "A track from the vineyards of Lamole up through the woods to San Michele, near the top of the Chianti hills. Come back the same way.",
+   "tips": "About half of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it chase them."
+   ]
+  },
+  "it": {
+   "summary": "Una sterrata che dalle vigne di Lamole sale nei boschi fino a San Michele, vicino alla cima dei Monti del Chianti. Si torna per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo inseguire gli animali."
    ]
   }
  },
@@ -12664,6 +13150,24 @@
    "care": [
     "Circa 0,8 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
+ "tuscany-osm-lierna-asqua": {
+  "en": {
+   "summary": "A long walk, mostly through the woods of the Casentino, from Lierna past the village of Moggiona to Asqua. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 0.9 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road (SP67) for about 210 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata, per lo più nei boschi del Casentino, da Lierna ad Asqua passando per il paese di Moggiona. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada (SP67) per circa 210 m per ogni senso: lì usa il guinzaglio corto."
    ]
   }
  },
@@ -13055,6 +13559,22 @@
    ]
   }
  },
+ "tuscany-osm-mulino-di-san-casciano-volpaia": {
+  "en": {
+   "summary": "A track past the church of Santa Maria Novella to the stone hamlet of Volpaia, through Chianti farmland and woods. Come back the same way.",
+   "tips": "Some of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "You cross or follow a road (SP114) for about 100 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una sterrata tra i campi e i boschi del Chianti che passa dalla pieve di Santa Maria Novella e arriva al borgo di pietra di Volpaia. Si torna per la stessa via.",
+   "tips": "Una parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Attraversi o segui una strada (SP114) per circa 100 m per ogni senso: lì usa il guinzaglio corto."
+   ]
+  }
+ },
  "tuscany-osm-noce-prato-a-ceccottino": {
   "en": {
    "summary": "A climb through the woods and open slopes of Monte Pisano to Prato a Ceccottino. Come back the same way.",
@@ -13136,6 +13656,22 @@
    "start": "Parti da Palazzo del Pero.",
    "care": [
     "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo": {
+  "en": {
+   "summary": "A long climb from Palazzuolo sul Senio to Monte Prevaligo, through woods and open meadows. Come back the same way.",
+   "tips": "About half of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 4.7 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Palazzuolo sul Senio al Monte Prevaligo, tra boschi e prati aperti. Si torna per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 4,7 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro."
    ]
   }
  },
@@ -13409,6 +13945,26 @@
    ]
   }
  },
+ "tuscany-osm-poggio-fontanina-monte-favalto": {
+  "en": {
+   "summary": "A long walk on forest tracks from Poggio Fontanina, south-east of Arezzo, to the top of Monte Favalto, partly in the woods and partly in the open. Come back the same way.",
+   "tips": "Some of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 0.8 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "The top is open and exposed to the weather: turn back if there is a storm, strong wind or mist.",
+    "You cross the SP41 road below Monte Dogana: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata su strade forestali dal Poggio Fontanina, a sud-est di Arezzo, alla cima del Monte Favalto, in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Una parte del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "La parte alta è esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia.",
+    "Attraversi la strada SP41 sotto il Monte Dogana: lì usa il guinzaglio corto."
+   ]
+  }
+ },
  "tuscany-osm-polcanto-monte-rotondo": {
   "en": {
    "summary": "A climb through the woods and open slopes of the Mugello to Monte Rotondo. Come back the same way.",
@@ -13510,6 +14066,24 @@
    "care": [
     "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "tuscany-osm-ponte-della-valle-gamogna": {
+  "en": {
+   "summary": "A climb from Ponte della Valle to Gamogna, where an old stone hermitage stands near the path. It is partly in the woods and partly in the open. Come back the same way.",
+   "tips": "About half of the walk is in the shade. You can usually walk it in winter, except after snowfall. In summer, start early.",
+   "care": [
+    "About 1.3 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 0.9 km each way is on quiet lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita dal Ponte della Valle a Gamogna, dove vicino al sentiero c’è un antico eremo in pietra. È in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Di solito si può percorrere anche d’inverno, salvo dopo una nevicata. D’estate parti presto.",
+   "care": [
+    "Circa 1,3 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto."
    ]
   }
  },
@@ -13941,6 +14515,26 @@
    ]
   }
  },
+ "tuscany-osm-san-giuliano-terme-loop": {
+  "en": {
+   "summary": "A loop on the hill above San Giuliano Terme, over the Passo di Dante and past the ruined Villa Belvedere.",
+   "tips": "Some of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 3.6 km is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 0.6 km is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road (SP30) for about 70 m: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello sull’altura sopra San Giuliano Terme, oltre il Passo di Dante e accanto alla Villa Belvedere in rovina.",
+   "tips": "Una parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 3,6 km sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "Circa 0,6 km sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada (SP30) per circa 70 m: lì usa il guinzaglio corto."
+   ]
+  }
+ },
  "tuscany-osm-san-giusto-spuntone-di-santallago": {
   "en": {
    "summary": "A long climb through the woods and open slopes of Monte Pisano to Spuntone di Santallago. Come back the same way.",
@@ -13981,6 +14575,22 @@
    ]
   }
  },
+ "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli": {
+  "en": {
+   "summary": "A climb on the Via dei Bovi, the “ox road”, from the foot of Monte Pisano to the pass of Croce a Vaccoli. Come back the same way.",
+   "tips": "The path starts on Via Santa Maria del Giudice, about 900 m from the hamlet of San Lorenzo a Vaccoli. Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 0.6 km each way is on quiet lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita sulla Via dei Bovi, dai piedi del Monte Pisano al valico di Croce a Vaccoli. Si torna per la stessa via.",
+   "tips": "Il sentiero parte da Via Santa Maria del Giudice, a circa 900 m dal borgo di San Lorenzo a Vaccoli. Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
  "tuscany-osm-san-marcello-monticelli": {
   "en": {
    "summary": "A long climb through the woods and open slopes of the Pistoia mountains to Monticelli. Come back the same way.",
@@ -14018,6 +14628,24 @@
    "start": "Parti da San Martino a Scopeto.",
    "care": [
     "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
+ "tuscany-osm-san-pancrazio-parco-di-cavriglia": {
+  "en": {
+   "summary": "A climb on quiet lanes and forest tracks from San Pancrazio, through the hamlet of Casignano, to the edge of the Parco di Cavriglia. Come back the same way.",
+   "tips": "About half of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 2.7 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "The path crosses the SP14 road: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita su stradine tranquille e strade forestali da San Pancrazio, attraverso il borgo di Casignano, fino al margine del Parco di Cavriglia. Si torna per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 2,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Il percorso attraversa la SP14: lì usa il guinzaglio corto."
    ]
   }
  },
@@ -14355,6 +14983,22 @@
    ]
   }
  },
+ "tuscany-osm-strada-in-casentino-quorle": {
+  "en": {
+   "summary": "A long walk up from the village of Strada in Casentino to Quorle, mostly through the woods. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it chase them."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata in salita dal paese di Strada in Casentino a Quorle, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo inseguire gli animali."
+   ]
+  }
+ },
  "tuscany-osm-tabernacolo-della-tavoletta-gavigno": {
   "en": {
    "summary": "A long climb through the woods and open slopes of the Prato hills and the Val di Bisenzio to Gavigno. Come back the same way.",
@@ -14523,6 +15167,22 @@
    ]
   }
  },
+ "tuscany-osm-uzzano-castello-loop": {
+  "en": {
+   "summary": "A shady loop above the hill village of Uzzano Castello, through woods and along quiet lanes.",
+   "tips": "The path starts by the small church of the Madonna del Canale. Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 1.8 km is on quiet lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Un anello ombroso sopra il borgo di Uzzano Castello, tra boschi e stradine tranquille.",
+   "tips": "Il sentiero parte dalla chiesetta della Madonna del Canale. Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 1,8 km sono su stradine tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
  "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani": {
   "en": {
    "summary": "A climb through the woods and open slopes of the Prato hills and the Val di Bisenzio to Poggio Mandrione/Massipiani. Come back the same way.",
@@ -14620,6 +15280,22 @@
    "start": "Parti da Vetricia.",
    "care": [
     "Circa 2,3 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "tuscany-osm-via-del-polverificio-fonte-dei-seppi": {
+  "en": {
+   "summary": "A shady climb on Monte Morello, above Florence, to the Fonte dei Seppi spring. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "You cross or follow a road for about 50 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita ombrosa sul Monte Morello, sopra Firenze, fino alla Fonte dei Seppi. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Attraversi o segui una strada per circa 50 m per ogni senso: lì usa il guinzaglio corto."
    ]
   }
  },

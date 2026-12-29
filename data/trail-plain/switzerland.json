@@ -845,6 +845,24 @@
    "tips": "Parti da Grund. Il percorso è in parte all’ombra e in parte scoperto."
   }
  },
+ "swiss-alpweg-from-grutschalp": {
+  "en": {
+   "summary": "A walk down from Grütschalp to Alpweg, mostly through woods, then back up the same way.",
+   "tips": "The train stop “Grütschalp” is about 50 m away. The way out is downhill, so most of the climb comes on the way back. Most of the walk is in the shade.",
+   "care": [
+    "About 0.4 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una discesa da Grütschalp ad Alpweg, per lo più nel bosco, poi si risale per la stessa via.",
+   "tips": "La fermata del treno “Grütschalp” è a circa 50 m. All’andata si scende, quindi la maggior parte della salita è al ritorno. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Circa 0,4 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-altstafelruns-from-grund": {
   "en": {
    "summary": "A climb through woods and clearings to Altstafelruns. Come back the same way.",
@@ -878,6 +896,28 @@
    "tips": "Parti da Luthern Bad. Il percorso è in parte all’ombra e in parte scoperto.",
    "care": [
     "Tra il punto più basso e il più alto ci sono circa 150 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-anzeinde-from-derborence": {
+  "en": {
+   "summary": "A long climb from Derborence and its lake over the Pas de Cheville to the Refuge Giacomini, mostly across open slopes and pastures. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,038 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "A path that branches off near Derborence is closed because of rockfall: keep out of the areas signed as closed.",
+    "In the Derborence nature reserve everyone stays on the paths, dogs too.",
+    "About 10 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Derborence e dal suo lago oltre il Pas de Cheville fino al Refuge Giacomini, quasi tutta su pendii aperti e pascoli. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.038 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Un sentiero che si stacca vicino a Derborence è chiuso per caduta massi: non entrare nelle zone segnalate come chiuse.",
+    "Nella riserva naturale di Derborence tutti restano sui sentieri, anche i cani.",
+    "Circa 10 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -919,6 +959,50 @@
    ]
   }
  },
+ "swiss-arpette-from-champex-lac": {
+  "en": {
+   "summary": "A short climb from Champex-Lac, partly beside the Bisse de Champex water channel, to Arpette. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,645 m, where snow stays late. More than half of the walk is in the shade.",
+   "care": [
+    "One short stretch, about 10 m long, is steep and rough: take it slowly and keep your dog close.",
+    "About 2.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 14% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 218 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita da Champex-Lac, in parte lungo il canale d’irrigazione Bisse de Champex, fino ad Arpette. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.645 m, dove la neve resta a lungo. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Un breve tratto, lungo circa 10 m, è ripido e sconnesso: affrontalo con calma e tieni il cane vicino.",
+    "Circa 2,5 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 14% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 218 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
+ "swiss-beatenberg-from-fischbalme": {
+  "en": {
+   "summary": "A climb from Fischbalme to Beatenberg, mostly through woods. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Beatenbucht (See)” is about 100 m away. Most of the walk is in the shade.",
+   "care": [
+    "About 2.5 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 90 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Fischbalme a Beatenberg, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Beatenbucht (See)” è a circa 100 m. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Circa 2,5 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 12% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada per circa 90 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
  "swiss-bemont-from-bovernier": {
   "en": {
    "summary": "A short climb through woods and clearings to Bémont. Come back the same way.",
@@ -951,6 +1035,118 @@
    "tips": "Parti da Chnü. Il percorso è in parte all’ombra e in parte scoperto."
   }
  },
+ "swiss-binntalhuette-from-brunnebiel": {
+  "en": {
+   "summary": "A long mountain walk up the open Binn valley, past the Halsesee lake, to the Binntalhütte. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,267 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "In the Albrun nature reserve nobody may step on the moor or the shore plants of the Halsesee: keep your dog on the path with you.",
+    "About 10.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga passeggiata di montagna lungo l’aperta valle di Binn, oltre il lago Halsesee, fino alla Binntalhütte. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.267 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Nella riserva naturale di Albrun non si può camminare sulla torbiera né sulla vegetazione delle rive dell’Halsesee: tieni il cane con te sul sentiero.",
+    "Circa 10,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-bistinepass-from-simplon-pass": {
+  "en": {
+   "summary": "A high mountain walk across the open heath of the Simplon Pass, then up to the Bistinepass. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,417 m, where snow stays late. There is no shade, so start early on hot days.",
+   "care": [
+    "Near the start is the protected Hopschusee moor: nobody may step on it, so keep your dog on the path.",
+    "About 7 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in quota sulla brughiera aperta del Passo del Sempione, poi in salita fino al Bistinepass. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.417 m, dove la neve resta a lungo. Non c’è ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Vicino alla partenza c’è la torbiera protetta dell’Hopschusee: non ci si può camminare sopra, quindi tieni il cane sul sentiero.",
+    "Circa 7 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-blaseflue-from-waldhausern": {
+  "en": {
+   "summary": "A short climb from Waldhäusern to Blaseflue, mostly through woods. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Waldhäusern BE, Kurhaus” is at the start. Most of the walk is in the shade.",
+   "care": [
+    "About 22% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita da Waldhäusern a Blaseflue, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Waldhäusern BE, Kurhaus” è alla partenza. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Circa il 22% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
+ "swiss-bodeli-from-buetschli": {
+  "en": {
+   "summary": "A walk from Büetschli to Bödeli, through woods and clearings, with some ups and downs. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Bumbach, Skilift” is about 150 m away. About half of the walk is in the shade.",
+   "care": [
+    "About 25% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 30 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Büetschli a Bödeli, tra boschi e radure, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Bumbach, Skilift” è a circa 150 m. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa il 25% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada per circa 30 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-bort-from-unterer-lauchbuhl": {
+  "en": {
+   "summary": "A climb from Unterer Lauchbühl to Bort, across open slopes and pastures. Come back the same way.",
+   "tips": "The bus stop “Grindelwald, Unterer Lauchbühl” is about 50 m away. Go in summer or early autumn: the highest point is at about 1,647 m, where snow stays late. There is little shade.",
+   "care": [
+    "About 0.6 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Unterer Lauchbühl a Bort, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Grindelwald, Unterer Lauchbühl” è a circa 50 m. Vai in estate o a inizio autunno: il punto più alto è a circa 1.647 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "Circa 0,6 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 19% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-bortelhuetten-from-wintrigmatta": {
+  "en": {
+   "summary": "A high mountain walk to the Bortelhütten, mostly across open slopes, with some ups and downs on the way. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,117 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 6.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in quota fino alle Bortelhütten, quasi tutta su pendii aperti, con qualche saliscendi lungo il percorso. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.117 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 6,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-bovine-from-plan-de-lau": {
   "en": {
    "summary": "A long climb through woods and clearings to Bovine. Come back the same way.",
@@ -970,6 +1166,58 @@
    "care": [
     "Circa 1,7 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-cabane-des-cles-from-la-loue": {
+  "en": {
+   "summary": "A climb on farm tracks and paths across open pastures to the Cabane des Clés, on the slopes of the Moléson. Come back the same way.",
+   "tips": "There is little shade, so start early on hot days.",
+   "care": [
+    "About 1.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita su strade sterrate e sentieri tra pascoli aperti fino alla Cabane des Clés, sulle pendici del Moléson. Ritorno per la stessa via.",
+   "tips": "C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 1,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-cabane-dessertze-from-thyon": {
+  "en": {
+   "summary": "A high, open walk from Thyon to the huts of the Essertze alp, with ups and downs both ways. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,372 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 2.1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata aperta e in quota da Thyon alle baite dell’alpe di Essertze, con saliscendi all’andata e al ritorno. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.372 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 2,1 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-chaibenloch-from-eschen": {
+  "en": {
+   "summary": "A long climb from Eschen to Chaibenloch, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. About half of the walk is in the shade.",
+   "care": [
+    "About 21% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Eschen a Chaibenloch, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa il 21% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
    ]
   }
  },
@@ -1121,6 +1369,44 @@
    ]
   }
  },
+ "swiss-col-de-la-forclaz-from-trient": {
+  "en": {
+   "summary": "A short climb from Trient, half in the woods, to the Col de la Forclaz, with a view of the Croix de Fer and the Pointe du Van. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "care": [
+    "About 2.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 238 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita da Trient, per metà nel bosco, fino al Col de la Forclaz, con la vista sulla Croix de Fer e sulla Pointe du Van. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa 2,5 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 238 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
+ "swiss-col-de-portalo-from-col-de-la-forclaz": {
+  "en": {
+   "summary": "A mostly shaded mountain path from the Col de la Forclaz, by La Giète, to the Col de Portalo, with a view down to Martigny. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,047 m, where snow stays late. Most of the walk is in the shade.",
+   "care": [
+    "About 7.8 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero di montagna quasi tutto all’ombra dal Col de la Forclaz, per La Giète, fino al Col de Portalo, con la vista su Martigny. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.047 m, dove la neve resta a lungo. Gran parte del percorso è all’ombra.",
+   "care": [
+    "Circa 7,8 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-coude-du-rhone-from-dorenaz": {
   "en": {
    "summary": "A walk through woods and clearings to Coude du Rhône. Come back the same way.",
@@ -1151,6 +1437,46 @@
    "tips": "Parti da Flims Waldhaus. Il percorso è in parte all’ombra e in parte scoperto."
   }
  },
+ "swiss-creusi-from-emosson-dam": {
+  "en": {
+   "summary": "A long walk down from the Emosson dam, past the hamlet of Giétroz, to Creusi. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,944 m, where snow stays late. The way out is mostly downhill, so most of the climb comes on the way back. About half of the walk is in the shade.",
+   "care": [
+    "About 1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga passeggiata in discesa dalla diga di Emosson, oltre la frazione di Giétroz, fino a Creusi. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.944 m, dove la neve resta a lungo. L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa 1 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-croix-dincrene-from-barme": {
+  "en": {
+   "summary": "A climb from the Barme plateau, more than half of it in the woods, to the Croix d’Incrène. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,835 m, where snow stays late. More than half of the walk is in the shade.",
+   "care": [
+    "The path crosses the protected Barme moor: stay on the path there with your dog.",
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 0.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita dall’altopiano di Barme, per più di metà nel bosco, fino alla Croix d’Incrène. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.835 m, dove la neve resta a lungo. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Il sentiero attraversa la torbiera protetta di Barme: lì resta sul sentiero con il cane.",
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa 0,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-dachli-from-krabel": {
   "en": {
    "summary": "A walk from Kräbel up through the woods to Dächli. Come back the same way.",
@@ -1159,6 +1485,26 @@
   "it": {
    "summary": "Una camminata da Kräbel nel bosco fino a Dächli. Ritorno per la stessa via.",
    "tips": "Parti da Kräbel. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-dorbon-from-derborence": {
+  "en": {
+   "summary": "A climb from Derborence and its lake to Dorbon, mostly across open slopes and pastures. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,956 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "In the Derborence nature reserve everyone stays on the paths, dogs too.",
+    "About 7.1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Derborence e dal suo lago fino a Dorbon, quasi tutta su pendii aperti e pascoli. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.956 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Nella riserva naturale di Derborence tutti restano sui sentieri, anche i cani.",
+    "Circa 7,1 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
   }
  },
  "swiss-durnand-bemont-from-le-borgeaud": {
@@ -1193,6 +1539,58 @@
   "it": {
    "summary": "Una camminata da Chnü nel bosco fino a Euschblanggen. Ritorno per la stessa via.",
    "tips": "Parti da Chnü. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-faeld-from-binn": {
+  "en": {
+   "summary": "A walk up the Binn valley from Binn, past the hamlet of Holzerhiischere, to the hamlet of Fäld. Come back the same way.",
+   "tips": "There is little shade, so start early on hot days.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata lungo la valle di Binn da Binn, oltre la frazione di Holzerhiischere, fino al borgo di Fäld. Ritorno per la stessa via.",
+   "tips": "C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-feli-from-rutiplotsch": {
+  "en": {
+   "summary": "A short climb from Rütiplötsch to Feli, across open slopes and pastures. Come back the same way.",
+   "tips": "The bus stop “Rüschegg Graben, Rütiplötsch” is at the start. There is little shade, so start early on hot days.",
+   "care": [
+    "About 37% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita da Rütiplötsch a Feli, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Rüschegg Graben, Rütiplötsch” è alla partenza. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa il 37% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
+ "swiss-floschwald-from-grutschalp": {
+  "en": {
+   "summary": "A climb from Grütschalp to Floschwald, mostly through woods. Come back the same way.",
+   "tips": "The train stop “Grütschalp” is about 50 m away. Go in summer or early autumn: the highest point is at about 1,773 m, where snow stays late. Most of the walk is in the shade.",
+   "care": [
+    "About 5.1 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Grütschalp a Floschwald, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "La fermata del treno “Grütschalp” è a circa 50 m. Vai in estate o a inizio autunno: il punto più alto è a circa 1.773 m, dove la neve resta a lungo. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Circa 5,1 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
   }
  },
  "swiss-giw-gibidum-lake-loop": {
@@ -1243,6 +1641,58 @@
    "tips": "Parti da Obersee. Il percorso è in parte all’ombra e in parte scoperto."
   }
  },
+ "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+  "en": {
+   "summary": "A climb across open slopes, with no trees, to the hospice and the lake at the Great St Bernard Pass. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,461 m, where snow stays late. There is no shade, so start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita su pendii aperti, senza alberi, fino all’ospizio e al lago del Colle del Gran San Bernardo. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.461 m, dove la neve resta a lungo. Non c’è ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+  "en": {
+   "summary": "A climb from Unterer Lauchbühl to Grosse Scheidegg, across open slopes and pastures. Come back the same way.",
+   "tips": "The bus stop “Grindelwald, Unterer Lauchbühl” is about 50 m away. Go in summer or early autumn: the highest point is at about 1,960 m, where snow stays late. There is little shade.",
+   "care": [
+    "About 4.9 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 10% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Unterer Lauchbühl a Grosse Scheidegg, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Grindelwald, Unterer Lauchbühl” è a circa 50 m. Vai in estate o a inizio autunno: il punto più alto è a circa 1.960 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "Circa 4,9 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 10% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-gstaljini-from-gampel": {
+  "en": {
+   "summary": "A long climb on forest tracks from Gampel, in the Rhone valley, to Gstaljini near Jeizinen. Come back the same way.",
+   "tips": "There is little shade, so start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita su strade forestali da Gampel, nella valle del Rodano, fino a Gstaljini vicino a Jeizinen. Ritorno per la stessa via.",
+   "tips": "C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-gubel-from-brulaui": {
   "en": {
    "summary": "A walk from Brulaui through the woods past Rietboden to Gubel. Come back the same way.",
@@ -1251,6 +1701,40 @@
   "it": {
    "summary": "Una camminata da Brulaui nel bosco passando per Rietboden fino a Gubel. Ritorno per la stessa via.",
    "tips": "Parti da Brulaui. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-guggershorn-from-riffenmatt": {
+  "en": {
+   "summary": "A climb from Riffenmatt to Guggershorn, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Kreuzung” is at the start. About a third of the walk is in the shade.",
+   "care": [
+    "Take the way down slowly, to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Riffenmatt a Guggershorn, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Kreuzung” è alla partenza. Circa un terzo del percorso è all’ombra.",
+   "care": [
+    "Scendi con calma, per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-haaregg-from-wengernalp": {
+  "en": {
+   "summary": "A walk from Wengernalp to Haaregg, across open slopes and pastures, with some ups and downs. Come back the same way.",
+   "tips": "No public road comes up here: the Wengernalp railway stops about 250 m away. Go in summer or early autumn: the highest point is at about 1,988 m, where snow stays late. There is little shade.",
+   "care": [
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Wengernalp a Haaregg, su pendii aperti e pascoli, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "Qui non arrivano strade pubbliche: la ferrovia della Wengernalp ferma a circa 250 m. Vai in estate o a inizio autunno: il punto più alto è a circa 1.988 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "Una parte del percorso è su sentiero di montagna e può essere ripida o stretta: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
   }
  },
  "swiss-habergschwand-from-fronalp": {
@@ -1275,6 +1759,42 @@
    ]
   }
  },
+ "swiss-hannigalp-from-graechen": {
+  "en": {
+   "summary": "A climb on forest tracks from Grächen, past the small Greechersee lake, to the Hannigalp. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,121 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita su strade forestali da Grächen, oltre il piccolo lago Greechersee, fino alla Hannigalp. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.121 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-hasli-from-rickenbach": {
+  "en": {
+   "summary": "A climb from Rickenbach to Hasli, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Rickenbach Dorf” is about 50 m away. About half of the walk is in the shade.",
+   "care": [
+    "About 42% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Rickenbach a Hasli, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Rickenbach Dorf” è a circa 50 m. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa il 42% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
  "swiss-hinter-saggberg-from-weiden": {
   "en": {
    "summary": "A short climb through the woods to Hinter Saggberg. Come back the same way.",
@@ -1295,6 +1815,24 @@
    ]
   }
  },
+ "swiss-horbuelpass-from-suftene": {
+  "en": {
+   "summary": "A walk from Süftene to Horbüelpass, through woods and clearings, with some ups and downs. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Gäggersteg” is at the start. Go in summer or early autumn: the highest point is at about 1,665 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "The Gäggersteg on the way is a raised wooden boardwalk, up to 8 m above the ground: keep your dog close.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Süftene a Horbüelpass, tra boschi e radure, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Gäggersteg” è alla partenza. Vai in estate o a inizio autunno: il punto più alto è a circa 1.665 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Il Gäggersteg lungo il percorso è una passerella di legno rialzata, fino a 8 m da terra: tieni il cane vicino.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-huttenberge-from-walenguflen": {
   "en": {
    "summary": "A walk from Walenguflen up across open slopes and pastures past Hüttlachen to Hüttenberge. Come back the same way.",
@@ -1308,6 +1846,118 @@
    "tips": "Parti da Walenguflen. C’è poca ombra: nelle giornate calde parti presto.",
    "care": [
     "Tra il punto più basso e il più alto ci sono circa 350 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-jetzloch-from-nuen": {
+  "en": {
+   "summary": "A climb from Nüen to Jetzloch, across open slopes and pastures. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Elm, Obmoos” is about 100 m away. There is little shade, so start early on hot days.",
+   "care": [
+    "About 2.8 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 30% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Nüen a Jetzloch, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Elm, Obmoos” è a circa 100 m. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa 2,8 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 30% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-kemmeribodenbad-from-bodeli": {
+  "en": {
+   "summary": "A walk from Bödeli to Kemmeribodenbad, across open slopes and pastures, with some ups and downs. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Bumbach, Bödeli” is about 300 m away. There is little shade, so start early on hot days.",
+   "care": [
+    "Take the way down slowly, to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Bödeli a Kemmeribodenbad, su pendii aperti e pascoli, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Bumbach, Bödeli” è a circa 300 m. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Scendi con calma, per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-kleine-scheidegg-from-wengernalp": {
+  "en": {
+   "summary": "A short climb from Wengernalp to Kleine Scheidegg, across open slopes and pastures. Come back the same way.",
+   "tips": "No public road comes up here: the Wengernalp railway stops about 250 m away. Go in summer or early autumn: the highest point is at about 2,061 m, where snow stays late. There is little shade.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita da Wengernalp a Kleine Scheidegg, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "Qui non arrivano strade pubbliche: la ferrovia della Wengernalp ferma a circa 250 m. Vai in estate o a inizio autunno: il punto più alto è a circa 2.061 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-l-affe-from-champex-lac": {
+  "en": {
+   "summary": "A short walk along the Lac de Champex and down through L’Affe. Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. Some of the walk is shaded.",
+   "care": [
+    "About 2.1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 15% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 20 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una breve passeggiata lungo il Lac de Champex e poi in discesa fino a L’Affe. Ritorno per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. Una parte del percorso è all’ombra.",
+   "care": [
+    "Circa 2,1 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 15% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 20 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
+ "swiss-l-encrene-from-lac-des-chavonnes": {
+  "en": {
+   "summary": "A walk from the Lac des Chavonnes across open pastures to L’Encrène. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,935 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "Near Perche the path passes a wildlife rest zone. Stay on the signed path, as the land beside it is closed while there is snow and from Easter to the end of May.",
+    "About 1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata dal Lac des Chavonnes tra pascoli aperti fino a L’Encrène. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.935 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Vicino a Perche il sentiero passa in una zona di tranquillità per la fauna. Resta sul sentiero segnato, perché il terreno accanto è chiuso quando c’è neve e da Pasqua a fine maggio.",
+    "Circa 1 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-l-hospitalet-from-lac-des-toules": {
+  "en": {
+   "summary": "A climb above the Lac des Toules reservoir, across open slopes and pastures, to L’Hospitalet on the old way to the Great St Bernard Pass. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,123 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita sopra il bacino del Lac des Toules, su pendii aperti e pascoli, fino a L’Hospitalet, sull’antica via per il Colle del Gran San Bernardo. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.123 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1355,6 +2005,182 @@
    ]
   }
  },
+ "swiss-la-remointse-from-arolla": {
+  "en": {
+   "summary": "A mountain climb from Arolla to the high pastures of La Remointse. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,420 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 3.2 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita di montagna da Arolla ai pascoli d’alta quota di La Remointse. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.420 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 3,2 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-la-tseumette-from-mauvoisin": {
+  "en": {
+   "summary": "A steep mountain climb from Mauvoisin, with its dam, by Pazagnou to La Tseumette. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,294 m, where snow stays late. Some of the walk is shaded.",
+   "care": [
+    "About 4.2 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una ripida salita di montagna da Mauvoisin, con la sua diga, per Pazagnou fino a La Tseumette. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.294 m, dove la neve resta a lungo. Una parte del percorso è all’ombra.",
+   "care": [
+    "Circa 4,2 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-la-vare-from-pont-de-nant": {
+  "en": {
+   "summary": "A climb from Pont de Nant to the mountain pastures of La Vare, below the Pierre qu’Abotse. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,771 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 4.2 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Pont de Nant ai pascoli di montagna di La Vare, sotto la Pierre qu’Abotse. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.771 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 4,2 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lac-bleu-from-arolla": {
+  "en": {
+   "summary": "A mountain path from Arolla, more than half of it in the woods, to the small Lac Bleu. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,131 m, where snow stays late. More than half of the walk is in the shade.",
+   "care": [
+    "The bridges are taken down for the winter, from late November to the end of May: don’t set out then.",
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 6 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero di montagna da Arolla, per più di metà nel bosco, fino al piccolo Lac Bleu. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.131 m, dove la neve resta a lungo. Più di metà del percorso è all’ombra.",
+   "care": [
+    "I ponti vengono smontati per l’inverno, da fine novembre a fine maggio: in quel periodo non partire.",
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa 6 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lac-chabloz-from-solalex": {
+  "en": {
+   "summary": "A climb from Solalex, with its view of Les Diablerets, to a small mountain lake. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,832 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 0.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Solalex, con la vista su Les Diablerets, fino a un laghetto di montagna. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.832 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 0,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lac-de-derborence-from-godey": {
+  "en": {
+   "summary": "A walk to the mountain lake of Derborence, through woods and clearings, with some ups and downs. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "care": [
+    "A path that branches off near Derborence is closed because of rockfall: keep out of the areas signed as closed.",
+    "In the Derborence nature reserve everyone stays on the paths, dogs too.",
+    "About 4.2 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata fino al lago di montagna di Derborence, tra boschi e radure, con qualche saliscendi. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "care": [
+    "Un sentiero che si stacca vicino a Derborence è chiuso per caduta massi: non entrare nelle zone segnalate come chiuse.",
+    "Nella riserva naturale di Derborence tutti restano sui sentieri, anche i cani.",
+    "Circa 4,2 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lac-de-vernamiege-from-nax": {
+  "en": {
+   "summary": "A climb from Nax through woods and clearings to the small lake of Vernamiège. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,748 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Nax tra boschi e radure fino al laghetto di Vernamiège. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.748 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lac-du-goilly-from-la-boveresse": {
+  "en": {
+   "summary": "A walk through woods and clearings, past the pond at the Col du Lein, to the small lake of Le Goilly. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,720 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "About 0.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata tra boschi e radure, oltre lo stagno del Col du Lein, fino al laghetto Le Goilly. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.720 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa 0,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lac-noir-from-villars": {
+  "en": {
+   "summary": "A long climb from Villars by the Col de Soud and Bretaye to Lac Noir, a mountain lake. There is a view of the Aiguille Verte and Mont Blanc on the way. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,805 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "More than a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 82 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Villars per il Col de Soud e Bretaye fino al Lac Noir. C’è la vista sull’Aiguille Verte e sul Monte Bianco lungo il percorso. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.805 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Più di un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 82 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
  "swiss-landwasserviadukt-from-alvaneu-bad": {
   "en": {
    "summary": "A walk from Alvaneu Bad across open slopes and pastures to Landwasserviadukt. Come back the same way.",
@@ -1370,6 +2196,78 @@
    "care": [
     "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane.",
     "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-larschy-from-leukerbad": {
+  "en": {
+   "summary": "A walk from Leukerbad, below the rock walls of the Daubenhorn, to Larschy. Come back the same way.",
+   "tips": "Some of the walk is shaded.",
+   "care": [
+    "About 2.3 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata da Leukerbad, sotto le pareti rocciose del Daubenhorn, fino a Larschy. Ritorno per la stessa via.",
+   "tips": "Una parte del percorso è all’ombra.",
+   "care": [
+    "Circa 2,3 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-lauchera-gratli-from-schynige-platte": {
+  "en": {
+   "summary": "A walk from Schynige Platte to Lauchera Grätli, across open slopes and pastures, with some ups and downs. Come back the same way.",
+   "tips": "No road comes up here: take the Schynige Platte railway from Wilderswil, which runs in summer and early autumn. Go in summer or early autumn: the highest point is at about 2,020 m, where snow stays late. There is little shade.",
+   "care": [
+    "About 4.4 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Schynige Platte a Lauchera Grätli, su pendii aperti e pascoli, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "Qui non arriva nessuna strada: si sale con la ferrovia della Schynige Platte da Wilderswil, in servizio d’estate e a inizio autunno. Vai in estate o a inizio autunno: il punto più alto è a circa 2.020 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "Circa 4,4 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-le-chateau-from-lac-des-toules": {
+  "en": {
+   "summary": "A walk down the valley on farm tracks, past the Bretemort alp, to Le Château above Bourg-Saint-Pierre. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,828 m, where snow stays late. The way out is mostly downhill, so most of the climb comes on the way back. There is little shade, so start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in discesa lungo la valle su strade d’alpeggio, oltre l’alpe di Bretemort, fino a Le Château sopra Bourg-Saint-Pierre. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.828 m, dove la neve resta a lungo. L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-le-coeur-from-bourg-saint-pierre": {
+  "en": {
+   "summary": "A long climb from Bourg-Saint-Pierre, by Creux du Mâ and Tsapi, to the stone huts of Le Coeur. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,276 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 3 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Bourg-Saint-Pierre, per Creux du Mâ e Tsapi, fino alle baite in pietra di Le Coeur. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.276 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa 3 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1398,6 +2296,62 @@
    "care": [
     "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
     "Attraversi o segui una strada per circa 268 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-les-chargiaux-from-chateau-d-oex": {
+  "en": {
+   "summary": "A climb from Château-d’Oex through meadows and pastures to Les Chargiaux. Come back the same way.",
+   "tips": "There is little shade, so start early on hot days.",
+   "care": [
+    "More than a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Château-d’Oex tra prati e pascoli fino a Les Chargiaux. Ritorno per la stessa via.",
+   "tips": "C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Più di un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-les-frasses-from-grimentz": {
+  "en": {
+   "summary": "A walk down the Val d’Anniviers from Grimentz, past Saint-Jean, to Les Frasses. Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. About half of the walk is in the shade.",
+   "care": [
+    "One short stretch, about 59 m long, is steep and rough: take it slowly and keep your dog close.",
+    "About 15% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in discesa lungo la Val d’Anniviers da Grimentz, oltre Saint-Jean, fino a Les Frasses. Ritorno per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Un breve tratto, lungo circa 59 m, è ripido e sconnesso: affrontalo con calma e tieni il cane vicino.",
+    "Circa il 15% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-les-mayens-de-veisivi-from-arolla": {
+  "en": {
+   "summary": "A long walk down the valley from Arolla, past the hamlets of Pramousse and Satarma, then up to Les Mayens de Veisivi. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,128 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 2.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga passeggiata in discesa lungo la valle da Arolla, oltre le frazioni di Pramousse e Satarma, poi in salita fino a Les Mayens de Veisivi. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.128 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 2,5 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1441,6 +2395,100 @@
    ]
   }
  },
+ "swiss-les-voualans-from-vercorin": {
+  "en": {
+   "summary": "A walk down from Vercorin, high above the Rhone valley, to Les Voualans Dessous. Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. Most of the walk is in the shade.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 50 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in discesa da Vercorin, in alto sopra la valle del Rodano, fino a Les Voualans Dessous. Ritorno per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. Gran parte del percorso è all’ombra.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 50 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
+ "swiss-lochegg-from-matt-schwandital": {
+  "en": {
+   "summary": "A climb from Matt Schwändital to Lochegg, across open slopes and pastures. Come back the same way.",
+   "tips": "There is a car park near the start. There is little shade, so start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Matt Schwändital a Lochegg, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-marchtliplanggen-from-nuen": {
+  "en": {
+   "summary": "A long climb from Nüen to Märchtliplanggen, mostly through woods. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Elm, Obmoos” is about 100 m away. Go in summer or early autumn: the highest point is at about 1,633 m, where snow stays late. More than half of the walk is in the shade.",
+   "care": [
+    "About 4.5 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Nüen a Märchtliplanggen, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Elm, Obmoos” è a circa 100 m. Vai in estate o a inizio autunno: il punto più alto è a circa 1.633 m, dove la neve resta a lungo. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Circa 4,5 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-marecot-from-van-d-en-bas": {
+  "en": {
+   "summary": "A walk down from the Vallon de Van, past the village of Les Granges, to Marecot. Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. Most of the walk is in the shade.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 2.7 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in discesa dal Vallon de Van, oltre il paese di Les Granges, fino a Marecot. Ritorno per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. Gran parte del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa 2,7 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 19% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-mayen-de-la-cretha-from-evolene": {
+  "en": {
+   "summary": "A climb from Evolène, by La Possession, to the Mayen de la Cretha. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,902 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 1.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Evolène, per La Possession, fino al Mayen de la Cretha. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.902 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa 1,9 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-menzberg-from-gutenegg": {
   "en": {
    "summary": "A walk from Gutenegg across open slopes and pastures past Chorb and Ankeschwändi to Menzberg. Come back the same way.",
@@ -1459,6 +2507,42 @@
    ]
   }
  },
+ "swiss-nava-from-ayer": {
+  "en": {
+   "summary": "A steep climb from the village of Ayer to the mountain pastures of Nava. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,147 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita ripida dal paese di Ayer ai pascoli di montagna di Nava. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.147 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-niesen-from-schwandegg": {
+  "en": {
+   "summary": "A long climb from Schwandegg to Niesen, through woods and clearings. Come back the same way.",
+   "tips": "No road comes up here: take the Niesen funicular from Mülenen, which runs from late April to mid-November. Go in summer or early autumn: the highest point is at about 2,338 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "Almost the whole walk is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Schwandegg a Niesen, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "Qui non arriva nessuna strada: si sale con la funicolare del Niesen da Mülenen, in servizio da fine aprile a metà novembre. Vai in estate o a inizio autunno: il punto più alto è a circa 2.338 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Quasi tutto il percorso è su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-ober-murtschen-from-merlen": {
   "en": {
    "summary": "A walk from Merlen up through woods and clearings past Gsponbachfall and Mürtschenalp to Ober Mürtschen. Come back the same way.",
@@ -1467,6 +2551,24 @@
   "it": {
    "summary": "Una camminata da Merlen tra boschi e radure passando per Gsponbachfall e Mürtschenalp fino a Ober Mürtschen. Ritorno per la stessa via.",
    "tips": "Parti da Merlen. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.722 m, dove la neve resta a lungo."
+  }
+ },
+ "swiss-obere-euschels-from-jaun": {
+  "en": {
+   "summary": "A climb from Jaun across open slopes and pastures to the alp of Obere Euschels. Come back the same way.",
+   "tips": "There is little shade, so start early on hot days.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Jaun su pendii aperti e pascoli fino all’alpe di Obere Euschels. Ritorno per la stessa via.",
+   "tips": "C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
   }
  },
  "swiss-obersee-and-nafels-berg-loop": {
@@ -1479,6 +2581,22 @@
    "tips": "Parti da Obersee. Il percorso è in parte all’ombra e in parte scoperto."
   }
  },
+ "swiss-obstaldenegg-from-hasle": {
+  "en": {
+   "summary": "A climb from Hasle to Obstaldenegg, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Hasle Bahnhof” is about 250 m away. About half of the walk is in the shade.",
+   "care": [
+    "Take the way down slowly, to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Hasle a Obstaldenegg, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Hasle Bahnhof” è a circa 250 m. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Scendi con calma, per proteggere le zampe del cane."
+   ]
+  }
+ },
  "swiss-obstock-from-facht": {
   "en": {
    "summary": "A walk from Facht up through the woods past Wändenwald to Obstock. Come back the same way.",
@@ -1487,6 +2605,44 @@
   "it": {
    "summary": "Una camminata da Facht nel bosco passando per Wändenwald fino a Obstock. Ritorno per la stessa via.",
    "tips": "Parti da Facht. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-obstock-from-filzbach": {
+  "en": {
+   "summary": "A climb from Filzbach to Obstock, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Sportzentrum” is about 350 m away. About half of the walk is in the shade.",
+   "care": [
+    "About 2.1 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 34% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Filzbach a Obstock, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Sportzentrum” è a circa 350 m. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa 2,1 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 34% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
+ "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+  "en": {
+   "summary": "A short, high climb across open slopes from the Great St Bernard Pass to the Pas des Chevaux. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,715 m, where snow stays late. There is no shade, so start early on hot days.",
+   "care": [
+    "About 4 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 128 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita breve e in quota su pendii aperti dal Colle del Gran San Bernardo al Pas des Chevaux. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.715 m, dove la neve resta a lungo. Non c’è ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 4 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 128 m in tutto: lì metti il guinzaglio."
+   ]
   }
  },
  "swiss-passerelle-a-farinet-from-saillon": {
@@ -1502,6 +2658,64 @@
    "tips": "Parti da Saillon. C’è poca ombra: nelle giornate calde parti presto.",
    "care": [
     "Circa il 44% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-pierre-du-moelle-from-les-fers": {
+  "en": {
+   "summary": "A mountain walk across open pastures below the Tour de Famelon, up from Les Fers and then down to the Pierre du Moëllé. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,972 m, where snow stays late. There is no shade, so start early on hot days.",
+   "care": [
+    "When there is snow, part of the walk is in the Tour de Famelon wildlife rest zone: stay on the marked route with your dog on a lead.",
+    "About 1.8 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata di montagna tra pascoli aperti sotto la Tour de Famelon, in salita da Les Fers e poi in discesa fino alla Pierre du Moëllé. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.972 m, dove la neve resta a lungo. Non c’è ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Quando c’è neve, una parte del percorso è nella zona di tranquillità per la fauna della Tour de Famelon: resta sul percorso segnato con il cane al guinzaglio.",
+    "Circa 1,8 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-plan-de-la-chaux-from-les-ars": {
+  "en": {
+   "summary": "A short climb on farm tracks at the head of the Val Ferret, from Les Ars to the Plan de la Chaux. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,042 m, where snow stays late. There is no shade, so start early on hot days.",
+   "care": [
+    "About 0.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita su strade d’alpeggio in fondo alla Val Ferret, da Les Ars al Plan de la Chaux. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.042 m, dove la neve resta a lungo. Non c’è ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 0,5 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-plan-de-lau-from-champex-den-haut": {
+  "en": {
+   "summary": "A walk down from Champex d’en-Haut through woods and clearings to Plan de l’Au. Come back the same way.",
+   "tips": "The way out is mostly downhill, so most of the climb comes on the way back. About half of the walk is in the shade.",
+   "care": [
+    "About 1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in discesa da Champex d’en-Haut tra boschi e radure fino a Plan de l’Au. Ritorno per la stessa via.",
+   "tips": "L’andata è quasi tutta in discesa, quindi la salita arriva soprattutto al ritorno. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa 1 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1537,6 +2751,56 @@
    "tips": "Parti da Alvaneu Dorf. Il percorso è in parte all’ombra e in parte scoperto."
   }
  },
+ "swiss-pufel-from-wilerallmi": {
+  "en": {
+   "summary": "A walk from Wilerallmi to Püfel, through woods and clearings, with some ups and downs. Come back the same way.",
+   "tips": "There is a car park near the start. About half of the walk is in the shade.",
+   "care": [
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Wilerallmi a Püfel, tra boschi e radure, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Una parte del percorso è su sentiero di montagna e può essere ripida o stretta: tu e il cane dovete avere il passo sicuro."
+   ]
+  }
+ },
+ "swiss-quin-from-cabane-brunet": {
+  "en": {
+   "summary": "A high mountain walk across open slopes from the Cabane Brunet to Quin, with ups and downs both ways. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,219 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 7.7 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata di montagna in quota su pendii aperti dalla Cabane Brunet a Quin, con saliscendi all’andata e al ritorno. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.219 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 7,7 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-riedstettwald-from-schwandbachbrucke": {
+  "en": {
+   "summary": "A climb from Schwandbachbrücke to Riedstettwald, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. About half of the walk is in the shade.",
+   "care": [
+    "About 20% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Schwandbachbrücke a Riedstettwald, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa il 20% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
  "swiss-riom-from-lai-barnagn": {
   "en": {
    "summary": "A walk from Lai Barnagn across open slopes and pastures past Crap Barnagn to Riom. Come back the same way.",
@@ -1550,6 +2814,46 @@
    "tips": "Parti da Lai Barnagn. C’è poca ombra: nelle giornate calde parti presto.",
    "care": [
     "Circa il 12% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-rolleren-from-mulenen": {
+  "en": {
+   "summary": "A long climb from Mülenen to Rölleren, mostly through woods. Come back the same way.",
+   "tips": "There is a car park near the start. The train stop “Mülenen (Niesenbahn)” is about 50 m away. Most of the walk is in the shade.",
+   "care": [
+    "About 5.4 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 10% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Mülenen a Rölleren, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata del treno “Mülenen (Niesenbahn)” è a circa 50 m. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Circa 5,4 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 10% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-safierberg-from-turrahus": {
+  "en": {
+   "summary": "A long climb from Turrahus to Safierberg, across open slopes and pastures. Come back the same way.",
+   "tips": "The bus stop “Thalkirch, Turrahus” is at the start. Go in summer or early autumn: the highest point is at about 2,486 m, where snow stays late. There is little shade.",
+   "care": [
+    "About 9.0 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Turrahus a Safierberg, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Thalkirch, Turrahus” è alla partenza. Vai in estate o a inizio autunno: il punto più alto è a circa 2.486 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "Circa 9,0 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 12% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1605,6 +2909,42 @@
    ]
   }
  },
+ "swiss-sautodoz-from-haut-de-caux": {
+  "en": {
+   "summary": "A long climb above Caux, through woods and clearings, to Sautodoz, with a view of the Rochers de Naye. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,817 m, where snow stays late. More than half of the walk is in the shade.",
+   "care": [
+    "About 4.5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita sopra Caux, tra boschi e radure, fino a Sautodoz, con la vista sui Rochers de Naye. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.817 m, dove la neve resta a lungo. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Circa 4,5 km sono su sentiero di montagna, a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane.",
+    "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-saxetwald-from-ried": {
+  "en": {
+   "summary": "A climb from Ried to Saxetwald, mostly through woods. Come back the same way.",
+   "tips": "The bus stop “Wilderswil, Ried” is at the start. Most of the walk is in the shade.",
+   "care": [
+    "You cross or follow a road for about 90 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Ried a Saxetwald, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Wilderswil, Ried” è alla partenza. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Attraversi o segui una strada per circa 90 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
  "swiss-schonboden-from-davos-wiesen": {
   "en": {
    "summary": "A walk from Davos Wiesen through the woods past Wiesner Viadukt to Schönboden. Come back the same way.",
@@ -1618,6 +2958,26 @@
    "tips": "Parti da Davos Wiesen. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
    "care": [
     "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "swiss-schwadrei-from-oberwil-im-simmental": {
+  "en": {
+   "summary": "A long climb from Oberwil im Simmental to Schwadrei, through woods and clearings. Come back the same way.",
+   "tips": "The bus stop “Oberwil i.S., Bahnhof” is at the start. Go in summer or early autumn: the highest point is at about 1,629 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Oberwil im Simmental a Schwadrei, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Oberwil i.S., Bahnhof” è alla partenza. Vai in estate o a inizio autunno: il punto più alto è a circa 1.629 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Una parte del percorso è su sentiero di montagna e può essere ripida o stretta: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 13% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1649,6 +3009,28 @@
    "tips": "Parti da Rigi Staffel. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.653 m, dove la neve resta a lungo."
   }
  },
+ "swiss-sickerchaeller-from-binn": {
+  "en": {
+   "summary": "A long climb from Binn, past the small reservoir at Ze Binne, to the high hamlet of Sickerchäller. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,928 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 4.3 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 160 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Binn, oltre il piccolo bacino di Ze Binne, fino al borgo in quota di Sickerchäller. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.928 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa 4,3 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 160 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
  "swiss-sommet-des-vignes-from-la-batiaz": {
   "en": {
    "summary": "A walk from La Bâtiaz up through the vineyards past Plan Cerisier to Sommet des Vignes. Come back the same way.",
@@ -1666,6 +3048,136 @@
     "A circa 1,2 km non prendere il sentiero diretto per Sommet des Vignes: è chiuso per sicurezza fino a nuovo avviso. Resta sulla stradina, poi segui la deviazione segnalata.",
     "Quasi metà del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
     "Attraversi o segui una strada per circa 18 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-stafel-from-rosswald": {
+  "en": {
+   "summary": "A short mountain walk from Rosswald, high above Brig, to the hamlet of Stafel. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,987 m, where snow stays late. Some of the walk is shaded.",
+   "care": [
+    "From 1 January to 30 April nobody may walk through the Ganter wildlife rest zone, which the path crosses.",
+    "About 3.4 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una breve passeggiata di montagna da Rosswald, in alto sopra Briga, fino al piccolo borgo di Stafel. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.987 m, dove la neve resta a lungo. Una parte del percorso è all’ombra.",
+   "care": [
+    "Dal 1° gennaio al 30 aprile nessuno può attraversare a piedi la zona di tranquillità per la fauna Ganter, che il sentiero attraversa.",
+    "Circa 3,4 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-stechelberg-from-schilthornbahn": {
+  "en": {
+   "summary": "A walk from Schilthornbahn to Stechelberg, across open slopes and pastures, with some ups and downs. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Stechelberg, Schilthornbahn” is at the start. There is little shade, so start early on hot days.",
+   "care": [
+    "About 19% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Schilthornbahn a Stechelberg, su pendii aperti e pascoli, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Stechelberg, Schilthornbahn” è alla partenza. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa il 19% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
+ "swiss-steinboden-from-schwandi": {
+  "en": {
+   "summary": "A climb from Schwändi to Steinboden, across open slopes and pastures. Come back the same way.",
+   "tips": "The bus stop “Elm, Schwändi” is about 50 m away. There is little shade, so start early on hot days.",
+   "care": [
+    "About 1.7 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 210 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Schwändi a Steinboden, su pendii aperti e pascoli. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Elm, Schwändi” è a circa 50 m. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa 1,7 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 13% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 210 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-stopfweidleni-from-reudlenbrucke": {
+  "en": {
+   "summary": "A climb from Reudlenbrücke to Stöpfweidleni, mostly through woods. Come back the same way.",
+   "tips": "There is a car park near the start. Most of the walk is in the shade.",
+   "care": [
+    "Part of the walk is on mountain path and can be steep or narrow: you and your dog need to be sure-footed.",
+    "About 47% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Reudlenbrücke a Stöpfweidleni, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Una parte del percorso è su sentiero di montagna e può essere ripida o stretta: tu e il cane dovete avere il passo sicuro.",
+    "Circa il 47% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+   ]
+  }
+ },
+ "swiss-stueffistein-from-niesen-kulm": {
+  "en": {
+   "summary": "A walk down from Niesen Kulm to Stueffistein, across open slopes and pastures, then back up the same way.",
+   "tips": "No road comes up here: take the Niesen funicular from Mülenen, which runs from late April to mid-November. The way out is downhill, so most of the climb comes on the way back. Go in summer or early autumn: the highest point is at about 2,340 m, where snow stays late. There is little shade.",
+   "care": [
+    "Almost the whole walk is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una discesa da Niesen Kulm a Stueffistein, su pendii aperti e pascoli, poi si risale per la stessa via.",
+   "tips": "Qui non arriva nessuna strada: si sale con la funicolare del Niesen da Mülenen, in servizio da fine aprile a metà novembre. All’andata si scende, quindi la maggior parte della salita è al ritorno. Vai in estate o a inizio autunno: il punto più alto è a circa 2.340 m, dove la neve resta a lungo. C’è poca ombra.",
+   "care": [
+    "Quasi tutto il percorso è su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-taanwald-from-tavel-monument": {
+  "en": {
+   "summary": "A walk from Tavel monument to Taanwald, mostly through woods, with some ups and downs. Come back the same way.",
+   "tips": "There is a car park near the start. Most of the walk is in the shade.",
+   "care": [
+    "Take the way down slowly, to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal monumento Tavel a Taanwald, per lo più nel bosco, con qualche saliscendi. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Scendi con calma, per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-tewaldji-from-saas-grund": {
+  "en": {
+   "summary": "A climb from Saas-Grund by Ziebel to the hamlet of Tewaldji. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,840 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 16% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Saas-Grund per Ziebel fino al piccolo borgo di Tewaldji. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.840 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "Circa il 16% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },
@@ -1704,6 +3216,146 @@
     "Circa 1,9 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.",
     "Attraversi o segui una strada per circa 63 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-ueblenberg-from-frutigen": {
+  "en": {
+   "summary": "A climb from Frutigen to Ueblenberg, mostly through woods. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Frutigen, Kreuzgasse” is about 150 m away. Most of the walk is in the shade.",
+   "care": [
+    "About 3.0 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Frutigen a Ueblenberg, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Frutigen, Kreuzgasse” è a circa 150 m. La maggior parte del percorso è all’ombra.",
+   "care": [
+    "Circa 3,0 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro."
+   ]
+  }
+ },
+ "swiss-unteres-bortli-from-kies": {
+  "en": {
+   "summary": "A long climb from Kies to Unteres Börtli, mostly through woods. Come back the same way.",
+   "tips": "Private cars cannot drive to Kies until the new valley road opens, planned for autumn 2028. Take the bus from Schwanden: the stop “Kies” is about 50 m from the start. Go in summer or early autumn: the highest point is at about 1,676 m, where snow stays late. More than half of the walk is in the shade.",
+   "care": [
+    "About 4.5 km is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Kies a Unteres Börtli, per lo più nel bosco. Si torna per la stessa via.",
+   "tips": "Le auto private non possono arrivare a Kies finché non aprirà la nuova strada della valle, prevista per l’autunno 2028. Prendi l’autobus da Schwanden: la fermata “Kies” è a circa 50 m dalla partenza. Vai in estate o a inizio autunno: il punto più alto è a circa 1.676 m, dove la neve resta a lungo. Più di metà del percorso è all’ombra.",
+   "care": [
+    "Circa 4,5 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-varneralp-from-colombire": {
+  "en": {
+   "summary": "A long mountain walk from Colombire, first beside the Bisse de Tsittoret water channel, then up to the pastures of the Varneralp. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,233 m, where snow stays late. Some of the walk is shaded.",
+   "care": [
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga passeggiata di montagna da Colombire, prima lungo il canale d’irrigazione Bisse de Tsittoret, poi in salita fino ai pascoli della Varneralp. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.233 m, dove la neve resta a lungo. Una parte del percorso è all’ombra.",
+   "care": [
+    "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-vasevay-from-mauvoisin": {
+  "en": {
+   "summary": "A mountain walk from Mauvoisin to Vasevay: down first, then a longer climb. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 2,155 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "About 5 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 118 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata di montagna da Mauvoisin a Vasevay: prima in discesa, poi una salita più lunga. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 2.155 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "Circa 5 km sono sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 118 m in tutto: lì metti il guinzaglio."
+   ]
+  }
+ },
+ "swiss-volovron-from-evolene": {
+  "en": {
+   "summary": "A climb from Evolène to the meadows of Volovron, above the village. Come back the same way.",
+   "tips": "Go in summer or early autumn: the highest point is at about 1,755 m, where snow stays late. There is little shade, so start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Evolène ai prati di Volovron, sopra il paese. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.755 m, dove la neve resta a lungo. C’è poca ombra, quindi parti presto nelle giornate calde.",
+   "care": [
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-vordere-girsgrat-from-dieboldswil": {
+  "en": {
+   "summary": "A climb from Dieboldswil to Vordere Girsgrat, through woods and clearings. Come back the same way.",
+   "tips": "The bus stop “Eggiwil, Neuhof” is about 150 m away. About half of the walk is in the shade.",
+   "care": [
+    "Take the way down slowly, to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Dieboldswil a Vordere Girsgrat, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "La fermata dell’autobus “Eggiwil, Neuhof” è a circa 150 m. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Scendi con calma, per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-wachthubel-from-schangnau": {
+  "en": {
+   "summary": "A climb from Schangnau to Wachthubel, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. The bus stop “Schangnau, Dorf” is about 50 m away. About half of the walk is in the shade.",
+   "care": [
+    "About 13% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita da Schangnau a Wachthubel, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. La fermata dell’autobus “Schangnau, Dorf” è a circa 50 m. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Circa il 13% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-wanigrat-from-matt-schwandital": {
+  "en": {
+   "summary": "A long climb from Matt Schwändital to Wänigrat, through woods and clearings. Come back the same way.",
+   "tips": "There is a car park near the start. Go in summer or early autumn: the highest point is at about 1,708 m, where snow stays late. About half of the walk is in the shade.",
+   "care": [
+    "Almost the whole walk is on mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita da Matt Schwändital a Wänigrat, tra boschi e radure. Si torna per la stessa via.",
+   "tips": "C’è un parcheggio vicino alla partenza. Vai in estate o a inizio autunno: il punto più alto è a circa 1.708 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "care": [
+    "Quasi tutto il percorso è su sentiero di montagna, ripido o sconnesso in alcuni punti: tu e il cane dovete avere il passo sicuro.",
+    "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
    ]
   }
  },

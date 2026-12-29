@@ -150,8 +150,22 @@ function summarise({ start, dest, setting, places, itTo, itStart, loop, climb, t
       `${itArticle} ${itAdj}${itNoun}${itSet}${itPast} ${itTo}. Ritorno per la stessa via.`];
 }
 
+// "4.1 km to B, with about 202 m of climbing and 200 m of descent on the way out.
+// Come back the same way, about 3 h 10 in all" is read as the older, shorter form.
+// A walk that drops a good part of what it climbs is not called a climb.
+function oneClimb(trail, table){
+  const en = String(trail.tips || '').match(/^(Start at .+?: [\d.]+ km) (to .+?), with about ([\d,]+) m of (climbing|descent) and ([\d,]+) m of (?:climbing|descent) on the way out\. Come back the same way, (about [^.]+? in all, measured by ORMA\.)/);
+  const it = en && String(table[trail.tips] || '').match(/^(Parti da.+?: [\d,]+ km) (fino .+?), con circa ([\d.]+) m di (?:salita|discesa) e [\d.]+ m di (?:salita|discesa) all’andata\. Poi ritorno per la stessa via, (circa [^.]+? in tutto, misurati da ORMA\.)/);
+  if(!it) return [trail, table];
+  const up = en[4] === 'climbing' && number(en[3]) >= 3 * number(en[5]);
+  const tips = `${en[1]} and about ${en[3]} m ${up ? 'up' : 'down'} ${en[2]}, then the same way back, ${en[6]}${trail.tips.slice(en[0].length)}`;
+  const itTips = `${it[1]} e circa ${it[3]} m di ${up ? 'salita' : 'discesa'} ${it[2]}, poi ritorno per la stessa via, ${it[4]}${table[trail.tips].slice(it[0].length)}`;
+  return [{ ...trail, tips }, { ...table, [tips]: itTips }];
+}
+
 // Returns { plain } or { why } when the walk has to be written by hand.
 function plainFor(trail, table){
+  [trail, table] = oneClimb(trail, table);
   const usual = plainUsual(trail, table);
   if(usual.plain || (trail.about && trail.about.summary) || (trail.walkSteps && trail.walkSteps.length)) return usual;
   const free = plainFree(trail, text => table[text]);

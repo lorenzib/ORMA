@@ -61,28 +61,6 @@
    ]
   }
  },
- "apuane-osm-piagna-loop": {
-  "en": {
-   "summary": "A loop from Piagna through the woods and open slopes of the Lunigiana.",
-   "tips": "You can usually walk it in winter too, except after snowfall. In summer, start early. Shady woods and open slopes take turns along the way.",
-   "directions": "Start at Piagna and follow the red and white signs round the loop, back to the start.",
-   "start": "Start at Piagna.",
-   "care": [
-    "About 2.3 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
-    "Little shade and hot in summer: walk early or late, and carry water for your dog."
-   ]
-  },
-  "it": {
-   "summary": "Un giro ad anello da Piagna tra i boschi e i pendii aperti della Lunigiana.",
-   "tips": "Di solito si può fare anche d’inverno, tranne dopo una nevicata. D’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
-   "directions": "Parti da Piagna e segui i segnavia bianco-rossi lungo tutto l’anello, fino a tornare alla partenza.",
-   "start": "Parti da Piagna.",
-   "care": [
-    "Circa 2,3 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
-    "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
-   ]
-  }
- },
  "emilia-osm-fontanigorda-bosco-delle-fate": {
   "en": {
    "summary": "A short climb through the woods and open slopes of the Val Trebbia to Bosco delle Fate. Come back the same way.",
@@ -368,6 +346,24 @@
     "Circa 1,4 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
+   ]
+  }
+ },
+ "liguria-osm-barcola-redarca": {
+  "en": {
+   "summary": "A path through the woods above Lerici, from the houses of Barcola to Redarca. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 0.6 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road (Via Barcola) for about 40 m each way: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero nei boschi sopra Lerici, dalle case di Barcola a Redarca. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada (Via Barcola) per circa 40 m per ogni senso: lì usa il guinzaglio corto."
    ]
   }
  },
@@ -1149,6 +1145,28 @@
    ]
   }
  },
+ "liguria-osm-casarza-ligure-venino": {
+  "en": {
+   "summary": "A walk over the wooded hills behind the coast, from Casarza Ligure to the hamlet of Venino, above Moneglia. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 3.9 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 1.5 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 250 m each way: use a short lead there.",
+    "The path crosses the Via Aurelia, a main road, about halfway: use a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un percorso sulle colline boscose alle spalle della costa, da Casarza Ligure alla frazione di Venino, sopra Moneglia. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 3,9 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Attraversi o segui una strada per circa 250 m per ogni senso: lì usa il guinzaglio corto.",
+    "A circa metà strada il sentiero attraversa la Via Aurelia, una strada trafficata: lì usa il guinzaglio corto."
+   ]
+  }
+ },
  "liguria-osm-cascina-gargassina-monte-calvo": {
   "en": {
    "summary": "A climb through the woods and open slopes of the Apennine ridge above Genoa to Monte Calvo. Come back the same way.",
@@ -1354,6 +1372,26 @@
    "start": "Parti da Case Luxiata.",
    "care": [
     "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+   ]
+  }
+ },
+ "liguria-osm-catene-monte-branzi": {
+  "en": {
+   "summary": "A climb through the woods above Lerici to the top of Monte Branzi. Come back the same way.",
+   "tips": "The path starts on the lane at Località Catene, by the SP28 road. Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 0.1 km each way is mountain path, rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 0.5 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "There are deep cave shafts near the top: keep your dog on a short lead there and stay on the path."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nei boschi sopra Lerici fino in cima al Monte Branzi. Si torna per la stessa via.",
+   "tips": "Il sentiero parte dalla stradina in Località Catene, accanto alla SP28. Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 0,1 km per ogni senso sono sentiero di montagna, sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "Vicino alla cima ci sono pozzi profondi: lì tieni il cane al guinzaglio corto e resta sul sentiero."
    ]
   }
  },
@@ -1967,6 +2005,30 @@
    ]
   }
  },
+ "liguria-osm-fornola-santa-maria": {
+  "en": {
+   "summary": "A short walk through the woods and open slopes of the lower Val di Vara to Santa Maria. Come back the same way.",
+   "tips": "You can walk it all year. On hot summer days, start early. There is little shade.",
+   "directions": "Start at Fornola and follow the line on the map to Santa Maria. Path 201C probably has no signs on the ground. Come back the same way.",
+   "start": "Start at Fornola.",
+   "care": [
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Una breve camminata tra i boschi e i pendii aperti della bassa Val di Vara fino a Santa Maria. Ritorno per la stessa via.",
+   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. C’è poca ombra.",
+   "directions": "Parti da Fornola e segui la linea sulla mappa fino a Santa Maria. Il sentiero 201C probabilmente non ha segnavia sul terreno. Torna per la stessa via.",
+   "start": "Parti da Fornola.",
+   "care": [
+    "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto.",
+    "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
+   ]
+  }
+ },
  "liguria-osm-forte-crocetta-torre-di-granarolo": {
   "en": {
    "summary": "A short climb through the woods and open slopes of the hills above Genoa to Torre di Granarolo. Come back the same way.",
@@ -2172,6 +2234,26 @@
    "care": [
     "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Il sentiero attraversa o segue per poco una strada (circa 130 m): lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "liguria-osm-la-serra-campo-di-gia": {
+  "en": {
+   "summary": "A short walk through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Campo di Già. Come back the same way.",
+   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
+   "directions": "Start at La Serra and follow the red and white signs for path 426 to Campo di Già. Come back the same way.",
+   "start": "Start at La Serra.",
+   "care": [
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve camminata tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino al Campo di Già. Ritorno per la stessa via.",
+   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da La Serra e segui i segnavia bianco-rossi del sentiero 426 fino al Campo di Già. Torna per la stessa via.",
+   "start": "Parti da La Serra.",
+   "care": [
+    "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
    ]
   }
  },
@@ -2596,6 +2678,26 @@
     "Circa 4,6 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "liguria-osm-montemarcello-monte-marana-loop": {
+  "en": {
+   "summary": "A short loop from Montemarcello through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets.",
+   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
+   "directions": "Start at Montemarcello and follow the red and white signs for path 423 round the loop, back to the start.",
+   "start": "Start at Montemarcello.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro ad anello da Montemarcello tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti.",
+   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Montemarcello e segui i segnavia bianco-rossi del sentiero 423 lungo tutto l’anello, fino a tornare alla partenza.",
+   "start": "Parti da Montemarcello.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
    ]
   }
  },
@@ -3389,6 +3491,26 @@
    ]
   }
  },
+ "liguria-osm-romito-magra-san-lorenzo": {
+  "en": {
+   "summary": "A short climb through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to San Lorenzo. Come back the same way.",
+   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
+   "directions": "Start at Romito Magra and follow the red and white signs for path 415 to San Lorenzo. Come back the same way.",
+   "start": "Start at Romito Magra.",
+   "care": [
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino a San Lorenzo. Ritorno per la stessa via.",
+   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Romito Magra e segui i segnavia bianco-rossi del sentiero 415 fino a San Lorenzo. Torna per la stessa via.",
+   "start": "Parti da Romito Magra.",
+   "care": [
+    "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
  "liguria-osm-ronco-scrivia-monte-reale": {
   "en": {
    "summary": "A climb through the woods and open slopes of the hills to Monte Reale. Come back the same way.",
@@ -3763,6 +3885,26 @@
    ]
   }
  },
+ "liguria-osm-san-lorenzo-cambia": {
+  "en": {
+   "summary": "A walk through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to San Lorenzo. Come back the same way.",
+   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
+   "directions": "Start at Cambia and follow the red and white signs for path 417 to San Lorenzo. Come back the same way.",
+   "start": "Start at Cambia.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino a San Lorenzo. Ritorno per la stessa via.",
+   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Cambia e segui i segnavia bianco-rossi del sentiero 417 fino a San Lorenzo. Torna per la stessa via.",
+   "start": "Parti da Cambia.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+   ]
+  }
+ },
  "liguria-osm-san-lorenzo-della-costa-sella-gaixella": {
   "en": {
    "summary": "A short climb through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to a mountain pass, Sella Gaixella. Come back the same way.",
@@ -4090,6 +4232,22 @@
    "care": [
     "Circa 0,6 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+   ]
+  }
+ },
+ "liguria-osm-sestri-ponente-monte-gazzo": {
+  "en": {
+   "summary": "A short, steep climb from the streets of Sestri Ponente to the sanctuary on Monte Gazzo. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 0.2 km each way is on quiet lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita breve e ripida dalle vie di Sestri Ponente al santuario sul Monte Gazzo. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto."
    ]
   }
  },
@@ -4726,6 +4884,42 @@
    "start": "Parti da Volastra.",
    "care": [
     "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+   ]
+  }
+ },
+ "liguria-osm-zanego-ameglia": {
+  "en": {
+   "summary": "A short walk through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Ameglia. Come back the same way.",
+   "tips": "You can walk it all year. On hot summer days, start early. Shady woods and open slopes take turns along the way.",
+   "directions": "Start at Zanego and follow the red and white signs for path 424 to Ameglia. Come back the same way.",
+   "start": "Start at Zanego.",
+   "care": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
+   ]
+  },
+  "it": {
+   "summary": "Una breve camminata tra i boschi e i pendii aperti del promontorio di Montemarcello e del Golfo dei Poeti fino ad Ameglia. Ritorno per la stessa via.",
+   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
+   "directions": "Parti da Zanego e segui i segnavia bianco-rossi del sentiero 424 fino ad Ameglia. Torna per la stessa via.",
+   "start": "Parti da Zanego.",
+   "care": [
+    "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+   ]
+  }
+ },
+ "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena": {
+  "en": {
+   "summary": "A track from Zuccarello up the Val Neva, past the chapel of San Giuseppe, to the hill village of Castelvecchio di Rocca Barbena. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
+   "care": [
+    "About 0.4 km each way is on quiet lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una sterrata che da Zuccarello risale la Val Neva, passa dalla cappella di San Giuseppe e arriva al borgo di Castelvecchio di Rocca Barbena. Si torna per la stessa via.",
+   "tips": "Gran parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
+   "care": [
+    "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto."
    ]
   }
  }
