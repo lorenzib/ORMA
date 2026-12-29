@@ -14534,6 +14534,23 @@
       }
     },
     {
+      "id": "drome-col-de-saint-alexis-from-col-de-rousset",
+      "approvedReviewId": "commons-drome-col-de-saint-alexis-from-col-de-rousset-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-col-de-saint-alexis-from-col-de-rousset.jpg",
+        "heroImage": "images/trails/drome-col-de-saint-alexis-from-col-de-rousset.jpg",
+        "imageAlt": "A steep grassy slope above a wide forested plateau",
+        "imageCredit": "The high plateau of the Vercors, near the walk",
+        "imageCreditText": "The high plateau of the Vercors, near the walk by Nouill",
+        "imageCreator": "Nouill",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Haut_plateau_du_Vercors_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "drome-eglise-saint-michel-passage-de-garde-grosse",
       "approvedReviewId": "orma-route-map-drome-eglise-saint-michel-passage-de-garde-grosse",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -20362,6 +20379,74 @@
       }
     },
     {
+      "id": "haute-provence-baisse-de-prenier-from-col-d-allos",
+      "approvedReviewId": "commons-haute-provence-baisse-de-prenier-from-col-d-allos-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-provence-baisse-de-prenier-from-col-d-allos.jpg",
+        "heroImage": "images/trails/haute-provence-baisse-de-prenier-from-col-d-allos.jpg",
+        "imageAlt": "A path along a rounded ridge of dry grass, with pale mountains behind",
+        "imageCredit": "The grassy ridge near the walk",
+        "imageCreditText": "The grassy ridge near the walk by Harald Hetzner",
+        "imageCreator": "Harald Hetzner",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20260910_110935_HDR.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-provence-col-de-roburent-from-la-clapiere",
+      "approvedReviewId": "commons-haute-provence-col-de-roburent-from-la-clapiere-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-provence-col-de-roburent-from-la-clapiere.jpg",
+        "heroImage": "images/trails/haute-provence-col-de-roburent-from-la-clapiere.jpg",
+        "imageAlt": "Boulders on green slopes, with rocky peaks and clouds behind",
+        "imageCredit": "The Orrenaye valley, on the walk",
+        "imageCreditText": "The Orrenaye valley, on the walk by Berrucomons",
+        "imageCreator": "Berrucomons",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vallon_orrenaye.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-provence-lac-de-plate-lombarde-from-fouillouse",
+      "approvedReviewId": "commons-haute-provence-lac-de-plate-lombarde-from-fouillouse-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-provence-lac-de-plate-lombarde-from-fouillouse.jpg",
+        "heroImage": "images/trails/haute-provence-lac-de-plate-lombarde-from-fouillouse.jpg",
+        "imageAlt": "A narrow path across open slopes, with two small walkers far off and rocky peaks",
+        "imageCredit": "The GR 5 path near the Col du Vallonnet, close to the walk",
+        "imageCreditText": "The GR 5 path near the Col du Vallonnet, close to the walk by MartinD",
+        "imageCreator": "MartinD",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:GR5_near_Col_du_Vallonnet.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-provence-tete-de-la-sestriere-from-col-d-allos",
+      "approvedReviewId": "commons-haute-provence-tete-de-la-sestriere-from-col-d-allos-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-provence-tete-de-la-sestriere-from-col-d-allos.jpg",
+        "heroImage": "images/trails/haute-provence-tete-de-la-sestriere-from-col-d-allos.jpg",
+        "imageAlt": "A path along a grassy ridge to a rounded summit",
+        "imageCredit": "The mountains along the walk to the Tête de la Sestrière",
+        "imageCreditText": "The mountains along the walk to the Tête de la Sestrière by Harald Hetzner",
+        "imageCreator": "Harald Hetzner",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20260910_174544_HDR.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-alpage-de-cenise-col-de-cenise",
       "approvedReviewId": "commons-haute-savoie-alpage-de-cenise-col-de-cenise-on-route",
       "approvedAt": "2026-12-26T12:00:00.000Z",
@@ -20392,6 +20477,91 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hiking_path_in_Araches-la-Frasse_(3).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-auberge-de-bionnassay-from-le-quy",
+      "approvedReviewId": "commons-haute-savoie-auberge-de-bionnassay-from-le-quy-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-auberge-de-bionnassay-from-le-quy.jpg",
+        "heroImage": "images/trails/haute-savoie-auberge-de-bionnassay-from-le-quy.jpg",
+        "imageAlt": "A gravel track, a tree and a hamlet among green meadows, with hills behind",
+        "imageCredit": "A track and a hamlet on the walk, below the Mont Blanc massif",
+        "imageCreditText": "A track and a hamlet on the walk, below the Mont Blanc massif by Sergey Ashmarin",
+        "imageCreator": "Sergey Ashmarin",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:French_Alps_-_Mont_Blanc,_France_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-auberge-du-truc-from-les-contamines-montjoie",
+      "approvedReviewId": "commons-haute-savoie-auberge-du-truc-from-les-contamines-montjoie-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-auberge-du-truc-from-les-contamines-montjoie.jpg",
+        "heroImage": "images/trails/haute-savoie-auberge-du-truc-from-les-contamines-montjoie.jpg",
+        "imageAlt": "A green meadow and forest below a long grassy mountain",
+        "imageCredit": "Mont Joly from the meadows of Les Contamines-Montjoie",
+        "imageCreditText": "Mont Joly from the meadows of Les Contamines-Montjoie by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mont_Joly_%40_Les_Contamines-Montjoie_(50921868782).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-cascade-de-morette-from-dran",
+      "approvedReviewId": "commons-haute-savoie-cascade-de-morette-from-dran-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-cascade-de-morette-from-dran.jpg",
+        "heroImage": "images/trails/haute-savoie-cascade-de-morette-from-dran.jpg",
+        "imageAlt": "A path covered with leaves between mossy rocks and trees",
+        "imageCredit": "The GR 96 path through the forest, on the walk",
+        "imageCreditText": "The GR 96 path through the forest, on the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentier_%40_GR96_(51176439886).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-chalet-de-la-froulaz-from-montmin",
+      "approvedReviewId": "commons-haute-savoie-chalet-de-la-froulaz-from-montmin-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-chalet-de-la-froulaz-from-montmin.jpg",
+        "heroImage": "images/trails/haute-savoie-chalet-de-la-froulaz-from-montmin.jpg",
+        "imageAlt": "A high rocky mountain above dry autumn meadows and a farm building",
+        "imageCredit": "La Tournette from the Col des Nantets, on the walk",
+        "imageCreditText": "La Tournette from the Col des Nantets, on the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Tournette_%40_Col_des_Nantets_%40_Talloires-Montmin_(51726733308).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-chalet-du-lindion-from-morette",
+      "approvedReviewId": "commons-haute-savoie-chalet-du-lindion-from-morette-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-chalet-du-lindion-from-morette.jpg",
+        "heroImage": "images/trails/haute-savoie-chalet-du-lindion-from-morette.jpg",
+        "imageAlt": "A rocky peak with snow above a dark forest",
+        "imageCredit": "The Dent du Cruet in winter, near the start of the walk",
+        "imageCreditText": "The Dent du Cruet in winter, near the start of the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dent_du_Cruet_%40_Viewpoint_%40_Th%C3%B4nes_(50315604218).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -20428,6 +20598,23 @@
       }
     },
     {
+      "id": "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres",
+      "approvedReviewId": "commons-haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres.jpg",
+        "heroImage": "images/trails/haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres.jpg",
+        "imageAlt": "Green and brown pastures under grey clouds, with snowy cliffs behind",
+        "imageCredit": "The plain of Dran in May, on the walk",
+        "imageCreditText": "The plain of Dran in May, on the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_de_l'Ovine_%40_Plaine_de_Dran_%40_Plateau_des_Gli%C3%A8res_(51175705257).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-charmes-de-seythenex",
       "approvedReviewId": "commons-haute-savoie-charmes-de-seythenex-on-route",
       "approvedAt": "2026-11-30T16:00:00.000Z",
@@ -20441,6 +20628,142 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Confluence_Saint-Ruph_au_Villaret_(2011).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-de-bise-from-chalets-de-bise",
+      "approvedReviewId": "commons-haute-savoie-col-de-bise-from-chalets-de-bise-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-de-bise-from-chalets-de-bise.jpg",
+        "heroImage": "images/trails/haute-savoie-col-de-bise-from-chalets-de-bise.jpg",
+        "imageAlt": "A rocky mountain above snowy slopes and brown grass",
+        "imageCredit": "The Cornettes de Bise in November, near the walk",
+        "imageCreditText": "The Cornettes de Bise in November, near the walk by Björn S...",
+        "imageCreator": "Björn S...",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_Cornettes_de_Bise_(13082744423).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-de-la-fenetre-from-col-du-joly",
+      "approvedReviewId": "commons-haute-savoie-col-de-la-fenetre-from-col-du-joly-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-de-la-fenetre-from-col-du-joly.jpg",
+        "heroImage": "images/trails/haute-savoie-col-de-la-fenetre-from-col-du-joly.jpg",
+        "imageAlt": "Dry grass and gravel tracks, with snowy mountains in the clouds behind",
+        "imageCredit": "The Mont Blanc massif from the Col du Joly, on the walk",
+        "imageCreditText": "The Mont Blanc massif from the Col du Joly, on the walk by chisloup",
+        "imageCreator": "chisloup",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_massif_du_mont_blanc_depuis_le_col_du_joly_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-de-la-forclaz-from-les-crets",
+      "approvedReviewId": "commons-haute-savoie-col-de-la-forclaz-from-les-crets-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-de-la-forclaz-from-les-crets.jpg",
+        "heroImage": "images/trails/haute-savoie-col-de-la-forclaz-from-les-crets.jpg",
+        "imageAlt": "Snowy peaks under a deep blue sky, above a dark forest",
+        "imageCredit": "The Aiguille du Midi in January, from the Côte des Chavants road on the walk",
+        "imageCreditText": "The Aiguille du Midi in January, from the Côte des Chavants road on the walk by Ymblanter",
+        "imageCreator": "Ymblanter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Les_Houches_Aiguille_du_Midi_seen_from_Route_de_la_C%C3%B4te_des_Chavants_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-de-la-forclaz-from-sollier",
+      "approvedReviewId": "commons-haute-savoie-col-de-la-forclaz-from-sollier-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-de-la-forclaz-from-sollier.jpg",
+        "heroImage": "images/trails/haute-savoie-col-de-la-forclaz-from-sollier.jpg",
+        "imageAlt": "A long blue lake far below, with a wooden platform in front",
+        "imageCredit": "Lake Annecy from the Col de la Forclaz, at the end of the walk",
+        "imageCreditText": "Lake Annecy from the Col de la Forclaz, at the end of the walk by Céréales Killer",
+        "imageCreator": "Céréales Killer",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_d%E2%80%99Annecy_vu_depuis_le_col_de_Forclaz_(Haute-Savoie).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-de-la-frasse-from-entrevernes",
+      "approvedReviewId": "commons-haute-savoie-col-de-la-frasse-from-entrevernes-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-de-la-frasse-from-entrevernes.jpg",
+        "heroImage": "images/trails/haute-savoie-col-de-la-frasse-from-entrevernes.jpg",
+        "imageAlt": "A wide meadow with scattered firs below a forested hill",
+        "imageCredit": "Meadows at the Col de la Frasse, at the end of the walk",
+        "imageCreditText": "Meadows at the Col de la Frasse, at the end of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_de_la_Frasse.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-des-annes-from-les-bouts",
+      "approvedReviewId": "commons-haute-savoie-col-des-annes-from-les-bouts-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-des-annes-from-les-bouts.jpg",
+        "heroImage": "images/trails/haute-savoie-col-des-annes-from-les-bouts.jpg",
+        "imageAlt": "Wooden farm buildings at a green mountain pass, with cars along the road and rocky peaks behind",
+        "imageCredit": "The Col des Annes, at the end of the walk",
+        "imageCreditText": "The Col des Annes, at the end of the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_des_Annes_%40_Le_Grand-Bornand_(51049189721).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-des-boeufs-from-prebuza",
+      "approvedReviewId": "commons-haute-savoie-col-des-boeufs-from-prebuza-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-des-boeufs-from-prebuza.jpg",
+        "heroImage": "images/trails/haute-savoie-col-des-boeufs-from-prebuza.jpg",
+        "imageAlt": "A forested mountain with a white cliff, a village below and a lake behind",
+        "imageCredit": "The Mémises ridge and Lake Geneva from Mont Baron, near the walk",
+        "imageCreditText": "The Mémises ridge and Lake Geneva from Mont Baron, near the walk by JRagusa",
+        "imageCreator": "JRagusa",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_montagne_des_M%C3%A9mises_depuis_le_mont_Baron_(juillet_2020).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-col-des-contrebandiers-from-les-penoz",
+      "approvedReviewId": "commons-haute-savoie-col-des-contrebandiers-from-les-penoz-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-col-des-contrebandiers-from-les-penoz.jpg",
+        "heroImage": "images/trails/haute-savoie-col-des-contrebandiers-from-les-penoz.jpg",
+        "imageAlt": "A path covered with fallen leaves in a beech wood",
+        "imageCredit": "The path through the woods near Mont Baret, on the walk",
+        "imageCreditText": "The path through the woods near Mont Baret, on the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentier_%40_Mont_Baret_(51341262504).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -20474,6 +20797,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "haute-savoie-croix-d-increne-from-freterolle",
+      "approvedReviewId": "commons-haute-savoie-croix-d-increne-from-freterolle-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-croix-d-increne-from-freterolle.jpg",
+        "heroImage": "images/trails/haute-savoie-croix-d-increne-from-freterolle.jpg",
+        "imageAlt": "A path across a grassy slope, with rocky peaks behind",
+        "imageCredit": "The view from the Col de Coux, on the walk",
+        "imageCreditText": "The view from the Col de Coux, on the walk by Krzysztof Golik",
+        "imageCreator": "Krzysztof Golik",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_de_Coux_01.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -20643,6 +20983,23 @@
       }
     },
     {
+      "id": "haute-savoie-le-prarion-from-bionnassay",
+      "approvedReviewId": "commons-haute-savoie-le-prarion-from-bionnassay-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-le-prarion-from-bionnassay.jpg",
+        "heroImage": "images/trails/haute-savoie-le-prarion-from-bionnassay.jpg",
+        "imageAlt": "A snowy peak and its glacier, half hidden by clouds",
+        "imageCredit": "The Aiguille de Bionnassay in the clouds, seen from near the walk",
+        "imageCreditText": "The Aiguille de Bionnassay in the clouds, seen from near the walk by Pmau",
+        "imageCreator": "Pmau",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aiguille_de_Bionnassay_-_img_18617.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-les-aires-places-chalet-de-roux",
       "approvedReviewId": "mapillary-haute-savoie-les-aires-places-chalet-de-roux-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -20784,6 +21141,40 @@
       }
     },
     {
+      "id": "haute-savoie-orsiere-from-pont-de-la-gutary",
+      "approvedReviewId": "commons-haute-savoie-orsiere-from-pont-de-la-gutary-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-orsiere-from-pont-de-la-gutary.jpg",
+        "heroImage": "images/trails/haute-savoie-orsiere-from-pont-de-la-gutary.jpg",
+        "imageAlt": "A grey rocky peak with patches of snow above green slopes",
+        "imageCredit": "Mont Charvin from the walk",
+        "imageCreditText": "Mont Charvin from the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mont_Charvin_%40_Manigod_(51305446411).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-pas-de-la-bosse-from-chevenne",
+      "approvedReviewId": "commons-haute-savoie-pas-de-la-bosse-from-chevenne-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-pas-de-la-bosse-from-chevenne.jpg",
+        "heroImage": "images/trails/haute-savoie-pas-de-la-bosse-from-chevenne.jpg",
+        "imageAlt": "A snowy valley in the shade, with sunlit rocky peaks above",
+        "imageCredit": "The mountains from the Pas de la Bosse in November, at the end of the walk",
+        "imageCreditText": "The mountains from the Pas de la Bosse in November, at the end of the walk by Björn S...",
+        "imageCreator": "Björn S...",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Scenic_view_from_the_Pas_de_la_Bosse_(13083792004).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-pierre-fendue-from-lintre",
       "approvedReviewId": "commons-haute-savoie-pierre-fendue-from-lintre-on-route",
       "approvedAt": "2026-11-30T17:00:00.000Z",
@@ -20833,6 +21224,23 @@
       }
     },
     {
+      "id": "haute-savoie-pointe-des-delevrets-from-col-des-annes",
+      "approvedReviewId": "commons-haute-savoie-pointe-des-delevrets-from-col-des-annes-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-pointe-des-delevrets-from-col-des-annes.jpg",
+        "heroImage": "images/trails/haute-savoie-pointe-des-delevrets-from-col-des-annes.jpg",
+        "imageAlt": "Dry grass at a mountain pass, with rocky peaks behind",
+        "imageCredit": "The view from the Col des Annes, at the start of the walk",
+        "imageCreditText": "The view from the Col des Annes, at the start of the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_des_Annes_%40_Le_Grand-Bornand_(51049272822).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-pralliou-la-grand-maison",
       "approvedReviewId": "orma-route-map-haute-savoie-pralliou-la-grand-maison",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -20845,6 +21253,125 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "haute-savoie-refuge-de-bellachat-from-merlet",
+      "approvedReviewId": "commons-haute-savoie-refuge-de-bellachat-from-merlet-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-refuge-de-bellachat-from-merlet.jpg",
+        "heroImage": "images/trails/haute-savoie-refuge-de-bellachat-from-merlet.jpg",
+        "imageAlt": "A narrow path across a steep green slope, with a glacier and peaks in the clouds",
+        "imageCredit": "The mountain path on the walk, high above Les Houches",
+        "imageCreditText": "The mountain path on the walk, high above Les Houches by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:France_-_trail_on_mountain.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-refuge-de-la-bombardellaz-from-les-confins",
+      "approvedReviewId": "commons-haute-savoie-refuge-de-la-bombardellaz-from-les-confins-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-refuge-de-la-bombardellaz-from-les-confins.jpg",
+        "heroImage": "images/trails/haute-savoie-refuge-de-la-bombardellaz-from-les-confins.jpg",
+        "imageAlt": "A rocky mountain with cliffs above green slopes",
+        "imageCredit": "A peak of the Aravis above the Refuge de la Bombardellaz",
+        "imageCreditText": "A peak of the Aravis above the Refuge de la Bombardellaz by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Refuge_de_la_Bombardellaz_(51005313601).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-refuge-de-la-golese-from-freterolle",
+      "approvedReviewId": "commons-haute-savoie-refuge-de-la-golese-from-freterolle-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-refuge-de-la-golese-from-freterolle.jpg",
+        "heroImage": "images/trails/haute-savoie-refuge-de-la-golese-from-freterolle.jpg",
+        "imageAlt": "A green meadow above a deep valley covered in forest",
+        "imageCredit": "The valley of the Dranse de la Manche, near the walk",
+        "imageCreditText": "The valley of the Dranse de la Manche, near the walk by Krzysztof Golik",
+        "imageCreator": "Krzysztof Golik",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Valley_of_Dranse_de_la_Manche_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-refuge-de-larrieux-from-prampraz",
+      "approvedReviewId": "commons-haute-savoie-refuge-de-larrieux-from-prampraz-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-refuge-de-larrieux-from-prampraz.jpg",
+        "heroImage": "images/trails/haute-savoie-refuge-de-larrieux-from-prampraz.jpg",
+        "imageAlt": "A deep green valley between forested mountains",
+        "imageCredit": "The Montremont valley from the walk",
+        "imageCreditText": "The Montremont valley from the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Montremont_%40_Th%C3%B4nes_(51219144428).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-refuge-de-miage-from-le-champel",
+      "approvedReviewId": "commons-haute-savoie-refuge-de-miage-from-le-champel-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-refuge-de-miage-from-le-champel.jpg",
+        "heroImage": "images/trails/haute-savoie-refuge-de-miage-from-le-champel.jpg",
+        "imageAlt": "Wooden huts in a meadow below a forested mountain",
+        "imageCredit": "Mont Truc above the Miage huts, at the end of the walk",
+        "imageCreditText": "Mont Truc above the Miage huts, at the end of the walk by Guilhem Vellut from Annecy, France",
+        "imageCreator": "Guilhem Vellut from Annecy, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mont_Truc_%40_Chalets_de_Miage_(50731131311).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-refuge-du-fioux-from-maison-neuve",
+      "approvedReviewId": "commons-haute-savoie-refuge-du-fioux-from-maison-neuve-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-refuge-du-fioux-from-maison-neuve.jpg",
+        "heroImage": "images/trails/haute-savoie-refuge-du-fioux-from-maison-neuve.jpg",
+        "imageAlt": "A mountain hut with a terrace and a few people at the tables",
+        "imageCredit": "The Refuge du Fioux, at the end of the walk",
+        "imageCreditText": "The Refuge du Fioux, at the end of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Refuge_du_Fioux.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-retenue-du-merle-from-les-confins",
+      "approvedReviewId": "commons-haute-savoie-retenue-du-merle-from-les-confins-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-retenue-du-merle-from-les-confins.jpg",
+        "heroImage": "images/trails/haute-savoie-retenue-du-merle-from-les-confins.jpg",
+        "imageAlt": "A small lake with chalets around it and mountains behind",
+        "imageCredit": "The Lac des Confins, near the start of the walk",
+        "imageCreditText": "The Lac des Confins, near the start of the walk by Agnès Téziste",
+        "imageCreator": "Agnès Téziste",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_des_Confins,_La_Clusaz,_France.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -21110,6 +21637,40 @@
       }
     },
     {
+      "id": "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac",
+      "approvedReviewId": "commons-hautes-alpes-belvedere-de-la-mouriere-from-l-ubac-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-belvedere-de-la-mouriere-from-l-ubac.jpg",
+        "heroImage": "images/trails/hautes-alpes-belvedere-de-la-mouriere-from-l-ubac.jpg",
+        "imageAlt": "A chapel and hay bales in fields below a steep rocky mountain",
+        "imageCredit": "The rock wall above Ceillac, near the start of the walk",
+        "imageCreditText": "The rock wall above Ceillac, near the start of the walk by ThomasInTheSky",
+        "imageCreator": "ThomasInTheSky",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Bouchet_(Ceillac).jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-belvedere-du-colombier-from-boscodon",
+      "approvedReviewId": "commons-hautes-alpes-belvedere-du-colombier-from-boscodon-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-belvedere-du-colombier-from-boscodon.jpg",
+        "heroImage": "images/trails/hautes-alpes-belvedere-du-colombier-from-boscodon.jpg",
+        "imageAlt": "Spring forest in front of a dark mountain with a little snow, and a lake in the valley",
+        "imageCredit": "The view from the Belvédère du Colombier, at the end of the walk",
+        "imageCreditText": "The view from the Belvédère du Colombier, at the end of the walk by Benoît Prieur",
+        "imageCreator": "Benoît Prieur",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Paysage_depuis_le_Belv%C3%A9d%C3%A8re_du_Colombier_1423_m_(2).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas",
       "approvedReviewId": "orma-route-map-hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -21245,6 +21806,23 @@
           "name": "Chanteloube",
           "metresFromLine": 106
         }
+      }
+    },
+    {
+      "id": "hautes-alpes-chapelle-saint-francois-regis-from-nevache",
+      "approvedReviewId": "commons-hautes-alpes-chapelle-saint-francois-regis-from-nevache-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-chapelle-saint-francois-regis-from-nevache.jpg",
+        "heroImage": "images/trails/hautes-alpes-chapelle-saint-francois-regis-from-nevache.jpg",
+        "imageAlt": "A sharp peak lit orange by the sun, above a band of cloud and patches of snow",
+        "imageCredit": "Evening light on the peaks above the Clarée valley, near the walk",
+        "imageCreditText": "Evening light on the peaks above the Clarée valley, near the walk by JeDiraisQue",
+        "imageCreator": "JeDiraisQue",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_la_Clar%C3%A9e_4.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -21399,6 +21977,40 @@
       }
     },
     {
+      "id": "hautes-alpes-col-de-chamoussiere-from-refuge-agnel",
+      "approvedReviewId": "commons-hautes-alpes-col-de-chamoussiere-from-refuge-agnel-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-de-chamoussiere-from-refuge-agnel.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-de-chamoussiere-from-refuge-agnel.jpg",
+        "imageAlt": "A wide mountain valley of grass and scree, with peaks far away",
+        "imageCredit": "The Agnel valley from the walk",
+        "imageCreditText": "The Agnel valley from the walk by Pline",
+        "imageCreator": "Pline",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Randonn%C3%A9e-pic-de-Caramantran-Queyras-DSC_0727.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-de-l-eychauda-from-chambran",
+      "approvedReviewId": "commons-hautes-alpes-col-de-l-eychauda-from-chambran-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-de-l-eychauda-from-chambran.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-de-l-eychauda-from-chambran.jpg",
+        "imageAlt": "A stream runs down a green slope between rocks",
+        "imageCredit": "A stream in the Chambran valley, near the walk",
+        "imageCreditText": "A stream in the Chambran valley, near the walk by Bruno Jargot from Lyon, France",
+        "imageCreator": "Bruno Jargot from Lyon, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vallon_de_Chambran_(44281057282).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-col-de-l-izoard-clot-la-cime",
       "approvedReviewId": "commons-hautes-alpes-col-de-l-izoard-clot-la-cime-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -21412,6 +22024,142 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_sur_le_col_d%27Izoard.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-de-la-lauze-from-montgenevre",
+      "approvedReviewId": "commons-hautes-alpes-col-de-la-lauze-from-montgenevre-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-de-la-lauze-from-montgenevre.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-de-la-lauze-from-montgenevre.jpg",
+        "imageAlt": "A steep, bare ridge with narrow paths across it and grey peaks behind",
+        "imageCredit": "The bare ridge at the Col de la Lauze, at the end of the walk",
+        "imageCreditText": "The bare ridge at the Col de la Lauze, at the end of the walk by Harald Hetzner",
+        "imageCreator": "Harald Hetzner",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20260906_104537_HDR.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-de-lauteret-from-la-cluse",
+      "approvedReviewId": "commons-hautes-alpes-col-de-lauteret-from-la-cluse-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-de-lauteret-from-la-cluse.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-de-lauteret-from-la-cluse.jpg",
+        "imageAlt": "Dry autumn slopes with a few larches, below pale bare mountains",
+        "imageCredit": "The Dévoluy mountains from the Col de Lauteret, at the end of the walk",
+        "imageCreditText": "The Dévoluy mountains from the Col de Lauteret, at the end of the walk by Pline",
+        "imageCreator": "Pline",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Massif_du_D%C3%A9voluy_depuis_le_col_de_Lauteret_(D%C3%A9voluy,_Hautes-Alpes,_France)_DSC01899.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-des-aiguilles-from-col-du-festre",
+      "approvedReviewId": "commons-hautes-alpes-col-des-aiguilles-from-col-du-festre-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-des-aiguilles-from-col-du-festre.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-des-aiguilles-from-col-du-festre.jpg",
+        "imageAlt": "Two narrow paths through green grass towards grey scree, with a walker far off",
+        "imageCredit": "The Vallon des Aiguilles, on the walk",
+        "imageCreditText": "The Vallon des Aiguilles, on the walk by Cognah",
+        "imageCreator": "Cognah",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vallon_des_Aiguilles..jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-des-ayes-from-pra-premier",
+      "approvedReviewId": "commons-hautes-alpes-col-des-ayes-from-pra-premier-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-des-ayes-from-pra-premier.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-des-ayes-from-pra-premier.jpg",
+        "imageAlt": "A flat meadow with a few huts between scree slopes and forest",
+        "imageCredit": "The meadow of Pra Premier, at the start of the walk",
+        "imageCreditText": "The meadow of Pra Premier, at the start of the walk by Philippe Truillet",
+        "imageCreator": "Philippe Truillet",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pra_premier_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-des-estronques-from-pont-du-moulin",
+      "approvedReviewId": "commons-hautes-alpes-col-des-estronques-from-pont-du-moulin-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-des-estronques-from-pont-du-moulin.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-des-estronques-from-pont-du-moulin.jpg",
+        "imageAlt": "A high ridge of scree and grass, with a village far below",
+        "imageCredit": "Saint-Véran and its valley from the Tête de Jacquette, close to the pass",
+        "imageCreditText": "Saint-Véran and its valley from the Tête de Jacquette, close to the pass by Marc Mongenet",
+        "imageCreator": "Marc Mongenet",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Saint-V%C3%A9ran_de_la_t%C3%AAte_de_Jacquette.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-des-portes-from-la-grave",
+      "approvedReviewId": "commons-hautes-alpes-col-des-portes-from-la-grave-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-des-portes-from-la-grave.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-des-portes-from-la-grave.jpg",
+        "imageAlt": "Glaciers and rocky peaks above a village terrace with flowers",
+        "imageCredit": "La Meije and its glaciers from La Grave, near the start of the walk",
+        "imageCreditText": "La Meije and its glaciers from La Grave, near the start of the walk by MartinD",
+        "imageCreator": "MartinD",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Grave_view_on_La_Meije.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-du-souchet-from-le-chazelet",
+      "approvedReviewId": "commons-hautes-alpes-col-du-souchet-from-le-chazelet-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-du-souchet-from-le-chazelet.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-du-souchet-from-le-chazelet.jpg",
+        "imageAlt": "Rolling green grassland, with glaciers and dark peaks behind",
+        "imageCredit": "The Emparis plateau, on the walk",
+        "imageCreditText": "The Emparis plateau, on the walk by Eusebius",
+        "imageCreator": "Eusebius",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Plateau_d'Emparis.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-col-du-tronchet-from-brunissard",
+      "approvedReviewId": "commons-hautes-alpes-col-du-tronchet-from-brunissard-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-col-du-tronchet-from-brunissard.jpg",
+        "heroImage": "images/trails/hautes-alpes-col-du-tronchet-from-brunissard.jpg",
+        "imageAlt": "A village and fields on a valley floor between forested mountains",
+        "imageCredit": "The Arvieux valley from the Izoard road, near the start of the walk",
+        "imageCreditText": "The Arvieux valley from the Izoard road, near the start of the walk by Mathieu BROSSAIS",
+        "imageCreator": "Mathieu BROSSAIS",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Arvieux_depuis_la_mont%C3%A9e_du_col_d'Izoard.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -21903,6 +22651,40 @@
       }
     },
     {
+      "id": "hautes-alpes-lac-de-la-claree-from-laval",
+      "approvedReviewId": "commons-hautes-alpes-lac-de-la-claree-from-laval-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-de-la-claree-from-laval.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-de-la-claree-from-laval.jpg",
+        "imageAlt": "A turquoise lake below grey cliffs and scree",
+        "imageCredit": "The Lac de la Clarée, at the end of the walk",
+        "imageCreditText": "The Lac de la Clarée, at the end of the walk by Nouill",
+        "imageCreator": "Nouill",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_la_Clar%C3%A9e_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-de-la-douche-from-le-casset",
+      "approvedReviewId": "commons-hautes-alpes-lac-de-la-douche-from-le-casset-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-de-la-douche-from-le-casset.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-de-la-douche-from-le-casset.jpg",
+        "imageAlt": "A small milky turquoise lake between scree, bushes and larches",
+        "imageCredit": "The Lac de la Douche, at the end of the walk",
+        "imageCreditText": "The Lac de la Douche, at the end of the walk by Nouill",
+        "imageCreator": "Nouill",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_la_Douche.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-lac-de-roue",
       "approvedReviewId": "commons-hautes-alpes-lac-de-roue-on-route",
       "approvedAt": "2026-11-28T23:30:00.000Z",
@@ -21984,6 +22766,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=374820150557781",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-egorgeou-from-refuge-agnel",
+      "approvedReviewId": "commons-hautes-alpes-lac-egorgeou-from-refuge-agnel-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-egorgeou-from-refuge-agnel.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-egorgeou-from-refuge-agnel.jpg",
+        "imageAlt": "A pointed grey peak above green slopes with a small stream",
+        "imageCredit": "The mountains near the Lac Foréant, on the walk",
+        "imageCreditText": "The mountains near the Lac Foréant, on the walk by Samuel Marcillet",
+        "imageCreator": "Samuel Marcillet",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240723-sucre.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -22256,6 +23055,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Queyras._Guill._-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret",
+      "approvedReviewId": "commons-hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret.jpg",
+        "heroImage": "images/trails/hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret.jpg",
+        "imageAlt": "A road through a green valley, with a glacier and grey peaks behind",
+        "imageCredit": "The mountains above the Col du Lautaret, at the start of the walk",
+        "imageCreditText": "The mountains above the Col du Lautaret, at the start of the walk by rene boulay",
+        "imageCreator": "rene boulay",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hautes_Alpes_Col_Lautaret_15072013_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -22920,6 +23736,23 @@
       }
     },
     {
+      "id": "hautes-alpes-porte-de-cristol-from-col-de-granon",
+      "approvedReviewId": "commons-hautes-alpes-porte-de-cristol-from-col-de-granon-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-porte-de-cristol-from-col-de-granon.jpg",
+        "heroImage": "images/trails/hautes-alpes-porte-de-cristol-from-col-de-granon.jpg",
+        "imageAlt": "Pink flowers on a grassy slope, with a town in the valley and mountains in the shade",
+        "imageCredit": "Briançon and its mountains from the Col de Granon, near the start of the walk",
+        "imageCreditText": "Briançon and its mountains from the Col de Granon, near the start of the walk by Pline",
+        "imageCreator": "Pline",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vue_sur_Brian%C3%A7on_depuis_le_col_du_Granon_(Hautes-Alpes,_France)_DSC02438.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-pra-de-l-ase-aire-du-grand-pre",
       "approvedReviewId": "commons-hautes-alpes-pra-de-l-ase-aire-du-grand-pre-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -23071,6 +23904,40 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Colle_dell%27_Agnello_(Col_Agnel)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-refuge-de-furfande-from-le-queyron",
+      "approvedReviewId": "commons-hautes-alpes-refuge-de-furfande-from-le-queyron-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-refuge-de-furfande-from-le-queyron.jpg",
+        "heroImage": "images/trails/hautes-alpes-refuge-de-furfande-from-le-queyron.jpg",
+        "imageAlt": "Two walkers seen from behind on a path past a barn",
+        "imageCredit": "The start of the path to Furfande",
+        "imageCreditText": "The start of the path to Furfande by Pline",
+        "imageCreator": "Pline",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:D%C3%A9but_du_GR_vers_les-chalets-de-Furfande-Queyras_DSCB-186.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac",
+      "approvedReviewId": "commons-hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac.jpg",
+        "heroImage": "images/trails/hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac.jpg",
+        "imageAlt": "A wide blue lake between forested mountains",
+        "imageCredit": "The Lac de Serre-Ponçon from the slopes above Savines-le-Lac",
+        "imageCreditText": "The Lac de Serre-Ponçon from the slopes above Savines-le-Lac by Benoît Prieur",
+        "imageCreator": "Benoît Prieur",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vue_du_lac_de_Serre-Pon%C3%A7on_en_mai_2021_depuis_les_hauteurs_de_Savines-le-Lac.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -23229,6 +24096,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautes-alpes-sommet-de-chategre-from-col-de-moissiere",
+      "approvedReviewId": "commons-hautes-alpes-sommet-de-chategre-from-col-de-moissiere-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-sommet-de-chategre-from-col-de-moissiere.jpg",
+        "heroImage": "images/trails/hautes-alpes-sommet-de-chategre-from-col-de-moissiere.jpg",
+        "imageAlt": "A huge dome of rock above brown slopes with a little snow",
+        "imageCredit": "The rock walls near the Col de Moissière, in January",
+        "imageCreditText": "The rock walls near the Col de Moissière, in January by Iain Cameron from Ellon, Scotland",
+        "imageCreator": "Iain Cameron from Ellon, Scotland",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_de_Moissi%C3%A8re,_Ancelle,_Rallye_Monte-Carlo_2019.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -24138,6 +25022,23 @@
       }
     },
     {
+      "id": "isere-auberge-des-allieres-from-la-conversaria",
+      "approvedReviewId": "commons-isere-auberge-des-allieres-from-la-conversaria-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-auberge-des-allieres-from-la-conversaria.jpg",
+        "heroImage": "images/trails/isere-auberge-des-allieres-from-la-conversaria.jpg",
+        "imageAlt": "A wide green valley with villages and forest, and mountains behind",
+        "imageCredit": "The Villard-de-Lans valley from the slopes near the walk",
+        "imageCreditText": "The Villard-de-Lans valley from the slopes near the walk by Manastirile",
+        "imageCreator": "Manastirile",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_Villard_de_Lans_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "isere-aux-bessards-baraque-forestiere-du-veymont",
       "approvedReviewId": "commons-isere-aux-bessards-baraque-forestiere-du-veymont-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -24308,6 +25209,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "isere-cascade-de-la-fauge-from-les-glovettes",
+      "approvedReviewId": "commons-isere-cascade-de-la-fauge-from-les-glovettes-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-cascade-de-la-fauge-from-les-glovettes.jpg",
+        "heroImage": "images/trails/isere-cascade-de-la-fauge-from-les-glovettes.jpg",
+        "imageAlt": "Hay meadows with pink flowers, a farm and white limestone peaks behind",
+        "imageCredit": "Meadows at Les Clots, near the walk",
+        "imageCreditText": "Meadows at Les Clots, near the walk by Parisdreux",
+        "imageCreator": "Parisdreux",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Villard-de-Lans_(38)_-_Les_Clots.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -25352,6 +26270,23 @@
       }
     },
     {
+      "id": "isere-lac-punay-from-combe-oursiere",
+      "approvedReviewId": "commons-isere-lac-punay-from-combe-oursiere-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-lac-punay-from-combe-oursiere.jpg",
+        "heroImage": "images/trails/isere-lac-punay-from-combe-oursiere.jpg",
+        "imageAlt": "A slope of low bushes and firs, with a rounded mountain across the valley",
+        "imageCredit": "The Alpe du Grand Serre from the slopes near the walk",
+        "imageCreditText": "The Alpe du Grand Serre from the slopes near the walk by Maarten Sepp",
+        "imageCreator": "Maarten Sepp",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpe_du_Grand_Serre._D%C3%A9p._de_l'Is%C3%A8re,_France_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "isere-laval-en-belledonne-eglise-sainte-agnes",
       "approvedReviewId": "orma-route-map-isere-laval-en-belledonne-eglise-sainte-agnes",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -25742,6 +26677,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "isere-le-pas-dinay-from-la-ruchere",
+      "approvedReviewId": "commons-isere-le-pas-dinay-from-la-ruchere-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-le-pas-dinay-from-la-ruchere.jpg",
+        "heroImage": "images/trails/isere-le-pas-dinay-from-la-ruchere.jpg",
+        "imageAlt": "Farmhouses with red roofs in a meadow, below forest and cliffs in the mist",
+        "imageCredit": "Le Grand Village at La Ruchère, at the start of the walk",
+        "imageCreditText": "Le Grand Village at La Ruchère, at the start of the walk by Binnette",
+        "imageCreator": "Binnette",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Ruch%C3%A8re_-_Le_Grand_Village.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -26872,6 +27824,23 @@
       }
     },
     {
+      "id": "isere-notre-dame-de-la-salette-from-le-serre",
+      "approvedReviewId": "commons-isere-notre-dame-de-la-salette-from-le-serre-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-notre-dame-de-la-salette-from-le-serre.jpg",
+        "heroImage": "images/trails/isere-notre-dame-de-la-salette-from-le-serre.jpg",
+        "imageAlt": "A large sanctuary with two towers on a green mountain ridge, with peaks behind",
+        "imageCredit": "The sanctuary of Notre-Dame de la Salette, at the end of the walk",
+        "imageCreditText": "The sanctuary of Notre-Dame de la Salette, at the end of the walk by Fphotos",
+        "imageCreator": "Fphotos",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sanktuarium_w_La_Salette.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "isere-perquelin-ruisseau-de-rajasse",
       "approvedReviewId": "commons-isere-perquelin-ruisseau-de-rajasse-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -27086,6 +28055,23 @@
           "name": "Col Luitel",
           "metresFromLine": 479
         }
+      }
+    },
+    {
+      "id": "isere-refuge-des-clots-from-les-clos",
+      "approvedReviewId": "commons-isere-refuge-des-clots-from-les-clos-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-refuge-des-clots-from-les-clos.jpg",
+        "heroImage": "images/trails/isere-refuge-des-clots-from-les-clos.jpg",
+        "imageAlt": "A long lake behind a dam, far below steep mountain slopes",
+        "imageCredit": "The Lac du Chambon and its dam, seen from Les Clots",
+        "imageCreditText": "The Lac du Chambon and its dam, seen from Les Clots by Dominicus Johannes Bergsma",
+        "imageCreator": "Dominicus Johannes Bergsma",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Les_Clots,_Mizo%C3%ABn,_Frankrijk_(1540_m.)_03.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -74968,6 +75954,23 @@
       }
     },
     {
+      "id": "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis",
+      "approvedReviewId": "commons-savoie-chapelle-sainte-agathe-from-col-du-mont-cenis-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-chapelle-sainte-agathe-from-col-du-mont-cenis.jpg",
+        "heroImage": "images/trails/savoie-chapelle-sainte-agathe-from-col-du-mont-cenis.jpg",
+        "imageAlt": "Wide green pastures with a few huts, and a lake below mountains",
+        "imageCredit": "The pastures and the lake at the Mont-Cenis, near the start of the walk",
+        "imageCreditText": "The pastures and the lake at the Mont-Cenis, near the start of the walk by rene boulay",
+        "imageCreator": "rene boulay",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_Mont_Cenis_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "savoie-charaville-a-la-decouverte-de-mercury",
       "approvedReviewId": "mapillary-savoie-charaville-a-la-decouverte-de-mercury-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -74981,6 +75984,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=370298131081905",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-chard-du-beurre-from-plan-corbet",
+      "approvedReviewId": "commons-savoie-chard-du-beurre-from-plan-corbet-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-chard-du-beurre-from-plan-corbet.jpg",
+        "heroImage": "images/trails/savoie-chard-du-beurre-from-plan-corbet.jpg",
+        "imageAlt": "Cows in a green meadow, with snowy mountains behind",
+        "imageCredit": "The Mont Blanc massif from near the Col de la Lézette, on the walk",
+        "imageCreditText": "The Mont Blanc massif from near the Col de la Lézette, on the walk by chisloup",
+        "imageCreator": "chisloup",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_massif_du_mont_blanc_depuis_le_col_de_la_lezette_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -75104,6 +76124,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vallon_de_l%27Eau_Rousse_direction_Tarentaise_(ao%C3%BBt_2025).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-col-de-la-traversette-from-petit-saint-bernard",
+      "approvedReviewId": "commons-savoie-col-de-la-traversette-from-petit-saint-bernard-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-col-de-la-traversette-from-petit-saint-bernard.jpg",
+        "heroImage": "images/trails/savoie-col-de-la-traversette-from-petit-saint-bernard.jpg",
+        "imageAlt": "A dark blue lake with grassy shores, between green slopes",
+        "imageCredit": "The small lake at the Little St Bernard Pass, near the start of the walk",
+        "imageCreditText": "The small lake at the Little St Bernard Pass, near the start of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_du_Petit_Saint-Bernard_%40_Hospice_du_Petit_Saint-Bernard_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -75341,6 +76378,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "savoie-gouille-de-rosuel-from-moulin",
+      "approvedReviewId": "commons-savoie-gouille-de-rosuel-from-moulin-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-gouille-de-rosuel-from-moulin.jpg",
+        "heroImage": "images/trails/savoie-gouille-de-rosuel-from-moulin.jpg",
+        "imageAlt": "A small lake with a few people on the far shore, below cliffs and forest",
+        "imageCredit": "The lake at Rosuel, at the end of the walk",
+        "imageCreditText": "The lake at Rosuel, at the end of the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Rosuel_et_Cr%C3%AAte_des_Lanchettes_(ao%C3%BBt_2022).JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -75643,6 +76697,23 @@
           "name": "La Thuile",
           "metresFromLine": 112
         }
+      }
+    },
+    {
+      "id": "savoie-la-culaz-from-maison-cantonniere",
+      "approvedReviewId": "commons-savoie-la-culaz-from-maison-cantonniere-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-la-culaz-from-maison-cantonniere.jpg",
+        "heroImage": "images/trails/savoie-la-culaz-from-maison-cantonniere.jpg",
+        "imageAlt": "Patchy snow on a meadow, dark firs and a valley filled with cloud",
+        "imageCredit": "A sea of clouds over the Albanais from La Culaz, in December",
+        "imageCreditText": "A sea of clouds over the Albanais from La Culaz, in December by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mer_de_nuages_Albanais_%40_La_Culaz.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -76026,6 +77097,23 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_la_Ponsonni%C3%A8re_4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-lac-du-bourget-viewpoint-from-montagny",
+      "approvedReviewId": "commons-savoie-lac-du-bourget-viewpoint-from-montagny-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-lac-du-bourget-viewpoint-from-montagny.jpg",
+        "heroImage": "images/trails/savoie-lac-du-bourget-viewpoint-from-montagny.jpg",
+        "imageAlt": "White cliffs and brown winter forest above a valley filled with cloud",
+        "imageCredit": "The cliffs at sunset in December, near the end of the walk",
+        "imageCreditText": "The cliffs at sunset in December, near the end of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Montagne_de_Banges_soleil_couchant_%40_Col_de_la_Cochette.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77794,6 +78882,23 @@
       }
     },
     {
+      "id": "savoie-pont-du-diable-from-le-mollard",
+      "approvedReviewId": "commons-savoie-pont-du-diable-from-le-mollard-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-pont-du-diable-from-le-mollard.jpg",
+        "heroImage": "images/trails/savoie-pont-du-diable-from-le-mollard.jpg",
+        "imageAlt": "A deep gorge between grey cliffs and pine forest",
+        "imageCredit": "The gorge of the Arc, near the end of the walk",
+        "imageCreditText": "The gorge of the Arc, near the end of the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gorges_de_l'Arc_au_matin_en_Maurienne_(juin_2022).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "savoie-pragondran-l-allier",
       "approvedReviewId": "commons-savoie-pragondran-l-allier-on-route",
       "approvedAt": "2026-12-26T12:00:00.000Z",
@@ -77877,6 +78982,40 @@
       }
     },
     {
+      "id": "savoie-refuge-de-varzeron-from-croix-des-ayes",
+      "approvedReviewId": "commons-savoie-refuge-de-varzeron-from-croix-des-ayes-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-de-varzeron-from-croix-des-ayes.jpg",
+        "heroImage": "images/trails/savoie-refuge-de-varzeron-from-croix-des-ayes.jpg",
+        "imageAlt": "A green meadow with a few huts, above a deep valley and dark mountains",
+        "imageCredit": "The Beaufortain mountains from the slopes of Mont Bisanne, on the walk",
+        "imageCreditText": "The Beaufortain mountains from the slopes of Mont Bisanne, on the walk by chisloup",
+        "imageCreator": "chisloup",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Les_montagnes_du_beaufortain_depuis_le_mont_bisanne_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-refuge-des-barmettes-from-pralognan-la-vanoise",
+      "approvedReviewId": "commons-savoie-refuge-des-barmettes-from-pralognan-la-vanoise-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-des-barmettes-from-pralognan-la-vanoise.jpg",
+        "heroImage": "images/trails/savoie-refuge-des-barmettes-from-pralognan-la-vanoise.jpg",
+        "imageAlt": "A wooden mountain hut with a balcony, below a sharp rocky peak",
+        "imageCredit": "The Refuge des Barmettes and the Glière valley, at the end of the walk",
+        "imageCreditText": "The Refuge des Barmettes and the Glière valley, at the end of the walk by Espirat",
+        "imageCreator": "Espirat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2011-07-06._Refuge_des_Barmettes,_vallon_des_Gli%C3%A8res._Pralognan.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "savoie-refuge-des-bucherons-les-resineux",
       "approvedReviewId": "orma-route-map-savoie-refuge-des-bucherons-les-resineux",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -77889,6 +79028,108 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "savoie-refuge-des-evettes-from-l-ecot",
+      "approvedReviewId": "commons-savoie-refuge-des-evettes-from-l-ecot-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-des-evettes-from-l-ecot.jpg",
+        "heroImage": "images/trails/savoie-refuge-des-evettes-from-l-ecot.jpg",
+        "imageAlt": "A mountain hut on brown autumn grass, with glaciers and peaks behind",
+        "imageCredit": "The Refuge des Évettes and the glaciers behind it, at the end of the walk",
+        "imageCreditText": "The Refuge des Évettes and the glaciers behind it, at the end of the walk by Pierre_Bn from En Maurienne, France",
+        "imageCreator": "Pierre_Bn from En Maurienne, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Refuge_des_%C3%89vettes_(51590246655).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja",
+      "approvedReviewId": "commons-savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja.jpg",
+        "heroImage": "images/trails/savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja.jpg",
+        "imageAlt": "Green slopes with patches of snow, a deep valley and snowy peaks",
+        "imageCredit": "The Chapieux valley from the refuge, at the end of the walk",
+        "imageCreditText": "The Chapieux valley from the refuge, at the end of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_des_Chapieux_%40_Refuge_du_Col_de_la_Croix_du_Bonhomme.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-refuge-du-petit-mont-cenis-from-le-planay",
+      "approvedReviewId": "commons-savoie-refuge-du-petit-mont-cenis-from-le-planay-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-du-petit-mont-cenis-from-le-planay.jpg",
+        "heroImage": "images/trails/savoie-refuge-du-petit-mont-cenis-from-le-planay.jpg",
+        "imageAlt": "A mountain hut on a wide green plateau with mountains all round",
+        "imageCredit": "The plateau and the refuge of Petit Mont-Cenis, at the end of the walk",
+        "imageCreditText": "The plateau and the refuge of Petit Mont-Cenis, at the end of the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Plateau_et_refuge_du_Petit-Mont-Cenis_(juin_2022).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-refuge-du-roc-de-la-peche-from-les-prioux",
+      "approvedReviewId": "commons-savoie-refuge-du-roc-de-la-peche-from-les-prioux-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-du-roc-de-la-peche-from-les-prioux.jpg",
+        "heroImage": "images/trails/savoie-refuge-du-roc-de-la-peche-from-les-prioux.jpg",
+        "imageAlt": "A stone mountain hut with red parasols on its terrace, below a rocky peak",
+        "imageCredit": "The Refuge du Roc de la Pêche, at the end of the walk",
+        "imageCreditText": "The Refuge du Roc de la Pêche, at the end of the walk by Ibex73",
+        "imageCreator": "Ibex73",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Refuge_du_Roc_de_la_P%C3%AAche_2016_(4).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-refuge-du-suffet-from-saint-pierre-d-extravache",
+      "approvedReviewId": "commons-savoie-refuge-du-suffet-from-saint-pierre-d-extravache-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-du-suffet-from-saint-pierre-d-extravache.jpg",
+        "heroImage": "images/trails/savoie-refuge-du-suffet-from-saint-pierre-d-extravache.jpg",
+        "imageAlt": "An old stone chapel with a pointed bell tower, and high mountains behind",
+        "imageCredit": "The old chapel of Saint-Pierre d’Extravache, near the start of the walk",
+        "imageCreditText": "The old chapel of Saint-Pierre d’Extravache, near the start of the walk by Pierre_Bn from En Maurienne, France",
+        "imageCreator": "Pierre_Bn from En Maurienne, France",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Saint_Pierre_d'Extravache.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-refuge-le-repoju-from-pralognan-la-vanoise",
+      "approvedReviewId": "commons-savoie-refuge-le-repoju-from-pralognan-la-vanoise-on-route",
+      "approvedAt": "2026-12-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-refuge-le-repoju-from-pralognan-la-vanoise.jpg",
+        "heroImage": "images/trails/savoie-refuge-le-repoju-from-pralognan-la-vanoise.jpg",
+        "imageAlt": "A mountain hamlet in green meadows below high cliffs",
+        "imageCredit": "The hamlet of La Chollière below the Grand Marchet, near the walk",
+        "imageCreditText": "The hamlet of La Chollière below the Grand Marchet, near the walk by Ibex73",
+        "imageCreator": "Ibex73",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hameau_de_Choli%C3%A8re_Grand_Marchet_Mont_Bochor.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {

@@ -43489,6 +43489,590 @@
       "quote": "OpenStreetMap hiking route 11131367 · from Eschen · to Chaibenloch · operator Verein Glarner Wanderwege · joined end to end with relation 9052618",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "savoie-chard-du-beurre-from-plan-corbet": {
+      "url": "https://www.openstreetmap.org/relation/2598922",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Beaufortain",
+      "quote": "OpenStreetMap hiking route 2598922 · name Tour du Beaufortain · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-refuge-de-bellachat-from-merlet": {
+      "url": "https://www.openstreetmap.org/relation/20252909",
+      "publisher": "Communauté de communes Pays du Mont-Blanc, as mapped on OpenStreetMap",
+      "name": "Merlet – Refuge de Bellachat",
+      "quote": "OpenStreetMap hiking route 20252909 · from Les Houches · to Refuge de Bellachat · operator CCPMB · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "isere-refuge-des-clots-from-les-clos": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-du-petit-mont-cenis-from-le-planay": {
+      "url": "https://www.openstreetmap.org/relation/20009949",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Le Planay – Refuge du Petit Mont-Cenis",
+      "quote": "OpenStreetMap hiking route 20009949 · from Bramans · to Refuge du Petit Mont Cenis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-auberge-de-bionnassay-from-le-quy": {
+      "url": "https://www.openstreetmap.org/relation/20623406",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Le Quy – Auberge de Bionnassay",
+      "quote": "OpenStreetMap hiking route 20623406 · ref GR 5 · from Les Houches · to Tignes · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-lac-de-la-douche-from-le-casset": {
+      "url": "https://www.openstreetmap.org/relation/2909096",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de l’Oisans et Écrins",
+      "quote": "OpenStreetMap hiking route 2909096 · name Tour de l’Oisans et Écrins · ref GR 54 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-retenue-du-merle-from-les-confins": {
+      "url": "https://www.openstreetmap.org/relation/6517771",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Massif de Tournette-Aravis",
+      "quote": "OpenStreetMap hiking route 6517771 · name Massif de Tournette-Aravis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-refuge-de-la-bombardellaz-from-les-confins": {
+      "url": "https://www.openstreetmap.org/relation/6517771",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Massif de Tournette-Aravis",
+      "quote": "OpenStreetMap hiking route 6517771 · name Massif de Tournette-Aravis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-orsiere-from-pont-de-la-gutary": {
+      "url": "https://www.openstreetmap.org/relation/6517771",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Massif de Tournette-Aravis",
+      "quote": "OpenStreetMap hiking route 6517771 · name Massif de Tournette-Aravis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-auberge-du-truc-from-les-contamines-montjoie": {
+      "url": "https://www.openstreetmap.org/relation/9678267",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour Du Mont Blanc - Variante du Col de Tricot",
+      "quote": "OpenStreetMap hiking route 9678267 · name Tour Du Mont Blanc - Variante du Col de Tricot · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-des-evettes-from-l-ecot": {
+      "url": "https://www.openstreetmap.org/relation/20009948",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "L’Écot – Refuge des Évettes",
+      "quote": "OpenStreetMap hiking route 20009948 · from Refuge des Evettes · to Refuge du Carro · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-du-suffet-from-saint-pierre-d-extravache": {
+      "url": "https://www.openstreetmap.org/relation/20009949",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Saint-Pierre d’Extravache – Refuge du Suffet",
+      "quote": "OpenStreetMap hiking route 20009949 · from Bramans · to Refuge du Petit Mont Cenis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-refuge-de-larrieux-from-prampraz": {
+      "url": "https://www.openstreetmap.org/relation/6517771",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Massif de Tournette-Aravis",
+      "quote": "OpenStreetMap hiking route 6517771 · name Massif de Tournette-Aravis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-chalet-du-lindion-from-morette": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-provence-lac-de-plate-lombarde-from-fouillouse": {
+      "url": "https://www.openstreetmap.org/relation/20623404",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Fouillouse – Lac de Plate Lombarde",
+      "quote": "OpenStreetMap hiking route 20623404 · ref GR 5 · from Briançon · to Saint-Étienne-de-Tinée · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-du-roc-de-la-peche-from-les-prioux": {
+      "url": "https://www.openstreetmap.org/relation/377905",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 55 La Vanoise",
+      "quote": "OpenStreetMap hiking route 377905 · name GR 55 La Vanoise · ref GR 55 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja": {
+      "url": "https://www.openstreetmap.org/relation/2598922",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Beaufortain",
+      "quote": "OpenStreetMap hiking route 2598922 · name Tour du Beaufortain · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-refuge-du-fioux-from-maison-neuve": {
+      "url": "https://www.openstreetmap.org/relation/20623406",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Maison Neuve – Refuge du Fioux",
+      "quote": "OpenStreetMap hiking route 20623406 · ref GR 5 · from Les Houches · to Tignes · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac": {
+      "url": "https://www.openstreetmap.org/relation/7126097",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Balcons de Serre-Ponçon",
+      "quote": "OpenStreetMap hiking route 7126097 · name Balcons de Serre-Ponçon · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-chalet-de-la-froulaz-from-montmin": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "isere-auberge-des-allieres-from-la-conversaria": {
+      "url": "https://www.openstreetmap.org/relation/2535356",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Vercors à pied",
+      "quote": "OpenStreetMap hiking route 2535356 · name Tour du Vercors à pied · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-lac-egorgeou-from-refuge-agnel": {
+      "url": "https://www.openstreetmap.org/relation/9711201",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Queyras",
+      "quote": "OpenStreetMap hiking route 9711201 · name Tour du Queyras · ref GR 58 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-provence-tete-de-la-sestriere-from-col-d-allos": {
+      "url": "https://www.openstreetmap.org/relation/1738444",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de l’Ubaye",
+      "quote": "OpenStreetMap hiking route 1738444 · name Tour de l’Ubaye · ref GR 56 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-la-culaz-from-maison-cantonniere": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-croix-d-increne-from-freterolle": {
+      "url": "https://www.openstreetmap.org/relation/6524929",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour des Dents Blanches",
+      "quote": "OpenStreetMap hiking route 6524929 · name Tour des Dents Blanches · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-refuge-de-la-golese-from-freterolle": {
+      "url": "https://www.openstreetmap.org/relation/6524929",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour des Dents Blanches",
+      "quote": "OpenStreetMap hiking route 6524929 · name Tour des Dents Blanches · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-le-prarion-from-bionnassay": {
+      "url": "https://www.openstreetmap.org/relation/20253406",
+      "publisher": "Communauté de communes Pays du Mont-Blanc, as mapped on OpenStreetMap",
+      "name": "Bionnassay – Le Prarion",
+      "quote": "OpenStreetMap hiking route 20253406 · from Bionnassay · to Les Houches · operator CCPMB · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-refuge-de-furfande-from-le-queyron": {
+      "url": "https://www.openstreetmap.org/relation/19415109",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de la Dent de Ratier",
+      "quote": "OpenStreetMap hiking route 19415109 · name Tour de la Dent de Ratier · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-des-barmettes-from-pralognan-la-vanoise": {
+      "url": "https://www.openstreetmap.org/relation/377905",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 55 La Vanoise",
+      "quote": "OpenStreetMap hiking route 377905 · name GR 55 La Vanoise · ref GR 55 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-le-repoju-from-pralognan-la-vanoise": {
+      "url": "https://www.openstreetmap.org/relation/377905",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 55 La Vanoise",
+      "quote": "OpenStreetMap hiking route 377905 · name GR 55 La Vanoise · ref GR 55 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-gouille-de-rosuel-from-moulin": {
+      "url": "https://www.openstreetmap.org/relation/20623406",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Moulin – Gouille de Rosuel",
+      "quote": "OpenStreetMap hiking route 20623406 · ref GR 5 · from Les Houches · to Tignes · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-lac-de-la-claree-from-laval": {
+      "url": "https://www.openstreetmap.org/relation/11376368",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Mont Thabor",
+      "quote": "OpenStreetMap hiking route 11376368 · name Tour du Mont Thabor · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "isere-notre-dame-de-la-salette-from-le-serre": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-refuge-de-varzeron-from-croix-des-ayes": {
+      "url": "https://www.openstreetmap.org/relation/2598922",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Beaufortain",
+      "quote": "OpenStreetMap hiking route 2598922 · name Tour du Beaufortain · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-pointe-des-delevrets-from-col-des-annes": {
+      "url": "https://www.openstreetmap.org/relation/6517771",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Massif de Tournette-Aravis",
+      "quote": "OpenStreetMap hiking route 6517771 · name Massif de Tournette-Aravis · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-sommet-de-chategre-from-col-de-moissiere": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "isere-lac-punay-from-combe-oursiere": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-refuge-de-miage-from-le-champel": {
+      "url": "https://www.openstreetmap.org/relation/20253407",
+      "publisher": "Communauté de communes Pays du Mont-Blanc, as mapped on OpenStreetMap",
+      "name": "Le Champel – Refuge de Miage",
+      "quote": "OpenStreetMap hiking route 20253407 · from Refuge de Miage · to Bionnassay · operator CCPMB · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-de-la-frasse-from-entrevernes": {
+      "url": "https://www.openstreetmap.org/relation/2795160",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Lac d’Annecy",
+      "quote": "OpenStreetMap hiking route 2795160 · name Tour du Lac d’Annecy · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-des-contrebandiers-from-les-penoz": {
+      "url": "https://www.openstreetmap.org/relation/2795160",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Lac d’Annecy",
+      "quote": "OpenStreetMap hiking route 2795160 · name Tour du Lac d’Annecy · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-de-l-eychauda-from-chambran": {
+      "url": "https://www.openstreetmap.org/relation/2909096",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de l’Oisans et Écrins",
+      "quote": "OpenStreetMap hiking route 2909096 · name Tour de l’Oisans et Écrins · ref GR 54 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-des-boeufs-from-prebuza": {
+      "url": "https://www.openstreetmap.org/relation/20617651",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Prébuza – Col des Bœufs",
+      "quote": "OpenStreetMap hiking route 20617651 · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-de-la-forclaz-from-sollier": {
+      "url": "https://www.openstreetmap.org/relation/2795160",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Lac d’Annecy",
+      "quote": "OpenStreetMap hiking route 2795160 · name Tour du Lac d’Annecy · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-pont-du-diable-from-le-mollard": {
+      "url": "https://www.openstreetmap.org/relation/20010317",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Le Mollard – Pont du Diable",
+      "quote": "OpenStreetMap hiking route 20010317 · from Refuges de Plan d’Amont · to Bramans · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-de-la-fenetre-from-col-du-joly": {
+      "url": "https://www.openstreetmap.org/relation/2598922",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Beaufortain",
+      "quote": "OpenStreetMap hiking route 2598922 · name Tour du Beaufortain · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "isere-cascade-de-la-fauge-from-les-glovettes": {
+      "url": "https://www.openstreetmap.org/relation/16348575",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Traversée du Vercors Nord-Sud - Classique",
+      "quote": "OpenStreetMap hiking route 16348575 · name Traversée du Vercors Nord-Sud - Classique · ref GR 91 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-de-la-forclaz-from-les-crets": {
+      "url": "https://www.openstreetmap.org/relation/20253406",
+      "publisher": "Communauté de communes Pays du Mont-Blanc, as mapped on OpenStreetMap",
+      "name": "Les Crêts – Col de la Forclaz",
+      "quote": "OpenStreetMap hiking route 20253406 · from Bionnassay · to Les Houches · operator CCPMB · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-belvedere-du-colombier-from-boscodon": {
+      "url": "https://www.openstreetmap.org/relation/7126097",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Balcons de Serre-Ponçon",
+      "quote": "OpenStreetMap hiking route 7126097 · name Balcons de Serre-Ponçon · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-des-estronques-from-pont-du-moulin": {
+      "url": "https://www.openstreetmap.org/relation/9711201",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Queyras",
+      "quote": "OpenStreetMap hiking route 9711201 · name Tour du Queyras · ref GR 58 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-de-lauteret-from-la-cluse": {
+      "url": "https://www.openstreetmap.org/relation/13916397",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "De Vaunières au Col des Praux",
+      "quote": "OpenStreetMap hiking route 13916397 · name De Vaunières au Col des Praux · ref GR 94 · from Vaunières · to Le Col des Praux · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-des-portes-from-la-grave": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-des-ayes-from-pra-premier": {
+      "url": "https://www.openstreetmap.org/relation/20623404",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Pra Premier – Col des Ayes",
+      "quote": "OpenStreetMap hiking route 20623404 · ref GR 5 · from Briançon · to Saint-Étienne-de-Tinée · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-de-la-lauze-from-montgenevre": {
+      "url": "https://www.openstreetmap.org/relation/20623405",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Montgenèvre – Col de la Lauze",
+      "quote": "OpenStreetMap hiking route 20623405 · ref GR 5 · from Tignes · to Briançon · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-des-annes-from-les-bouts": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-col-de-la-traversette-from-petit-saint-bernard": {
+      "url": "https://www.openstreetmap.org/relation/17876649",
+      "publisher": "Grand Tour de Tarentaise, as mapped on OpenStreetMap",
+      "name": "Grand Tour de Tarentaise - 1. Traversée du col du Petit-Saint-Bernard -> L’Archeboc",
+      "quote": "OpenStreetMap hiking route 17876649 · name Grand Tour de Tarentaise - 1. Traversée du col du Petit-Saint-Bernard -> L’Archeboc · from Col du Petit Saint-Bernard · to Refuge de l’Archeboc · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-du-tronchet-from-brunissard": {
+      "url": "https://www.openstreetmap.org/relation/19415109",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de la Dent de Ratier",
+      "quote": "OpenStreetMap hiking route 19415109 · name Tour de la Dent de Ratier · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-pas-de-la-bosse-from-chevenne": {
+      "url": "https://www.openstreetmap.org/relation/20623407",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Chevenne – Pas de la Bosse",
+      "quote": "OpenStreetMap hiking route 20623407 · ref GR 5 · from La Montagne de Neuteu Sud · to Les Houches · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-provence-col-de-roburent-from-la-clapiere": {
+      "url": "https://www.openstreetmap.org/relation/21475343",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "La Clapière – Col de Roburent",
+      "quote": "OpenStreetMap hiking route 21475343 · ref GR 69 · from Saint-Ours · to Col de Larche · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "isere-le-pas-dinay-from-la-ruchere": {
+      "url": "https://www.openstreetmap.org/relation/11173068",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "La Ruchère – Le Pas Dinay",
+      "quote": "OpenStreetMap hiking route 11173068 · ref GR 9 · from Yenne · to Prairie de Beauregard · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "drome-col-de-saint-alexis-from-col-de-rousset": {
+      "url": "https://www.openstreetmap.org/relation/22171053",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Vercors Drôme",
+      "quote": "OpenStreetMap hiking route 22171053 · name Tour du Vercors Drôme · operator FFRP · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-de-chamoussiere-from-refuge-agnel": {
+      "url": "https://www.openstreetmap.org/relation/9711201",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Queyras",
+      "quote": "OpenStreetMap hiking route 9711201 · name Tour du Queyras · ref GR 58 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-du-souchet-from-le-chazelet": {
+      "url": "https://www.openstreetmap.org/relation/11097196",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour du Parc National des Écrins",
+      "quote": "OpenStreetMap hiking route 11097196 · name Tour du Parc National des Écrins · ref GR 50 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-col-de-bise-from-chalets-de-bise": {
+      "url": "https://www.openstreetmap.org/relation/20623407",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Chalets de Bise – Col de Bise",
+      "quote": "OpenStreetMap hiking route 20623407 · ref GR 5 · from La Montagne de Neuteu Sud · to Les Houches · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac": {
+      "url": "https://www.openstreetmap.org/relation/7126086",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de la Font Sancte",
+      "quote": "OpenStreetMap hiking route 7126086 · name Tour de la Font Sancte · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-col-des-aiguilles-from-col-du-festre": {
+      "url": "https://www.openstreetmap.org/relation/13916397",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "De Vaunières au Col des Praux",
+      "quote": "OpenStreetMap hiking route 13916397 · name De Vaunières au Col des Praux · ref GR 94 · from Vaunières · to Le Col des Praux · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-cascade-de-morette-from-dran": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-porte-de-cristol-from-col-de-granon": {
+      "url": "https://www.openstreetmap.org/relation/5119656",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 5c",
+      "quote": "OpenStreetMap hiking route 5119656 · name GR 5c · ref GR 5c · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-provence-baisse-de-prenier-from-col-d-allos": {
+      "url": "https://www.openstreetmap.org/relation/1738444",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Tour de l’Ubaye",
+      "quote": "OpenStreetMap hiking route 1738444 · name Tour de l’Ubaye · ref GR 56 · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-lac-du-bourget-viewpoint-from-montagny": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis": {
+      "url": "https://www.openstreetmap.org/relation/20009950",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Col du Mont-Cenis – Chapelle Sainte-Agathe",
+      "quote": "OpenStreetMap hiking route 20009950 · from Refuge du Petit Mont Cenis · to Gîte d’étape Le Petit Bonheur · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "hautes-alpes-chapelle-saint-francois-regis-from-nevache": {
+      "url": "https://www.openstreetmap.org/relation/20623405",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "Névache – Chapelle Saint-François-Régis",
+      "quote": "OpenStreetMap hiking route 20623405 · ref GR 5 · from Tignes · to Briançon · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
+    },
+    "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres": {
+      "url": "https://www.openstreetmap.org/relation/6197308",
+      "publisher": "Fédération Française de la Randonnée Pédestre (FFRandonnée), as mapped on OpenStreetMap",
+      "name": "GR 96",
+      "quote": "OpenStreetMap hiking route 6197308 · name GR 96 · ref GR 96 · from Samoëns · to Aix-les-Bains · operator FFRP · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T20:00:00.000Z"
     }
   }
 }

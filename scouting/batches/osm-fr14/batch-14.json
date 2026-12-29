@@ -1,0 +1,6189 @@
+[
+ {
+  "id": "savoie-chard-du-beurre-from-plan-corbet",
+  "slug": "savoie-chard-du-beurre-from-plan-corbet",
+  "key": "g001",
+  "rel": "2598922",
+  "ref": null,
+  "osmName": "Tour du Beaufortain",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 3.12,
+  "km": 6.24,
+  "up1": 143,
+  "up": 183,
+  "e0": 1787,
+  "e1": 1890,
+  "emin": 1778,
+  "emax": 1890,
+  "timeMin": 123,
+  "lanePct": 1,
+  "trackPct": 67,
+  "loop": false,
+  "communes": [
+   "Hauteluce"
+  ],
+  "start": {
+   "name": "Plan Corbet",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chard du Beurre"
+  },
+  "valley": "Beaufortain",
+  "valleyIt": "Beaufortain",
+  "via": [
+   {
+    "name": "Col de la Lézette"
+   }
+  ],
+  "water": [],
+  "area": "Les Saisies – Hauteluce",
+  "overlap": 3,
+  "shade": 31,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Tour du Beaufortain",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Hauteluce": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-hauteluce.fr/arretes-municipaux/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Le massif du mont blanc depuis le col de la lezette - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_massif_du_mont_blanc_depuis_le_col_de_la_lezette_-_panoramio.jpg",
+   "creator": "chisloup",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "Taken on 10 August 2014",
+   "distance": 66,
+   "credit": "The Mont Blanc massif from near the Col de la Lézette, on the walk",
+   "creditIt": "Il massiccio del Monte Bianco da vicino al Col de la Lézette, lungo il percorso",
+   "alt": "Cows in a green meadow, with snowy mountains behind",
+   "altIt": "Mucche in un prato verde, con montagne innevate sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-refuge-de-bellachat-from-merlet",
+  "slug": "haute-savoie-refuge-de-bellachat-from-merlet",
+  "key": "g009",
+  "rel": "20252909",
+  "ref": null,
+  "osmName": null,
+  "op": "CCPMB",
+  "network": "rwn",
+  "from": "Les Houches",
+  "to": "Refuge de Bellachat",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.57,
+  "km": 7.14,
+  "up1": 770,
+  "up": 778,
+  "e0": 1389,
+  "e1": 2151,
+  "emin": 1389,
+  "emax": 2151,
+  "timeMin": 303,
+  "lanePct": 0,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "Les Houches",
+   "Chamonix-Mont-Blanc"
+  ],
+  "start": {
+   "name": "Merlet",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de Bellachat"
+  },
+  "valley": "Chamonix valley",
+  "valleyIt": "Valle di Chamonix",
+  "via": [],
+  "water": [],
+  "area": "Les Houches – Bellachat",
+  "overlap": 0,
+  "shade": 59,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1782,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Les Houches": {
+    "verdict": "lead",
+    "en": "In Les Houches dogs must be on a lead on public ways and public land, and are banned from ski slopes.",
+    "it": "A Les Houches i cani vanno tenuti al guinzaglio sulle vie aperte al pubblico e sul suolo pubblico, e sono vietati sulle piste da sci.",
+    "url": "https://www.leshouches.fr/wp-content/uploads/2021/12/13-016-Divagation-des-chiens-et-chats.pdf"
+   },
+   "Chamonix-Mont-Blanc": {
+    "verdict": "village-only",
+    "en": "Chamonix requires a lead only in the town centre, Argentière and the Les Bois–Orthaz sector; elsewhere dogs must not roam.",
+    "it": "A Chamonix il guinzaglio è obbligatorio solo in centro, ad Argentière e nella zona Les Bois–Orthaz; altrove i cani non devono vagare.",
+    "url": "https://www.chamonix.fr/wp-content/uploads/2025/05/arrete_chiens.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "France - trail on mountain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_trail_on_mountain.jpg",
+   "creator": "Tiia Monto",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-08-10",
+   "distance": 4,
+   "credit": "The mountain path on the walk, high above Les Houches",
+   "creditIt": "Il sentiero di montagna lungo il percorso, in alto sopra Les Houches",
+   "alt": "A narrow path across a steep green slope, with a glacier and peaks in the clouds",
+   "altIt": "Un sentiero stretto su un ripido pendio verde, con un ghiacciaio e cime tra le nuvole"
+  }
+ },
+ {
+  "id": "isere-refuge-des-clots-from-les-clos",
+  "slug": "isere-refuge-des-clots-from-les-clos",
+  "key": "g011",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Isère",
+  "region": "frenchalps",
+  "km1": 3.23,
+  "km": 6.46,
+  "up1": 233,
+  "up": 254,
+  "e0": 1296,
+  "e1": 1513,
+  "emin": 1275,
+  "emax": 1513,
+  "timeMin": 138,
+  "lanePct": 0,
+  "trackPct": 2,
+  "loop": false,
+  "communes": [
+   "Mizoën"
+  ],
+  "start": {
+   "name": "Les Clos",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge des Clots"
+  },
+  "valley": "Oisans",
+  "valleyIt": "Oisans",
+  "via": [],
+  "water": [],
+  "area": "Mizoën – Les Clots",
+  "overlap": 0,
+  "shade": 20,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1560,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Mizoën": {
+    "verdict": "area-not-entered",
+    "en": "Mizoën’s dog rule covers only the Emparis plateau.",
+    "it": "Sull’altopiano di Emparis tutti i cani vanno tenuti al guinzaglio tutto l’anno (esclusi i cani da lavoro e da caccia).",
+    "url": "https://mizoen.fr/wp-content/uploads/sites/384/2023/04/2023-14-6.1-reglementation-activites-plateau-Emparis.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Les Clots, Mizoën, Frankrijk (1540 m.) 03.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_Clots,_Mizo%C3%ABn,_Frankrijk_(1540_m.)_03.JPG",
+   "creator": "Dominicus Johannes Bergsma",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-09 11:53:40",
+   "distance": 21,
+   "credit": "The Lac du Chambon and its dam, seen from Les Clots",
+   "creditIt": "Il Lac du Chambon e la sua diga, visti da Les Clots",
+   "alt": "A long lake behind a dam, far below steep mountain slopes",
+   "altIt": "Un lungo lago dietro una diga, molto più in basso di ripidi pendii montani"
+  }
+ },
+ {
+  "id": "savoie-refuge-du-petit-mont-cenis-from-le-planay",
+  "slug": "savoie-refuge-du-petit-mont-cenis-from-le-planay",
+  "key": "g017",
+  "rel": "20009949",
+  "ref": null,
+  "osmName": null,
+  "op": null,
+  "network": "rwn",
+  "from": "Bramans",
+  "to": "Refuge du Petit Mont Cenis",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 5.85,
+  "km": 11.7,
+  "up1": 538,
+  "up": 612,
+  "e0": 1661,
+  "e1": 2123,
+  "emin": 1661,
+  "emax": 2202,
+  "timeMin": 288,
+  "lanePct": 15,
+  "trackPct": 11,
+  "loop": false,
+  "communes": [
+   "Val-Cenis"
+  ],
+  "start": {
+   "name": "Le Planay",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge du Petit Mont-Cenis"
+  },
+  "valley": "Haute-Maurienne",
+  "valleyIt": "Alta Moriana",
+  "via": [
+   {
+    "name": "Col du Petit Mont-Cenis"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Bramans – Petit Mont-Cenis",
+  "overlap": 0,
+  "shade": 35,
+  "shadeProvisional": false,
+  "mainm": 8,
+  "t2m": 1872,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Val-Cenis": {
+    "verdict": "area-not-entered",
+    "en": "Val-Cenis’s dog rule covers only the cross-country ski pistes in winter.",
+    "it": "Comune di Val-Cenis, ordinanza n. 247-2022 del 4 dicembre 2022 sulla sicurezza delle piste di sci di fondo, art. 4: chi è accompagnato da un animale non può accedere alle piste battute di fondo (“l’accès des pistes est interdit aux personnes non équipées de ski de fond, ou accompagnées d’un animal”).",
+    "url": "https://www.commune-valcenis.fr/wp-content/uploads/2025/05/247-2022-Arrete-relatif-securite-sur-pistes-ski-Fond-station-VC.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Plateau et refuge du Petit-Mont-Cenis (juin 2022).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Plateau_et_refuge_du_Petit-Mont-Cenis_(juin_2022).JPG",
+   "creator": "Florian Pépellin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-06-25",
+   "distance": 2,
+   "credit": "The plateau and the refuge of Petit Mont-Cenis, at the end of the walk",
+   "creditIt": "L’altopiano e il rifugio del Petit Mont-Cenis, alla fine del percorso",
+   "alt": "A mountain hut on a wide green plateau with mountains all round",
+   "altIt": "Un rifugio su un ampio altopiano verde circondato da montagne"
+  }
+ },
+ {
+  "id": "haute-savoie-auberge-de-bionnassay-from-le-quy",
+  "slug": "haute-savoie-auberge-de-bionnassay-from-le-quy",
+  "key": "g020",
+  "rel": "20623406",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Les Houches",
+  "to": "Tignes",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 5.56,
+  "km": 11.12,
+  "up1": 485,
+  "up": 659,
+  "e0": 1007,
+  "e1": 1319,
+  "emin": 1007,
+  "emax": 1345,
+  "timeMin": 294,
+  "lanePct": 32,
+  "trackPct": 51,
+  "loop": false,
+  "communes": [
+   "Les Contamines-Montjoie",
+   "Saint-Gervais-les-Bains"
+  ],
+  "start": {
+   "name": "Le Quy",
+   "parking": true
+  },
+  "dest": {
+   "name": "Auberge de Bionnassay"
+  },
+  "valley": "Val Montjoie",
+  "valleyIt": "Val Montjoie",
+  "via": [
+   {
+    "name": "La Gruvaz"
+   },
+   {
+    "name": "La Villette"
+   },
+   {
+    "name": "Le Champel"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Val Montjoie – Bionnassay",
+  "overlap": 0,
+  "shade": 48,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 226,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Les Contamines-Montjoie": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Saint-Gervais-les-Bains": {
+    "verdict": "lead",
+    "en": "Saint-Gervais says dogs must be kept on a lead on public ways, in hamlets, at tourist spots, on lifts and on marked trails.",
+    "it": "Saint-Gervais chiede di tenere i cani al guinzaglio sulle vie pubbliche, nelle frazioni, nei luoghi turistici, sugli impianti di risalita e sui sentieri segnalati.",
+    "url": "https://www.saintgervais.com/je-minspire/profiter-de-la-nature-toute-lannee/destination-dog-friendly/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "French Alps - Mont Blanc, France - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:French_Alps_-_Mont_Blanc,_France_-_panoramio.jpg",
+   "creator": "Sergey Ashmarin",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 19 August 2014",
+   "distance": 2,
+   "credit": "A track and a hamlet on the walk, below the Mont Blanc massif",
+   "creditIt": "Una strada sterrata e una borgata lungo il percorso, sotto il massiccio del Monte Bianco",
+   "alt": "A gravel track, a tree and a hamlet among green meadows, with hills behind",
+   "altIt": "Una strada sterrata, un albero e una borgata tra prati verdi, con colline sullo sfondo"
+  }
+ },
+ {
+  "id": "hautes-alpes-lac-de-la-douche-from-le-casset",
+  "slug": "hautes-alpes-lac-de-la-douche-from-le-casset",
+  "key": "g022",
+  "rel": "2909096",
+  "ref": "GR 54",
+  "osmName": "Tour de l’Oisans et Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 3.64,
+  "km": 7.28,
+  "up1": 391,
+  "up": 391,
+  "e0": 1514,
+  "e1": 1905,
+  "emin": 1514,
+  "emax": 1905,
+  "timeMin": 184,
+  "lanePct": 0,
+  "trackPct": 60,
+  "loop": false,
+  "communes": [
+   "Le Monêtier-les-Bains"
+  ],
+  "start": {
+   "name": "Le Casset",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lac de la Douche"
+  },
+  "valley": "Guisane valley",
+  "valleyIt": "Valle della Guisane",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Le Monêtier-les-Bains – Le Casset",
+  "overlap": 0,
+  "shade": 57,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 729,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "lakeEnd": true,
+  "communeRules": {
+   "Le Monêtier-les-Bains": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Lac de la Douche.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_la_Douche.jpg",
+   "creator": "Nouill",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-07-21 13:30:13",
+   "distance": 97,
+   "credit": "The Lac de la Douche, at the end of the walk",
+   "creditIt": "Il Lac de la Douche, alla fine del percorso",
+   "alt": "A small milky turquoise lake between scree, bushes and larches",
+   "altIt": "Un laghetto turchese lattiginoso tra ghiaioni, cespugli e larici"
+  }
+ },
+ {
+  "id": "haute-savoie-retenue-du-merle-from-les-confins",
+  "slug": "haute-savoie-retenue-du-merle-from-les-confins",
+  "key": "g025",
+  "rel": "6517771",
+  "ref": null,
+  "osmName": "Massif de Tournette-Aravis",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 5.93,
+  "km": 11.85,
+  "up1": 227,
+  "up": 408,
+  "e0": 1411,
+  "e1": 1458,
+  "emin": 1327,
+  "emax": 1501,
+  "timeMin": 243,
+  "lanePct": 24,
+  "trackPct": 58,
+  "loop": false,
+  "communes": [
+   "La Clusaz"
+  ],
+  "start": {
+   "name": "Les Confins",
+   "parking": true
+  },
+  "dest": {
+   "name": "Merle reservoir",
+   "it": "Bacino del Merle"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "La Clusaz – Les Confins",
+  "overlap": 0,
+  "shade": 36,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Tour Tournette-Aravis",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "lakeEnd": true,
+  "communeRules": {
+   "La Clusaz": {
+    "verdict": "lead",
+    "en": "The commune of La Clusaz asks walkers to keep dogs on a lead on the mountain paths.",
+    "it": "Il comune di La Clusaz chiede di tenere il cane al guinzaglio sui sentieri di montagna.",
+    "url": "https://www.laclusaz.org/une-montagne-partagee/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Lac des Confins, La Clusaz, France.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_des_Confins,_La_Clusaz,_France.jpg",
+   "creator": "Agnès Téziste",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017-08-17",
+   "distance": 304,
+   "credit": "The Lac des Confins, near the start of the walk",
+   "creditIt": "Il Lac des Confins, vicino alla partenza",
+   "alt": "A small lake with chalets around it and mountains behind",
+   "altIt": "Un piccolo lago con chalet intorno e montagne sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-refuge-de-la-bombardellaz-from-les-confins",
+  "slug": "haute-savoie-refuge-de-la-bombardellaz-from-les-confins",
+  "key": "g026",
+  "rel": "6517771",
+  "ref": null,
+  "osmName": "Massif de Tournette-Aravis",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.38,
+  "km": 6.76,
+  "up1": 244,
+  "up": 281,
+  "e0": 1411,
+  "e1": 1617,
+  "emin": 1411,
+  "emax": 1617,
+  "timeMin": 148,
+  "lanePct": 6,
+  "trackPct": 74,
+  "loop": false,
+  "communes": [
+   "La Clusaz",
+   "Le Grand-Bornand"
+  ],
+  "start": {
+   "name": "Les Confins",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de la Bombardellaz"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "La Clusaz – Le Grand-Bornand",
+  "overlap": 0,
+  "shade": 39,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Tour Tournette-Aravis",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "La Clusaz": {
+    "verdict": "lead",
+    "en": "The commune of La Clusaz asks walkers to keep dogs on a lead on the mountain paths.",
+    "it": "Il comune di La Clusaz chiede di tenere il cane al guinzaglio sui sentieri di montagna.",
+    "url": "https://www.laclusaz.org/une-montagne-partagee/"
+   },
+   "Le Grand-Bornand": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Refuge de la Bombardellaz (51005313601).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Refuge_de_la_Bombardellaz_(51005313601).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-27 11:08",
+   "distance": 5,
+   "credit": "A peak of the Aravis above the Refuge de la Bombardellaz",
+   "creditIt": "Una cima degli Aravis sopra il Refuge de la Bombardellaz",
+   "alt": "A rocky mountain with cliffs above green slopes",
+   "altIt": "Una montagna rocciosa con pareti sopra pendii verdi"
+  }
+ },
+ {
+  "id": "haute-savoie-orsiere-from-pont-de-la-gutary",
+  "slug": "haute-savoie-orsiere-from-pont-de-la-gutary",
+  "key": "g031",
+  "rel": "6517771",
+  "ref": null,
+  "osmName": "Massif de Tournette-Aravis",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.48,
+  "km": 6.96,
+  "up1": 788,
+  "up": 797,
+  "e0": 970,
+  "e1": 1750,
+  "emin": 960,
+  "emax": 1750,
+  "timeMin": 307,
+  "lanePct": 0,
+  "trackPct": 34,
+  "loop": false,
+  "communes": [
+   "Manigod"
+  ],
+  "start": {
+   "name": "Pont de la Gutary",
+   "parking": true
+  },
+  "dest": {
+   "name": "Orsière"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [],
+  "area": "Manigod – Orsière",
+  "overlap": 0,
+  "shade": 48,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 342,
+  "t3m": 0,
+  "pathName": "Tour Tournette-Aravis",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "caution": [
+   "The path is faint in places: a map or a GPS track helps.",
+   "In alcuni punti il sentiero è poco visibile: una mappa o una traccia GPS aiuta."
+  ],
+  "communeRules": {
+   "Manigod": {
+    "verdict": "lead",
+    "en": "In Manigod dogs must be on a lead on public ways and in all mountain pastures, and may not enter the ski area even on a lead.",
+    "it": "A Manigod i cani vanno tenuti al guinzaglio sulle vie pubbliche e in tutti gli alpeggi, e non possono entrare nel comprensorio sciistico nemmeno al guinzaglio.",
+    "url": "https://mairie-manigod.fr/index.php/2024/04/02/rappel-aux-proprietaires-de-chiens/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Mont Charvin @ Manigod (51305446411).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mont_Charvin_@_Manigod_(51305446411).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-07-10 13:55",
+   "distance": 3,
+   "credit": "Mont Charvin from the walk",
+   "creditIt": "Il Mont Charvin visto dal percorso",
+   "alt": "A grey rocky peak with patches of snow above green slopes",
+   "altIt": "Una cima rocciosa grigia con chiazze di neve sopra pendii verdi"
+  }
+ },
+ {
+  "id": "haute-savoie-auberge-du-truc-from-les-contamines-montjoie",
+  "slug": "haute-savoie-auberge-du-truc-from-les-contamines-montjoie",
+  "key": "g032",
+  "rel": "9678267",
+  "ref": null,
+  "osmName": "Tour Du Mont Blanc - Variante du Col de Tricot",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.43,
+  "km": 6.86,
+  "up1": 560,
+  "up": 566,
+  "e0": 1164,
+  "e1": 1719,
+  "emin": 1164,
+  "emax": 1719,
+  "timeMin": 233,
+  "lanePct": 20,
+  "trackPct": 60,
+  "loop": false,
+  "communes": [
+   "Les Contamines-Montjoie",
+   "Saint-Gervais-les-Bains"
+  ],
+  "start": {
+   "name": "Les Contamines-Montjoie",
+   "parking": true
+  },
+  "dest": {
+   "name": "Auberge du Truc"
+  },
+  "valley": "Val Montjoie",
+  "valleyIt": "Val Montjoie",
+  "via": [
+   {
+    "name": "La Frasse"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Les Contamines-Montjoie – Le Truc",
+  "overlap": 9,
+  "shade": 58,
+  "shadeProvisional": false,
+  "mainm": 38,
+  "t2m": 1192,
+  "t3m": 0,
+  "pathName": "Tour du Mont Blanc",
+  "marks": [
+   "",
+   ""
+  ],
+  "communeRules": {
+   "Les Contamines-Montjoie": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Saint-Gervais-les-Bains": {
+    "verdict": "lead",
+    "en": "Saint-Gervais says dogs must be kept on a lead on public ways, in hamlets, at tourist spots, on lifts and on marked trails.",
+    "it": "Saint-Gervais chiede di tenere i cani al guinzaglio sulle vie pubbliche, nelle frazioni, nei luoghi turistici, sugli impianti di risalita e sui sentieri segnalati.",
+    "url": "https://www.saintgervais.com/je-minspire/profiter-de-la-nature-toute-lannee/destination-dog-friendly/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Mont Joly @ Les Contamines-Montjoie (50921868782).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mont_Joly_@_Les_Contamines-Montjoie_(50921868782).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-07 12:47",
+   "distance": 335,
+   "credit": "Mont Joly from the meadows of Les Contamines-Montjoie",
+   "creditIt": "Il Mont Joly dai prati di Les Contamines-Montjoie",
+   "alt": "A green meadow and forest below a long grassy mountain",
+   "altIt": "Un prato verde e un bosco sotto una lunga montagna erbosa"
+  }
+ },
+ {
+  "id": "savoie-refuge-des-evettes-from-l-ecot",
+  "slug": "savoie-refuge-des-evettes-from-l-ecot",
+  "key": "g033",
+  "rel": "20009948",
+  "ref": null,
+  "osmName": null,
+  "op": null,
+  "network": "rwn",
+  "from": "Refuge des Evettes",
+  "to": "Refuge du Carro",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 3.94,
+  "km": 7.88,
+  "up1": 561,
+  "up": 561,
+  "e0": 2023,
+  "e1": 2589,
+  "emin": 2023,
+  "emax": 2589,
+  "timeMin": 239,
+  "lanePct": 0,
+  "trackPct": 1,
+  "loop": false,
+  "communes": [
+   "Bonneval-sur-Arc"
+  ],
+  "start": {
+   "name": "L’Écot",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge des Évettes"
+  },
+  "valley": "Haute-Maurienne",
+  "valleyIt": "Alta Moriana",
+  "via": [],
+  "water": [],
+  "area": "Bonneval-sur-Arc – Les Évettes",
+  "overlap": 0,
+  "shade": 21,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1494,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Bonneval-sur-Arc": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "http://www.mairie-de-bonnevalsurarc.fr/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Refuge des Évettes (51590246655).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Refuge_des_%C3%89vettes_(51590246655).jpg",
+   "creator": "Pierre_Bn from En Maurienne, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-09-28 12:35",
+   "distance": 38,
+   "credit": "The Refuge des Évettes and the glaciers behind it, at the end of the walk",
+   "creditIt": "Il Refuge des Évettes e i ghiacciai alle sue spalle, alla fine del percorso",
+   "alt": "A mountain hut on brown autumn grass, with glaciers and peaks behind",
+   "altIt": "Un rifugio tra l’erba bruna d’autunno, con ghiacciai e cime sullo sfondo"
+  }
+ },
+ {
+  "id": "savoie-refuge-du-suffet-from-saint-pierre-d-extravache",
+  "slug": "savoie-refuge-du-suffet-from-saint-pierre-d-extravache",
+  "key": "g034",
+  "rel": "20009949",
+  "ref": null,
+  "osmName": null,
+  "op": null,
+  "network": "rwn",
+  "from": "Bramans",
+  "to": "Refuge du Petit Mont Cenis",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 4.21,
+  "km": 8.41,
+  "up1": 178,
+  "up": 344,
+  "e0": 1678,
+  "e1": 1695,
+  "emin": 1661,
+  "emax": 1756,
+  "timeMin": 181,
+  "lanePct": 20,
+  "trackPct": 15,
+  "loop": false,
+  "communes": [
+   "Val-Cenis"
+  ],
+  "start": {
+   "name": "Saint-Pierre d’Extravache",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge du Suffet"
+  },
+  "valley": "Haute-Maurienne",
+  "valleyIt": "Alta Moriana",
+  "via": [
+   {
+    "name": "La Tuile"
+   },
+   {
+    "name": "Le Planay"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Bramans – Vallon d’Ambin",
+  "overlap": 0,
+  "shade": 57,
+  "shadeProvisional": false,
+  "mainm": 8,
+  "t2m": 0,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Val-Cenis": {
+    "verdict": "area-not-entered",
+    "en": "Val-Cenis’s dog rule covers only the cross-country ski pistes in winter.",
+    "it": "Comune di Val-Cenis, ordinanza n. 247-2022 del 4 dicembre 2022 sulla sicurezza delle piste di sci di fondo, art. 4: chi è accompagnato da un animale non può accedere alle piste battute di fondo (“l’accès des pistes est interdit aux personnes non équipées de ski de fond, ou accompagnées d’un animal”).",
+    "url": "https://www.commune-valcenis.fr/wp-content/uploads/2025/05/247-2022-Arrete-relatif-securite-sur-pistes-ski-Fond-station-VC.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Saint Pierre d'Extravache.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Pierre_d%27Extravache.jpg",
+   "creator": "Pierre_Bn from En Maurienne, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "Taken on 25 August 2023, 17:58",
+   "distance": 165,
+   "credit": "The old chapel of Saint-Pierre d’Extravache, near the start of the walk",
+   "creditIt": "L’antica cappella di Saint-Pierre d’Extravache, vicino alla partenza",
+   "alt": "An old stone chapel with a pointed bell tower, and high mountains behind",
+   "altIt": "Una cappella in pietra grezza con campanile a punta, e alte montagne sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-refuge-de-larrieux-from-prampraz",
+  "slug": "haute-savoie-refuge-de-larrieux-from-prampraz",
+  "key": "g035",
+  "rel": "6517771",
+  "ref": null,
+  "osmName": "Massif de Tournette-Aravis",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 2.86,
+  "km": 5.72,
+  "up1": 748,
+  "up": 748,
+  "e0": 781,
+  "e1": 1529,
+  "emin": 781,
+  "emax": 1529,
+  "timeMin": 282,
+  "lanePct": 0,
+  "trackPct": 4,
+  "loop": false,
+  "communes": [
+   "Thônes"
+  ],
+  "start": {
+   "name": "Prampraz",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de Larrieux"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [],
+  "area": "Thônes – Montremont",
+  "overlap": 0,
+  "shade": 78,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1370,
+  "t3m": 0,
+  "pathName": "Tour Tournette-Aravis",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Thônes": {
+    "verdict": "lead",
+    "en": "Commune de Thônes, its own page of local rules (Règlements locaux, read 16 Dec 2026): dogs on a lead in town and elsewhere (“Obligation de tenir son chien en laisse : en ville comme ailleurs”); no order cited.",
+    "it": "Comune di Thônes, la sua pagina dei regolamenti locali (Règlements locaux, letta il 16 dic 2026): cani al guinzaglio in paese e altrove (“Obligation de tenir son chien en laisse : en ville comme ailleurs”); nessuna ordinanza citata.",
+    "url": "https://mairie-thones.fr/fr/rb/2247962/reglements-locaux"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallée de Montremont @ Thônes (51219144428).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_Montremont_@_Th%C3%B4nes_(51219144428).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-06-01 10:37",
+   "distance": 8,
+   "credit": "The Montremont valley from the walk",
+   "creditIt": "La valle di Montremont vista dal percorso",
+   "alt": "A deep green valley between forested mountains",
+   "altIt": "Una profonda valle verde tra montagne boscose"
+  }
+ },
+ {
+  "id": "haute-savoie-chalet-du-lindion-from-morette",
+  "slug": "haute-savoie-chalet-du-lindion-from-morette",
+  "key": "g037",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.28,
+  "km": 6.56,
+  "up1": 535,
+  "up": 535,
+  "e0": 584,
+  "e1": 1119,
+  "emin": 582,
+  "emax": 1119,
+  "timeMin": 220,
+  "lanePct": 2,
+  "trackPct": 97,
+  "loop": false,
+  "communes": [
+   "Thônes",
+   "La Balme-de-Thuy"
+  ],
+  "start": {
+   "name": "Morette",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chalet du Lindion"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [],
+  "area": "Thônes – Morette",
+  "overlap": 0,
+  "shade": 80,
+  "shadeProvisional": false,
+  "mainm": 31,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Thônes": {
+    "verdict": "lead",
+    "en": "Commune de Thônes, its own page of local rules (Règlements locaux, read 16 Dec 2026): dogs on a lead in town and elsewhere (“Obligation de tenir son chien en laisse : en ville comme ailleurs”); no order cited.",
+    "it": "Comune di Thônes, la sua pagina dei regolamenti locali (Règlements locaux, letta il 16 dic 2026): cani al guinzaglio in paese e altrove (“Obligation de tenir son chien en laisse : en ville comme ailleurs”); nessuna ordinanza citata.",
+    "url": "https://mairie-thones.fr/fr/rb/2247962/reglements-locaux"
+   },
+   "La Balme-de-Thuy": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Dent du Cruet @ Viewpoint @ Thônes (50315604218).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dent_du_Cruet_@_Viewpoint_@_Th%C3%B4nes_(50315604218).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-03-07 13:31",
+   "distance": 322,
+   "credit": "The Dent du Cruet in winter, near the start of the walk",
+   "creditIt": "La Dent du Cruet in inverno, vicino alla partenza",
+   "alt": "A rocky peak with snow above a dark forest",
+   "altIt": "Una cima rocciosa innevata sopra un bosco scuro"
+  }
+ },
+ {
+  "id": "haute-provence-lac-de-plate-lombarde-from-fouillouse",
+  "slug": "haute-provence-lac-de-plate-lombarde-from-fouillouse",
+  "key": "g041",
+  "rel": "20623404",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Briançon",
+  "to": "Saint-Étienne-de-Tinée",
+  "stretch": true,
+  "dept": "Alpes-de-Haute-Provence",
+  "region": "frenchalps",
+  "km1": 4.9,
+  "km": 9.79,
+  "up1": 566,
+  "up": 566,
+  "e0": 1885,
+  "e1": 2451,
+  "emin": 1885,
+  "emax": 2451,
+  "timeMin": 257,
+  "lanePct": 9,
+  "trackPct": 44,
+  "loop": false,
+  "communes": [
+   "Saint-Paul-sur-Ubaye"
+  ],
+  "start": {
+   "name": "Fouillouse",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lac de Plate Lombarde"
+  },
+  "valley": "Ubaye",
+  "valleyIt": "Ubaye",
+  "via": [
+   {
+    "name": "Fort de Plate Lombarde"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Saint-Paul-sur-Ubaye – Fouillouse",
+  "overlap": 8,
+  "shade": 16,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1162,
+  "t3m": 14,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "lakeEnd": true,
+  "communeRules": {
+   "Saint-Paul-sur-Ubaye": {
+    "verdict": "none-found",
+    "en": "No commune rule on dogs on paths or pastures was found on the town hall website.",
+    "it": "Sul sito del comune non risulta alcuna regola sui cani per sentieri o pascoli.",
+    "url": "https://www.mairie-saint-paul-ubaye.com/publications"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "GR5 near Col du Vallonnet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GR5_near_Col_du_Vallonnet.jpg",
+   "creator": "MartinD",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-09 13:15:53",
+   "distance": 388,
+   "credit": "The GR 5 path near the Col du Vallonnet, close to the walk",
+   "creditIt": "Il sentiero GR 5 vicino al Col du Vallonnet, poco lontano dal percorso",
+   "alt": "A narrow path across open slopes, with two small walkers far off and rocky peaks",
+   "altIt": "Un sentiero stretto su pendii aperti, con due piccoli escursionisti in lontananza e cime rocciose"
+  }
+ },
+ {
+  "id": "savoie-refuge-du-roc-de-la-peche-from-les-prioux",
+  "slug": "savoie-refuge-du-roc-de-la-peche-from-les-prioux",
+  "key": "g045",
+  "rel": "377905",
+  "ref": "GR 55",
+  "osmName": "GR 55 La Vanoise",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 2.75,
+  "km": 5.5,
+  "up1": 206,
+  "up": 206,
+  "e0": 1711,
+  "e1": 1919,
+  "emin": 1711,
+  "emax": 1919,
+  "timeMin": 116,
+  "lanePct": 20,
+  "trackPct": 57,
+  "loop": false,
+  "communes": [
+   "Pralognan-la-Vanoise"
+  ],
+  "start": {
+   "name": "Les Prioux",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge du Roc de la Pêche"
+  },
+  "valley": "Vanoise",
+  "valleyIt": "Vanoise",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Pralognan-la-Vanoise – Les Prioux",
+  "overlap": 7,
+  "shade": 4,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Les Prioux car park: open and reached by car only in summer, 1 May to 30 November (Pralognan-la-Vanoise)",
+    "url": "https://www.pralognan.com/en/prestataire/les-prioux-parking-lot-614864",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Pralognan-la-Vanoise": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Refuge du Roc de la Pêche 2016 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Refuge_du_Roc_de_la_P%C3%AAche_2016_(4).jpg",
+   "creator": "Ibex73",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-07-30 09:52:32",
+   "distance": 41,
+   "credit": "The Refuge du Roc de la Pêche, at the end of the walk",
+   "creditIt": "Il Refuge du Roc de la Pêche, alla fine del percorso",
+   "alt": "A stone mountain hut with red parasols on its terrace, below a rocky peak",
+   "altIt": "Un rifugio in pietra con ombrelloni rossi sulla terrazza, sotto una cima rocciosa"
+  }
+ },
+ {
+  "id": "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja",
+  "slug": "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja",
+  "key": "g049",
+  "rel": "2598922",
+  "ref": null,
+  "osmName": "Tour du Beaufortain",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 4.2,
+  "km": 8.4,
+  "up1": 691,
+  "up": 698,
+  "e0": 1764,
+  "e1": 2447,
+  "emin": 1756,
+  "emax": 2447,
+  "timeMin": 286,
+  "lanePct": 1,
+  "trackPct": 14,
+  "loop": false,
+  "communes": [
+   "Bourg-Saint-Maurice"
+  ],
+  "start": {
+   "name": "La Raja",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge du Col de la Croix du Bonhomme"
+  },
+  "valley": "Beaufortain",
+  "valleyIt": "Beaufortain",
+  "via": [
+   {
+    "name": "Col de la Croix du Bonhomme"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Bourg-Saint-Maurice – Vallée des Chapieux",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 27,
+  "t2m": 1766,
+  "t3m": 0,
+  "pathName": "Tour du Beaufortain",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Cormet de Roselend road: closed in winter, reopened in 2026 on 13 May (Département de la Savoie)",
+    "url": "https://www.savoie.fr/web/sw_175572/04-23-26-cp-deneigement-et-ouverture-des-grands-cols",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "caution": [
+   "The hut at the end is being renovated: check that it is open before you count on food or a bed there.",
+   "Il rifugio alla fine è in ristrutturazione: controlla che sia aperto prima di contare su un pasto o un letto."
+  ],
+  "communeRules": {
+   "Bourg-Saint-Maurice": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://www.bourgsaintmaurice.fr/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallée des Chapieux @ Refuge du Col de la Croix du Bonhomme.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_des_Chapieux_@_Refuge_du_Col_de_la_Croix_du_Bonhomme.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-24 11:55:00",
+   "distance": 33,
+   "credit": "The Chapieux valley from the refuge, at the end of the walk",
+   "creditIt": "La valle di Chapieux dal rifugio, alla fine del percorso",
+   "alt": "Green slopes with patches of snow, a deep valley and snowy peaks",
+   "altIt": "Pendii verdi con chiazze di neve, una valle profonda e cime innevate"
+  }
+ },
+ {
+  "id": "haute-savoie-refuge-du-fioux-from-maison-neuve",
+  "slug": "haute-savoie-refuge-du-fioux-from-maison-neuve",
+  "key": "g052",
+  "rel": "20623406",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Les Houches",
+  "to": "Tignes",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.7,
+  "km": 7.39,
+  "up1": 447,
+  "up": 603,
+  "e0": 1223,
+  "e1": 1514,
+  "emin": 1223,
+  "emax": 1670,
+  "timeMin": 248,
+  "lanePct": 0,
+  "trackPct": 100,
+  "loop": false,
+  "communes": [
+   "Les Houches",
+   "Saint-Gervais-les-Bains"
+  ],
+  "start": {
+   "name": "Maison Neuve",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge du Fioux"
+  },
+  "valley": "Chamonix valley",
+  "valleyIt": "Valle di Chamonix",
+  "via": [
+   {
+    "name": "Col de Voza"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Les Houches – Col de Voza",
+  "overlap": 0,
+  "shade": 42,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Les Houches": {
+    "verdict": "lead",
+    "en": "In Les Houches dogs must be on a lead on public ways and public land, and are banned from ski slopes.",
+    "it": "A Les Houches i cani vanno tenuti al guinzaglio sulle vie aperte al pubblico e sul suolo pubblico, e sono vietati sulle piste da sci.",
+    "url": "https://www.leshouches.fr/wp-content/uploads/2021/12/13-016-Divagation-des-chiens-et-chats.pdf"
+   },
+   "Saint-Gervais-les-Bains": {
+    "verdict": "lead",
+    "en": "Saint-Gervais says dogs must be kept on a lead on public ways, in hamlets, at tourist spots, on lifts and on marked trails.",
+    "it": "Saint-Gervais chiede di tenere i cani al guinzaglio sulle vie pubbliche, nelle frazioni, nei luoghi turistici, sugli impianti di risalita e sui sentieri segnalati.",
+    "url": "https://www.saintgervais.com/je-minspire/profiter-de-la-nature-toute-lannee/destination-dog-friendly/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Refuge du Fioux.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Refuge_du_Fioux.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-24 18:47:10",
+   "distance": 17,
+   "credit": "The Refuge du Fioux, at the end of the walk",
+   "creditIt": "Il Refuge du Fioux, alla fine del percorso",
+   "alt": "A mountain hut with a terrace and a few people at the tables",
+   "altIt": "Un rifugio con una terrazza e alcune persone ai tavoli"
+  }
+ },
+ {
+  "id": "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac",
+  "slug": "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac",
+  "key": "g053",
+  "rel": "7126097",
+  "ref": null,
+  "osmName": "Balcons de Serre-Ponçon",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 4.18,
+  "km": 8.37,
+  "up1": 571,
+  "up": 571,
+  "e0": 792,
+  "e1": 1366,
+  "emin": 792,
+  "emax": 1366,
+  "timeMin": 245,
+  "lanePct": 3,
+  "trackPct": 40,
+  "loop": false,
+  "communes": [
+   "Savines-le-Lac"
+  ],
+  "start": {
+   "name": "Savines-le-Lac",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de la Fontaine des Miracles"
+  },
+  "valley": "Serre-Ponçon",
+  "valleyIt": "Serre-Ponçon",
+  "via": [
+   {
+    "name": "Belvédère de Pierre-Arnoux"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Savines-le-Lac – Pierre-Arnoux",
+  "overlap": 0,
+  "shade": 81,
+  "shadeProvisional": false,
+  "mainm": 66,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Balcons de Serre-Ponçon",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Savines-le-Lac": {
+    "verdict": "none-found",
+    "en": "No commune rule on dogs on paths or pastures was found on the town hall website, which does not publish its orders.",
+    "it": "Sul sito del comune, che non pubblica le ordinanze, non risulta alcuna regola sui cani per sentieri o pascoli.",
+    "url": "https://www.savines-le-lac.fr/publications"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vue du lac de Serre-Ponçon en mai 2021 depuis les hauteurs de Savines-le-Lac.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_du_lac_de_Serre-Pon%C3%A7on_en_mai_2021_depuis_les_hauteurs_de_Savines-le-Lac.jpg",
+   "creator": "Benoît Prieur",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-05-28 15:41:11",
+   "distance": 211,
+   "credit": "The Lac de Serre-Ponçon from the slopes above Savines-le-Lac",
+   "creditIt": "Il Lac de Serre-Ponçon dai pendii sopra Savines-le-Lac",
+   "alt": "A wide blue lake between forested mountains",
+   "altIt": "Un ampio lago blu tra montagne boscose"
+  }
+ },
+ {
+  "id": "haute-savoie-chalet-de-la-froulaz-from-montmin",
+  "slug": "haute-savoie-chalet-de-la-froulaz-from-montmin",
+  "key": "g058",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 5.43,
+  "km": 10.85,
+  "up1": 401,
+  "up": 590,
+  "e0": 1254,
+  "e1": 1466,
+  "emin": 1254,
+  "emax": 1483,
+  "timeMin": 270,
+  "lanePct": 3,
+  "trackPct": 14,
+  "loop": false,
+  "communes": [
+   "Talloires-Montmin"
+  ],
+  "start": {
+   "name": "Montmin",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chalet de la Froulaz"
+  },
+  "valley": "Lake Annecy",
+  "valleyIt": "Lago di Annecy",
+  "via": [
+   {
+    "name": "Le Collet"
+   },
+   {
+    "name": "Col de l’Aulp"
+   },
+   {
+    "name": "Col des Nantets"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Montmin – La Tournette",
+  "overlap": 0,
+  "shade": 59,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1690,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Talloires-Montmin": {
+    "verdict": "lead",
+    "en": "In Talloires-Montmin dogs must be on a lead in all places open to the public and on busy or tourist commune land.",
+    "it": "A Talloires-Montmin i cani vanno tenuti al guinzaglio in tutti i luoghi aperti al pubblico e sui terreni comunali turistici o frequentati.",
+    "url": "https://www.talloires-montmin.fr/vie-municipale/actes-reglementaires/781-arretes-municipaux-tranquillite-publique"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "La Tournette @ Col des Nantets @ Talloires-Montmin (51726733308).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Tournette_@_Col_des_Nantets_@_Talloires-Montmin_(51726733308).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-11-24 14:53",
+   "distance": 2,
+   "credit": "La Tournette from the Col des Nantets, on the walk",
+   "creditIt": "La Tournette dal Col des Nantets, lungo il percorso",
+   "alt": "A high rocky mountain above dry autumn meadows and a farm building",
+   "altIt": "Un’alta montagna rocciosa sopra prati secchi d’autunno e un alpeggio"
+  }
+ },
+ {
+  "id": "isere-auberge-des-allieres-from-la-conversaria",
+  "slug": "isere-auberge-des-allieres-from-la-conversaria",
+  "key": "g060",
+  "rel": "2535356",
+  "ref": null,
+  "osmName": "Tour du Vercors à pied",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Isère",
+  "region": "frenchalps",
+  "km1": 5.28,
+  "km": 10.57,
+  "up1": 412,
+  "up": 568,
+  "e0": 1174,
+  "e1": 1429,
+  "emin": 1174,
+  "emax": 1557,
+  "timeMin": 261,
+  "lanePct": 0,
+  "trackPct": 11,
+  "loop": false,
+  "communes": [
+   "Villard-de-Lans",
+   "Lans-en-Vercors"
+  ],
+  "start": {
+   "name": "La Conversaria",
+   "parking": true
+  },
+  "dest": {
+   "name": "Auberge des Allières"
+  },
+  "valley": "Vercors",
+  "valleyIt": "Vercors",
+  "via": [
+   {
+    "name": "Font Froide"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Villard-de-Lans – Lans-en-Vercors",
+  "overlap": 0,
+  "shade": 66,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1186,
+  "t3m": 0,
+  "pathName": "Tour du Vercors",
+  "marks": [
+   "",
+   ""
+  ],
+  "communeRules": {
+   "Villard-de-Lans": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.villard-de-lans.fr/fr/mon-quotidien/securite/"
+   },
+   "Lans-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-lansenvercors.fr/fr/mon-quotidien/cadre-de-vie/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallée Villard de Lans 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_Villard_de_Lans_2.jpg",
+   "creator": "Manastirile",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-29 11:24:23",
+   "distance": 416,
+   "credit": "The Villard-de-Lans valley from the slopes near the walk",
+   "creditIt": "La valle di Villard-de-Lans dai pendii vicino al percorso",
+   "alt": "A wide green valley with villages and forest, and mountains behind",
+   "altIt": "Un’ampia valle verde con villaggi e boschi, e montagne sullo sfondo"
+  }
+ },
+ {
+  "id": "hautes-alpes-lac-egorgeou-from-refuge-agnel",
+  "slug": "hautes-alpes-lac-egorgeou-from-refuge-agnel",
+  "key": "g062",
+  "rel": "9711201",
+  "ref": "GR 58",
+  "osmName": "Tour du Queyras",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 5.41,
+  "km": 10.82,
+  "up1": 239,
+  "up": 651,
+  "e0": 2576,
+  "e1": 2399,
+  "emin": 2399,
+  "emax": 2808,
+  "timeMin": 289,
+  "lanePct": 0,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "Molines-en-Queyras",
+   "Abriès-Ristolas"
+  ],
+  "start": {
+   "name": "Refuge Agnel",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lac Égorgéou"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [
+   {
+    "name": "Col Vieux"
+   },
+   {
+    "name": "Lac Foréant"
+   }
+  ],
+  "water": [],
+  "area": "Molines-en-Queyras – Ristolas",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 8,
+  "t2m": 1828,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "lakeEnd": true,
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col Agnel road: closed in winter, 2 November 2026 to about mid-May 2027 (Envie de Queyras)",
+    "url": "https://www.envie-de-queyras.com/agenda/fermeture-hivernale-col-agnel-2026/",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "caution": [
+   "Low fences near the lakes protect the plants: stay on the path with your dog.",
+   "Basse recinzioni vicino ai laghi proteggono le piante: resta sul sentiero con il cane."
+  ],
+  "communeRules": {
+   "Molines-en-Queyras": {
+    "verdict": "lead",
+    "en": "Commune de Molines-en-Queyras, arrêté du maire n° 32/2023 of 22 June 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Molines-en-Queyras, arrêté du maire n° 32/2023 del 22 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Molines_arrete32_AnimauxDomestiques.pdf"
+   },
+   "Abriès-Ristolas": {
+    "verdict": "lead",
+    "en": "Commune d’Abriès-Ristolas, arrêté du maire n° 20230627-02 of 27 June 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Abriès-Ristolas, arrêté du maire n° 20230627-02 del 27 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Abries-Ristolas_20230627-02-ARRETE-REGL-CIRCULATION-ANIMAUX-DOMESTIQUES-tampon.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "20240723-sucre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20240723-sucre.jpg",
+   "creator": "Samuel Marcillet",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-07-23 18:19:50",
+   "distance": 37,
+   "credit": "The mountains near the Lac Foréant, on the walk",
+   "creditIt": "Le montagne vicino al Lac Foréant, lungo il percorso",
+   "alt": "A pointed grey peak above green slopes with a small stream",
+   "altIt": "Una cima grigia a punta sopra pendii verdi con un ruscello"
+  }
+ },
+ {
+  "id": "haute-provence-tete-de-la-sestriere-from-col-d-allos",
+  "slug": "haute-provence-tete-de-la-sestriere-from-col-d-allos",
+  "key": "g064",
+  "rel": "1738444",
+  "ref": "GR 56",
+  "osmName": "Tour de l’Ubaye",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Alpes-de-Haute-Provence",
+  "region": "frenchalps",
+  "km1": 5.46,
+  "km": 10.92,
+  "up1": 462,
+  "up": 598,
+  "e0": 2244,
+  "e1": 2569,
+  "emin": 2244,
+  "emax": 2569,
+  "timeMin": 273,
+  "lanePct": 0,
+  "trackPct": 31,
+  "loop": false,
+  "communes": [
+   "Allos",
+   "Uvernet-Fours"
+  ],
+  "start": {
+   "name": "Col d’Allos",
+   "parking": true
+  },
+  "dest": {
+   "name": "Tête de la Sestrière"
+  },
+  "valley": "Ubaye",
+  "valleyIt": "Ubaye",
+  "via": [
+   {
+    "name": "Col de la Sestrière"
+   }
+  ],
+  "water": [],
+  "area": "Col d’Allos – Uvernet-Fours",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 5,
+  "t2m": 2333,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col d’Allos road (RD 908): closed in winter, 13 November 2026 to about mid-June 2027 (Alti-Mag, list of closed passes)",
+    "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+    "accessedAt": "2026-12-29"
+   }
+  },
+  "communeRules": {
+   "Allos": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-allos.fr/"
+   },
+   "Uvernet-Fours": {
+    "verdict": "none-found",
+    "en": "No commune rule on dogs on hiking paths or pastures was found; animals are banned only on the bike park tracks, and the Mercantour park core bans dogs.",
+    "it": "Nessuna regola comunale sui cani per sentieri o pascoli; gli animali sono vietati solo sulle piste del bike park, e il cuore del parco del Mercantour vieta i cani.",
+    "url": "https://www.uvernet-fours.fr/vie-communale/affichage-legal"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "20260910 174544 HDR.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20260910_174544_HDR.jpg",
+   "creator": "Harald Hetzner",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-09-10 17:45:44",
+   "distance": 1,
+   "credit": "The mountains along the walk to the Tête de la Sestrière",
+   "creditIt": "Le montagne lungo il percorso verso la Tête de la Sestrière",
+   "alt": "A path along a grassy ridge to a rounded summit",
+   "altIt": "Un sentiero lungo un crinale erboso verso una cima arrotondata"
+  }
+ },
+ {
+  "id": "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret",
+  "slug": "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret",
+  "key": "g066",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 4.79,
+  "km": 9.59,
+  "up1": 0,
+  "up": 390,
+  "e0": 2057,
+  "e1": 1666,
+  "emin": 1666,
+  "emax": 2057,
+  "timeMin": 209,
+  "lanePct": 8,
+  "trackPct": 30,
+  "loop": false,
+  "communes": [
+   "Le Monêtier-les-Bains",
+   "Villar-d’Arêne"
+  ],
+  "start": {
+   "name": "Col du Lautaret",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Pas de l’Âne"
+  },
+  "valley": "Oisans",
+  "valleyIt": "Oisans",
+  "via": [
+   {
+    "name": "Le Pied du Col"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Col du Lautaret – Villar-d’Arêne",
+  "overlap": 0,
+  "shade": 3,
+  "shadeProvisional": false,
+  "mainm": 62,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Le Monêtier-les-Bains": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Villar-d’Arêne": {
+    "verdict": "lead",
+    "en": "Dogs must be on a lead near herds, farms, pastures and alpine meadows, and under close control everywhere in the commune.",
+    "it": "I cani vanno tenuti al guinzaglio vicino a greggi e mandrie, aziende agricole, pascoli e alpeggi, e sotto stretto controllo in tutto il comune.",
+    "url": "https://villardarene.fr/wp-content/uploads/2026/08/71-obligation-de-maitrise-des-chiens.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Hautes Alpes Col Lautaret 15072013 - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hautes_Alpes_Col_Lautaret_15072013_-_panoramio.jpg",
+   "creator": "rene boulay",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 15 July 2013",
+   "distance": 32,
+   "credit": "The mountains above the Col du Lautaret, at the start of the walk",
+   "creditIt": "Le montagne sopra il Col du Lautaret, alla partenza",
+   "alt": "A road through a green valley, with a glacier and grey peaks behind",
+   "altIt": "Una strada in una valle verde, con un ghiacciaio e cime grigie sullo sfondo"
+  }
+ },
+ {
+  "id": "savoie-la-culaz-from-maison-cantonniere",
+  "slug": "savoie-la-culaz-from-maison-cantonniere",
+  "key": "g070",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 5.95,
+  "km": 11.9,
+  "up1": 300,
+  "up": 415,
+  "e0": 1233,
+  "e1": 1417,
+  "emin": 1132,
+  "emax": 1422,
+  "timeMin": 245,
+  "lanePct": 0,
+  "trackPct": 31,
+  "loop": false,
+  "communes": [
+   "Montcel",
+   "Saint-François-de-Sales",
+   "Arith"
+  ],
+  "start": {
+   "name": "Maison Cantonnière",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Culaz"
+  },
+  "valley": "Bauges",
+  "valleyIt": "Bauges",
+  "via": [
+   {
+    "name": "Refuge La Plate"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Montcel – Revard plateau",
+  "overlap": 0,
+  "shade": 28,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 622,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Montcel": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://www.montcel-savoie.fr/"
+   },
+   "Saint-François-de-Sales": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://saint-francois-de-sales.fr/espace-tourisme/infos-utiles/"
+   },
+   "Arith": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://arith.fr/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Mer de nuages Albanais @ La Culaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mer_de_nuages_Albanais_@_La_Culaz.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-12-30 16:14:03",
+   "distance": 131,
+   "credit": "A sea of clouds over the Albanais from La Culaz, in December",
+   "creditIt": "Un mare di nuvole sull’Albanais da La Culaz, a dicembre",
+   "alt": "Patchy snow on a meadow, dark firs and a valley filled with cloud",
+   "altIt": "Neve a chiazze su un prato, abeti scuri e una valle piena di nuvole"
+  }
+ },
+ {
+  "id": "haute-savoie-croix-d-increne-from-freterolle",
+  "slug": "haute-savoie-croix-d-increne-from-freterolle",
+  "key": "g071",
+  "rel": "6524929",
+  "ref": null,
+  "osmName": "Tour des Dents Blanches",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.89,
+  "km": 7.77,
+  "up1": 387,
+  "up": 505,
+  "e0": 1535,
+  "e1": 1804,
+  "emin": 1535,
+  "emax": 1925,
+  "timeMin": 220,
+  "lanePct": 0,
+  "trackPct": 5,
+  "loop": false,
+  "communes": [
+   "Samoëns"
+  ],
+  "start": {
+   "name": "Fréterolle",
+   "parking": true
+  },
+  "dest": {
+   "name": "Croix d’Incrène"
+  },
+  "valley": "Haut-Giffre",
+  "valleyIt": "Alto Giffre",
+  "via": [
+   {
+    "name": "Col de Coux"
+   }
+  ],
+  "water": [],
+  "area": "Samoëns – Col de Coux",
+  "overlap": 1,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1370,
+  "t3m": 0,
+  "pathName": "Tour des Dents Blanches",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l’entièreté de la base de loisirs, sous condition d’être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l’entièreté de la base de loisirs, sous condition d’être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col de Coux 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_de_Coux_01.jpg",
+   "creator": "Krzysztof Golik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-07-10 07:10:10",
+   "distance": 2,
+   "credit": "The view from the Col de Coux, on the walk",
+   "creditIt": "La vista dal Col de Coux, lungo il percorso",
+   "alt": "A path across a grassy slope, with rocky peaks behind",
+   "altIt": "Un sentiero su un pendio erboso, con cime rocciose sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-refuge-de-la-golese-from-freterolle",
+  "slug": "haute-savoie-refuge-de-la-golese-from-freterolle",
+  "key": "g072",
+  "rel": "6524929",
+  "ref": null,
+  "osmName": "Tour des Dents Blanches",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 4.8,
+  "km": 9.59,
+  "up1": 310,
+  "up": 496,
+  "e0": 1535,
+  "e1": 1662,
+  "emin": 1422,
+  "emax": 1662,
+  "timeMin": 231,
+  "lanePct": 0,
+  "trackPct": 52,
+  "loop": false,
+  "communes": [
+   "Samoëns"
+  ],
+  "start": {
+   "name": "Fréterolle",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de la Golèse"
+  },
+  "valley": "Haut-Giffre",
+  "valleyIt": "Alto Giffre",
+  "via": [
+   {
+    "name": "Col de la Golèse"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Samoëns – Col de la Golèse",
+  "overlap": 0,
+  "shade": 41,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 310,
+  "t3m": 0,
+  "pathName": "Tour des Dents Blanches",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l’entièreté de la base de loisirs, sous condition d’être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l’entièreté de la base de loisirs, sous condition d’être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Valley of Dranse de la Manche 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valley_of_Dranse_de_la_Manche_03.jpg",
+   "creator": "Krzysztof Golik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-27 12:50:13",
+   "distance": 156,
+   "credit": "The valley of the Dranse de la Manche, near the walk",
+   "creditIt": "La valle della Dranse de la Manche, vicino al percorso",
+   "alt": "A green meadow above a deep valley covered in forest",
+   "altIt": "Un prato verde sopra una valle profonda coperta di boschi"
+  }
+ },
+ {
+  "id": "haute-savoie-le-prarion-from-bionnassay",
+  "slug": "haute-savoie-le-prarion-from-bionnassay",
+  "key": "g076",
+  "rel": "20253406",
+  "ref": null,
+  "osmName": null,
+  "op": "CCPMB",
+  "network": "rwn",
+  "from": "Bionnassay",
+  "to": "Les Houches",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 5.2,
+  "km": 10.4,
+  "up1": 683,
+  "up": 728,
+  "e0": 1321,
+  "e1": 1964,
+  "emin": 1315,
+  "emax": 1964,
+  "timeMin": 311,
+  "lanePct": 4,
+  "trackPct": 57,
+  "loop": false,
+  "communes": [
+   "Saint-Gervais-les-Bains"
+  ],
+  "start": {
+   "name": "Bionnassay",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Prarion"
+  },
+  "valley": "Val Montjoie",
+  "valleyIt": "Val Montjoie",
+  "via": [
+   {
+    "name": "Tête du Petit Prarion"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Bionnassay – Le Prarion",
+  "overlap": 0,
+  "shade": 56,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 574,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Saint-Gervais-les-Bains": {
+    "verdict": "lead",
+    "en": "Saint-Gervais says dogs must be kept on a lead on public ways, in hamlets, at tourist spots, on lifts and on marked trails.",
+    "it": "Saint-Gervais chiede di tenere i cani al guinzaglio sulle vie pubbliche, nelle frazioni, nei luoghi turistici, sugli impianti di risalita e sui sentieri segnalati.",
+    "url": "https://www.saintgervais.com/je-minspire/profiter-de-la-nature-toute-lannee/destination-dog-friendly/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Aiguille de Bionnassay - img 18617.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aiguille_de_Bionnassay_-_img_18617.jpg",
+   "creator": "Pmau",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-07-24 08:36:24",
+   "distance": 158,
+   "credit": "The Aiguille de Bionnassay in the clouds, seen from near the walk",
+   "creditIt": "L’Aiguille de Bionnassay tra le nuvole, vista da vicino al percorso",
+   "alt": "A snowy peak and its glacier, half hidden by clouds",
+   "altIt": "Una cima innevata con il suo ghiacciaio, seminascosta dalle nuvole"
+  }
+ },
+ {
+  "id": "hautes-alpes-refuge-de-furfande-from-le-queyron",
+  "slug": "hautes-alpes-refuge-de-furfande-from-le-queyron",
+  "key": "g079",
+  "rel": "19415109",
+  "ref": null,
+  "osmName": "Tour de la Dent de Ratier",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 4.58,
+  "km": 9.16,
+  "up1": 408,
+  "up": 494,
+  "e0": 1969,
+  "e1": 2292,
+  "emin": 1885,
+  "emax": 2292,
+  "timeMin": 228,
+  "lanePct": 0,
+  "trackPct": 7,
+  "loop": false,
+  "communes": [
+   "Arvieux"
+  ],
+  "start": {
+   "name": "Le Queyron",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de Furfande"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Arvieux – Furfande",
+  "overlap": 0,
+  "shade": 30,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 2111,
+  "t3m": 0,
+  "pathName": "Tour de la Dent de Ratier",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Arvieux": {
+    "verdict": "lead",
+    "en": "Commune d’Arvieux, arrêté n° 2023-24 of 14 June 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Arvieux, arrêté n° 2023-24 del 14 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Arvieux_2023-24-Reglementat°-circulat°-des-animaux-domestiques.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Début du GR vers les-chalets-de-Furfande-Queyras DSCB-186.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9but_du_GR_vers_les-chalets-de-Furfande-Queyras_DSCB-186.jpg",
+   "creator": "Pline",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-18 09:07:19",
+   "distance": 5,
+   "credit": "The start of the path to Furfande",
+   "creditIt": "L’inizio del sentiero per Furfande",
+   "alt": "Two walkers seen from behind on a path past a barn",
+   "altIt": "Due escursionisti di spalle su un sentiero accanto a un fienile"
+  }
+ },
+ {
+  "id": "savoie-refuge-des-barmettes-from-pralognan-la-vanoise",
+  "slug": "savoie-refuge-des-barmettes-from-pralognan-la-vanoise",
+  "key": "g080",
+  "rel": "377905",
+  "ref": "GR 55",
+  "osmName": "GR 55 La Vanoise",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 3.25,
+  "km": 6.49,
+  "up1": 591,
+  "up": 591,
+  "e0": 1419,
+  "e1": 2011,
+  "emin": 1419,
+  "emax": 2011,
+  "timeMin": 238,
+  "lanePct": 12,
+  "trackPct": 12,
+  "loop": false,
+  "communes": [
+   "Pralognan-la-Vanoise"
+  ],
+  "start": {
+   "name": "Pralognan-la-Vanoise",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge des Barmettes"
+  },
+  "valley": "Vanoise",
+  "valleyIt": "Vanoise",
+  "via": [
+   {
+    "name": "Fontanettes"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Pralognan-la-Vanoise – Barmettes",
+  "overlap": 0,
+  "shade": 46,
+  "shadeProvisional": false,
+  "mainm": 39,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Pralognan-la-Vanoise": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "2011-07-06. Refuge des Barmettes, vallon des Glières. Pralognan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2011-07-06._Refuge_des_Barmettes,_vallon_des_Gli%C3%A8res._Pralognan.jpg",
+   "creator": "Espirat",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-07-06 10:06:10",
+   "distance": 10,
+   "credit": "The Refuge des Barmettes and the Glière valley, at the end of the walk",
+   "creditIt": "Il Refuge des Barmettes e il vallone della Glière, alla fine del percorso",
+   "alt": "A wooden mountain hut with a balcony, below a sharp rocky peak",
+   "altIt": "Un rifugio in legno con balcone, sotto una cima rocciosa aguzza"
+  }
+ },
+ {
+  "id": "savoie-refuge-le-repoju-from-pralognan-la-vanoise",
+  "slug": "savoie-refuge-le-repoju-from-pralognan-la-vanoise",
+  "key": "g081",
+  "rel": "377905",
+  "ref": "GR 55",
+  "osmName": "GR 55 La Vanoise",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 4.84,
+  "km": 9.69,
+  "up1": 337,
+  "up": 378,
+  "e0": 1419,
+  "e1": 1719,
+  "emin": 1419,
+  "emax": 1719,
+  "timeMin": 206,
+  "lanePct": 8,
+  "trackPct": 88,
+  "loop": false,
+  "communes": [
+   "Pralognan-la-Vanoise"
+  ],
+  "start": {
+   "name": "Pralognan-la-Vanoise",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge Le Repoju"
+  },
+  "valley": "Vanoise",
+  "valleyIt": "Vanoise",
+  "via": [],
+  "water": [],
+  "area": "Pralognan-la-Vanoise – Les Prioux",
+  "overlap": 0,
+  "shade": 36,
+  "shadeProvisional": false,
+  "mainm": 61,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Pralognan-la-Vanoise": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Hameau de Cholière Grand Marchet Mont Bochor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hameau_de_Choli%C3%A8re_Grand_Marchet_Mont_Bochor.jpg",
+   "creator": "Ibex73",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-03 16:21:47",
+   "distance": 162,
+   "credit": "The hamlet of La Chollière below the Grand Marchet, near the walk",
+   "creditIt": "La borgata di La Chollière sotto il Grand Marchet, vicino al percorso",
+   "alt": "A mountain hamlet in green meadows below high cliffs",
+   "altIt": "Una borgata di montagna tra prati verdi sotto alte pareti"
+  }
+ },
+ {
+  "id": "savoie-gouille-de-rosuel-from-moulin",
+  "slug": "savoie-gouille-de-rosuel-from-moulin",
+  "key": "g084",
+  "rel": "20623406",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Les Houches",
+  "to": "Tignes",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 4.62,
+  "km": 9.24,
+  "up1": 271,
+  "up": 299,
+  "e0": 1297,
+  "e1": 1542,
+  "emin": 1285,
+  "emax": 1542,
+  "timeMin": 187,
+  "lanePct": 15,
+  "trackPct": 53,
+  "loop": false,
+  "communes": [
+   "Peisey-Nancroix"
+  ],
+  "start": {
+   "name": "Moulin",
+   "parking": true
+  },
+  "dest": {
+   "name": "Gouille de Rosuel"
+  },
+  "valley": "Vanoise",
+  "valleyIt": "Vanoise",
+  "via": [
+   {
+    "name": "Les Lanches"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Peisey-Nancroix – Rosuel",
+  "overlap": 0,
+  "shade": 49,
+  "shadeProvisional": false,
+  "mainm": 21,
+  "t2m": 566,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "lakeEnd": true,
+  "communeRules": {
+   "Peisey-Nancroix": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://www.peisey-nancroix.fr/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Lac de Rosuel et Crête des Lanchettes (août 2022).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Rosuel_et_Cr%C3%AAte_des_Lanchettes_(ao%C3%BBt_2022).JPG",
+   "creator": "Florian Pépellin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-08-13",
+   "distance": 144,
+   "credit": "The lake at Rosuel, at the end of the walk",
+   "creditIt": "Il laghetto di Rosuel, alla fine del percorso",
+   "alt": "A small lake with a few people on the far shore, below cliffs and forest",
+   "altIt": "Un laghetto con alcune persone sulla riva opposta, sotto pareti rocciose e boschi"
+  }
+ },
+ {
+  "id": "hautes-alpes-lac-de-la-claree-from-laval",
+  "slug": "hautes-alpes-lac-de-la-claree-from-laval",
+  "key": "g095",
+  "rel": "11376368",
+  "ref": null,
+  "osmName": "Tour du Mont Thabor",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 5.27,
+  "km": 10.54,
+  "up1": 399,
+  "up": 406,
+  "e0": 2040,
+  "e1": 2433,
+  "emin": 2033,
+  "emax": 2433,
+  "timeMin": 224,
+  "lanePct": 0,
+  "trackPct": 52,
+  "loop": false,
+  "communes": [
+   "Névache"
+  ],
+  "start": {
+   "name": "Laval",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lac de la Clarée"
+  },
+  "valley": "Clarée valley",
+  "valleyIt": "Valle della Clarée",
+  "via": [
+   {
+    "name": "Refuge des Drayères"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Névache – Laval",
+  "overlap": 29,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1274,
+  "t3m": 0,
+  "pathName": "Tour du Mont Thabor",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "lakeEnd": true,
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Laval road: the summer road is closed in winter (Parc national des Écrins)",
+    "url": "https://geotrek-admin.ecrins-parcnational.fr/api/fr/treks/997849/montee-au-refuge-de-laval.pdf?portal=7",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "caution": [
+   "In July and August cars cannot drive up to Laval between 8.30 am and 6 pm: come earlier or take the shuttle bus, where dogs need a lead and a muzzle.",
+   "A luglio e agosto le auto non possono salire a Laval dalle 8.30 alle 18: arriva prima o prendi la navetta, dove il cane deve avere guinzaglio e museruola."
+  ],
+  "communeRules": {
+   "Névache": {
+    "verdict": "lead",
+    "en": "Commune de Névache, arrêté du maire of 26 June 2026 (ref. A202624), art. 6: dogs on a lead throughout the commune, except police/rescue, herding and herd-protection dogs in the grazing season and hunting dogs in season (“Sur l’ensemble de la commune, tous les chiens, susceptibles de déranger la faune sauvage, doivent être tenus hors état de divagation, tout propriétaire de chien doit tenir son animal en laisse”).",
+    "it": "Comune di Névache, arrêté du maire del 26 giugno 2026 (rif. A202624), art. 6: cani al guinzaglio su tutto il territorio comunale, salvo cani di polizia/soccorso, cani da conduzione e protezione delle greggi durante l’alpeggio e cani da caccia in stagione (“Sur l’ensemble de la commune, tous les chiens, susceptibles de déranger la faune sauvage, doivent être tenus hors état de divagation, tout propriétaire de chien doit tenir son animal en laisse”).",
+    "url": "https://www.nevache.fr/wp-content/uploads/2026/07/ArreteMaire_Nevache_2026-06-26_PreservationEnvironnement.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Lac de la Clarée 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_la_Clar%C3%A9e_1.jpg",
+   "creator": "Nouill",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-07-20 11:09:00",
+   "distance": 110,
+   "credit": "The Lac de la Clarée, at the end of the walk",
+   "creditIt": "Il Lac de la Clarée, alla fine del percorso",
+   "alt": "A turquoise lake below grey cliffs and scree",
+   "altIt": "Un lago turchese sotto pareti grigie e ghiaioni"
+  }
+ },
+ {
+  "id": "isere-notre-dame-de-la-salette-from-le-serre",
+  "slug": "isere-notre-dame-de-la-salette-from-le-serre",
+  "key": "g096",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Isère",
+  "region": "frenchalps",
+  "km1": 4.15,
+  "km": 8.29,
+  "up1": 613,
+  "up": 619,
+  "e0": 1166,
+  "e1": 1776,
+  "emin": 1166,
+  "emax": 1776,
+  "timeMin": 260,
+  "lanePct": 13,
+  "trackPct": 5,
+  "loop": false,
+  "communes": [
+   "La Salette-Fallavaux"
+  ],
+  "start": {
+   "name": "Le Serre",
+   "parking": true
+  },
+  "dest": {
+   "name": "Notre-Dame de la Salette"
+  },
+  "valley": "Valbonnais",
+  "valleyIt": "Valbonnais",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "La Salette-Fallavaux",
+  "overlap": 0,
+  "shade": 24,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 24,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "La Salette-Fallavaux": {
+    "verdict": "lead",
+    "en": "The Isère tourist board’s page for the walks around the sanctuary says dogs must be on a lead.",
+    "it": "La pagina dell’ente turistico dell’Isère sulle passeggiate intorno al santuario dice che il cane va tenuto al guinzaglio.",
+    "url": "https://www.alpes-isere.com/sit/tour-du-vallon-de-la-salette-6058325/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Sanktuarium w La Salette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanktuarium_w_La_Salette.jpg",
+   "creator": "Fphotos",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-10-18",
+   "distance": 61,
+   "credit": "The sanctuary of Notre-Dame de la Salette, at the end of the walk",
+   "creditIt": "Il santuario di Notre-Dame de la Salette, alla fine del percorso",
+   "alt": "A large sanctuary with two towers on a green mountain ridge, with peaks behind",
+   "altIt": "Un grande santuario con due torri su un crinale verde, con cime sullo sfondo"
+  }
+ },
+ {
+  "id": "savoie-refuge-de-varzeron-from-croix-des-ayes",
+  "slug": "savoie-refuge-de-varzeron-from-croix-des-ayes",
+  "key": "g098",
+  "rel": "2598922",
+  "ref": null,
+  "osmName": "Tour du Beaufortain",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 7.21,
+  "km": 14.42,
+  "up1": 227,
+  "up": 469,
+  "e0": 1549,
+  "e1": 1528,
+  "emin": 1523,
+  "emax": 1723,
+  "timeMin": 291,
+  "lanePct": 0,
+  "trackPct": 91,
+  "loop": false,
+  "communes": [
+   "Crest-Voland",
+   "Cohennoz",
+   "Villard-sur-Doron"
+  ],
+  "start": {
+   "name": "Croix des Ayes",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de Varzeron"
+  },
+  "valley": "Beaufortain",
+  "valleyIt": "Beaufortain",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Crest-Voland – Les Saisies",
+  "overlap": 1,
+  "shade": 62,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 304,
+  "t3m": 0,
+  "pathName": "Tour du Beaufortain",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Tourbière des Saisies nature reserve: walkers on the marked paths outside winter only (reserve management plan)",
+    "url": "https://www.auvergne-rhone-alpes.developpement-durable.gouv.fr/IMG/pdf/fr8201776_tourbiere_et_lac_des_saisies_docob_2015_plan_de_gestion_rnr_tome1.pdf",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Crest-Voland": {
+    "verdict": "lead",
+    "en": "Commune de Crest-Voland, arrêté n° 2026-004 of 23 January 2026, art. 1–2: dogs on a lead on public ways and on the commune’s public and private land (“Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "it": "Comune di Crest-Voland, arrêté n° 2026-004 del 23 gennaio 2026, art. 1–2: cani al guinzaglio sulle vie pubbliche e sui terreni pubblici e privati del comune (“Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "url": "http://cdn2_3.reseaudescommunes.fr/cities/1460/documents/wfpp32p2xnv3wnp.pdf"
+   },
+   "Cohennoz": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-cohennoz.fr/"
+   },
+   "Villard-sur-Doron": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://villardsurdoron.com/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Les montagnes du beaufortain depuis le mont bisanne - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_montagnes_du_beaufortain_depuis_le_mont_bisanne_-_panoramio.jpg",
+   "creator": "chisloup",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "Taken on 17 August 2013",
+   "distance": 13,
+   "credit": "The Beaufortain mountains from the slopes of Mont Bisanne, on the walk",
+   "creditIt": "Le montagne del Beaufortain dai pendii del Mont Bisanne, lungo il percorso",
+   "alt": "A green meadow with a few huts, above a deep valley and dark mountains",
+   "altIt": "Un prato verde con alcune baite, sopra una valle profonda e montagne scure"
+  }
+ },
+ {
+  "id": "haute-savoie-pointe-des-delevrets-from-col-des-annes",
+  "slug": "haute-savoie-pointe-des-delevrets-from-col-des-annes",
+  "key": "g101",
+  "rel": "6517771",
+  "ref": null,
+  "osmName": "Massif de Tournette-Aravis",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 1.56,
+  "km": 3.13,
+  "up1": 219,
+  "up": 219,
+  "e0": 1723,
+  "e1": 1946,
+  "emin": 1723,
+  "emax": 1946,
+  "timeMin": 94,
+  "lanePct": 0,
+  "trackPct": 34,
+  "loop": false,
+  "communes": [
+   "Le Grand-Bornand"
+  ],
+  "start": {
+   "name": "Col des Annes",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pointe des Delevrets"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [
+   {
+    "name": "Tête des Annes"
+   }
+  ],
+  "water": [],
+  "area": "Le Grand-Bornand – Col des Annes",
+  "overlap": 0,
+  "shade": 35,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 722,
+  "t3m": 0,
+  "pathName": "Tour Tournette-Aravis",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col des Annes: in winter reached on skis only (Le Grand-Bornand tourist office)",
+    "url": "https://en.legrandbornand.com/what-to-do/natural-sites/the-col-des-annes-and-its-alpine-meadow-le-grand-bornand-en-5596089/",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Le Grand-Bornand": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col des Annes @ Le Grand-Bornand (51049272822).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_des_Annes_@_Le_Grand-Bornand_(51049272822).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-09-05 12:38",
+   "distance": 10,
+   "credit": "The view from the Col des Annes, at the start of the walk",
+   "creditIt": "La vista dal Col des Annes, alla partenza",
+   "alt": "Dry grass at a mountain pass, with rocky peaks behind",
+   "altIt": "Erba secca su un valico di montagna, con cime rocciose sullo sfondo"
+  }
+ },
+ {
+  "id": "hautes-alpes-sommet-de-chategre-from-col-de-moissiere",
+  "slug": "hautes-alpes-sommet-de-chategre-from-col-de-moissiere",
+  "key": "g108",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 1.6,
+  "km": 3.19,
+  "up1": 133,
+  "up": 133,
+  "e0": 1569,
+  "e1": 1699,
+  "emin": 1569,
+  "emax": 1703,
+  "timeMin": 71,
+  "lanePct": 0,
+  "trackPct": 63,
+  "loop": false,
+  "communes": [
+   "Ancelle"
+  ],
+  "start": {
+   "name": "Col de Moissière",
+   "parking": true
+  },
+  "dest": {
+   "name": "Sommet de Chatégré"
+  },
+  "valley": "Champsaur",
+  "valleyIt": "Champsaur",
+  "via": [],
+  "water": [],
+  "area": "Ancelle – Col de Moissière",
+  "overlap": 6,
+  "shade": 21,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col de Moissière: open from 15 April to 15 November (Provence-Alpes-Côte d’Azur tourism)",
+    "url": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/col-de-moissiere-ancelle-fr-3260698/",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Ancelle": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairieancelle.fr/mairie-dancelle-arretes-municipaux/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col de Moissière, Ancelle, Rallye Monte-Carlo 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_de_Moissi%C3%A8re,_Ancelle,_Rallye_Monte-Carlo_2019.jpg",
+   "creator": "Iain Cameron from Ellon, Scotland",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-01-26 09:58",
+   "distance": 20,
+   "credit": "The rock walls near the Col de Moissière, in January",
+   "creditIt": "Le pareti rocciose vicino al Col de Moissière, a gennaio",
+   "alt": "A huge dome of rock above brown slopes with a little snow",
+   "altIt": "Un’enorme cupola di roccia sopra pendii bruni con un po’ di neve"
+  }
+ },
+ {
+  "id": "isere-lac-punay-from-combe-oursiere",
+  "slug": "isere-lac-punay-from-combe-oursiere",
+  "key": "g114",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Isère",
+  "region": "frenchalps",
+  "km1": 1.6,
+  "km": 3.21,
+  "up1": 69,
+  "up": 122,
+  "e0": 1675,
+  "e1": 1692,
+  "emin": 1672,
+  "emax": 1724,
+  "timeMin": 68,
+  "lanePct": 7,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "La Morte",
+   "Livet-et-Gavet"
+  ],
+  "start": {
+   "name": "Combe Oursière",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lac Punay"
+  },
+  "valley": "Oisans",
+  "valleyIt": "Oisans",
+  "via": [
+   {
+    "name": "Lac Claret"
+   }
+  ],
+  "water": [],
+  "area": "La Morte – Lac Punay",
+  "overlap": 0,
+  "shade": 85,
+  "shadeProvisional": false,
+  "mainm": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "lakeEnd": true,
+  "communeRules": {
+   "La Morte": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://www.mairielamorte.fr/"
+   },
+   "Livet-et-Gavet": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://mairie-livetgavet.fr/vie-pratique"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Alpe du Grand Serre. Dép. de l'Isère, France - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alpe_du_Grand_Serre._D%C3%A9p._de_l%27Is%C3%A8re,_France_-_panoramio.jpg",
+   "creator": "Maarten Sepp",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 3 June 2015",
+   "distance": 198,
+   "credit": "The Alpe du Grand Serre from the slopes near the walk",
+   "creditIt": "L’Alpe du Grand Serre dai pendii vicino al percorso",
+   "alt": "A slope of low bushes and firs, with a rounded mountain across the valley",
+   "altIt": "Un pendio di cespugli bassi e abeti, con una montagna arrotondata oltre la valle"
+  }
+ },
+ {
+  "id": "haute-savoie-refuge-de-miage-from-le-champel",
+  "slug": "haute-savoie-refuge-de-miage-from-le-champel",
+  "key": "g126",
+  "rel": "20253407",
+  "ref": null,
+  "osmName": null,
+  "op": "CCPMB",
+  "network": "rwn",
+  "from": "Refuge de Miage",
+  "to": "Bionnassay",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.33,
+  "km": 6.67,
+  "up1": 383,
+  "up": 423,
+  "e0": 1218,
+  "e1": 1562,
+  "emin": 1218,
+  "emax": 1592,
+  "timeMin": 185,
+  "lanePct": 0,
+  "trackPct": 31,
+  "loop": false,
+  "communes": [
+   "Saint-Gervais-les-Bains"
+  ],
+  "start": {
+   "name": "Le Champel",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge de Miage"
+  },
+  "valley": "Val Montjoie",
+  "valleyIt": "Val Montjoie",
+  "via": [],
+  "water": [],
+  "area": "Val Montjoie – Miage",
+  "overlap": 0,
+  "shade": 53,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1574,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Saint-Gervais-les-Bains": {
+    "verdict": "lead",
+    "en": "Saint-Gervais says dogs must be kept on a lead on public ways, in hamlets, at tourist spots, on lifts and on marked trails.",
+    "it": "Saint-Gervais chiede di tenere i cani al guinzaglio sulle vie pubbliche, nelle frazioni, nei luoghi turistici, sugli impianti di risalita e sui sentieri segnalati.",
+    "url": "https://www.saintgervais.com/je-minspire/profiter-de-la-nature-toute-lannee/destination-dog-friendly/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Mont Truc @ Chalets de Miage (50731131311).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mont_Truc_@_Chalets_de_Miage_(50731131311).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-09-08 14:55",
+   "distance": 2,
+   "credit": "Mont Truc above the Miage huts, at the end of the walk",
+   "creditIt": "Il Mont Truc sopra le baite di Miage, alla fine del percorso",
+   "alt": "Wooden huts in a meadow below a forested mountain",
+   "altIt": "Baite in legno in un prato sotto una montagna boscosa"
+  }
+ },
+ {
+  "id": "haute-savoie-col-de-la-frasse-from-entrevernes",
+  "slug": "haute-savoie-col-de-la-frasse-from-entrevernes",
+  "key": "g134",
+  "rel": "2795160",
+  "ref": null,
+  "osmName": "Tour du Lac d’Annecy",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 2.44,
+  "km": 4.88,
+  "up1": 282,
+  "up": 297,
+  "e0": 1108,
+  "e1": 1379,
+  "emin": 1092,
+  "emax": 1379,
+  "timeMin": 132,
+  "lanePct": 38,
+  "trackPct": 26,
+  "loop": false,
+  "communes": [
+   "Entrevernes"
+  ],
+  "start": {
+   "name": "Entrevernes",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Frasse"
+  },
+  "valley": "Bauges",
+  "valleyIt": "Bauges",
+  "via": [],
+  "water": [],
+  "area": "Entrevernes – Col de la Frasse",
+  "overlap": 0,
+  "shade": 42,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 612,
+  "t3m": 0,
+  "pathName": "Tour du Lac d’Annecy",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Entrevernes": {
+    "verdict": "none-found",
+    "en": "",
+    "it": "",
+    "url": "https://mairieentrevernes.wixsite.com/entrevernes"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col de la Frasse.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_de_la_Frasse.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-17 16:05:06",
+   "distance": 249,
+   "credit": "Meadows at the Col de la Frasse, at the end of the walk",
+   "creditIt": "Prati al Col de la Frasse, alla fine del percorso",
+   "alt": "A wide meadow with scattered firs below a forested hill",
+   "altIt": "Un ampio prato con abeti sparsi sotto una collina boscosa"
+  }
+ },
+ {
+  "id": "haute-savoie-col-des-contrebandiers-from-les-penoz",
+  "slug": "haute-savoie-col-des-contrebandiers-from-les-penoz",
+  "key": "g137",
+  "rel": "2795160",
+  "ref": null,
+  "osmName": "Tour du Lac d’Annecy",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.78,
+  "km": 7.55,
+  "up1": 443,
+  "up": 528,
+  "e0": 696,
+  "e1": 1054,
+  "emin": 696,
+  "emax": 1087,
+  "timeMin": 225,
+  "lanePct": 12,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "Menthon-Saint-Bernard",
+   "Alex",
+   "Veyrier-du-Lac"
+  ],
+  "start": {
+   "name": "Les Pénoz",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Contrebandiers"
+  },
+  "valley": "Lake Annecy",
+  "valleyIt": "Lago di Annecy",
+  "via": [],
+  "water": [],
+  "area": "Menthon-Saint-Bernard – Col des Contrebandiers",
+  "overlap": 0,
+  "shade": 100,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1662,
+  "t3m": 0,
+  "pathName": "Tour du Lac d’Annecy",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Menthon-Saint-Bernard": {
+    "verdict": "area-not-entered",
+    "en": "Menthon-Saint-Bernard’s dog rule covers only the Roc de Chère reserve.",
+    "it": "Menthon-Saint-Bernard consiglia il guinzaglio tutto l’anno nella riserva del Roc de Chère, dove è obbligatorio dal 15 aprile al 30 giugno.",
+    "url": "https://www.menthon-saint-bernard.fr/Environnement-et-Developpement"
+   },
+   "Alex": {
+    "verdict": "none-found",
+    "en": "",
+    "it": "",
+    "url": "https://www.alex-village.com/mairie/arretes/"
+   },
+   "Veyrier-du-Lac": {
+    "verdict": "village-only",
+    "en": "The only dog rule found in Veyrier-du-Lac is a ban on the beach.",
+    "it": "L’unica regola sui cani trovata a Veyrier-du-Lac è il divieto in spiaggia.",
+    "url": "https://www.veyrier-du-lac.fr/plages/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Sentier @ Mont Baret (51341262504).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sentier_@_Mont_Baret_(51341262504).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-07-27 12:56",
+   "distance": 2,
+   "credit": "The path through the woods near Mont Baret, on the walk",
+   "creditIt": "Il sentiero nel bosco vicino al Mont Baret, lungo il percorso",
+   "alt": "A path covered with fallen leaves in a beech wood",
+   "altIt": "Un sentiero coperto di foglie secche in un bosco di faggi"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-de-l-eychauda-from-chambran",
+  "slug": "hautes-alpes-col-de-l-eychauda-from-chambran",
+  "key": "g139",
+  "rel": "2909096",
+  "ref": "GR 54",
+  "osmName": "Tour de l’Oisans et Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 5.99,
+  "km": 11.97,
+  "up1": 705,
+  "up": 705,
+  "e0": 1715,
+  "e1": 2423,
+  "emin": 1715,
+  "emax": 2423,
+  "timeMin": 318,
+  "lanePct": 0,
+  "trackPct": 22,
+  "loop": false,
+  "communes": [
+   "Vallouise-Pelvoux",
+   "Le Monêtier-les-Bains"
+  ],
+  "start": {
+   "name": "Chambran",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de l’Eychauda"
+  },
+  "valley": "Briançonnais",
+  "valleyIt": "Brianzonese",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Vallouise-Pelvoux – Chambran",
+  "overlap": 0,
+  "shade": 2,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 2318,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Chambran road: closed in winter (Parc national des Écrins)",
+    "url": "https://rando.ecrins-parcnational.fr/en/trek/903316-Eychauda-Lake",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Vallouise-Pelvoux": {
+    "verdict": "lead",
+    "en": "Commune de Vallouise-Pelvoux, arrêté municipal n° 2025-047 of 13 May 2025, art. 1: dogs on a lead on the pastoral areas of the Vallon de l’Eychauda, the Vallon de Jas Lacroix, the Alpage de Puy-Aillaud, Coul d’Amont, Coul d’Aval and Ailefroide (“les animaux domestiques, hors chiens de garde des troupeaux, doivent être tenus en laisse sur les espaces naturels pastoraux ci-après”).",
+    "it": "Comune di Vallouise-Pelvoux, ordinanza municipale n. 2025-047 del 13 maggio 2025, art. 1: cani al guinzaglio nelle aree pastorali del Vallon de l’Eychauda, del Vallon de Jas Lacroix, dell’Alpage de Puy-Aillaud, di Coul d’Amont, Coul d’Aval e Ailefroide (“les animaux domestiques, hors chiens de garde des troupeaux, doivent être tenus en laisse sur les espaces naturels pastoraux ci-après”).",
+    "url": "https://www.vallouise-pelvoux.fr/sites/default/files/arretes/2025-12/2025-047-protection-alpages-chiens-laisse.pdf"
+   },
+   "Le Monêtier-les-Bains": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallon de Chambran (44281057282).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vallon_de_Chambran_(44281057282).jpg",
+   "creator": "Bruno Jargot from Lyon, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-06-29 11:27",
+   "distance": 269,
+   "credit": "A stream in the Chambran valley, near the walk",
+   "creditIt": "Un torrente nel vallone di Chambran, vicino al percorso",
+   "alt": "A stream runs down a green slope between rocks",
+   "altIt": "Un torrente scende da un pendio verde tra le rocce"
+  }
+ },
+ {
+  "id": "haute-savoie-col-des-boeufs-from-prebuza",
+  "slug": "haute-savoie-col-des-boeufs-from-prebuza",
+  "key": "g146",
+  "rel": "20617651",
+  "ref": null,
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 4.24,
+  "km": 8.48,
+  "up1": 533,
+  "up": 626,
+  "e0": 993,
+  "e1": 1432,
+  "emin": 993,
+  "emax": 1519,
+  "timeMin": 264,
+  "lanePct": 0,
+  "trackPct": 45,
+  "loop": false,
+  "communes": [
+   "Chevenoz",
+   "Bernex",
+   "Vacheresse"
+  ],
+  "start": {
+   "name": "Prébuza",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Bœufs"
+  },
+  "valley": "Chablais",
+  "valleyIt": "Chiablese",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Chevenoz – Col des Bœufs",
+  "overlap": 0,
+  "shade": 36,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 906,
+  "t3m": 0,
+  "pathName": "Balcon du Léman",
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Chevenoz": {
+    "verdict": "none-found",
+    "en": "",
+    "it": "",
+    "url": "http://chevenoz.fr/"
+   },
+   "Bernex": {
+    "verdict": "none-found",
+    "en": "",
+    "it": "",
+    "url": "https://www.mairie-bernex.net/vie-municipale/"
+   },
+   "Vacheresse": {
+    "verdict": "area-not-entered",
+    "en": "Vacheresse’s dog rule covers only the surroundings of the Lac de Darbon.",
+    "it": "Vacheresse richiede il guinzaglio entro 200 m dal Lac de Darbon.",
+    "url": "https://vacheresse.fr/files/235/BULLETIN_MUNICIPAL_2025%20(2).pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "La montagne des Mémises depuis le mont Baron (juillet 2020).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_montagne_des_M%C3%A9mises_depuis_le_mont_Baron_(juillet_2020).jpg",
+   "creator": "JRagusa",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2020-07-05 18:13:18",
+   "distance": 126,
+   "credit": "The Mémises ridge and Lake Geneva from Mont Baron, near the walk",
+   "creditIt": "La montagna di Mémises e il Lago di Ginevra dal Mont Baron, vicino al percorso",
+   "alt": "A forested mountain with a white cliff, a village below and a lake behind",
+   "altIt": "Una montagna boscosa con una parete bianca, un villaggio in basso e un lago sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-col-de-la-forclaz-from-sollier",
+  "slug": "haute-savoie-col-de-la-forclaz-from-sollier",
+  "key": "g148",
+  "rel": "2795160",
+  "ref": null,
+  "osmName": "Tour du Lac d’Annecy",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 5.57,
+  "km": 11.15,
+  "up1": 683,
+  "up": 683,
+  "e0": 460,
+  "e1": 1147,
+  "emin": 455,
+  "emax": 1147,
+  "timeMin": 303,
+  "lanePct": 15,
+  "trackPct": 10,
+  "loop": false,
+  "communes": [
+   "Doussard",
+   "Talloires-Montmin"
+  ],
+  "start": {
+   "name": "Sollier",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Forclaz"
+  },
+  "valley": "Lake Annecy",
+  "valleyIt": "Lago di Annecy",
+  "via": [
+   {
+    "name": "Verthier"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Doussard – Montmin",
+  "overlap": 0,
+  "shade": 83,
+  "shadeProvisional": false,
+  "mainm": 6,
+  "t2m": 2086,
+  "t3m": 0,
+  "pathName": "Tour du Lac d’Annecy",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "caution": [
+   "The Col de la Forclaz is a busy take-off for paragliders: keep your dog away from the slope where they start.",
+   "Il Col de la Forclaz è un decollo molto frequentato dai parapendii: tieni il cane lontano dal pendio da cui partono."
+  ],
+  "communeRules": {
+   "Doussard": {
+    "verdict": "lead",
+    "en": "In Doussard dogs must be on a lead on public ways and in all places open to the public.",
+    "it": "A Doussard i cani vanno tenuti al guinzaglio sulle vie pubbliche e in tutti i luoghi aperti al pubblico.",
+    "url": "https://www.doussard.fr/wp-content/uploads/2026/09/2026-226-obligation-de-tenir-les-chiens-en-laisse-sur-le-territoire-de-la-commune-de-DOUSSARD.pdf"
+   },
+   "Talloires-Montmin": {
+    "verdict": "lead",
+    "en": "In Talloires-Montmin dogs must be on a lead in all places open to the public and on busy or tourist commune land.",
+    "it": "A Talloires-Montmin i cani vanno tenuti al guinzaglio in tutti i luoghi aperti al pubblico e sui terreni comunali turistici o frequentati.",
+    "url": "https://www.talloires-montmin.fr/vie-municipale/actes-reglementaires/781-arretes-municipaux-tranquillite-publique"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Lac d’Annecy vu depuis le col de Forclaz (Haute-Savoie).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_d%E2%80%99Annecy_vu_depuis_le_col_de_Forclaz_(Haute-Savoie).jpg",
+   "creator": "Céréales Killer",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-06",
+   "distance": 11,
+   "credit": "Lake Annecy from the Col de la Forclaz, at the end of the walk",
+   "creditIt": "Il Lago di Annecy dal Col de la Forclaz, alla fine del percorso",
+   "alt": "A long blue lake far below, with a wooden platform in front",
+   "altIt": "Un lungo lago blu molto più in basso, con una pedana di legno in primo piano"
+  }
+ },
+ {
+  "id": "savoie-pont-du-diable-from-le-mollard",
+  "slug": "savoie-pont-du-diable-from-le-mollard",
+  "key": "g150",
+  "rel": "20010317",
+  "ref": null,
+  "osmName": null,
+  "op": null,
+  "network": "rwn",
+  "from": "Refuges de Plan d’Amont",
+  "to": "Bramans",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 4.69,
+  "km": 9.38,
+  "up1": 126,
+  "up": 320,
+  "e0": 1259,
+  "e1": 1191,
+  "emin": 1190,
+  "emax": 1333,
+  "timeMin": 192,
+  "lanePct": 12,
+  "trackPct": 71,
+  "loop": false,
+  "communes": [
+   "Val-Cenis",
+   "Aussois",
+   "Avrieux"
+  ],
+  "start": {
+   "name": "Le Mollard",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pont du Diable"
+  },
+  "valley": "Haute-Maurienne",
+  "valleyIt": "Alta Moriana",
+  "via": [
+   {
+    "name": "Redoute Marie-Thérèse"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Val-Cenis – Avrieux",
+  "overlap": 0,
+  "shade": 73,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "caution": [
+   "The gorge near the end has sheer drops: keep your dog on a lead at the viewpoint.",
+   "La gola vicino alla fine ha pareti a picco: tieni il cane al guinzaglio al punto panoramico."
+  ],
+  "communeRules": {
+   "Val-Cenis": {
+    "verdict": "area-not-entered",
+    "en": "Val-Cenis’s dog rule covers only the cross-country ski pistes in winter.",
+    "it": "Comune di Val-Cenis, ordinanza n. 247-2022 del 4 dicembre 2022 sulla sicurezza delle piste di sci di fondo, art. 4: chi è accompagnato da un animale non può accedere alle piste battute di fondo (“l’accès des pistes est interdit aux personnes non équipées de ski de fond, ou accompagnées d’un animal”).",
+    "url": "https://www.commune-valcenis.fr/wp-content/uploads/2025/05/247-2022-Arrete-relatif-securite-sur-pistes-ski-Fond-station-VC.pdf"
+   },
+   "Aussois": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://www.mairie-aussois.com/vivre-ensemble/"
+   },
+   "Avrieux": {
+    "verdict": "area-not-entered",
+    "en": "Avrieux’s dog rule covers only the Saint-Benoît waterfall.",
+    "it": "Il comune chiede di tenere i cani al guinzaglio nel sito naturale della cascata Saint Benoît.",
+    "url": "https://avrieux.com/site-naturel-cascade-saint-benoit/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Gorges de l'Arc au matin en Maurienne (juin 2022).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorges_de_l%27Arc_au_matin_en_Maurienne_(juin_2022).JPG",
+   "creator": "Florian Pépellin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-06-25",
+   "distance": 56,
+   "credit": "The gorge of the Arc, near the end of the walk",
+   "creditIt": "La gola dell’Arc, vicino alla fine del percorso",
+   "alt": "A deep gorge between grey cliffs and pine forest",
+   "altIt": "Una gola profonda tra pareti grigie e pinete"
+  }
+ },
+ {
+  "id": "haute-savoie-col-de-la-fenetre-from-col-du-joly",
+  "slug": "haute-savoie-col-de-la-fenetre-from-col-du-joly",
+  "key": "g151",
+  "rel": "2598922",
+  "ref": null,
+  "osmName": "Tour du Beaufortain",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.39,
+  "km": 6.78,
+  "up1": 303,
+  "up": 343,
+  "e0": 1988,
+  "e1": 2251,
+  "emin": 1988,
+  "emax": 2251,
+  "timeMin": 164,
+  "lanePct": 0,
+  "trackPct": 36,
+  "loop": false,
+  "communes": [
+   "Les Contamines-Montjoie",
+   "Hauteluce"
+  ],
+  "start": {
+   "name": "Col du Joly",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Fenêtre"
+  },
+  "valley": "Beaufortain",
+  "valleyIt": "Beaufortain",
+  "via": [],
+  "water": [],
+  "area": "Hauteluce – Col du Joly",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 833,
+  "t3m": 0,
+  "pathName": "Tour du Beaufortain",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Les Contamines-Montjoie": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Hauteluce": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-hauteluce.fr/arretes-municipaux/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Le massif du mont blanc depuis le col du joly - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_massif_du_mont_blanc_depuis_le_col_du_joly_-_panoramio.jpg",
+   "creator": "chisloup",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "Taken on 13 August 2011",
+   "distance": 8,
+   "credit": "The Mont Blanc massif from the Col du Joly, on the walk",
+   "creditIt": "Il massiccio del Monte Bianco dal Col du Joly, lungo il percorso",
+   "alt": "Dry grass and gravel tracks, with snowy mountains in the clouds behind",
+   "altIt": "Erba secca e strade sterrate, con montagne innevate tra le nuvole sullo sfondo"
+  }
+ },
+ {
+  "id": "isere-cascade-de-la-fauge-from-les-glovettes",
+  "slug": "isere-cascade-de-la-fauge-from-les-glovettes",
+  "key": "g159",
+  "rel": "16348575",
+  "ref": "GR 91",
+  "osmName": "Traversée du Vercors Nord-Sud - Classique",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Isère",
+  "region": "frenchalps",
+  "km1": 2.2,
+  "km": 4.39,
+  "up1": 106,
+  "up": 248,
+  "e0": 1236,
+  "e1": 1200,
+  "emin": 1200,
+  "emax": 1322,
+  "timeMin": 112,
+  "lanePct": 1,
+  "trackPct": 48,
+  "loop": false,
+  "communes": [
+   "Villard-de-Lans"
+  ],
+  "start": {
+   "name": "Les Glovettes",
+   "parking": true
+  },
+  "dest": {
+   "name": "Fauge waterfall",
+   "it": "Cascata della Fauge"
+  },
+  "valley": "Vercors",
+  "valleyIt": "Vercors",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Villard-de-Lans – La Fauge",
+  "overlap": 0,
+  "shade": 73,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 562,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Villard-de-Lans": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.villard-de-lans.fr/fr/mon-quotidien/securite/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Villard-de-Lans (38) - Les Clots.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Villard-de-Lans_(38)_-_Les_Clots.jpg",
+   "creator": "Parisdreux",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-31",
+   "distance": 150,
+   "credit": "Meadows at Les Clots, near the walk",
+   "creditIt": "Prati a Les Clots, vicino al percorso",
+   "alt": "Hay meadows with pink flowers, a farm and white limestone peaks behind",
+   "altIt": "Prati da fieno con fiori rosa, una cascina e cime di calcare bianco sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-col-de-la-forclaz-from-les-crets",
+  "slug": "haute-savoie-col-de-la-forclaz-from-les-crets",
+  "key": "g161",
+  "rel": "20253406",
+  "ref": null,
+  "osmName": null,
+  "op": "CCPMB",
+  "network": "rwn",
+  "from": "Bionnassay",
+  "to": "Les Houches",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 4.0,
+  "km": 7.99,
+  "up1": 481,
+  "up": 516,
+  "e0": 1096,
+  "e1": 1543,
+  "emin": 1096,
+  "emax": 1543,
+  "timeMin": 225,
+  "lanePct": 22,
+  "trackPct": 41,
+  "loop": false,
+  "communes": [
+   "Les Houches",
+   "Passy"
+  ],
+  "start": {
+   "name": "Les Crêts",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Forclaz"
+  },
+  "valley": "Chamonix valley",
+  "valleyIt": "Valle di Chamonix",
+  "via": [
+   {
+    "name": "La Côte des Chavants"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Les Houches – Col de la Forclaz",
+  "overlap": 0,
+  "shade": 64,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 518,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Les Houches": {
+    "verdict": "lead",
+    "en": "In Les Houches dogs must be on a lead on public ways and public land, and are banned from ski slopes.",
+    "it": "A Les Houches i cani vanno tenuti al guinzaglio sulle vie aperte al pubblico e sul suolo pubblico, e sono vietati sulle piste da sci.",
+    "url": "https://www.leshouches.fr/wp-content/uploads/2021/12/13-016-Divagation-des-chiens-et-chats.pdf"
+   },
+   "Passy": {
+    "verdict": "lead",
+    "en": "In Passy dogs must be on a lead on public ways and on all land belonging to the commune.",
+    "it": "A Passy i cani vanno tenuti al guinzaglio sulle vie pubbliche e su tutti i terreni del comune.",
+    "url": "https://www.ville-passy-mont-blanc.fr/wp-content/uploads/2024/10/Arrete-municipal-276-2016.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Les Houches Aiguille du Midi seen from Route de la Côte des Chavants 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_Houches_Aiguille_du_Midi_seen_from_Route_de_la_C%C3%B4te_des_Chavants_2.jpg",
+   "creator": "Ymblanter",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "29 January 2018, 14:01:43 +00:00",
+   "distance": 17,
+   "credit": "The Aiguille du Midi in January, from the Côte des Chavants road on the walk",
+   "creditIt": "L’Aiguille du Midi a gennaio, dalla strada della Côte des Chavants lungo il percorso",
+   "alt": "Snowy peaks under a deep blue sky, above a dark forest",
+   "altIt": "Cime innevate sotto un cielo blu intenso, sopra un bosco scuro"
+  }
+ },
+ {
+  "id": "hautes-alpes-belvedere-du-colombier-from-boscodon",
+  "slug": "hautes-alpes-belvedere-du-colombier-from-boscodon",
+  "key": "g165",
+  "rel": "7126097",
+  "ref": null,
+  "osmName": "Balcons de Serre-Ponçon",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 2.46,
+  "km": 4.91,
+  "up1": 252,
+  "up": 262,
+  "e0": 1176,
+  "e1": 1419,
+  "emin": 1165,
+  "emax": 1419,
+  "timeMin": 123,
+  "lanePct": 6,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "Crots"
+  ],
+  "start": {
+   "name": "Boscodon",
+   "parking": true
+  },
+  "dest": {
+   "name": "Belvédère du Colombier"
+  },
+  "valley": "Serre-Ponçon",
+  "valleyIt": "Serre-Ponçon",
+  "via": [],
+  "water": [],
+  "area": "Crots – Boscodon",
+  "overlap": 0,
+  "shade": 97,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Balcons de Serre-Ponçon",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Crots": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Paysage depuis le Belvédère du Colombier 1423 m (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paysage_depuis_le_Belv%C3%A9d%C3%A8re_du_Colombier_1423_m_(2).jpg",
+   "creator": "Benoît Prieur",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-05-23 15:41:42",
+   "distance": 46,
+   "credit": "The view from the Belvédère du Colombier, at the end of the walk",
+   "creditIt": "La vista dal Belvédère du Colombier, alla fine del percorso",
+   "alt": "Spring forest in front of a dark mountain with a little snow, and a lake in the valley",
+   "altIt": "Bosco in primavera davanti a una montagna scura con un po’ di neve, e un lago nella valle"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-des-estronques-from-pont-du-moulin",
+  "slug": "hautes-alpes-col-des-estronques-from-pont-du-moulin",
+  "key": "g166",
+  "rel": "9711201",
+  "ref": "GR 58",
+  "osmName": "Tour du Queyras",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 4.06,
+  "km": 8.12,
+  "up1": 794,
+  "up": 794,
+  "e0": 1849,
+  "e1": 2648,
+  "emin": 1849,
+  "emax": 2648,
+  "timeMin": 315,
+  "lanePct": 0,
+  "trackPct": 15,
+  "loop": false,
+  "communes": [
+   "Saint-Véran"
+  ],
+  "start": {
+   "name": "Pont du Moulin",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Estronques"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Saint-Véran – Col des Estronques",
+  "overlap": 1,
+  "shade": 23,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1644,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Saint-Véran": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Véran, arrêté municipal n° 18-2023 of 12 July 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Saint-Véran, arrêté municipal n° 18-2023 del 12 luglio 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/18-2023-ANIMAUX-DOMESTIQUES-tampon.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Saint-Véran de la tête de Jacquette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint-V%C3%A9ran_de_la_t%C3%AAte_de_Jacquette.jpg",
+   "creator": "Marc Mongenet",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-08 14:53:32",
+   "distance": 364,
+   "credit": "Saint-Véran and its valley from the Tête de Jacquette, close to the pass",
+   "creditIt": "Saint-Véran e la sua valle dalla Tête de Jacquette, vicino al colle",
+   "alt": "A high ridge of scree and grass, with a village far below",
+   "altIt": "Un’alta cresta di ghiaioni ed erba, con un villaggio molto più in basso"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-de-lauteret-from-la-cluse",
+  "slug": "hautes-alpes-col-de-lauteret-from-la-cluse",
+  "key": "g168",
+  "rel": "13916397",
+  "ref": "GR 94",
+  "osmName": "De Vaunières au Col des Praux",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Vaunières",
+  "to": "Le Col des Praux",
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 4.69,
+  "km": 9.38,
+  "up1": 530,
+  "up": 554,
+  "e0": 1242,
+  "e1": 1751,
+  "emin": 1225,
+  "emax": 1751,
+  "timeMin": 249,
+  "lanePct": 6,
+  "trackPct": 22,
+  "loop": false,
+  "communes": [
+   "Dévoluy",
+   "Aspres-sur-Buëch"
+  ],
+  "start": {
+   "name": "La Cluse",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Lauteret"
+  },
+  "valley": "Dévoluy",
+  "valleyIt": "Dévoluy",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Dévoluy – La Cluse",
+  "overlap": 0,
+  "shade": 25,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Dévoluy": {
+    "verdict": "none-found",
+    "en": "No commune order on dogs on paths was found; separately, the prefect’s habitat-protection order on the Bure plateau bans dogs off the lead there.",
+    "it": "Non risulta un’ordinanza comunale sui cani sui sentieri; a parte, il decreto prefettizio di protezione del biotopo sull’altopiano di Bure vieta i cani senza guinzaglio in quella zona.",
+    "url": "https://www.mairiedevoluy.com/vie-municipale/publications-des-actes-officiels/"
+   },
+   "Aspres-sur-Buëch": {
+    "verdict": "village-only",
+    "en": "Dogs must be on a lead on the public road; the order says nothing about mountain paths or pastures.",
+    "it": "I cani vanno tenuti al guinzaglio sulla via pubblica; l’ordinanza non parla di sentieri di montagna né di pascoli.",
+    "url": "https://mairie-aspres-sur-buech.fr/wp-content/uploads/sites/76/2023/04/arrete-divagation-chiens.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Massif du Dévoluy depuis le col de Lauteret (Dévoluy, Hautes-Alpes, France) DSC01899.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massif_du_D%C3%A9voluy_depuis_le_col_de_Lauteret_(D%C3%A9voluy,_Hautes-Alpes,_France)_DSC01899.jpg",
+   "creator": "Pline",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-10-18 13:31:04",
+   "distance": 31,
+   "credit": "The Dévoluy mountains from the Col de Lauteret, at the end of the walk",
+   "creditIt": "Le montagne del Dévoluy dal Col de Lauteret, alla fine del percorso",
+   "alt": "Dry autumn slopes with a few larches, below pale bare mountains",
+   "altIt": "Pendii secchi d’autunno con qualche larice, sotto montagne chiare e spoglie"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-des-portes-from-la-grave",
+  "slug": "hautes-alpes-col-des-portes-from-la-grave",
+  "key": "g170",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 2.1,
+  "km": 4.21,
+  "up1": 350,
+  "up": 350,
+  "e0": 1483,
+  "e1": 1834,
+  "emin": 1483,
+  "emax": 1834,
+  "timeMin": 143,
+  "lanePct": 19,
+  "trackPct": 65,
+  "loop": false,
+  "communes": [
+   "La Grave"
+  ],
+  "start": {
+   "name": "La Grave",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Portes"
+  },
+  "valley": "Oisans",
+  "valleyIt": "Oisans",
+  "via": [
+   {
+    "name": "Les Terrasses"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "La Grave – Les Terrasses",
+  "overlap": 0,
+  "shade": 8,
+  "shadeProvisional": false,
+  "mainm": 68,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "La Grave": {
+    "verdict": "area-not-entered",
+    "en": "La Grave’s dog rule covers only the Emparis plateau and the Goléon valley.",
+    "it": "I cani vanno tenuti al guinzaglio sull’altopiano di Emparis e nel vallone del Goléon, sentieri e alpeggi compresi, tutto l’anno.",
+    "url": "https://lagrave-lameije.fr/reglementation-sur-le-plateau-demparis/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "La Grave view on La Meije.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Grave_view_on_La_Meije.jpg",
+   "creator": "MartinD",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-23 16:04:00",
+   "distance": 120,
+   "credit": "La Meije and its glaciers from La Grave, near the start of the walk",
+   "creditIt": "La Meije e i suoi ghiacciai da La Grave, vicino alla partenza",
+   "alt": "Glaciers and rocky peaks above a village terrace with flowers",
+   "altIt": "Ghiacciai e cime rocciose sopra una terrazza di paese con fiori"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-des-ayes-from-pra-premier",
+  "slug": "hautes-alpes-col-des-ayes-from-pra-premier",
+  "key": "g172",
+  "rel": "20623404",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Briançon",
+  "to": "Saint-Étienne-de-Tinée",
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 2.45,
+  "km": 4.9,
+  "up1": 444,
+  "up": 457,
+  "e0": 2046,
+  "e1": 2476,
+  "emin": 2046,
+  "emax": 2476,
+  "timeMin": 183,
+  "lanePct": 0,
+  "trackPct": 26,
+  "loop": false,
+  "communes": [
+   "Arvieux",
+   "Villar-Saint-Pancrace"
+  ],
+  "start": {
+   "name": "Pra Premier",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Ayes"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Arvieux – Col des Ayes",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 912,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Arvieux": {
+    "verdict": "lead",
+    "en": "Commune d’Arvieux, arrêté n° 2023-24 of 14 June 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Arvieux, arrêté n° 2023-24 del 14 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Arvieux_2023-24-Reglementat°-circulat°-des-animaux-domestiques.pdf"
+   },
+   "Villar-Saint-Pancrace": {
+    "verdict": "lead",
+    "en": "Dogs must be kept on a lead everywhere in the commune, all year.",
+    "it": "I cani vanno tenuti al guinzaglio in tutto il territorio comunale, tutto l’anno.",
+    "url": "https://app35.mvue.fr/public/0/law/n1P2qfPa3C?type=iframe"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Pra premier - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pra_premier_-_panoramio.jpg",
+   "creator": "Philippe Truillet",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 12 August 2012",
+   "distance": 7,
+   "credit": "The meadow of Pra Premier, at the start of the walk",
+   "creditIt": "Il prato di Pra Premier, alla partenza",
+   "alt": "A flat meadow with a few huts between scree slopes and forest",
+   "altIt": "Un prato pianeggiante con alcune baite tra ghiaioni e bosco"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-de-la-lauze-from-montgenevre",
+  "slug": "hautes-alpes-col-de-la-lauze-from-montgenevre",
+  "key": "g173",
+  "rel": "20623405",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Tignes",
+  "to": "Briançon",
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 5.11,
+  "km": 10.22,
+  "up1": 658,
+  "up": 658,
+  "e0": 1868,
+  "e1": 2526,
+  "emin": 1867,
+  "emax": 2526,
+  "timeMin": 287,
+  "lanePct": 3,
+  "trackPct": 57,
+  "loop": false,
+  "communes": [
+   "Montgenèvre"
+  ],
+  "start": {
+   "name": "Montgenèvre",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Lauze"
+  },
+  "valley": "Briançonnais",
+  "valleyIt": "Brianzonese",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Montgenèvre – Col de la Lauze",
+  "overlap": 0,
+  "shade": 21,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1182,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Montgenèvre": {
+    "verdict": "area-not-entered",
+    "en": "Montgenèvre’s dog rule covers only the cross-country ski pistes in winter.",
+    "it": "Comune di Montgenèvre, ordinanza n. 050852026125 sullo sci di fondo, stagione 2026/2027, art. 9: durante la stagione sciistica è vietato percorrere le piste battute di sci di fondo con un animale, anche al guinzaglio (“L’accès aux pistes de ski de fond est interdit : [...] aux personnes accompagnées d’un animal, même tenu en laisse”).",
+    "url": "https://skipass.montgenevre.com/media/download/montgenevreb2c/cms/media/refont-2022/pdf/3.%20ARRETE%20GENERAL%20PRATIQUE%20SKI%20DE%20FOND%20MTG.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "20260906 104537 HDR.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20260906_104537_HDR.jpg",
+   "creator": "Harald Hetzner",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-09-06 10:45:37",
+   "distance": 95,
+   "credit": "The bare ridge at the Col de la Lauze, at the end of the walk",
+   "creditIt": "La cresta spoglia al Col de la Lauze, alla fine del percorso",
+   "alt": "A steep, bare ridge with narrow paths across it and grey peaks behind",
+   "altIt": "Una cresta ripida e spoglia attraversata da sentieri stretti, con cime grigie sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-col-des-annes-from-les-bouts",
+  "slug": "haute-savoie-col-des-annes-from-les-bouts",
+  "key": "g174",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 4.82,
+  "km": 9.64,
+  "up1": 386,
+  "up": 445,
+  "e0": 1398,
+  "e1": 1723,
+  "emin": 1398,
+  "emax": 1767,
+  "timeMin": 222,
+  "lanePct": 0,
+  "trackPct": 72,
+  "loop": false,
+  "communes": [
+   "Le Grand-Bornand"
+  ],
+  "start": {
+   "name": "Les Bouts",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Annes"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Le Grand-Bornand – Col des Annes",
+  "overlap": 0,
+  "shade": 5,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Le Grand-Bornand": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col des Annes @ Le Grand-Bornand (51049189721).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_des_Annes_@_Le_Grand-Bornand_(51049189721).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-09-05 12:22",
+   "distance": 3,
+   "credit": "The Col des Annes, at the end of the walk",
+   "creditIt": "Il Col des Annes, alla fine del percorso",
+   "alt": "Wooden farm buildings at a green mountain pass, with cars along the road and rocky peaks behind",
+   "altIt": "Edifici in legno su un valico verde, con auto lungo la strada e cime rocciose sullo sfondo"
+  }
+ },
+ {
+  "id": "savoie-col-de-la-traversette-from-petit-saint-bernard",
+  "slug": "savoie-col-de-la-traversette-from-petit-saint-bernard",
+  "key": "g175",
+  "rel": "17876649",
+  "ref": null,
+  "osmName": "Grand Tour de Tarentaise - 1. Traversée du col du Petit-Saint-Bernard -> L’Archeboc",
+  "op": null,
+  "network": "rwn",
+  "from": "Col du Petit Saint-Bernard",
+  "to": "Refuge de l’Archeboc",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 2.38,
+  "km": 4.75,
+  "up1": 252,
+  "up": 270,
+  "e0": 2154,
+  "e1": 2388,
+  "emin": 2150,
+  "emax": 2388,
+  "timeMin": 123,
+  "lanePct": 0,
+  "trackPct": 18,
+  "loop": false,
+  "communes": [
+   "Séez",
+   "Montvalezan"
+  ],
+  "start": {
+   "name": "Little St Bernard Pass",
+   "it": "Colle del Piccolo San Bernardo",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Traversette"
+  },
+  "valley": "Tarentaise",
+  "valleyIt": "Tarantasia",
+  "via": [],
+  "water": [],
+  "area": "Séez – Little St Bernard Pass",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 674,
+  "t3m": 0,
+  "pathName": "Grand Tour de Tarentaise",
+  "marks": [
+   "",
+   ""
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col du Petit-Saint-Bernard road: closed in winter, reopened in late spring (Département de la Savoie)",
+    "url": "https://www.savoie.fr/web/sw_175572/04-23-26-cp-deneigement-et-ouverture-des-grands-cols",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Séez": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://seez.fr/vie-municipale/arretes/"
+   },
+   "Montvalezan": {
+    "verdict": "lead",
+    "en": "Dogs must be kept on a lead across the whole commune.",
+    "it": "I cani vanno tenuti al guinzaglio in tutto il territorio comunale.",
+    "url": "https://www.mairie-montvalezan.fr/%f0%9f%90%95-chiens-et-espaces-publics-rappel-des-regles-%f0%9f%90%be/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col du Petit Saint-Bernard @ Hospice du Petit Saint-Bernard 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_du_Petit_Saint-Bernard_@_Hospice_du_Petit_Saint-Bernard_01.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-28 11:08:45",
+   "distance": 46,
+   "credit": "The small lake at the Little St Bernard Pass, near the start of the walk",
+   "creditIt": "Il laghetto al Colle del Piccolo San Bernardo, vicino alla partenza",
+   "alt": "A dark blue lake with grassy shores, between green slopes",
+   "altIt": "Un lago blu scuro con rive erbose, tra pendii verdi"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-du-tronchet-from-brunissard",
+  "slug": "hautes-alpes-col-du-tronchet-from-brunissard",
+  "key": "g176",
+  "rel": "19415109",
+  "ref": null,
+  "osmName": "Tour de la Dent de Ratier",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 3.5,
+  "km": 6.99,
+  "up1": 585,
+  "up": 596,
+  "e0": 1765,
+  "e1": 2343,
+  "emin": 1765,
+  "emax": 2343,
+  "timeMin": 243,
+  "lanePct": 9,
+  "trackPct": 8,
+  "loop": false,
+  "communes": [
+   "Arvieux",
+   "Château-Ville-Vieille"
+  ],
+  "start": {
+   "name": "Brunissard",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col du Tronchet"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Arvieux – Brunissard",
+  "overlap": 0,
+  "shade": 33,
+  "shadeProvisional": false,
+  "mainm": 24,
+  "t2m": 137,
+  "t3m": 0,
+  "pathName": "Tour de la Dent de Ratier",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Arvieux": {
+    "verdict": "lead",
+    "en": "Commune d’Arvieux, arrêté n° 2023-24 of 14 June 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Arvieux, arrêté n° 2023-24 del 14 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Arvieux_2023-24-Reglementat°-circulat°-des-animaux-domestiques.pdf"
+   },
+   "Château-Ville-Vieille": {
+    "verdict": "lead",
+    "en": "Commune de Château-Ville-Vieille, arrêté municipal n° 2023-38 of 4 August 2023, art. 1: dogs on a lead on the commune’s alpine pastures whenever near a sheep or cattle herd; free running tolerated inside hamlets (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "it": "Comune di Château-Ville-Vieille, arrêté municipal n° 2023-38 del 4 agosto 2023, art. 1: cani al guinzaglio sugli alpeggi del comune ogni volta che si è vicino a un gregge di pecore o a una mandria; libertà tollerata dentro le frazioni (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/2023-38-Reglementation-de-la-circulation-des-animaux-domestiques.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Arvieux depuis la montée du col d'Izoard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arvieux_depuis_la_mont%C3%A9e_du_col_d%27Izoard.jpg",
+   "creator": "Mathieu BROSSAIS",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-08-05 11:11:33",
+   "distance": 485,
+   "credit": "The Arvieux valley from the Izoard road, near the start of the walk",
+   "creditIt": "La valle di Arvieux dalla strada dell’Izoard, vicino alla partenza",
+   "alt": "A village and fields on a valley floor between forested mountains",
+   "altIt": "Un villaggio e campi sul fondovalle tra montagne boscose"
+  }
+ },
+ {
+  "id": "haute-savoie-pas-de-la-bosse-from-chevenne",
+  "slug": "haute-savoie-pas-de-la-bosse-from-chevenne",
+  "key": "g177",
+  "rel": "20623407",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "La Montagne de Neuteu Sud",
+  "to": "Les Houches",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 2.48,
+  "km": 4.96,
+  "up1": 599,
+  "up": 599,
+  "e0": 1213,
+  "e1": 1814,
+  "emin": 1213,
+  "emax": 1814,
+  "timeMin": 229,
+  "lanePct": 2,
+  "trackPct": 15,
+  "loop": false,
+  "communes": [
+   "La Chapelle-d’Abondance"
+  ],
+  "start": {
+   "name": "Chevenne",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pas de la Bosse"
+  },
+  "valley": "Chablais",
+  "valleyIt": "Chiablese",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "La Chapelle-d’Abondance – Pas de la Bosse",
+  "overlap": 0,
+  "shade": 29,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1046,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "La Chapelle-d’Abondance": {
+    "verdict": "area-not-entered",
+    "en": "La Chapelle-d’Abondance’s dog rule covers only the path along the Dranse.",
+    "it": "A La Chapelle-d’Abondance i cani vanno tenuti al guinzaglio sul percorso lungo la Dranse.",
+    "url": "https://www.mairielachapelledabondance.com/IMG/pdf/arrete-municipal18du05juin2014bordsdedranse.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Scenic view from the Pas de la Bosse (13083792004).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scenic_view_from_the_Pas_de_la_Bosse_(13083792004).jpg",
+   "creator": "Björn S...",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-11-17 09:41",
+   "distance": 23,
+   "credit": "The mountains from the Pas de la Bosse in November, at the end of the walk",
+   "creditIt": "Le montagne dal Pas de la Bosse a novembre, alla fine del percorso",
+   "alt": "A snowy valley in the shade, with sunlit rocky peaks above",
+   "altIt": "Una valle innevata in ombra, con cime rocciose al sole"
+  }
+ },
+ {
+  "id": "haute-provence-col-de-roburent-from-la-clapiere",
+  "slug": "haute-provence-col-de-roburent-from-la-clapiere",
+  "key": "g180",
+  "rel": "21475343",
+  "ref": "GR 69",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Saint-Ours",
+  "to": "Col de Larche",
+  "stretch": true,
+  "dept": "Alpes-de-Haute-Provence",
+  "region": "frenchalps",
+  "km1": 5.46,
+  "km": 10.91,
+  "up1": 558,
+  "up": 558,
+  "e0": 1946,
+  "e1": 2503,
+  "emin": 1946,
+  "emax": 2507,
+  "timeMin": 268,
+  "lanePct": 0,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "Val d’Oronaye"
+  ],
+  "start": {
+   "name": "La Clapière",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Roburent",
+   "it": "Colle di Roburent"
+  },
+  "valley": "Ubaye",
+  "valleyIt": "Ubaye",
+  "via": [],
+  "water": [],
+  "area": "Val d’Oronaye – Vallon de l’Orrenaye",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 1443,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Val d’Oronaye": {
+    "verdict": "none-found",
+    "en": "No commune rule on dogs was found on the town hall website; the Mercantour National Park core has its own dog ban.",
+    "it": "Sul sito del comune non risulta alcuna regola sui cani; nel cuore del Parco nazionale del Mercantour vale però un divieto proprio del parco.",
+    "url": "https://www.valdoronaye.fr/publications"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallon orrenaye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vallon_orrenaye.jpg",
+   "creator": "Berrucomons",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-01",
+   "distance": 34,
+   "credit": "The Orrenaye valley, on the walk",
+   "creditIt": "Il vallone dell’Orrenaye, lungo il percorso",
+   "alt": "Boulders on green slopes, with rocky peaks and clouds behind",
+   "altIt": "Massi su pendii verdi, con cime rocciose e nuvole sullo sfondo"
+  }
+ },
+ {
+  "id": "isere-le-pas-dinay-from-la-ruchere",
+  "slug": "isere-le-pas-dinay-from-la-ruchere",
+  "key": "g181",
+  "rel": "11173068",
+  "ref": "GR 9",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Yenne",
+  "to": "Prairie de Beauregard",
+  "stretch": true,
+  "dept": "Isère",
+  "region": "frenchalps",
+  "km1": 3.1,
+  "km": 6.19,
+  "up1": 279,
+  "up": 489,
+  "e0": 1048,
+  "e1": 1117,
+  "emin": 986,
+  "emax": 1117,
+  "timeMin": 203,
+  "lanePct": 1,
+  "trackPct": 39,
+  "loop": false,
+  "communes": [
+   "Saint-Christophe-sur-Guiers",
+   "Saint-Pierre-d’Entremont"
+  ],
+  "start": {
+   "name": "La Ruchère",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Pas Dinay"
+  },
+  "valley": "Chartreuse",
+  "valleyIt": "Chartreuse",
+  "via": [],
+  "water": [],
+  "area": "La Ruchère – Pas Dinay",
+  "overlap": 0,
+  "shade": 88,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "caution": [
+   "The Hauts de Chartreuse nature reserve, higher up, does not allow dogs: stay on the marked route and turn back at the Pas Dinay.",
+   "La riserva naturale degli Hauts de Chartreuse, più in alto, non ammette cani: resta sul percorso segnato e torna indietro al Pas Dinay."
+  ],
+  "communeRules": {
+   "Saint-Christophe-sur-Guiers": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://www.stchristophesurguiers.fr/"
+   },
+   "Saint-Pierre-d’Entremont": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "La Ruchère - Le Grand Village.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Ruch%C3%A8re_-_Le_Grand_Village.jpg",
+   "creator": "Binnette",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "7 July 2024 (according to Exif data)",
+   "distance": 39,
+   "credit": "Le Grand Village at La Ruchère, at the start of the walk",
+   "creditIt": "Le Grand Village a La Ruchère, alla partenza",
+   "alt": "Farmhouses with red roofs in a meadow, below forest and cliffs in the mist",
+   "altIt": "Cascine dai tetti rossi in un prato, sotto boschi e pareti nella nebbia"
+  }
+ },
+ {
+  "id": "drome-col-de-saint-alexis-from-col-de-rousset",
+  "slug": "drome-col-de-saint-alexis-from-col-de-rousset",
+  "key": "g190",
+  "rel": "22171053",
+  "ref": null,
+  "osmName": "Tour du Vercors Drôme",
+  "op": "FFRP",
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Drôme",
+  "region": "frenchalps",
+  "km1": 3.65,
+  "km": 7.3,
+  "up1": 106,
+  "up": 234,
+  "e0": 1247,
+  "e1": 1225,
+  "emin": 1225,
+  "emax": 1336,
+  "timeMin": 147,
+  "lanePct": 4,
+  "trackPct": 96,
+  "loop": false,
+  "communes": [
+   "Saint-Agnan-en-Vercors",
+   "Vassieux-en-Vercors"
+  ],
+  "start": {
+   "name": "Col de Rousset",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Saint-Alexis"
+  },
+  "valley": "Vercors",
+  "valleyIt": "Vercors",
+  "via": [],
+  "water": [],
+  "area": "Saint-Agnan-en-Vercors – Vassieux",
+  "overlap": 1,
+  "shade": 75,
+  "shadeProvisional": false,
+  "mainm": 70,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Tour du Vercors Drômois",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Saint-Agnan-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintagnanenvercors.fr/accueil/bulletin-municipal/"
+   },
+   "Vassieux-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://vassieuxenvercors.fr/vie-municipale/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Haut plateau du Vercors 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haut_plateau_du_Vercors_2.jpg",
+   "creator": "Nouill",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-13 11:25:45",
+   "distance": 430,
+   "credit": "The high plateau of the Vercors, near the walk",
+   "creditIt": "L’altopiano del Vercors, vicino al percorso",
+   "alt": "A steep grassy slope above a wide forested plateau",
+   "altIt": "Un ripido pendio erboso sopra un ampio altopiano boscoso"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-de-chamoussiere-from-refuge-agnel",
+  "slug": "hautes-alpes-col-de-chamoussiere-from-refuge-agnel",
+  "key": "g191",
+  "rel": "9711201",
+  "ref": "GR 58",
+  "osmName": "Tour du Queyras",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 2.78,
+  "km": 5.55,
+  "up1": 318,
+  "up": 325,
+  "e0": 2576,
+  "e1": 2886,
+  "emin": 2574,
+  "emax": 2887,
+  "timeMin": 147,
+  "lanePct": 2,
+  "trackPct": 0,
+  "loop": false,
+  "communes": [
+   "Molines-en-Queyras",
+   "Saint-Véran"
+  ],
+  "start": {
+   "name": "Refuge Agnel",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Chamoussière"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [],
+  "water": [],
+  "area": "Molines-en-Queyras – Saint-Véran",
+  "overlap": 1,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 24,
+  "t2m": 1364,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col Agnel road: closed in winter, 2 November 2026 to about mid-May 2027 (Envie de Queyras)",
+    "url": "https://www.envie-de-queyras.com/agenda/fermeture-hivernale-col-agnel-2026/",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Molines-en-Queyras": {
+    "verdict": "lead",
+    "en": "Commune de Molines-en-Queyras, arrêté du maire n° 32/2023 of 22 June 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Molines-en-Queyras, arrêté du maire n° 32/2023 del 22 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Molines_arrete32_AnimauxDomestiques.pdf"
+   },
+   "Saint-Véran": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Véran, arrêté municipal n° 18-2023 of 12 July 2023, art. 1: dogs on a lead on all the commune’s alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Saint-Véran, arrêté municipal n° 18-2023 del 12 luglio 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l’ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/18-2023-ANIMAUX-DOMESTIQUES-tampon.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Randonnée-pic-de-Caramantran-Queyras-DSC 0727.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Randonn%C3%A9e-pic-de-Caramantran-Queyras-DSC_0727.jpg",
+   "creator": "Pline",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-16 12:20:52",
+   "distance": 4,
+   "credit": "The Agnel valley from the walk",
+   "creditIt": "La valle dell’Agnel vista dal percorso",
+   "alt": "A wide mountain valley of grass and scree, with peaks far away",
+   "altIt": "Un’ampia valle di montagna di erba e ghiaioni, con cime in lontananza"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-du-souchet-from-le-chazelet",
+  "slug": "hautes-alpes-col-du-souchet-from-le-chazelet",
+  "key": "g192",
+  "rel": "11097196",
+  "ref": "GR 50",
+  "osmName": "Tour du Parc National des Écrins",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 5.84,
+  "km": 11.69,
+  "up1": 654,
+  "up": 712,
+  "e0": 1765,
+  "e1": 2364,
+  "emin": 1731,
+  "emax": 2364,
+  "timeMin": 316,
+  "lanePct": 2,
+  "trackPct": 4,
+  "loop": false,
+  "communes": [
+   "La Grave"
+  ],
+  "start": {
+   "name": "Le Chazelet",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col du Souchet"
+  },
+  "valley": "Oisans",
+  "valleyIt": "Oisans",
+  "via": [],
+  "water": [],
+  "area": "La Grave – Plateau d’Emparis",
+  "overlap": 3,
+  "shade": 2,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 2744,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "La Grave": {
+    "verdict": "lead",
+    "en": "Dogs must be on a lead on the Emparis plateau and in the Goléon valley, including paths and pastures, all year.",
+    "it": "I cani vanno tenuti al guinzaglio sull’altopiano di Emparis e nel vallone del Goléon, sentieri e alpeggi compresi, tutto l’anno.",
+    "url": "https://lagrave-lameije.fr/reglementation-sur-le-plateau-demparis/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Plateau d'Emparis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plateau_d%27Emparis.jpg",
+   "creator": "Eusebius",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-08-02",
+   "distance": 3,
+   "credit": "The Emparis plateau, on the walk",
+   "creditIt": "L’altopiano di Emparis, lungo il percorso",
+   "alt": "Rolling green grassland, with glaciers and dark peaks behind",
+   "altIt": "Praterie verdi ondulate, con ghiacciai e cime scure sullo sfondo"
+  }
+ },
+ {
+  "id": "haute-savoie-col-de-bise-from-chalets-de-bise",
+  "slug": "haute-savoie-col-de-bise-from-chalets-de-bise",
+  "key": "g198",
+  "rel": "20623407",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "La Montagne de Neuteu Sud",
+  "to": "Les Houches",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 2.02,
+  "km": 4.05,
+  "up1": 414,
+  "up": 414,
+  "e0": 1500,
+  "e1": 1914,
+  "emin": 1500,
+  "emax": 1914,
+  "timeMin": 163,
+  "lanePct": 0,
+  "trackPct": 37,
+  "loop": false,
+  "communes": [
+   "La Chapelle-d’Abondance",
+   "Novel"
+  ],
+  "start": {
+   "name": "Chalets de Bise",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Bise"
+  },
+  "valley": "Chablais",
+  "valleyIt": "Chiablese",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "La Chapelle-d’Abondance – Bise",
+  "overlap": 0,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 906,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "La Chapelle-d’Abondance": {
+    "verdict": "area-not-entered",
+    "en": "La Chapelle-d’Abondance’s dog rule covers only the path along the Dranse.",
+    "it": "A La Chapelle-d’Abondance i cani vanno tenuti al guinzaglio sul percorso lungo la Dranse.",
+    "url": "https://www.mairielachapelledabondance.com/IMG/pdf/arrete-municipal18du05juin2014bordsdedranse.pdf"
+   },
+   "Novel": {
+    "verdict": "none-found",
+    "en": "",
+    "it": "",
+    "url": "https://www.mairie-novel.com/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Panoramic view of the Cornettes de Bise (13082744423).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_Cornettes_de_Bise_(13082744423).jpg",
+   "creator": "Björn S...",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-11-16 17:14",
+   "distance": 208,
+   "credit": "The Cornettes de Bise in November, near the walk",
+   "creditIt": "Le Cornettes de Bise a novembre, vicino al percorso",
+   "alt": "A rocky mountain above snowy slopes and brown grass",
+   "altIt": "Una montagna rocciosa sopra pendii innevati ed erba bruna"
+  }
+ },
+ {
+  "id": "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac",
+  "slug": "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac",
+  "key": "g199",
+  "rel": "7126086",
+  "ref": null,
+  "osmName": "Tour de la Font Sancte",
+  "op": null,
+  "network": "rwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 3.53,
+  "km": 7.06,
+  "up1": 681,
+  "up": 698,
+  "e0": 1643,
+  "e1": 2312,
+  "emin": 1643,
+  "emax": 2312,
+  "timeMin": 276,
+  "lanePct": 0,
+  "trackPct": 16,
+  "loop": false,
+  "communes": [
+   "Ceillac"
+  ],
+  "start": {
+   "name": "L’Ubac",
+   "parking": true
+  },
+  "dest": {
+   "name": "Belvédère de la Mourière"
+  },
+  "valley": "Queyras",
+  "valleyIt": "Queyras",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Ceillac – La Mourière",
+  "overlap": 2,
+  "shade": 70,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "pathName": "Tour de la Font Sancte",
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "communeRules": {
+   "Ceillac": {
+    "verdict": "lead",
+    "en": "Dogs must be on a lead throughout the commune; free running may be tolerated only in the hamlets or within 200 m of houses.",
+    "it": "I cani vanno tenuti al guinzaglio in tutto il comune; la libertà può essere tollerata solo nelle frazioni o entro 200 m dalle abitazioni.",
+    "url": "https://ceillac.fr/wp-content/uploads/2026/07/arrete-municipal-animaux-compagnie-2023.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Tête de Bouchet (Ceillac).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Bouchet_(Ceillac).jpeg",
+   "creator": "ThomasInTheSky",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-09-01 09:18:12",
+   "distance": 465,
+   "credit": "The rock wall above Ceillac, near the start of the walk",
+   "creditIt": "La parete rocciosa sopra Ceillac, vicino alla partenza",
+   "alt": "A chapel and hay bales in fields below a steep rocky mountain",
+   "altIt": "Una cappella e balle di fieno nei campi sotto una ripida montagna rocciosa"
+  }
+ },
+ {
+  "id": "hautes-alpes-col-des-aiguilles-from-col-du-festre",
+  "slug": "hautes-alpes-col-des-aiguilles-from-col-du-festre",
+  "key": "g201",
+  "rel": "13916397",
+  "ref": "GR 94",
+  "osmName": "De Vaunières au Col des Praux",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Vaunières",
+  "to": "Le Col des Praux",
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 5.24,
+  "km": 10.48,
+  "up1": 576,
+  "up": 596,
+  "e0": 1447,
+  "e1": 2002,
+  "emin": 1447,
+  "emax": 2002,
+  "timeMin": 272,
+  "lanePct": 0,
+  "trackPct": 18,
+  "loop": false,
+  "communes": [
+   "Dévoluy"
+  ],
+  "start": {
+   "name": "Col du Festre",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col des Aiguilles"
+  },
+  "valley": "Dévoluy",
+  "valleyIt": "Dévoluy",
+  "via": [],
+  "water": [],
+  "area": "Dévoluy – Vallon des Aiguilles",
+  "overlap": 0,
+  "shade": 6,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Dévoluy": {
+    "verdict": "none-found",
+    "en": "No commune order on dogs on paths was found; separately, the prefect’s habitat-protection order on the Bure plateau bans dogs off the lead there.",
+    "it": "Non risulta un’ordinanza comunale sui cani sui sentieri; a parte, il decreto prefettizio di protezione del biotopo sull’altopiano di Bure vieta i cani senza guinzaglio in quella zona.",
+    "url": "https://www.mairiedevoluy.com/vie-municipale/publications-des-actes-officiels/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallon des Aiguilles..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vallon_des_Aiguilles..jpg",
+   "creator": "Cognah",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-28",
+   "distance": 2,
+   "credit": "The Vallon des Aiguilles, on the walk",
+   "creditIt": "Il Vallon des Aiguilles, lungo il percorso",
+   "alt": "Two narrow paths through green grass towards grey scree, with a walker far off",
+   "altIt": "Due sentieri stretti nell’erba verde verso ghiaioni grigi, con un escursionista in lontananza"
+  }
+ },
+ {
+  "id": "haute-savoie-cascade-de-morette-from-dran",
+  "slug": "haute-savoie-cascade-de-morette-from-dran",
+  "key": "g209",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 6.33,
+  "km": 12.66,
+  "up1": 50,
+  "up": 769,
+  "e0": 1407,
+  "e1": 738,
+  "emin": 738,
+  "emax": 1453,
+  "timeMin": 341,
+  "lanePct": 0,
+  "trackPct": 86,
+  "loop": false,
+  "communes": [
+   "Fillière",
+   "La Balme-de-Thuy"
+  ],
+  "start": {
+   "name": "Dran",
+   "parking": true
+  },
+  "dest": {
+   "name": "Morette waterfall",
+   "it": "Cascata di Morette"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [],
+  "area": "Plateau des Glières – Morette",
+  "overlap": 0,
+  "shade": 60,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Fillière": {
+    "verdict": "lead",
+    "en": "In Fillière dogs must be on a lead on public ways and public spaces, and the commune asks for one near herds and farmland.",
+    "it": "A Fillière i cani vanno tenuti al guinzaglio sulle vie e negli spazi pubblici, e il comune lo chiede anche vicino a mandrie e coltivi.",
+    "url": "https://www.commune-filliere.fr/wp-content/uploads/2026/06/A-2021-48-Filliere-divagation-chiens-et-chats.pdf"
+   },
+   "La Balme-de-Thuy": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Sentier @ GR96 (51176439886).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sentier_@_GR96_(51176439886).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-05-12 16:16",
+   "distance": 20,
+   "credit": "The GR 96 path through the forest, on the walk",
+   "creditIt": "Il sentiero GR 96 nel bosco, lungo il percorso",
+   "alt": "A path covered with leaves between mossy rocks and trees",
+   "altIt": "Un sentiero coperto di foglie tra rocce muschiose e alberi"
+  }
+ },
+ {
+  "id": "hautes-alpes-porte-de-cristol-from-col-de-granon",
+  "slug": "hautes-alpes-porte-de-cristol-from-col-de-granon",
+  "key": "g218",
+  "rel": "5119656",
+  "ref": "GR 5c",
+  "osmName": "GR 5c",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 3.31,
+  "km": 6.62,
+  "up1": 101,
+  "up": 127,
+  "e0": 2404,
+  "e1": 2480,
+  "emin": 2401,
+  "emax": 2486,
+  "timeMin": 120,
+  "lanePct": 1,
+  "trackPct": 97,
+  "loop": false,
+  "communes": [
+   "Saint-Chaffrey",
+   "La Salle-les-Alpes"
+  ],
+  "start": {
+   "name": "Col de Granon",
+   "parking": true
+  },
+  "dest": {
+   "name": "Porte de Cristol"
+  },
+  "valley": "Briançonnais",
+  "valleyIt": "Brianzonese",
+  "via": [],
+  "water": [],
+  "area": "Saint-Chaffrey – Col de Granon",
+  "overlap": 5,
+  "shade": 0,
+  "shadeProvisional": false,
+  "mainm": 18,
+  "t2m": 32,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col du Granon road: closed in winter, from early November to early June (Alti-Mag, list of closed passes)",
+    "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Saint-Chaffrey": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "La Salle-les-Alpes": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vue sur Briançon depuis le col du Granon (Hautes-Alpes, France) DSC02438.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_sur_Brian%C3%A7on_depuis_le_col_du_Granon_(Hautes-Alpes,_France)_DSC02438.jpg",
+   "creator": "Pline",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-07-17 17:58:39",
+   "distance": 156,
+   "credit": "Briançon and its mountains from the Col de Granon, near the start of the walk",
+   "creditIt": "Briançon e le sue montagne dal Col de Granon, vicino alla partenza",
+   "alt": "Pink flowers on a grassy slope, with a town in the valley and mountains in the shade",
+   "altIt": "Fiori rosa su un pendio erboso, con una città nella valle e montagne in ombra"
+  }
+ },
+ {
+  "id": "haute-provence-baisse-de-prenier-from-col-d-allos",
+  "slug": "haute-provence-baisse-de-prenier-from-col-d-allos",
+  "key": "g235",
+  "rel": "1738444",
+  "ref": "GR 56",
+  "osmName": "Tour de l’Ubaye",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": null,
+  "to": null,
+  "stretch": true,
+  "dept": "Alpes-de-Haute-Provence",
+  "region": "frenchalps",
+  "km1": 1.87,
+  "km": 3.73,
+  "up1": 123,
+  "up": 136,
+  "e0": 2244,
+  "e1": 2355,
+  "emin": 2237,
+  "emax": 2355,
+  "timeMin": 78,
+  "lanePct": 4,
+  "trackPct": 29,
+  "loop": false,
+  "communes": [
+   "Allos",
+   "Uvernet-Fours"
+  ],
+  "start": {
+   "name": "Col d’Allos",
+   "parking": true
+  },
+  "dest": {
+   "name": "Baisse de Prenier"
+  },
+  "valley": "Ubaye",
+  "valleyIt": "Ubaye",
+  "via": [
+   {
+    "name": "Baisse du Signal"
+   }
+  ],
+  "water": [],
+  "area": "Col d’Allos – Baisse de Prenier",
+  "overlap": 0,
+  "shade": 2,
+  "shadeProvisional": false,
+  "mainm": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "season": {
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col d’Allos road (RD 908): closed in winter, 13 November 2026 to about mid-June 2027 (Alti-Mag, list of closed passes)",
+    "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+    "accessedAt": "2026-12-29"
+   }
+  },
+  "communeRules": {
+   "Allos": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-allos.fr/"
+   },
+   "Uvernet-Fours": {
+    "verdict": "none-found",
+    "en": "No commune rule on dogs on hiking paths or pastures was found; animals are banned only on the bike park tracks, and the Mercantour park core bans dogs.",
+    "it": "Nessuna regola comunale sui cani per sentieri o pascoli; gli animali sono vietati solo sulle piste del bike park, e il cuore del parco del Mercantour vieta i cani.",
+    "url": "https://www.uvernet-fours.fr/vie-communale/affichage-legal"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "20260910 110935 HDR.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20260910_110935_HDR.jpg",
+   "creator": "Harald Hetzner",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-09-10 11:09:35",
+   "distance": 149,
+   "credit": "The grassy ridge near the walk",
+   "creditIt": "Il crinale erboso vicino al percorso",
+   "alt": "A path along a rounded ridge of dry grass, with pale mountains behind",
+   "altIt": "Un sentiero lungo un crinale arrotondato di erba secca, con montagne chiare sullo sfondo"
+  }
+ },
+ {
+  "id": "savoie-lac-du-bourget-viewpoint-from-montagny",
+  "slug": "savoie-lac-du-bourget-viewpoint-from-montagny",
+  "key": "g239",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 5.69,
+  "km": 11.39,
+  "up1": 631,
+  "up": 692,
+  "e0": 806,
+  "e1": 1375,
+  "emin": 806,
+  "emax": 1428,
+  "timeMin": 307,
+  "lanePct": 2,
+  "trackPct": 33,
+  "loop": false,
+  "communes": [
+   "Arith",
+   "Saint-Offenge"
+  ],
+  "start": {
+   "name": "Montagny",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lac du Bourget viewpoint",
+   "it": "Belvedere sul Lac du Bourget"
+  },
+  "valley": "Bauges",
+  "valleyIt": "Bauges",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Arith – Montagne de Bange",
+  "overlap": 0,
+  "shade": 74,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 410,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "caution": [
+   "The viewpoint is at the top of high cliffs: keep your dog on a lead there.",
+   "Il punto panoramico è in cima ad alte pareti: lì tieni il cane al guinzaglio."
+  ],
+  "communeRules": {
+   "Arith": {
+    "verdict": "none-found",
+    "en": "No commune rule for dogs on paths was found on the commune’s website.",
+    "it": "Sul sito del comune non risulta nessuna regola comunale per i cani sui sentieri.",
+    "url": "https://arith.fr/"
+   },
+   "Saint-Offenge": {
+    "verdict": "village-only",
+    "en": "The commune only asks for dogs on a lead around the school and village hall (and in 2021 on the public road); nothing on forest or ridge paths.",
+    "it": "Il comune chiede il guinzaglio solo vicino alla scuola e alla sala comunale (e nel 2021 sulla strada pubblica); nulla sui sentieri di bosco o di cresta.",
+    "url": "https://www.mairie-saintoffenge.fr/actualites/avertissement-aux-proprietaires-de-chiens/"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Montagne de Banges soleil couchant @ Col de la Cochette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Montagne_de_Banges_soleil_couchant_@_Col_de_la_Cochette.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-12-30 16:29:53",
+   "distance": 11,
+   "credit": "The cliffs at sunset in December, near the end of the walk",
+   "creditIt": "Le pareti rocciose al tramonto a dicembre, vicino alla fine del percorso",
+   "alt": "White cliffs and brown winter forest above a valley filled with cloud",
+   "altIt": "Pareti bianche e bosco invernale bruno sopra una valle piena di nuvole"
+  }
+ },
+ {
+  "id": "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis",
+  "slug": "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis",
+  "key": "g250",
+  "rel": "20009950",
+  "ref": null,
+  "osmName": null,
+  "op": null,
+  "network": "rwn",
+  "from": "Refuge du Petit Mont Cenis",
+  "to": "Gîte d’étape Le Petit Bonheur",
+  "stretch": true,
+  "dept": "Savoie",
+  "region": "savoy",
+  "km1": 3.87,
+  "km": 7.73,
+  "up1": 187,
+  "up": 224,
+  "e0": 2067,
+  "e1": 2212,
+  "emin": 2061,
+  "emax": 2250,
+  "timeMin": 152,
+  "lanePct": 3,
+  "trackPct": 90,
+  "loop": false,
+  "communes": [
+   "Val-Cenis"
+  ],
+  "start": {
+   "name": "Col du Mont-Cenis",
+   "it": "Colle del Moncenisio",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chapelle Sainte-Agathe"
+  },
+  "valley": "Haute-Maurienne",
+  "valleyIt": "Alta Moriana",
+  "via": [],
+  "water": [],
+  "area": "Val-Cenis – Mont-Cenis",
+  "overlap": 0,
+  "shade": 15,
+  "shadeProvisional": false,
+  "mainm": 57,
+  "t2m": 0,
+  "t3m": 0,
+  "plainSigns": true,
+  "marks": [
+   "yellow-red",
+   "giallo-rossi"
+  ],
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "source": {
+    "label": "Col du Mont-Cenis road: closed in winter, reopened for the 2026 season in May (Département de la Savoie)",
+    "url": "https://www.savoie.fr/web/sw_175572/04-23-26-cp-deneigement-et-ouverture-des-grands-cols",
+    "accessedAt": "2026-12-28"
+   }
+  },
+  "communeRules": {
+   "Val-Cenis": {
+    "verdict": "area-not-entered",
+    "en": "Val-Cenis’s dog rule covers only the cross-country ski pistes in winter.",
+    "it": "Comune di Val-Cenis, ordinanza n. 247-2022 del 4 dicembre 2022 sulla sicurezza delle piste di sci di fondo, art. 4: chi è accompagnato da un animale non può accedere alle piste battute di fondo (“l’accès des pistes est interdit aux personnes non équipées de ski de fond, ou accompagnées d’un animal”).",
+    "url": "https://www.commune-valcenis.fr/wp-content/uploads/2025/05/247-2022-Arrete-relatif-securite-sur-pistes-ski-Fond-station-VC.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col Mont Cenis - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_Mont_Cenis_-_panoramio.jpg",
+   "creator": "rene boulay",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 3 July 2015",
+   "distance": 356,
+   "credit": "The pastures and the lake at the Mont-Cenis, near the start of the walk",
+   "creditIt": "I pascoli e il lago del Moncenisio, vicino alla partenza",
+   "alt": "Wide green pastures with a few huts, and a lake below mountains",
+   "altIt": "Ampi pascoli verdi con alcune baite, e un lago sotto le montagne"
+  }
+ },
+ {
+  "id": "hautes-alpes-chapelle-saint-francois-regis-from-nevache",
+  "slug": "hautes-alpes-chapelle-saint-francois-regis-from-nevache",
+  "key": "g260",
+  "rel": "20623405",
+  "ref": "GR 5",
+  "osmName": null,
+  "op": null,
+  "network": "nwn",
+  "from": "Tignes",
+  "to": "Briançon",
+  "stretch": true,
+  "dept": "Hautes-Alpes",
+  "region": "frenchalps",
+  "km1": 3.54,
+  "km": 7.07,
+  "up1": 27,
+  "up": 175,
+  "e0": 1611,
+  "e1": 1490,
+  "emin": 1490,
+  "emax": 1619,
+  "timeMin": 134,
+  "lanePct": 7,
+  "trackPct": 80,
+  "loop": false,
+  "communes": [
+   "Névache"
+  ],
+  "start": {
+   "name": "Névache",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chapelle Saint-François-Régis"
+  },
+  "valley": "Clarée valley",
+  "valleyIt": "Valle della Clarée",
+  "via": [],
+  "water": [],
+  "area": "Névache – Clarée valley",
+  "overlap": 0,
+  "shade": 28,
+  "shadeProvisional": false,
+  "mainm": 5,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Névache": {
+    "verdict": "lead",
+    "en": "Commune de Névache, arrêté du maire of 26 June 2026 (ref. A202624), art. 6: dogs on a lead throughout the commune, except police/rescue, herding and herd-protection dogs in the grazing season and hunting dogs in season (“Sur l’ensemble de la commune, tous les chiens, susceptibles de déranger la faune sauvage, doivent être tenus hors état de divagation, tout propriétaire de chien doit tenir son animal en laisse”).",
+    "it": "Comune di Névache, arrêté du maire del 26 giugno 2026 (rif. A202624), art. 6: cani al guinzaglio su tutto il territorio comunale, salvo cani di polizia/soccorso, cani da conduzione e protezione delle greggi durante l’alpeggio e cani da caccia in stagione (“Sur l’ensemble de la commune, tous les chiens, susceptibles de déranger la faune sauvage, doivent être tenus hors état de divagation, tout propriétaire de chien doit tenir son animal en laisse”).",
+    "url": "https://www.nevache.fr/wp-content/uploads/2026/07/ArreteMaire_Nevache_2026-06-26_PreservationEnvironnement.pdf"
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Vallée de la Clarée 4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_la_Clar%C3%A9e_4.JPG",
+   "creator": "JeDiraisQue",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-07-04 05:10:56",
+   "distance": 406,
+   "credit": "Evening light on the peaks above the Clarée valley, near the walk",
+   "creditIt": "Luce della sera sulle cime sopra la valle della Clarée, vicino al percorso",
+   "alt": "A sharp peak lit orange by the sun, above a band of cloud and patches of snow",
+   "altIt": "Una cima aguzza illuminata di arancione dal sole, sopra una fascia di nuvole e chiazze di neve"
+  }
+ },
+ {
+  "id": "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres",
+  "slug": "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres",
+  "key": "g267",
+  "rel": "6197308",
+  "ref": "GR 96",
+  "osmName": "GR 96",
+  "op": "FFRP",
+  "network": "nwn",
+  "from": "Samoëns",
+  "to": "Aix-les-Bains",
+  "stretch": true,
+  "dept": "Haute-Savoie",
+  "region": "savoy",
+  "km1": 3.55,
+  "km": 7.1,
+  "up1": 96,
+  "up": 170,
+  "e0": 1429,
+  "e1": 1453,
+  "emin": 1375,
+  "emax": 1453,
+  "timeMin": 134,
+  "lanePct": 3,
+  "trackPct": 80,
+  "loop": false,
+  "communes": [
+   "Fillière",
+   "La Balme-de-Thuy"
+  ],
+  "start": {
+   "name": "Plateau des Glières",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chapelle Notre-Dame-des-Neiges"
+  },
+  "valley": "Aravis",
+  "valleyIt": "Aravis",
+  "via": [],
+  "water": [],
+  "area": "Plateau des Glières – Dran",
+  "overlap": 0,
+  "shade": 39,
+  "shadeProvisional": false,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "marks": [
+   "white-red",
+   "bianco-rossi"
+  ],
+  "communeRules": {
+   "Fillière": {
+    "verdict": "lead",
+    "en": "In Fillière dogs must be on a lead on public ways and public spaces, and the commune asks for one near herds and farmland.",
+    "it": "A Fillière i cani vanno tenuti al guinzaglio sulle vie e negli spazi pubblici, e il comune lo chiede anche vicino a mandrie e coltivi.",
+    "url": "https://www.commune-filliere.fr/wp-content/uploads/2026/06/A-2021-48-Filliere-divagation-chiens-et-chats.pdf"
+   },
+   "La Balme-de-Thuy": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "photo": {
+   "platform": "commons",
+   "file": "Col de l'Ovine @ Plaine de Dran @ Plateau des Glières (51175705257).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Col_de_l%27Ovine_@_Plaine_de_Dran_@_Plateau_des_Gli%C3%A8res_(51175705257).jpg",
+   "creator": "Guilhem Vellut from Annecy, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-05-12 14:29",
+   "distance": 3,
+   "credit": "The plain of Dran in May, on the walk",
+   "creditIt": "La piana di Dran a maggio, lungo il percorso",
+   "alt": "Green and brown pastures under grey clouds, with snowy cliffs behind",
+   "altIt": "Pascoli verdi e bruni sotto nuvole grigie, con pareti innevate sullo sfondo"
+  }
+ }
+]

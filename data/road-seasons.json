@@ -72,6 +72,143 @@
         8,
         9
       ]
+    },
+    "col-du-granon-road": {
+      "name": "Col du Granon road",
+      "operator": "Département des Hautes-Alpes",
+      "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+      "accessedAt": "2026-12-29",
+      "usually": {
+        "from": {
+          "part": "early",
+          "month": 6
+        },
+        "to": {
+          "part": "early",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "col-d-allos-road": {
+      "name": "Col d’Allos road",
+      "operator": "Département des Alpes-de-Haute-Provence",
+      "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+      "accessedAt": "2026-12-29",
+      "usually": {
+        "from": {
+          "part": "mid",
+          "month": 6
+        },
+        "to": {
+          "part": "mid",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "col-agnel-road": {
+      "name": "Col Agnel road",
+      "operator": "Département des Hautes-Alpes",
+      "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+      "accessedAt": "2026-12-29",
+      "usually": {
+        "from": {
+          "part": "late",
+          "month": 5
+        },
+        "to": {
+          "part": "early",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "little-st-bernard-road": {
+      "name": "Little St Bernard Pass road",
+      "operator": "Département de la Savoie",
+      "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+      "accessedAt": "2026-12-29",
+      "usually": {
+        "from": {
+          "part": "late",
+          "month": 5
+        },
+        "to": {
+          "part": "early",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "mont-cenis-road": {
+      "name": "Mont Cenis pass road",
+      "operator": "Département de la Savoie",
+      "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+      "accessedAt": "2026-12-29",
+      "usually": {
+        "from": {
+          "part": "late",
+          "month": 5
+        },
+        "to": {
+          "part": "early",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cormet-de-roselend-road": {
+      "name": "Cormet de Roselend road",
+      "operator": "Département de la Savoie",
+      "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+      "accessedAt": "2026-12-29",
+      "usually": {
+        "from": {
+          "part": "late",
+          "month": 5
+        },
+        "to": {
+          "part": "early",
+          "month": 11
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     }
   },
   "access": {
@@ -568,6 +705,46 @@
     "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
       "roads": [
         "great-st-bernard-road-swiss"
+      ]
+    },
+    "hautes-alpes-porte-de-cristol-from-col-de-granon": {
+      "roads": [
+        "col-du-granon-road"
+      ]
+    },
+    "haute-provence-tete-de-la-sestriere-from-col-d-allos": {
+      "roads": [
+        "col-d-allos-road"
+      ]
+    },
+    "haute-provence-baisse-de-prenier-from-col-d-allos": {
+      "roads": [
+        "col-d-allos-road"
+      ]
+    },
+    "hautes-alpes-lac-egorgeou-from-refuge-agnel": {
+      "roads": [
+        "col-agnel-road"
+      ]
+    },
+    "hautes-alpes-col-de-chamoussiere-from-refuge-agnel": {
+      "roads": [
+        "col-agnel-road"
+      ]
+    },
+    "savoie-col-de-la-traversette-from-petit-saint-bernard": {
+      "roads": [
+        "little-st-bernard-road"
+      ]
+    },
+    "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis": {
+      "roads": [
+        "mont-cenis-road"
+      ]
+    },
+    "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja": {
+      "roads": [
+        "cormet-de-roselend-road"
       ]
     }
   },

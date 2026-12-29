@@ -109,6 +109,10 @@
    "title": "On a lead",
    "text": "On the alpine pastures: commune rule."
   },
+  "alpine-pastures-public-roads-commune": {
+   "title": "On a lead",
+   "text": "On the alpine pastures and public roads: commune rule."
+  },
   "alpine-pastures-state-forests-near-herds-commune": {
    "title": "On a lead",
    "text": "On the alpine pastures, in the state forests and near herds: commune rule."
@@ -120,6 +124,10 @@
   "barme-moor-all-year-villages-near-livestock": {
    "title": "On a lead",
    "text": "Across the Barme moor, all year; elsewhere beside busy roads and near livestock: reserve rule and Valais law."
+  },
+  "bise-protected-area": {
+   "title": "On a lead",
+   "text": "In the Bise protected area, most of the walk: protection order."
   },
   "built-up-areas-commune": {
    "title": "On a lead",
@@ -145,6 +153,18 @@
    "title": "On a lead",
    "text": "For the whole walk: commune rule."
   },
+  "commune-asks-whole-walk": {
+   "title": "On a lead",
+   "text": "For the whole walk: the commune asks for it."
+  },
+  "contamines-reserve-edge": {
+   "title": "On a lead",
+   "text": "Where the path touches the Contamines-Montjoie reserve: reserve rule."
+  },
+  "contamines-reserve-saint-gervais": {
+   "title": "On a lead",
+   "text": "In the Contamines-Montjoie reserve and on the Saint-Gervais side: local rules."
+  },
   "either-one-two-all-times-both-large-commune": {
    "title": "Lead or muzzle",
    "text": "One of the two at all times, and both for large dogs: commune rule."
@@ -169,9 +189,21 @@
    "title": "Lead or muzzle",
    "text": "One of the two in villages and places open to the public: commune rule."
   },
+  "emparis-plateau-commune": {
+   "title": "On a lead",
+   "text": "On the Emparis plateau: commune rule."
+  },
   "esterel-park-which-park-all-year": {
    "title": "On a lead",
    "text": "In the Estérel park, which is most of the walk: park rule, all year."
+  },
+  "eychauda-valley-commune": {
+   "title": "On a lead",
+   "text": "In the Eychauda valley: commune rule."
+  },
+  "filliere-side-commune": {
+   "title": "On a lead",
+   "text": "On the Fillière side: commune rule."
   },
   "forest-from-1-april-15-july-fribourg-law": {
    "title": "On a lead",
@@ -237,6 +269,10 @@
    "title": "On a lead",
    "text": "In the Justistal reserve and on grazed pasture, all year: Bern law."
   },
+  "la-clusaz-side-commune-asks": {
+   "title": "On a lead",
+   "text": "On the La Clusaz side: the commune asks for it."
+  },
   "large-over-18-kg-or-35-cm-inside-village": {
    "title": "Lead and muzzle for large dogs",
    "text": "Dogs over 18 kg or 35 cm, inside the village: commune rule."
@@ -245,6 +281,10 @@
    "title": "On a lead",
    "text": "On the lawns by the lake, and no swimming: commune rule."
   },
+  "les-houches-side-commune": {
+   "title": "On a lead",
+   "text": "On the Les Houches side: commune rule."
+  },
   "leukerbad-reserve-all-year-near-livestock": {
    "title": "On a lead",
    "text": "In the Leukerbad reserve, most of the walk, all year; elsewhere near livestock: federal reserve rule and Valais law."
@@ -252,6 +292,10 @@
   "mauvoisin-reserve-all-year-near-livestock": {
    "title": "On a lead",
    "text": "In the Mauvoisin reserve, most of the walk, all year; elsewhere near livestock: federal reserve rule and Valais law."
+  },
+  "montvalezan-side-commune": {
+   "title": "On a lead",
+   "text": "On the Montvalezan side: commune rule."
   },
   "muzzle-all-public-places-commune": {
    "title": "Muzzle on",
@@ -325,9 +369,37 @@
    "title": "On a lead",
    "text": "In the protected nature site; elsewhere a lead or a muzzle: local rules."
   },
+  "public-paths-mythen-reserve-schwyz-federal-law": {
+   "title": "On a lead",
+   "text": "On public paths and in the Mythen federal reserve, all year: Schwyz and federal law."
+  },
   "round-chapfensee-commune": {
    "title": "On a lead",
    "text": "Round the Chapfensee: commune rule."
+  },
+  "saint-gervais-side-commune-asks": {
+   "title": "On a lead",
+   "text": "On the Saint-Gervais side: the commune asks for it."
+  },
+  "saisies-reserve-crest-voland": {
+   "title": "On a lead",
+   "text": "In the Saisies peat bog reserve and on the Crest-Voland side: local rules."
+  },
+  "salette-tourist-board": {
+   "title": "On a lead",
+   "text": "Around the sanctuary: the official walk page asks for it."
+  },
+  "scheibe-wildlife-area-woods-1-december-31-july": {
+   "title": "On a lead",
+   "text": "In the woods of the Scheibe wildlife area from 1 December to 31 July, and on grazed pasture all year: Bern law."
+  },
+  "schupfenfluh-wildlife-area-1-december-30-june": {
+   "title": "On a lead",
+   "text": "In the Schüpfenfluh wildlife area from 1 December to 30 June, and on grazed pasture all year: Bern law."
+  },
+  "schwarzhorn-reserve-grazed-pasture-all-year": {
+   "title": "On a lead",
+   "text": "In the Schwarzhorn federal reserve and on grazed pasture, all year: federal and Bern law."
   },
   "schwyz-side-all-year-zug-woods-1-april-31-july": {
    "title": "On a lead",
@@ -340,6 +412,14 @@
   "stelvio-national-park-park": {
    "title": "On a lead",
    "text": "In the Stelvio National Park: park rule."
+  },
+  "swiss-side-near-livestock": {
+   "title": "On a lead",
+   "text": "On the Swiss side, near livestock: Valais law."
+  },
+  "thones-side-commune": {
+   "title": "On a lead",
+   "text": "On the Thônes side: commune rule."
   },
   "through-gorges-de-daluis-reserve-reserve": {
    "title": "On a lead",
@@ -373,6 +453,10 @@
    "title": "On a lead",
    "text": "In villages, at stops, beside busy roads and near livestock: Valais law."
   },
+  "villar-d-arene-near-herds": {
+   "title": "On a lead",
+   "text": "Near herds, farms and pastures on the Villar-d’Arêne side: commune rule."
+  },
   "villeneuve-all-year-forest-from-1-april-15-july": {
    "title": "On a lead",
    "text": "In the commune of Villeneuve, all year; in and along other forest from 1 April to 15 July, and near livestock all year: commune rule and Vaud law."
@@ -388,6 +472,10 @@
   "whole-walk": {
    "title": "On a lead",
    "text": "For the whole walk."
+  },
+  "wildlife-rest-zone-near-top-grazed-pasture": {
+   "title": "On a lead",
+   "text": "In the wildlife rest zone near the top and on grazed pasture, all year: commune rule and Bern law."
   },
   "wildlife-zone-by-sarine-from-early-may-end-july": {
    "title": "On a lead",
@@ -405,33 +493,13 @@
    "title": "On a lead",
    "text": "In the woods and along their edge, all year: Glarus law."
   },
-  "woods-rest-zones-grazed-land-all-year-commune": {
-   "title": "On a lead",
-   "text": "In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule."
-  },
-  "public-paths-mythen-reserve-schwyz-federal-law": {
-   "title": "On a lead",
-   "text": "On public paths and in the Mythen federal reserve, all year: Schwyz and federal law."
-  },
-  "scheibe-wildlife-area-woods-1-december-31-july": {
-   "title": "On a lead",
-   "text": "In the woods of the Scheibe wildlife area from 1 December to 31 July, and on grazed pasture all year: Bern law."
-  },
-  "schupfenfluh-wildlife-area-1-december-30-june": {
-   "title": "On a lead",
-   "text": "In the Schüpfenfluh wildlife area from 1 December to 30 June, and on grazed pasture all year: Bern law."
-  },
-  "schwarzhorn-reserve-grazed-pasture-all-year": {
-   "title": "On a lead",
-   "text": "In the Schwarzhorn federal reserve and on grazed pasture, all year: federal and Bern law."
-  },
-  "wildlife-rest-zone-near-top-grazed-pasture": {
-   "title": "On a lead",
-   "text": "In the wildlife rest zone near the top and on grazed pasture, all year: commune rule and Bern law."
-  },
   "woods-edge-glarus-law-schwandital-rest-zone": {
    "title": "On a lead",
    "text": "In the woods and along their edge, all year: Glarus law. In the Schwändital rest zone from 21 December to 31 March."
+  },
+  "woods-rest-zones-grazed-land-all-year-commune": {
+   "title": "On a lead",
+   "text": "In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule."
   }
  },
  "walks": {
@@ -1163,6 +1231,7 @@
   "dmo-belluno-anello-monte-pezza": "park",
   "dmo-belluno-pian-de-le-femene": "park",
   "dmo-belluno-sentiero-delle-creste": "park",
+  "drome-col-de-saint-alexis-from-col-de-rousset": "none",
   "eberstein-path-339-felsenkreuz": "muzzle-carried",
   "eberstein-path-342-wolfsberger-hutte": "muzzle-carried",
   "eberstein-path-5d-speikkogel": "muzzle-carried",
@@ -1380,9 +1449,39 @@
   "haslital-bruenig-halgenfluh-hohfluh": "along-forests-obwalden-side-grazed-pasture-bern-side-cantonal",
   "haslital-innertkirchen-urbachtal-loibalp": "any-pasture-where-animals-are-grazing-bern-law",
   "haslital-kugelweg-reuti-bidmi": "any-pasture-where-animals-are-grazing-bern-law",
+  "haute-provence-baisse-de-prenier-from-col-d-allos": "none",
+  "haute-provence-col-de-roburent-from-la-clapiere": "none",
+  "haute-provence-lac-de-plate-lombarde-from-fouillouse": "none",
+  "haute-provence-tete-de-la-sestriere-from-col-d-allos": "none",
   "haute-savoie-alpage-de-cenise-col-de-cenise": "none",
+  "haute-savoie-auberge-de-bionnassay-from-le-quy": "saint-gervais-side-commune-asks",
+  "haute-savoie-auberge-du-truc-from-les-contamines-montjoie": "contamines-reserve-saint-gervais",
+  "haute-savoie-cascade-de-morette-from-dran": "filliere-side-commune",
+  "haute-savoie-chalet-de-la-froulaz-from-montmin": "commune",
+  "haute-savoie-chalet-du-lindion-from-morette": "thones-side-commune",
+  "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres": "filliere-side-commune",
+  "haute-savoie-col-de-bise-from-chalets-de-bise": "bise-protected-area",
+  "haute-savoie-col-de-la-fenetre-from-col-du-joly": "contamines-reserve-edge",
+  "haute-savoie-col-de-la-forclaz-from-les-crets": "commune",
+  "haute-savoie-col-de-la-forclaz-from-sollier": "commune",
+  "haute-savoie-col-de-la-frasse-from-entrevernes": "none",
+  "haute-savoie-col-des-annes-from-les-bouts": "none",
+  "haute-savoie-col-des-boeufs-from-prebuza": "none",
+  "haute-savoie-col-des-contrebandiers-from-les-penoz": "none",
+  "haute-savoie-croix-d-increne-from-freterolle": "swiss-side-near-livestock",
+  "haute-savoie-le-prarion-from-bionnassay": "commune-asks-whole-walk",
+  "haute-savoie-orsiere-from-pont-de-la-gutary": "alpine-pastures-public-roads-commune",
+  "haute-savoie-pas-de-la-bosse-from-chevenne": "bise-protected-area",
   "haute-savoie-plaigne-d-etry-les-chats": "commune",
+  "haute-savoie-pointe-des-delevrets-from-col-des-annes": "none",
   "haute-savoie-pralliou-la-grand-maison": "commune",
+  "haute-savoie-refuge-de-bellachat-from-merlet": "les-houches-side-commune",
+  "haute-savoie-refuge-de-la-bombardellaz-from-les-confins": "la-clusaz-side-commune-asks",
+  "haute-savoie-refuge-de-la-golese-from-freterolle": "none",
+  "haute-savoie-refuge-de-larrieux-from-prampraz": "commune",
+  "haute-savoie-refuge-de-miage-from-le-champel": "commune-asks-whole-walk",
+  "haute-savoie-refuge-du-fioux-from-maison-neuve": "commune",
+  "haute-savoie-retenue-du-merle-from-les-confins": "commune-asks-whole-walk",
   "hauteprovence-328200": "none",
   "hauteprovence-328270": "none",
   "hauteprovence-328424": "none",
@@ -1390,14 +1489,27 @@
   "hauteprovence-329119": "none",
   "hautes-alpes-abries-le-fusteit": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-abries-le-tioure": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac": "commune",
+  "hautes-alpes-belvedere-du-colombier-from-boscodon": "none",
   "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-bois-du-planet-col-du-cros": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-brunissard-belvedere-du-coin": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-canal-de-pierre-dimanche-gaudissard-la-route": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-canal-de-rouchas-frach-notre-dame-du-berceau": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-chapelle-saint-francois-regis-from-nevache": "commune",
   "hautes-alpes-chiquette-passerelle-de-l-ecuelle": "commune",
   "hautes-alpes-clot-la-chalpe-chapelle-sainte-agathe": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-col-de-chamoussiere-from-refuge-agnel": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-col-de-l-eychauda-from-chambran": "eychauda-valley-commune",
   "hautes-alpes-col-de-l-izoard-clot-la-cime": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-col-de-la-lauze-from-montgenevre": "none",
+  "hautes-alpes-col-de-lauteret-from-la-cluse": "none",
+  "hautes-alpes-col-des-aiguilles-from-col-du-festre": "none",
+  "hautes-alpes-col-des-ayes-from-pra-premier": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-col-des-estronques-from-pont-du-moulin": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-col-des-portes-from-la-grave": "none",
+  "hautes-alpes-col-du-souchet-from-le-chazelet": "emparis-plateau-commune",
+  "hautes-alpes-col-du-tronchet-from-brunissard": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-combe-lagier-chapelle-saint-pierre-et-saint-paul": "commune",
   "hautes-alpes-depasse-l-eau-col-de-furfande": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-gaboyer-le-simoust": "commune",
@@ -1411,10 +1523,14 @@
   "hautes-alpes-la-martre-les-chalmettes": "commune",
   "hautes-alpes-la-roche-ecroulee-ravin-souches-du-colombier": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-la-rua-bois-de-l-eyssard": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-lac-de-la-claree-from-laval": "commune",
+  "hautes-alpes-lac-de-la-douche-from-le-casset": "none",
+  "hautes-alpes-lac-egorgeou-from-refuge-agnel": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-le-chargeoir-pres-girardenc": "commune",
   "hautes-alpes-le-coin-pont-de-peyra-bartino": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-le-moulin-chateau-queyras": "pastures-when-herd-near-commune",
   "hautes-alpes-le-moulin-ravin-de-la-grande-combe": "pastures-when-herd-near-commune",
+  "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret": "villar-d-arene-near-herds",
   "hautes-alpes-le-pontet-chalets-de-bramousse": "commune",
   "hautes-alpes-le-queyron-larre": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-le-roux-la-gasque": "alpine-pastures-state-forests-near-herds-commune",
@@ -1440,11 +1556,14 @@
   "hautes-alpes-pont-de-la-tete-ravin-de-la-grande-combe": "pastures-when-herd-near-commune",
   "hautes-alpes-pont-de-vars-rif-bel": "commune",
   "hautes-alpes-pont-premier-chapelle-sainte-barbe": "commune",
+  "hautes-alpes-porte-de-cristol-from-col-de-granon": "none",
   "hautes-alpes-pra-mian-bois-des-amoureux": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-prats-hauts-prats-hauts-jourdanne": "pastures-when-herd-near-commune",
   "hautes-alpes-pres-ronds-fond-de-chaurionde": "commune",
   "hautes-alpes-rebrun-combe-chauvet": "commune",
   "hautes-alpes-refuge-agnel-refuge-agnel-d-hiver": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-refuge-de-furfande-from-le-queyron": "alpine-pastures-state-forests-near-herds-commune",
+  "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac": "none",
   "hautes-alpes-riou-des-rousses-notre-dame-du-berceau": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-ristolas-etang-du-moussou": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-ristolas-ristolas-les-ayres": "alpine-pastures-state-forests-near-herds-commune",
@@ -1452,6 +1571,7 @@
   "hautes-alpes-saint-veran-draye-de-ville": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-serre-lan-croix-de-toulouse": "commune",
   "hautes-alpes-serre-piston-le-touret": "commune",
+  "hautes-alpes-sommet-de-chategre-from-col-de-moissiere": "none",
   "hautes-alpes-souliers-lac-de-roue": "pastures-when-herd-near-commune",
   "hautes-alpes-valpreveyre-les-traverses": "alpine-pastures-state-forests-near-herds-commune",
   "hautes-alpes-valpreveyre-malaure": "alpine-pastures-state-forests-near-herds-commune",
@@ -1486,14 +1606,20 @@
   "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": "whole-walk",
   "iseo-sarnico-croce-predore": "national",
   "isera-sat-o642-malga-somator": "commune",
+  "isere-auberge-des-allieres-from-la-conversaria": "none",
+  "isere-cascade-de-la-fauge-from-les-glovettes": "none",
   "isere-combe-grasse-chalet-du-bout": "protected-natural-area-crosses",
   "isere-l-arselle-lac-achard": "paths-arselle-bog-lac-achard-no-swimming-lake-commune",
   "isere-la-tour-petit-monchardon": "protected-natural-area-crosses",
+  "isere-lac-punay-from-combe-oursiere": "none",
   "isere-le-canal-de-clelles": "none",
   "isere-le-fournel-refuge-de-sornin": "protected-natural-area-crosses",
+  "isere-le-pas-dinay-from-la-ruchere": "none",
   "isere-les-ailes-le-four": "protected-natural-area-crosses",
   "isere-les-egauds-la-graille": "protected-natural-area-crosses",
+  "isere-notre-dame-de-la-salette-from-le-serre": "salette-tourist-board",
   "isere-pinsot-chalet-du-bout": "protected-natural-area-crosses",
+  "isere-refuge-des-clots-from-les-clos": "none",
   "itri-osmcai-949-santuario-madonna-della-civita": "national",
   "kals-am-grossglockner-path-714-glorerhutte": "muzzle-carried",
   "kartitsch-path-463-oberer-stuckensee": "muzzle-carried",
@@ -3812,14 +3938,20 @@
   "savoie-balavarde-les-balmettes": "commune",
   "savoie-boucle-du-fornet-par-la-cascade-du-fornet": "none",
   "savoie-celliers-dessus-sous-les-charmettes": "commune",
+  "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis": "none",
+  "savoie-chard-du-beurre-from-plan-corbet": "none",
   "savoie-chaucisse-nanchard": "commune",
+  "savoie-col-de-la-traversette-from-petit-saint-bernard": "montvalezan-side-commune",
   "savoie-flumet-d-aval-les-sierres": "commune",
   "savoie-fontaine-les-balcons-du-morel": "commune",
+  "savoie-gouille-de-rosuel-from-moulin": "none",
   "savoie-grande-boucle-villarembert": "whole-walk",
   "savoie-itineraire-poussette-de-belavoine": "none",
   "savoie-la-boisserette-rocher-rousset": "commune",
+  "savoie-la-culaz-from-maison-cantonniere": "none",
   "savoie-la-genevriaz-le-mans": "commune",
   "savoie-la-landeliere-garbet": "commune",
+  "savoie-lac-du-bourget-viewpoint-from-montagny": "none",
   "savoie-le-gateau-tanieuvre": "commune",
   "savoie-le-passieu-les-sierres": "commune",
   "savoie-le-villard-le-nant-de-la-gorgeat": "commune",
@@ -3835,6 +3967,15 @@
   "savoie-nannette-sur-le-nant-rouge": "commune",
   "savoie-pan-perdu": "whole-walk",
   "savoie-plan-dernier-le-grand-sesteneret": "commune",
+  "savoie-pont-du-diable-from-le-mollard": "none",
+  "savoie-refuge-de-varzeron-from-croix-des-ayes": "saisies-reserve-crest-voland",
+  "savoie-refuge-des-barmettes-from-pralognan-la-vanoise": "none",
+  "savoie-refuge-des-evettes-from-l-ecot": "none",
+  "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja": "none",
+  "savoie-refuge-du-petit-mont-cenis-from-le-planay": "none",
+  "savoie-refuge-du-roc-de-la-peche-from-les-prioux": "none",
+  "savoie-refuge-du-suffet-from-saint-pierre-d-extravache": "none",
+  "savoie-refuge-le-repoju-from-pralognan-la-vanoise": "none",
   "savoie-stiazieux-ruisseau-de-manant": "commune",
   "savoie-tour-villages-montvernier": "whole-walk",
   "scanno-osmcai-29-jovana": "national",

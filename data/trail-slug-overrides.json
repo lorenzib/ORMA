@@ -27611,6 +27611,371 @@
       "name": "Chaibenloch from Eschen",
       "slug": "chaibenloch-from-eschen",
       "gloss": "the waymarked path from Eschen up through woods and clearings past Morgenholz to Chaibenloch, and back the same way"
+    },
+    "savoie-chard-du-beurre-from-plan-corbet": {
+      "name": "Chard du Beurre from Plan Corbet",
+      "slug": "savoie-chard-du-beurre-from-plan-corbet",
+      "gloss": "an easy walk along a high ridge from Plan Corbet over the Col de la Lézette, on tracks and paths, to the Chard du Beurre"
+    },
+    "haute-savoie-refuge-de-bellachat-from-merlet": {
+      "name": "Refuge de Bellachat from Merlet",
+      "slug": "haute-savoie-refuge-de-bellachat-from-merlet",
+      "gloss": "a long, steep climb on a mountain path from Merlet to the Refuge de Bellachat, high above the Chamonix valley"
+    },
+    "isere-refuge-des-clots-from-les-clos": {
+      "name": "Refuge des Clots from Les Clos",
+      "slug": "isere-refuge-des-clots-from-les-clos",
+      "gloss": "a mountain path from the car park at Les Clos, above Mizoën, to the Refuge des Clots"
+    },
+    "savoie-refuge-du-petit-mont-cenis-from-le-planay": {
+      "name": "Refuge du Petit Mont-Cenis from Le Planay",
+      "slug": "savoie-refuge-du-petit-mont-cenis-from-le-planay",
+      "gloss": "a climb from Le Planay to the Col du Petit Mont-Cenis, then across the plateau to the Refuge du Petit Mont-Cenis"
+    },
+    "haute-savoie-auberge-de-bionnassay-from-le-quy": {
+      "name": "Auberge de Bionnassay from Le Quy",
+      "slug": "haute-savoie-auberge-de-bionnassay-from-le-quy",
+      "gloss": "a long walk on tracks and quiet lanes from Le Quy through the hamlets of La Gruvaz, La Villette and Le Champel to the inn at Bionnassay"
+    },
+    "hautes-alpes-lac-de-la-douche-from-le-casset": {
+      "name": "Lac de la Douche from Le Casset",
+      "slug": "hautes-alpes-lac-de-la-douche-from-le-casset",
+      "gloss": "a walk up from Le Casset on a track, then a mountain path, to the Lac de la Douche"
+    },
+    "haute-savoie-retenue-du-merle-from-les-confins": {
+      "name": "Merle reservoir from Les Confins",
+      "slug": "haute-savoie-retenue-du-merle-from-les-confins",
+      "gloss": "a walk with ups and downs from the lake at Les Confins, on tracks and quiet lanes below the Aravis range, to the Merle reservoir"
+    },
+    "haute-savoie-refuge-de-la-bombardellaz-from-les-confins": {
+      "name": "Refuge de la Bombardellaz from Les Confins",
+      "slug": "haute-savoie-refuge-de-la-bombardellaz-from-les-confins",
+      "gloss": "a walk from Les Confins, mostly on tracks below the cliffs of the Aravis, to the Refuge de la Bombardellaz"
+    },
+    "haute-savoie-orsiere-from-pont-de-la-gutary": {
+      "name": "Orsière from Pont de la Gutary",
+      "slug": "haute-savoie-orsiere-from-pont-de-la-gutary",
+      "gloss": "a long, steep climb from the bridge of La Gutary, on a track and then a mountain path that is faint in places, to the top of the Orsière"
+    },
+    "haute-savoie-auberge-du-truc-from-les-contamines-montjoie": {
+      "name": "Auberge du Truc from Les Contamines-Montjoie",
+      "slug": "haute-savoie-auberge-du-truc-from-les-contamines-montjoie",
+      "gloss": "a steep climb from Les Contamines-Montjoie past the hamlet of La Frasse, on a branch of the Tour du Mont Blanc, to the inn at Le Truc"
+    },
+    "savoie-refuge-des-evettes-from-l-ecot": {
+      "name": "Refuge des Évettes from L’Écot",
+      "slug": "savoie-refuge-des-evettes-from-l-ecot",
+      "gloss": "a steep mountain path from L’Écot to the Refuge des Évettes, which faces the glaciers"
+    },
+    "savoie-refuge-du-suffet-from-saint-pierre-d-extravache": {
+      "name": "Refuge du Suffet from Saint-Pierre d’Extravache",
+      "slug": "savoie-refuge-du-suffet-from-saint-pierre-d-extravache",
+      "gloss": "a walk with ups and downs from the old chapel of Saint-Pierre d’Extravache, past La Tuile and Le Planay, to the Refuge du Suffet"
+    },
+    "haute-savoie-refuge-de-larrieux-from-prampraz": {
+      "name": "Refuge de Larrieux from Prampraz",
+      "slug": "haute-savoie-refuge-de-larrieux-from-prampraz",
+      "gloss": "a long, steep climb on a mountain path from Prampraz, in the Montremont valley, to the Refuge de Larrieux"
+    },
+    "haute-savoie-chalet-du-lindion-from-morette": {
+      "name": "Chalet du Lindion from Morette",
+      "slug": "haute-savoie-chalet-du-lindion-from-morette",
+      "gloss": "a steady climb from Morette, almost all on a forest track, to the Chalet du Lindion"
+    },
+    "haute-provence-lac-de-plate-lombarde-from-fouillouse": {
+      "name": "Lac de Plate Lombarde from Fouillouse",
+      "slug": "haute-provence-lac-de-plate-lombarde-from-fouillouse",
+      "gloss": "a walk up from the hamlet of Fouillouse, on a track and then a mountain path, past the old fort of Plate Lombarde to the lake of the same name"
+    },
+    "savoie-refuge-du-roc-de-la-peche-from-les-prioux": {
+      "name": "Refuge du Roc de la Pêche from Les Prioux",
+      "slug": "savoie-refuge-du-roc-de-la-peche-from-les-prioux",
+      "gloss": "a short, gentle walk up the valley from Les Prioux, mostly on tracks, to the Refuge du Roc de la Pêche, just outside the heart of the Vanoise National Park"
+    },
+    "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja": {
+      "name": "Refuge du Col de la Croix du Bonhomme from La Raja",
+      "slug": "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja",
+      "gloss": "a long, steep climb across open slopes from the Cormet de Roselend road to the refuge at the Col de la Croix du Bonhomme"
+    },
+    "haute-savoie-refuge-du-fioux-from-maison-neuve": {
+      "name": "Refuge du Fioux from Maison Neuve",
+      "slug": "haute-savoie-refuge-du-fioux-from-maison-neuve",
+      "gloss": "a climb on forest tracks from Maison Neuve to the Col de Voza, then down to the Refuge du Fioux, on the Tour du Mont Blanc"
+    },
+    "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac": {
+      "name": "Refuge de la Fontaine des Miracles from Savines-le-Lac",
+      "slug": "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac",
+      "gloss": "a steep climb above Savines-le-Lac, past the viewpoint of Pierre-Arnoux, to the Refuge de la Fontaine des Miracles"
+    },
+    "haute-savoie-chalet-de-la-froulaz-from-montmin": {
+      "name": "Chalet de la Froulaz from Montmin",
+      "slug": "haute-savoie-chalet-de-la-froulaz-from-montmin",
+      "gloss": "a mountain walk with ups and downs from Montmin over three passes, Le Collet, the Col de l’Aulp and the Col des Nantets, to the Chalet de la Froulaz"
+    },
+    "isere-auberge-des-allieres-from-la-conversaria": {
+      "name": "Auberge des Allières from La Conversaria",
+      "slug": "isere-auberge-des-allieres-from-la-conversaria",
+      "gloss": "a walk with ups and downs along the foot of the Vercors cliffs from La Conversaria to the inn at Les Allières"
+    },
+    "hautes-alpes-lac-egorgeou-from-refuge-agnel": {
+      "name": "Lac Égorgéou from Refuge Agnel",
+      "slug": "hautes-alpes-lac-egorgeou-from-refuge-agnel",
+      "gloss": "a high mountain walk from the Refuge Agnel over the Col Vieux, then down past the Lac Foréant to the Lac Égorgéou; the longer climb is on the way back"
+    },
+    "haute-provence-tete-de-la-sestriere-from-col-d-allos": {
+      "name": "Tête de la Sestrière from Col d’Allos",
+      "slug": "haute-provence-tete-de-la-sestriere-from-col-d-allos",
+      "gloss": "a high, open mountain walk from the Col d’Allos over the Col de la Sestrière to the top of the Tête de la Sestrière"
+    },
+    "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret": {
+      "name": "Le Pas de l’Âne from Col du Lautaret",
+      "slug": "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret",
+      "gloss": "a walk down from the Col du Lautaret, facing the glaciers of La Meije, to Le Pied du Col and the hostel of Le Pas de l’Âne; all the climb is on the way back"
+    },
+    "savoie-la-culaz-from-maison-cantonniere": {
+      "name": "La Culaz from Maison Cantonnière",
+      "slug": "savoie-la-culaz-from-maison-cantonniere",
+      "gloss": "a long walk on tracks and paths from the Revard road, across pastures with patches of trees, close to the Refuge La Plate, to La Culaz"
+    },
+    "haute-savoie-croix-d-increne-from-freterolle": {
+      "name": "Croix d’Incrène from Fréterolle",
+      "slug": "haute-savoie-croix-d-increne-from-freterolle",
+      "gloss": "a mountain walk from Fréterolle to the Col de Coux, on the border with Switzerland, then along the ridge path to the Croix d’Incrène"
+    },
+    "haute-savoie-refuge-de-la-golese-from-freterolle": {
+      "name": "Refuge de la Golèse from Fréterolle",
+      "slug": "haute-savoie-refuge-de-la-golese-from-freterolle",
+      "gloss": "a walk with ups and downs from Fréterolle, half of it on tracks, over the Col de la Golèse to the refuge just below"
+    },
+    "haute-savoie-le-prarion-from-bionnassay": {
+      "name": "Le Prarion from Bionnassay",
+      "slug": "haute-savoie-le-prarion-from-bionnassay",
+      "gloss": "a long climb from Bionnassay, on tracks and then a mountain path along the ridge, to the top of Le Prarion"
+    },
+    "hautes-alpes-refuge-de-furfande-from-le-queyron": {
+      "name": "Refuge de Furfande from Le Queyron",
+      "slug": "hautes-alpes-refuge-de-furfande-from-le-queyron",
+      "gloss": "a mountain path from the car park at Le Queyron to the Refuge de Furfande, above the huts of the same name"
+    },
+    "savoie-refuge-des-barmettes-from-pralognan-la-vanoise": {
+      "name": "Refuge des Barmettes from Pralognan-la-Vanoise",
+      "slug": "savoie-refuge-des-barmettes-from-pralognan-la-vanoise",
+      "gloss": "a steep climb from Pralognan-la-Vanoise, first by lanes to Fontanettes and then up through the valley, to the Refuge des Barmettes"
+    },
+    "savoie-refuge-le-repoju-from-pralognan-la-vanoise": {
+      "name": "Refuge Le Repoju from Pralognan-la-Vanoise",
+      "slug": "savoie-refuge-le-repoju-from-pralognan-la-vanoise",
+      "gloss": "a walk up the Chavière valley from Pralognan-la-Vanoise, almost all on tracks, to the refuge at Les Prioux"
+    },
+    "savoie-gouille-de-rosuel-from-moulin": {
+      "name": "Gouille de Rosuel from Moulin",
+      "slug": "savoie-gouille-de-rosuel-from-moulin",
+      "gloss": "a walk up the Ponturin valley from Peisey-Nancroix, mostly on tracks and lanes, past the old mine buildings, to the small lake at Rosuel"
+    },
+    "hautes-alpes-lac-de-la-claree-from-laval": {
+      "name": "Lac de la Clarée from Laval",
+      "slug": "hautes-alpes-lac-de-la-claree-from-laval",
+      "gloss": "a long mountain walk up the Clarée valley from Laval, past the Refuge des Drayères, to the lake where the river begins"
+    },
+    "isere-notre-dame-de-la-salette-from-le-serre": {
+      "name": "Notre-Dame de la Salette from Le Serre",
+      "slug": "isere-notre-dame-de-la-salette-from-le-serre",
+      "gloss": "a long climb on the old pilgrims’ path from Le Serre up to the mountain sanctuary of Notre-Dame de la Salette"
+    },
+    "savoie-refuge-de-varzeron-from-croix-des-ayes": {
+      "name": "Refuge de Varzeron from Croix des Ayes",
+      "slug": "savoie-refuge-de-varzeron-from-croix-des-ayes",
+      "gloss": "a long walk with little climbing from the Croix des Ayes, almost all on forest tracks, through the Saisies peat bog reserve to the small hut of Varzeron"
+    },
+    "haute-savoie-pointe-des-delevrets-from-col-des-annes": {
+      "name": "Pointe des Delevrets from Col des Annes",
+      "slug": "haute-savoie-pointe-des-delevrets-from-col-des-annes",
+      "gloss": "a short, steep climb along the grassy ridge from the Col des Annes over the Tête des Annes to the Pointe des Delevrets"
+    },
+    "hautes-alpes-sommet-de-chategre-from-col-de-moissiere": {
+      "name": "Sommet de Chatégré from Col de Moissière",
+      "slug": "hautes-alpes-sommet-de-chategre-from-col-de-moissiere",
+      "gloss": "a short walk from the Col de Moissière, on tracks and paths, to the top of Chatégré"
+    },
+    "isere-lac-punay-from-combe-oursiere": {
+      "name": "Lac Punay from Combe Oursière",
+      "slug": "isere-lac-punay-from-combe-oursiere",
+      "gloss": "a short walk from the Combe Oursière car park, past the Lac Claret, to the Lac Punay"
+    },
+    "haute-savoie-refuge-de-miage-from-le-champel": {
+      "name": "Refuge de Miage from Le Champel",
+      "slug": "haute-savoie-refuge-de-miage-from-le-champel",
+      "gloss": "a mountain path up the valley from the hamlet of Le Champel to the alp and the Refuge de Miage"
+    },
+    "haute-savoie-col-de-la-frasse-from-entrevernes": {
+      "name": "Col de la Frasse from Entrevernes",
+      "slug": "haute-savoie-col-de-la-frasse-from-entrevernes",
+      "gloss": "a climb above Entrevernes, first by a quiet lane and tracks and then on a mountain path, to the Col de la Frasse"
+    },
+    "haute-savoie-col-des-contrebandiers-from-les-penoz": {
+      "name": "Col des Contrebandiers from Les Pénoz",
+      "slug": "haute-savoie-col-des-contrebandiers-from-les-penoz",
+      "gloss": "a climb from Les Pénoz, first on a quiet lane and then on a mountain path, to the Col des Contrebandiers, above Lake Annecy"
+    },
+    "hautes-alpes-col-de-l-eychauda-from-chambran": {
+      "name": "Col de l’Eychauda from Chambran",
+      "slug": "hautes-alpes-col-de-l-eychauda-from-chambran",
+      "gloss": "a long mountain climb from the huts of Chambran up an open valley to the Col de l’Eychauda"
+    },
+    "haute-savoie-col-des-boeufs-from-prebuza": {
+      "name": "Col des Bœufs from Prébuza",
+      "slug": "haute-savoie-col-des-boeufs-from-prebuza",
+      "gloss": "a climb with ups and downs from Prébuza, about half on tracks and then on a mountain path, to the Col des Bœufs"
+    },
+    "haute-savoie-col-de-la-forclaz-from-sollier": {
+      "name": "Col de la Forclaz from Sollier",
+      "slug": "haute-savoie-col-de-la-forclaz-from-sollier",
+      "gloss": "a long, steep climb from the valley floor at Doussard, through Verthier, to the Col de la Forclaz and its view over Lake Annecy"
+    },
+    "savoie-pont-du-diable-from-le-mollard": {
+      "name": "Pont du Diable from Le Mollard",
+      "slug": "savoie-pont-du-diable-from-le-mollard",
+      "gloss": "a walk with ups and downs along the Arc valley from Le Mollard, mostly on tracks, past the Redoute Marie-Thérèse fort to the viewpoint over the Pont du Diable gorge"
+    },
+    "haute-savoie-col-de-la-fenetre-from-col-du-joly": {
+      "name": "Col de la Fenêtre from Col du Joly",
+      "slug": "haute-savoie-col-de-la-fenetre-from-col-du-joly",
+      "gloss": "a high walk with ups and downs across open slopes from the Col du Joly to the Col de la Fenêtre, facing the Mont Blanc massif"
+    },
+    "isere-cascade-de-la-fauge-from-les-glovettes": {
+      "name": "Fauge waterfall from Les Glovettes",
+      "slug": "isere-cascade-de-la-fauge-from-les-glovettes",
+      "gloss": "a short walk with ups and downs from Les Glovettes, on tracks and a mountain path, to the Fauge waterfall"
+    },
+    "haute-savoie-col-de-la-forclaz-from-les-crets": {
+      "name": "Col de la Forclaz from Les Crêts",
+      "slug": "haute-savoie-col-de-la-forclaz-from-les-crets",
+      "gloss": "a climb from Les Houches past the hamlet of La Côte des Chavants, by a quiet lane, tracks and then a mountain path, to the Col de la Forclaz"
+    },
+    "hautes-alpes-belvedere-du-colombier-from-boscodon": {
+      "name": "Belvédère du Colombier from Boscodon",
+      "slug": "hautes-alpes-belvedere-du-colombier-from-boscodon",
+      "gloss": "a climb on a forest path near the abbey of Boscodon to the Belvédère du Colombier, a viewpoint over the Durance valley"
+    },
+    "hautes-alpes-col-des-estronques-from-pont-du-moulin": {
+      "name": "Col des Estronques from Pont du Moulin",
+      "slug": "hautes-alpes-col-des-estronques-from-pont-du-moulin",
+      "gloss": "a long, steep mountain climb from the river below Saint-Véran to the Col des Estronques"
+    },
+    "hautes-alpes-col-de-lauteret-from-la-cluse": {
+      "name": "Col de Lauteret from La Cluse",
+      "slug": "hautes-alpes-col-de-lauteret-from-la-cluse",
+      "gloss": "a climb from the village of La Cluse, on tracks and paths, to the Col de Lauteret, with a view back to the bare peaks of the Dévoluy"
+    },
+    "hautes-alpes-col-des-portes-from-la-grave": {
+      "name": "Col des Portes from La Grave",
+      "slug": "hautes-alpes-col-des-portes-from-la-grave",
+      "gloss": "a climb from La Grave through the hamlet of Les Terrasses, mostly on tracks, to the small chapel at the Col des Portes, facing La Meije"
+    },
+    "hautes-alpes-col-des-ayes-from-pra-premier": {
+      "name": "Col des Ayes from Pra Premier",
+      "slug": "hautes-alpes-col-des-ayes-from-pra-premier",
+      "gloss": "a short, steep mountain climb from the meadow of Pra Premier, first on a track and then on a path, to the Col des Ayes"
+    },
+    "hautes-alpes-col-de-la-lauze-from-montgenevre": {
+      "name": "Col de la Lauze from Montgenèvre",
+      "slug": "hautes-alpes-col-de-la-lauze-from-montgenevre",
+      "gloss": "a long climb from Montgenèvre up the Baïsses valley, on a track and then a mountain path, to the Col de la Lauze"
+    },
+    "haute-savoie-col-des-annes-from-les-bouts": {
+      "name": "Col des Annes from Les Bouts",
+      "slug": "haute-savoie-col-des-annes-from-les-bouts",
+      "gloss": "a climb, mostly on tracks, from Les Bouts, above Le Grand-Bornand, to the farms and inns at the Col des Annes"
+    },
+    "savoie-col-de-la-traversette-from-petit-saint-bernard": {
+      "name": "Col de la Traversette from Little St Bernard Pass",
+      "slug": "savoie-col-de-la-traversette-from-petit-saint-bernard",
+      "gloss": "a short mountain climb across open slopes from the old hospice at the Little St Bernard Pass to the Col de la Traversette"
+    },
+    "hautes-alpes-col-du-tronchet-from-brunissard": {
+      "name": "Col du Tronchet from Brunissard",
+      "slug": "hautes-alpes-col-du-tronchet-from-brunissard",
+      "gloss": "a long, steep climb from the village of Brunissard to the Col du Tronchet"
+    },
+    "haute-savoie-pas-de-la-bosse-from-chevenne": {
+      "name": "Pas de la Bosse from Chevenne",
+      "slug": "haute-savoie-pas-de-la-bosse-from-chevenne",
+      "gloss": "a steep mountain path from the Chevenne car park to the Pas de la Bosse, below the Cornettes de Bise"
+    },
+    "haute-provence-col-de-roburent-from-la-clapiere": {
+      "name": "Col de Roburent from La Clapière",
+      "slug": "haute-provence-col-de-roburent-from-la-clapiere",
+      "gloss": "a long climb up the open Orrenaye valley from La Clapière to the Col de Roburent, on the border with Italy"
+    },
+    "isere-le-pas-dinay-from-la-ruchere": {
+      "name": "Le Pas Dinay from La Ruchère",
+      "slug": "isere-le-pas-dinay-from-la-ruchere",
+      "gloss": "a walk with ups and downs from La Ruchère, on tracks and paths through the forest, to the viewpoint at the Pas Dinay"
+    },
+    "drome-col-de-saint-alexis-from-col-de-rousset": {
+      "name": "Col de Saint-Alexis from Col de Rousset",
+      "slug": "drome-col-de-saint-alexis-from-col-de-rousset",
+      "gloss": "a gentle walk with ups and downs from the Col de Rousset, almost all on forest tracks, to the Col de Saint-Alexis"
+    },
+    "hautes-alpes-col-de-chamoussiere-from-refuge-agnel": {
+      "name": "Col de Chamoussière from Refuge Agnel",
+      "slug": "hautes-alpes-col-de-chamoussiere-from-refuge-agnel",
+      "gloss": "a short, high mountain climb across open slopes from the Refuge Agnel to the Col de Chamoussière"
+    },
+    "hautes-alpes-col-du-souchet-from-le-chazelet": {
+      "name": "Col du Souchet from Le Chazelet",
+      "slug": "hautes-alpes-col-du-souchet-from-le-chazelet",
+      "gloss": "a long mountain walk from Le Chazelet up to the open grassland of the Emparis plateau and the Col du Souchet, facing La Meije"
+    },
+    "haute-savoie-col-de-bise-from-chalets-de-bise": {
+      "name": "Col de Bise from Chalets de Bise",
+      "slug": "haute-savoie-col-de-bise-from-chalets-de-bise",
+      "gloss": "a steep mountain climb from the huts of Bise, below the cliffs of the Cornettes de Bise, to the Col de Bise"
+    },
+    "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac": {
+      "name": "Belvédère de la Mourière from L’Ubac",
+      "slug": "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac",
+      "gloss": "a long, steep climb from the valley floor at Ceillac to the Belvédère de la Mourière, a viewpoint high above the village"
+    },
+    "hautes-alpes-col-des-aiguilles-from-col-du-festre": {
+      "name": "Col des Aiguilles from Col du Festre",
+      "slug": "hautes-alpes-col-des-aiguilles-from-col-du-festre",
+      "gloss": "a long climb from the Col du Festre up the grassy Aiguilles valley to the Col des Aiguilles, below bare limestone peaks"
+    },
+    "haute-savoie-cascade-de-morette-from-dran": {
+      "name": "Morette waterfall from Dran",
+      "slug": "haute-savoie-cascade-de-morette-from-dran",
+      "gloss": "a long walk down from the plain of Dran, on the Glières plateau, almost all on forest tracks, to the Morette waterfall; nearly all the climb is on the way back"
+    },
+    "hautes-alpes-porte-de-cristol-from-col-de-granon": {
+      "name": "Porte de Cristol from Col de Granon",
+      "slug": "hautes-alpes-porte-de-cristol-from-col-de-granon",
+      "gloss": "a high walk with very little climbing on an old military track across open slopes from the Col de Granon to the Porte de Cristol"
+    },
+    "haute-provence-baisse-de-prenier-from-col-d-allos": {
+      "name": "Baisse de Prenier from Col d’Allos",
+      "slug": "haute-provence-baisse-de-prenier-from-col-d-allos",
+      "gloss": "a short, high walk along an open grassy ridge from the Col d’Allos, over the Baisse du Signal, to the Baisse de Prenier"
+    },
+    "savoie-lac-du-bourget-viewpoint-from-montagny": {
+      "name": "Lac du Bourget viewpoint from Montagny",
+      "slug": "savoie-lac-du-bourget-viewpoint-from-montagny",
+      "gloss": "a long climb from the hamlet of Montagny, on tracks and paths, to a viewpoint over the Lac du Bourget"
+    },
+    "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis": {
+      "name": "Chapelle Sainte-Agathe from Col du Mont-Cenis",
+      "slug": "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis",
+      "gloss": "a high walk on gentle tracks across open pastures from the Col du Mont-Cenis to the small Chapelle Sainte-Agathe"
+    },
+    "hautes-alpes-chapelle-saint-francois-regis-from-nevache": {
+      "name": "Chapelle Saint-François-Régis from Névache",
+      "slug": "hautes-alpes-chapelle-saint-francois-regis-from-nevache",
+      "gloss": "a gentle walk down the Clarée valley from Névache, mostly on tracks, past old chapels to the Chapelle Saint-François-Régis"
+    },
+    "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres": {
+      "name": "Chapelle Notre-Dame-des-Neiges from Plateau des Glières",
+      "slug": "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres",
+      "gloss": "an easy walk with little climbing from the visitor centre on the Glières plateau, mostly on tracks across the plain of Dran, to the Chapelle Notre-Dame-des-Neiges"
     }
   }
 }

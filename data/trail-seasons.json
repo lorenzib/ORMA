@@ -11844,6 +11844,18 @@
         "highPoint": 1353
       }
     },
+    "drome-col-de-saint-alexis-from-col-de-rousset": {
+      "highPoint": 1353,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1353
+      }
+    },
     "drome-eglise-saint-michel-passage-de-garde-grosse": {
       "highPoint": 770,
       "snow": {
@@ -17221,6 +17233,70 @@
         }
       }
     },
+    "haute-provence-baisse-de-prenier-from-col-d-allos": {
+      "highPoint": 2349,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col d’Allos road (RD 908): closed in winter, 13 November 2026 to about mid-June 2027 (Alti-Mag, list of closed passes)",
+          "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+          "accessedAt": "2026-12-29"
+        }
+      }
+    },
+    "haute-provence-col-de-roburent-from-la-clapiere": {
+      "highPoint": 2500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2500
+      }
+    },
+    "haute-provence-lac-de-plate-lombarde-from-fouillouse": {
+      "highPoint": 2452,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2452
+      }
+    },
+    "haute-provence-tete-de-la-sestriere-from-col-d-allos": {
+      "highPoint": 2545,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col d’Allos road (RD 908): closed in winter, 13 November 2026 to about mid-June 2027 (Alti-Mag, list of closed passes)",
+          "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+          "accessedAt": "2026-12-29"
+        }
+      }
+    },
     "haute-savoie-alpage-de-cenise-col-de-cenise": {
       "highPoint": 1722,
       "snow": {
@@ -17245,6 +17321,68 @@
         ],
         "likelihood": "possible",
         "highPoint": 1104
+      }
+    },
+    "haute-savoie-auberge-de-bionnassay-from-le-quy": {
+      "highPoint": 1336,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1336
+      }
+    },
+    "haute-savoie-auberge-du-truc-from-les-contamines-montjoie": {
+      "highPoint": 1715,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1715
+      }
+    },
+    "haute-savoie-cascade-de-morette-from-dran": {
+      "highPoint": 1462,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1462
+      }
+    },
+    "haute-savoie-chalet-de-la-froulaz-from-montmin": {
+      "highPoint": 1477,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1477
+      }
+    },
+    "haute-savoie-chalet-du-lindion-from-morette": {
+      "highPoint": 1130,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1130
       }
     },
     "haute-savoie-chalets-de-doran": {
@@ -17275,6 +17413,18 @@
         "highPoint": 1253
       }
     },
+    "haute-savoie-chapelle-notre-dame-des-neiges-from-plateau-des-glieres": {
+      "highPoint": 1453,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1453
+      }
+    },
     "haute-savoie-charmes-de-seythenex": {
       "highPoint": 863,
       "snow": {
@@ -17285,6 +17435,111 @@
         ],
         "likelihood": "possible",
         "highPoint": 863
+      }
+    },
+    "haute-savoie-col-de-bise-from-chalets-de-bise": {
+      "highPoint": 1910,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1910
+      }
+    },
+    "haute-savoie-col-de-la-fenetre-from-col-du-joly": {
+      "highPoint": 2204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2204
+      }
+    },
+    "haute-savoie-col-de-la-forclaz-from-les-crets": {
+      "highPoint": 1536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1536
+      }
+    },
+    "haute-savoie-col-de-la-forclaz-from-sollier": {
+      "highPoint": 1141,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1141
+      }
+    },
+    "haute-savoie-col-de-la-frasse-from-entrevernes": {
+      "highPoint": 1381,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1381
+      }
+    },
+    "haute-savoie-col-des-annes-from-les-bouts": {
+      "highPoint": 1772,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1772
+      }
+    },
+    "haute-savoie-col-des-boeufs-from-prebuza": {
+      "highPoint": 1517,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1517
+      }
+    },
+    "haute-savoie-col-des-contrebandiers-from-les-penoz": {
+      "highPoint": 1079,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1079
       }
     },
     "haute-savoie-communal-du-col-chalets-de-mapellet": {
@@ -17313,6 +17568,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1624
+      }
+    },
+    "haute-savoie-croix-d-increne-from-freterolle": {
+      "highPoint": 1922,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1922
       }
     },
     "haute-savoie-flaine-forum-boucle-l-alpage-et-son-histoire": {
@@ -17445,6 +17715,21 @@
         "highPoint": 773
       }
     },
+    "haute-savoie-le-prarion-from-bionnassay": {
+      "highPoint": 1932,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1932
+      }
+    },
     "haute-savoie-les-aires-places-chalet-de-roux": {
       "highPoint": 1327,
       "snow": {
@@ -17553,6 +17838,35 @@
         "highPoint": 848
       }
     },
+    "haute-savoie-orsiere-from-pont-de-la-gutary": {
+      "highPoint": 1719,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1719
+      }
+    },
+    "haute-savoie-pas-de-la-bosse-from-chevenne": {
+      "highPoint": 1816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1816
+      }
+    },
     "haute-savoie-pierre-fendue-from-lintre": {
       "highPoint": 1437,
       "snow": {
@@ -17592,6 +17906,23 @@
         "highPoint": 1946
       }
     },
+    "haute-savoie-pointe-des-delevrets-from-col-des-annes": {
+      "highPoint": 1914,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col des Annes: in winter reached on skis only (Le Grand-Bornand tourist office)",
+          "url": "https://en.legrandbornand.com/what-to-do/natural-sites/the-col-des-annes-and-its-alpine-meadow-le-grand-bornand-en-5596089/",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "haute-savoie-pralliou-la-grand-maison": {
       "highPoint": 1482,
       "snow": {
@@ -17602,6 +17933,102 @@
         ],
         "likelihood": "possible",
         "highPoint": 1482
+      }
+    },
+    "haute-savoie-refuge-de-bellachat-from-merlet": {
+      "highPoint": 2145,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2145
+      }
+    },
+    "haute-savoie-refuge-de-la-bombardellaz-from-les-confins": {
+      "highPoint": 1602,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1602
+      }
+    },
+    "haute-savoie-refuge-de-la-golese-from-freterolle": {
+      "highPoint": 1666,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1666
+      }
+    },
+    "haute-savoie-refuge-de-larrieux-from-prampraz": {
+      "highPoint": 1526,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1526
+      }
+    },
+    "haute-savoie-refuge-de-miage-from-le-champel": {
+      "highPoint": 1602,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1602
+      }
+    },
+    "haute-savoie-refuge-du-fioux-from-maison-neuve": {
+      "highPoint": 1675,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1675
+      }
+    },
+    "haute-savoie-retenue-du-merle-from-les-confins": {
+      "highPoint": 1501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1501
       }
     },
     "haute-savoie-rochebrune-crests": {
@@ -17819,6 +18246,34 @@
         "highPoint": 994
       }
     },
+    "hautes-alpes-belvedere-de-la-mouriere-from-l-ubac": {
+      "highPoint": 2274,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2274
+      }
+    },
+    "hautes-alpes-belvedere-du-colombier-from-boscodon": {
+      "highPoint": 1423,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1423
+      }
+    },
     "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": {
       "highPoint": 1800,
       "snow": {
@@ -17932,6 +18387,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 943
+      }
+    },
+    "hautes-alpes-chapelle-saint-francois-regis-from-nevache": {
+      "highPoint": 1619,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1619
       }
     },
     "hautes-alpes-chaume-froide-le-collet-d-ancelle": {
@@ -18058,6 +18527,40 @@
         "highPoint": 2423
       }
     },
+    "hautes-alpes-col-de-chamoussiere-from-refuge-agnel": {
+      "highPoint": 2876,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col Agnel road: closed in winter, 2 November 2026 to about mid-May 2027 (Envie de Queyras)",
+          "url": "https://www.envie-de-queyras.com/agenda/fermeture-hivernale-col-agnel-2026/",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
+    "hautes-alpes-col-de-l-eychauda-from-chambran": {
+      "highPoint": 2433,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Chambran road: closed in winter (Parc national des Écrins)",
+          "url": "https://rando.ecrins-parcnational.fr/en/trek/903316-Eychauda-Lake",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "hautes-alpes-col-de-l-izoard-clot-la-cime": {
       "highPoint": 2702,
       "snow": {
@@ -18072,6 +18575,131 @@
         ],
         "likelihood": "likely",
         "highPoint": 2702
+      }
+    },
+    "hautes-alpes-col-de-la-lauze-from-montgenevre": {
+      "highPoint": 2478,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2478
+      }
+    },
+    "hautes-alpes-col-de-lauteret-from-la-cluse": {
+      "highPoint": 1751,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1751
+      }
+    },
+    "hautes-alpes-col-des-aiguilles-from-col-du-festre": {
+      "highPoint": 2013,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2013
+      }
+    },
+    "hautes-alpes-col-des-ayes-from-pra-premier": {
+      "highPoint": 2484,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2484
+      }
+    },
+    "hautes-alpes-col-des-estronques-from-pont-du-moulin": {
+      "highPoint": 2644,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2644
+      }
+    },
+    "hautes-alpes-col-des-portes-from-la-grave": {
+      "highPoint": 1800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1800
+      }
+    },
+    "hautes-alpes-col-du-souchet-from-le-chazelet": {
+      "highPoint": 2362,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2362
+      }
+    },
+    "hautes-alpes-col-du-tronchet-from-brunissard": {
+      "highPoint": 2334,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2334
       }
     },
     "hautes-alpes-combal-vallier-cucha": {
@@ -18478,6 +19106,38 @@
         "highPoint": 2028
       }
     },
+    "hautes-alpes-lac-de-la-claree-from-laval": {
+      "highPoint": 2426,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Laval road: the summer road is closed in winter (Parc national des Écrins)",
+          "url": "https://geotrek-admin.ecrins-parcnational.fr/api/fr/treks/997849/montee-au-refuge-de-laval.pdf?portal=7",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
+    "hautes-alpes-lac-de-la-douche-from-le-casset": {
+      "highPoint": 1914,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1914
+      }
+    },
     "hautes-alpes-lac-de-roue": {
       "highPoint": 1869,
       "snow": {
@@ -18562,6 +19222,23 @@
         ],
         "likelihood": "likely",
         "highPoint": 2208
+      }
+    },
+    "hautes-alpes-lac-egorgeou-from-refuge-agnel": {
+      "highPoint": 2801,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col Agnel road: closed in winter, 2 November 2026 to about mid-May 2027 (Envie de Queyras)",
+          "url": "https://www.envie-de-queyras.com/agenda/fermeture-hivernale-col-agnel-2026/",
+          "accessedAt": "2026-12-28"
+        }
       }
     },
     "hautes-alpes-lac-lavoir": {
@@ -18786,6 +19463,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1500
+      }
+    },
+    "hautes-alpes-le-pas-de-l-ane-from-col-du-lautaret": {
+      "highPoint": 2059,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2059
       }
     },
     "hautes-alpes-le-pontet-chalets-de-bramousse": {
@@ -19347,6 +20040,23 @@
         "highPoint": 1035
       }
     },
+    "hautes-alpes-porte-de-cristol-from-col-de-granon": {
+      "highPoint": 2498,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col du Granon road: closed in winter, from early November to early June (Alti-Mag, list of closed passes)",
+          "url": "https://www.alti-mag.com/alti-actus/fermeture-cols-alpes",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "hautes-alpes-pra-de-l-ase-aire-du-grand-pre": {
       "highPoint": 807,
       "snow": {
@@ -19475,6 +20185,34 @@
         ],
         "likelihood": "likely",
         "highPoint": 2569
+      }
+    },
+    "hautes-alpes-refuge-de-furfande-from-le-queyron": {
+      "highPoint": 2287,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2287
+      }
+    },
+    "hautes-alpes-refuge-de-la-fontaine-des-miracles-from-savines-le-lac": {
+      "highPoint": 1377,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1377
       }
     },
     "hautes-alpes-reservoir-des-manes-plateau-de-bayard": {
@@ -19607,6 +20345,24 @@
         ],
         "likelihood": "likely",
         "highPoint": 2504
+      }
+    },
+    "hautes-alpes-sommet-de-chategre-from-col-de-moissiere": {
+      "highPoint": 1699,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col de Moissière: open from 15 April to 15 November (Provence-Alpes-Côte d’Azur tourism)",
+          "url": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/col-de-moissiere-ancelle-fr-3260698/",
+          "accessedAt": "2026-12-28"
+        }
       }
     },
     "hautes-alpes-souliers-lac-de-roue": {
@@ -20288,6 +21044,18 @@
         "highPoint": 1410
       }
     },
+    "isere-auberge-des-allieres-from-la-conversaria": {
+      "highPoint": 1542,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1542
+      }
+    },
     "isere-aux-bessards-baraque-forestiere-du-veymont": {
       "highPoint": 1543,
       "snow": {
@@ -20418,6 +21186,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 892
+      }
+    },
+    "isere-cascade-de-la-fauge-from-les-glovettes": {
+      "highPoint": 1325,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1325
       }
     },
     "isere-chalais-cabane-de-la-roize": {
@@ -21215,6 +21995,20 @@
         "highPoint": 752
       }
     },
+    "isere-lac-punay-from-combe-oursiere": {
+      "highPoint": 1707,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1707
+      }
+    },
     "isere-laval-en-belledonne-eglise-sainte-agnes": {
       "highPoint": 796,
       "snow": {
@@ -21515,6 +22309,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 652
+      }
+    },
+    "isere-le-pas-dinay-from-la-ruchere": {
+      "highPoint": 1126,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1126
       }
     },
     "isere-le-petit-thiervoz-communal-des-violettes": {
@@ -22389,6 +23195,20 @@
         "highPoint": 1271
       }
     },
+    "isere-notre-dame-de-la-salette-from-le-serre": {
+      "highPoint": 1780,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1780
+      }
+    },
     "isere-perquelin-ruisseau-de-rajasse": {
       "highPoint": 1224,
       "snow": {
@@ -22547,6 +23367,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1260
+      }
+    },
+    "isere-refuge-des-clots-from-les-clos": {
+      "highPoint": 1483,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1483
       }
     },
     "isere-rencurel-le-collet": {
@@ -60029,6 +60861,23 @@
         "highPoint": 615
       }
     },
+    "savoie-chapelle-sainte-agathe-from-col-du-mont-cenis": {
+      "highPoint": 2247,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col du Mont-Cenis road: closed in winter, reopened for the 2026 season in May (Département de la Savoie)",
+          "url": "https://www.savoie.fr/web/sw_175572/04-23-26-cp-deneigement-et-ouverture-des-grands-cols",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "savoie-charaville-a-la-decouverte-de-mercury": {
       "highPoint": 828,
       "snow": {
@@ -60039,6 +60888,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 828
+      }
+    },
+    "savoie-chard-du-beurre-from-plan-corbet": {
+      "highPoint": 1869,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1869
       }
     },
     "savoie-chaucisse-nanchard": {
@@ -60131,6 +60995,23 @@
         ],
         "likelihood": "likely",
         "highPoint": 2167
+      }
+    },
+    "savoie-col-de-la-traversette-from-petit-saint-bernard": {
+      "highPoint": 2362,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Col du Petit-Saint-Bernard road: closed in winter, reopened in late spring (Département de la Savoie)",
+          "url": "https://www.savoie.fr/web/sw_175572/04-23-26-cp-deneigement-et-ouverture-des-grands-cols",
+          "accessedAt": "2026-12-28"
+        }
       }
     },
     "savoie-col-du-telegraphe-chapelle-notre-dame-de-la-vie": {
@@ -60310,6 +61191,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1901
+      }
+    },
+    "savoie-gouille-de-rosuel-from-moulin": {
+      "highPoint": 1540,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1540
       }
     },
     "savoie-goutin-l-armera": {
@@ -60552,6 +61445,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2216
+      }
+    },
+    "savoie-la-culaz-from-maison-cantonniere": {
+      "highPoint": 1419,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1419
       }
     },
     "savoie-la-fornache-chateau-bernard": {
@@ -60859,6 +61764,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2574
+      }
+    },
+    "savoie-lac-du-bourget-viewpoint-from-montagny": {
+      "highPoint": 1428,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1428
       }
     },
     "savoie-lachat-sous-le-suit": {
@@ -62227,6 +63144,18 @@
         "highPoint": 601
       }
     },
+    "savoie-pont-du-diable-from-le-mollard": {
+      "highPoint": 1329,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1329
+      }
+    },
     "savoie-pragondran-l-allier": {
       "highPoint": 963,
       "snow": {
@@ -62287,6 +63216,39 @@
         "highPoint": 1585
       }
     },
+    "savoie-refuge-de-varzeron-from-croix-des-ayes": {
+      "highPoint": 1723,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourbière des Saisies nature reserve: walkers on the marked paths outside winter only (reserve management plan)",
+          "url": "https://www.auvergne-rhone-alpes.developpement-durable.gouv.fr/IMG/pdf/fr8201776_tourbiere_et_lac_des_saisies_docob_2015_plan_de_gestion_rnr_tome1.pdf",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
+    "savoie-refuge-des-barmettes-from-pralognan-la-vanoise": {
+      "highPoint": 2012,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2012
+      }
+    },
     "savoie-refuge-des-bucherons-les-resineux": {
       "highPoint": 1093,
       "snow": {
@@ -62297,6 +63259,100 @@
         ],
         "likelihood": "possible",
         "highPoint": 1093
+      }
+    },
+    "savoie-refuge-des-evettes-from-l-ecot": {
+      "highPoint": 2595,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2595
+      }
+    },
+    "savoie-refuge-du-col-de-la-croix-du-bonhomme-from-la-raja": {
+      "highPoint": 2440,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Cormet de Roselend road: closed in winter, reopened in 2026 on 13 May (Département de la Savoie)",
+          "url": "https://www.savoie.fr/web/sw_175572/04-23-26-cp-deneigement-et-ouverture-des-grands-cols",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
+    "savoie-refuge-du-petit-mont-cenis-from-le-planay": {
+      "highPoint": 2198,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2198
+      }
+    },
+    "savoie-refuge-du-roc-de-la-peche-from-les-prioux": {
+      "highPoint": 1922,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Les Prioux car park: open and reached by car only in summer, 1 May to 30 November (Pralognan-la-Vanoise)",
+          "url": "https://www.pralognan.com/en/prestataire/les-prioux-parking-lot-614864",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
+    "savoie-refuge-du-suffet-from-saint-pierre-d-extravache": {
+      "highPoint": 1782,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1782
+      }
+    },
+    "savoie-refuge-le-repoju-from-pralognan-la-vanoise": {
+      "highPoint": 1718,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1718
       }
     },
     "savoie-saint-francois-longchamp-1650-sous-rimollard": {
