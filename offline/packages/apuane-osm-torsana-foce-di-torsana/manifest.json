@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-torsana-foce-di-torsana",
   "name": "Torsana to Foce di Torsana",
-  "version": "2026.12.28-beta.2",
-  "generatedAt": "2026-12-28T08:46:10.547Z",
-  "scoringVersion": "1.11.0",
+  "version": "2026.12.26-beta.1",
+  "generatedAt": "2026-12-26T16:56:03.281Z",
+  "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 442203,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Torsana to Foce di Torsana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 67378,
-      "sha256": "f782079a2a7de8530ff4c5f70e5f7af7936e495fda2cdbb2c55164490cfacdf0"
+      "sha256": "d866fef6f07735617a4bcb616b7316470a8206907e932082889106545b31f140"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Torsana to Foce di Torsana safety information",
       "url": "safety.json",
       "bytes": 1737,
-      "sha256": "4e6deaec5b8fc6e99e0ef63b58ed99ac062e9589139692501319074bf04566d0"
+      "sha256": "4a96675fe0ca2a0204a7606571a08cd0686cde7b4d593cccf978c0d846ed9765"
     }
   ]
 }

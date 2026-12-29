@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-petrognano-monte-quercia-del-papa",
   "name": "Petrognano to Monte Quercia del Papa",
-  "version": "2026.12.28-beta.2",
-  "generatedAt": "2026-12-28T08:46:00.543Z",
-  "scoringVersion": "1.11.0",
+  "version": "2026.12.26-beta.1",
+  "generatedAt": "2026-12-26T16:55:27.182Z",
+  "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 365265,
   "packageBudgetBytes": 5242880,
@@ -37,7 +37,7 @@
     "strategy": "route-profile-v1",
     "pointCount": 16,
     "distanceKm": 8.3,
-    "ascentM": 440,
+    "ascentM": 628,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -209,7 +209,7 @@
       "label": "Petrognano to Monte Quercia del Papa route",
       "url": "route.geojson",
       "bytes": 30947,
-      "sha256": "df65bffbcf464898cc1065f1d85c479ef8c8fca19a2083727ff2d0c0e1792715"
+      "sha256": "b78bde463b48c6c8264a2fcd4c180f270a8ff176749422b6b4691b5e43cd5c29"
     },
     {
       "role": "footpath-network",
@@ -217,7 +217,7 @@
       "label": "Petrognano to Monte Quercia del Papa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85040,
-      "sha256": "17b52577acc539adc4f6488f080794207153707199b8157aba28fee87d104636"
+      "sha256": "39e4eda859b91756c4f1fc6357e7494e8b437e3fc2813bc6311a2e01a3cd9368"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Petrognano to Monte Quercia del Papa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 942,
-      "sha256": "b10a744a627bff08337c328cd6f08c05bc4055b424be1f5695b6b2355283d70c"
+      "sha256": "5b7a8fdd043369457fbddd2c37d014690c56885de04782d37bffb425d1ea82be"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Petrognano to Monte Quercia del Papa safety information",
       "url": "safety.json",
       "bytes": 1610,
-      "sha256": "08a19b99e0b1d3f67983bb477d86453bd95b776158aad75c99386a8d55495f79"
+      "sha256": "48518975cb61bccb46a349aebcf2fabca2cf6ad270210a7408b194f702e33c37"
     }
   ]
 }
