@@ -35,6 +35,7 @@ const { loadSlugOverrides, allRetiredSlugs, validateSlugOverrides } = require('.
 const routeRefs = require('../trail-route-refs.js');
 const routeReturn = require('../route-return.js');
 const routeGuidanceSources = require('../route-guidance-sources.js');
+const italianStart = require('../italian-start.js');
 const ormaIcons = require('../orma-icons.js');
 // The same season sentences the app shows, from data/trail-seasons.json.
 const seasonWords = require('../trail-season-words.js');
@@ -714,7 +715,7 @@ function walkStepsSection(t) {
   const lines = t.startDetails ? (t.startDetails.lines || []).map(line => `<p class="sp-start-line"><b>${escapeHtml(tr(line.label))}</b> ${escapeHtml(tr(line.text))}</p>`).join('') : '';
   return `<style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:15px;}.sp-sign--waymark{padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding:6px 12px;padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
     <h2>${L('Your walk, step by step')}</h2>
-    <ol class="sp-walk"><li><p class="sp-step-k">${escapeHtml(L('Start at {place}', { place }))}</p>${lines}${accessStartLine(t)}</li>
+    <ol class="sp-walk"><li><p class="sp-step-k">${escapeHtml(LANG === 'it' ? italianStart.heading(place) : L('Start at {place}', { place }))}</p>${lines}${accessStartLine(t)}</li>
     ${look ? `<li class="sp-walk-look">${look}</li>` : ''}${steps.map(step => `<li>${step}</li>`).join('')}</ol>`;
 }
 

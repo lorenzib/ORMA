@@ -82887,7 +82887,7 @@
       terrainDescription: "A low walk for early spring at the foot of the Niesen: from Wimmis past its castle and church, across the Spissi meadows where spring snowflakes and snowdrops flower in March, along an old stone wall and through the Zünigwald to the chapel at Oey, in the Diemtigtal nature park.",
       waterDescription: "No drinking fountain mapped on the line; there are cafés and fountains in Wimmis and Oey at either end. Carry water for your dog.",
       dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). From 1 December to 31 July keep it on a lead through the Niesen wildlife protection area too, about km 2.1 to 3.5 on the way out and again on the way back.",
-      tips: "Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the snowdrops; the walk is low enough for most of the year.",
+      tips: "Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the spring snowflakes; the walk is low enough for most of the year.",
       sourceLinks: [
         { label: "Berner Wanderwege, Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis", url: "https://www.outdooractive.com/it/r/37772583" },
         { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },

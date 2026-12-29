@@ -264,6 +264,9 @@
     // An arrow only where there is more to read (owner, 27 Dec 2026). A short
     // point shows whole, with its guide link beside it.
     if (!rest) return;
+    // A lead or muzzle rule is never behind the arrow: Italian runs longer, and
+    // hid a rule the English page showed (29 Dec 2026).
+    if (/\b(?:leads?|muzzles?|guinzagli\w*|museruol\w*)\b/i.test(rest)) return;
     small.textContent = lead;
     var r = document.createElement('span');
     r.className = 'tl-rest';

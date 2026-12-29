@@ -329,7 +329,7 @@ const walks = [
     terrainDesc: 'A low walk for early spring at the foot of the Niesen: from Wimmis past its castle and church, across the Spissi meadows where spring snowflakes and snowdrops flower in March, along an old stone wall and through the Zünigwald to the chapel at Oey, in the Diemtigtal nature park.',
     waterDesc: 'No drinking fountain mapped on the line; there are cafés and fountains in Wimmis and Oey at either end. Carry water for your dog.',
     dogNotes: LEAD,
-    tips: 'Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the snowdrops; the walk is low enough for most of the year.',
+    tips: 'Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the spring snowflakes; the walk is low enough for most of the year.',
     desc: 'A low walk from Wimmis past its castle and over the Spissi meadows below the Niesen, through the Zünigwald to the chapel at Oey, and back the same way: about 14.3 km, 5 h 10.',
     sources: [LAW_SOURCE, 'geo.admin.ch (Swiss federal geoportal): the Oey end of the line is in the Diemtigtal regional nature park (no access or dog rule); no federal hunting reserve, bird reserve or wildlife rest zone'],
     links: [LAW_LINK],
@@ -338,7 +338,7 @@ const walks = [
     it: {
       gloss: 'un percorso da Wimmis oltre il suo castello e attraverso i prati della Spissi sotto il Niesen, nel bosco di Zünigwald fino alla cappella di Oey all’imbocco del Diemtigtal, dove a marzo fioriscono i campanellini, e ritorno per la stessa via',
       desc: 'Un percorso a bassa quota da Wimmis oltre il suo castello e attraverso i prati della Spissi sotto il Niesen, nel bosco di Zünigwald fino alla cappella di Oey, e ritorno per la stessa via: circa 14,3 km, 5 h 10.',
-      tips: 'Parti dalla stazione di Wimmis: circa 14,3 km andata e ritorno con 597 m di dislivello, circa 5 h 10 secondo la stima di ORMA. Vai a marzo per i bucaneve; il percorso è abbastanza basso per gran parte dell’anno.',
+      tips: 'Parti dalla stazione di Wimmis: circa 14,3 km andata e ritorno con 597 m di dislivello, circa 5 h 10 secondo la stima di ORMA. Vai a marzo per i campanellini; il percorso è abbastanza basso per gran parte dell’anno.',
       terrainType: 'Stradine di paese, strade di campo e di bosco e sentieri',
       shadeDesc: 'Circa un terzo all’ombra, nel bosco di Zünigwald; i prati della Spissi e le stradine di Wimmis e Oey sono aperti.',
       terrainDesc: 'Un percorso basso per l’inizio della primavera ai piedi del Niesen: da Wimmis oltre il castello e la chiesa, attraverso i prati della Spissi dove a marzo fioriscono campanellini e bucaneve, lungo un vecchio muro di pietra e nel bosco di Zünigwald fino alla cappella di Oey, nel parco naturale del Diemtigtal.',

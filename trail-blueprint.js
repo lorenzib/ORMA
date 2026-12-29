@@ -1174,9 +1174,10 @@
       && !(guidanceSteps && sources.startRepeatsFirstStep(guidance.start, guidanceSteps));
     // "by the former Albergo Cristallo" reads "Start at by the …": a label that
     // opens with its own preposition is printed after "Start:" instead.
+    const italianStart = window.DoloPawsI18n && window.DoloPawsI18n.lang === 'it' && window.ORMAItalianStart;
     const placeHeading = place => (/^(?:by|at|on|in|from|near|beside|behind|opposite|above|below|presso|vicino|accanto|davanti|dietro|di fronte|sopra|sotto|da|dal|dalla|al|alla|sul|sulla)\b/i.test(place)
       ? tx('Start: {place}', { place: place.replace(/^./, first => first.toUpperCase()) })
-      : tx('Start at {place}', { place }));
+      : italianStart ? italianStart.heading(place) : tx('Start at {place}', { place }));
     const heading = t.startDetails && t.startDetails.place
       ? placeHeading(cardCopy(trailWords(t.startDetails.place)))
       : useGuidanceStart ? tx('Start') : placeHeading(labelParts[0]);
