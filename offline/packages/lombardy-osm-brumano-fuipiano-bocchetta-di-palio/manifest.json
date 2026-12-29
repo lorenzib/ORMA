@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-brumano-fuipiano-bocchetta-di-palio",
   "name": "Brumano–Fuipiano road to Bocchetta di Palio",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.559Z",
+  "version": "2026.12.29-beta.3",
+  "generatedAt": "2026-12-29T13:51:13.023Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523430,
+  "packageBytes": 523431,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85542,
@@ -217,7 +217,7 @@
       "label": "Brumano–Fuipiano road to Bocchetta di Palio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 155154,
-      "sha256": "d335d74d5eccd6269633cb40973fb59b167be3a2bf4fbde329dc6e4f34ef0def"
+      "sha256": "8551e16a2edbe9f3c374970c95e4fa270b6a10144a6215ffc8281a80936f057e"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Brumano–Fuipiano road to Bocchetta di Palio safety information",
       "url": "safety.json",
-      "bytes": 1857,
-      "sha256": "06a016ad4b1c1d006c7d0dea28ceecca4cdb4df9bafb20a6f209dc3d6f25e2df"
+      "bytes": 1858,
+      "sha256": "e146c553df384252a9e56f537b37e120a2224c7cf9c5fd70e3bd942d37ec4d63"
     }
   ]
 }

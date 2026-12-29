@@ -6175,19 +6175,15 @@
  },
  "apuane-osm-torsana-foce-di-torsana": {
   "en": {
-   "summary": "A climb through the woods and open slopes of the Lunigiana side of the Apennines to Foce di Torsana. Come back the same way.",
-   "tips": "Go between late spring and autumn: in winter there is likely to be snow at the top. Most of the walk is in the shade.",
-   "directions": "Start at Torsana and follow the red and white signs for path 108 to Foce di Torsana. Come back the same way.",
-   "start": "Start at Torsana.",
+   "summary": "The path first goes down into a small valley, then climbs through woods and open slopes to Foce di Torsana, a pass on the Lunigiana side of the Apennines. Come back the same way.",
+   "tips": "There’s another climb near the end of the way back, so keep some energy for it. Most of the walk is in the shade. Best from late spring to autumn: snow is likely in the highest part in winter.",
    "care": [
     "About 2.7 km is mountain path: rough, steep in places and slippery when wet. You and your dog need to be sure-footed."
    ]
   },
   "it": {
-   "summary": "Una salita tra i boschi e i pendii aperti del versante lunigianese dell’Appennino fino alla Foce di Torsana. Ritorno per la stessa via.",
-   "tips": "Vai tra la tarda primavera e l’autunno: d’inverno in cima è probabile la neve. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da Torsana e segui i segnavia bianco-rossi del sentiero 108 fino alla Foce di Torsana. Torna per la stessa via.",
-   "start": "Parti da Torsana.",
+   "summary": "Il sentiero prima scende in una piccola valle, poi sale tra boschi e pendii aperti fino alla Foce di Torsana, un valico sul versante lunigianese dell’Appennino. Si torna per la stessa via.",
+   "tips": "Verso la fine del ritorno c’è un’altra salita: tieni da parte un po’ di energie. La maggior parte del percorso è all’ombra. Meglio dalla tarda primavera all’autunno: d’inverno nella parte più alta è probabile la neve.",
    "care": [
     "Circa 2,7 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
    ]
@@ -13741,19 +13737,15 @@
  },
  "tuscany-osm-petrognano-monte-quercia-del-papa": {
   "en": {
-   "summary": "A climb through the woods and open slopes of the Pizzorne hills to Monte Quercia del Papa. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
-   "directions": "Start at Petrognano and follow the red and white “06” waymarks of path 06 to Monte Quercia del Papa. Come back the same way.",
-   "start": "Start at Petrognano.",
+   "summary": "A steady climb from the village of Petrognano through the woods and open slopes of the Pizzorne hills to Monte Quercia del Papa. Come back the same way.",
+   "tips": "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them."
    ]
   },
   "it": {
-   "summary": "Una salita tra i boschi e i pendii aperti delle Pizzorne fino al Monte Quercia del Papa. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da Petrognano e segui i segnavia bianco-rossi “06” del sentiero 06 fino al Monte Quercia del Papa. Torna per la stessa via.",
-   "start": "Parti da Petrognano.",
+   "summary": "Una salita regolare dal paese di Petrognano, tra i boschi e i pendii aperti delle Pizzorne, fino al Monte Quercia del Papa. Si torna per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
    ]

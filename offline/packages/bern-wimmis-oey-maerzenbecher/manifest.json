@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bern-wimmis-oey-maerzenbecher",
   "name": "Wimmis to Oey snowdrop walk",
-  "version": "2026.12.09-beta.2",
-  "generatedAt": "2026-12-09T04:49:17.928Z",
+  "version": "2026.12.29-beta.3",
+  "generatedAt": "2026-12-29T13:50:49.263Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1719596,
+  "packageBytes": 1734018,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.64974,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 10976,
-    "edgeCount": 11082,
+    "nodeCount": 11215,
+    "edgeCount": 11322,
     "trailNodeCount": 728,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Wimmis to Oey snowdrop walk OSM offline map",
       "url": "map.svg",
-      "bytes": 976572,
-      "sha256": "a0ba490bf76a141e2843008e944c4220241509ded579f684456f7db57fca386d"
+      "bytes": 979526,
+      "sha256": "53edf0bc9f20cdfe99c5b275660512cf52563ddeaa424e52705a65478c5cc3ee"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Wimmis to Oey snowdrop walk routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 538516,
-      "sha256": "9956fd2a48ab2f2a225cc590b7a8e20781daa3f734c93b326c86b3ffa8edf137"
+      "bytes": 549984,
+      "sha256": "60b0f96fbdc5dc3b43225db809f1b9d8fe4c7900938684a88ccd731b279beaf0"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Wimmis to Oey snowdrop walk safety information",
       "url": "safety.json",
       "bytes": 2434,
-      "sha256": "360572791164f1311519ec80add2f590d71bf2c917d984c5dec96439172a6d34"
+      "sha256": "a3c2e5a404364b8fb5fa452c626e5224398825180b37c53d7793fc3475c8a3fd"
     }
   ]
 }

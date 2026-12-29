@@ -369,6 +369,23 @@ function truncate(s, n) {
 }
 
 /**
+ * The search description of a walk whose own words are short. "A loop from Eno
+ * through the woods." is enough on the page, where the figures stand beside it,
+ * and too little in a list of search results, so there the figures follow it.
+ */
+function withSearchFigures(text, t) {
+  const words = String(text || '').trim();
+  if (!words || words.length >= 80 || !(t.distance > 0)) return words;
+  const it = LANG === 'it';
+  const time = t.hours > 0 ? routeReturn.formatDuration(t.hours) : '';
+  return `${words} ${[
+    `${km(t.distance)} km`,
+    t.elevation > 0 ? `${num(t.elevation)} m ${it ? 'di salita' : 'of climbing'}` : '',
+    time ? `${it ? 'circa' : 'about'} ${time} ${it ? 'a piedi' : 'on foot'}` : '',
+  ].filter(Boolean).join(', ')}.`;
+}
+
+/**
  * A description as paragraphs.
  *
  * The published copy is "About the trail" and "Why it suits dogs" joined by a
@@ -1177,7 +1194,7 @@ function renderTrailPage(t, slug, all) {
   const pageDesc = importedDescText(t);
   const title = L('{name}, dog-friendly trail, ORMA', { name: nm(t) });
   const desc = truncate(
-    pageDesc || L('{name}: a {km} km dog-friendly trail near {area}.', { name: nm(t), km: num(t.distance), area: t.area }),
+    withSearchFigures(pageDesc, t) || L('{name}: a {km} km dog-friendly trail near {area}.', { name: nm(t), km: num(t.distance), area: t.area }),
     155
   );
   const englishUrl = `${BASE_URL}/trails/${slug}.html`;

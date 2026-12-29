@@ -2944,7 +2944,7 @@
     'passo-sommo-forte-sommo-alto': "From Passo Sommo to Forte Sommo Alto",
     'patrica-osmcai-726-monte-cacume': "Monte Cacume from Patrica",
     'paularo-cai-449-sella-meledis': "Sella Meledis from Casera Valbertad Bassa",
-    'paularo-cai-449a-casera-meledis-alta-1085-m': "Casera Meledis Alta: 1085 M from .",
+    'paularo-cai-449a-casera-meledis-alta-1085-m': "Casera Meledis Alta from Casera Meledis Bassa",
     'paularo-cai-451-sella-cordin': "Sella Cordin from Casera Lanza",
     'paularo-cai-454a-casera-lodin': "Casera Lodin from Casera Ramaz",
     'paularo-osmcai-454-passo-pecol-di-chiaula': "Passo Pecol di Chiaula from Casera Ramaz",

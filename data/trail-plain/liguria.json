@@ -173,19 +173,15 @@
  },
  "liguria-osm-acquabianca-ca-batin": {
   "en": {
-   "summary": "A short walk through the woods and open slopes of the hills to Ca’ Batin. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Most of the walk is in the shade.",
-   "directions": "Start at Acquabianca and follow path 605C to Ca’ Batin. Its waymark is three yellow dots in a triangle. Come back the same way.",
-   "start": "Start at Acquabianca.",
+   "summary": "A short walk from Acquabianca to Ca’ Batin, mostly in the woods, with ups and downs along the way. Come back the same way.",
+   "tips": "There’s more climbing on the way back, so keep some energy for it. Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "The path crosses or briefly follows a road (about 240 m): keep your dog on a short lead there."
    ]
   },
   "it": {
-   "summary": "Una breve camminata tra i boschi e i pendii aperti delle colline fino a Ca’ Batin. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. La maggior parte del percorso è all’ombra.",
-   "directions": "Parti da Acquabianca e segui il sentiero 605C fino a Ca’ Batin. Il suo segnavia: tre cerchi gialli disposti a triangolo. Torna per la stessa via.",
-   "start": "Parti da Acquabianca.",
+   "summary": "Una breve passeggiata da Acquabianca a Ca’ Batin, per lo più nel bosco, con vari saliscendi. Si torna per la stessa via.",
+   "tips": "Anche al ritorno c’è salita: tieni da parte un po’ di energie. La maggior parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "Il sentiero attraversa o segue per poco una strada (circa 240 m): lì tieni il cane al guinzaglio corto."
    ]
@@ -283,20 +279,16 @@
  },
  "liguria-osm-apricale-perinaldo": {
   "en": {
-   "summary": "A climb through the woods and open slopes of the hills behind Bordighera to Perinaldo. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Shady woods and open slopes take turns along the way.",
-   "directions": "Start at Apricale and follow the red and white signs for path 196C to Perinaldo. Come back the same way.",
-   "start": "Start at Apricale.",
+   "summary": "The path goes down from Apricale into a valley, then climbs to Perinaldo, partly in the woods and partly in the open. Come back the same way.",
+   "tips": "There’s more climbing on the way back, so keep some energy for it. About half of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there."
    ]
   },
   "it": {
-   "summary": "Una salita tra i boschi e i pendii aperti delle colline dietro Bordighera fino a Perinaldo. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
-   "directions": "Parti da Apricale e segui i segnavia bianco-rossi del sentiero 196C fino a Perinaldo. Torna per la stessa via.",
-   "start": "Parti da Apricale.",
+   "summary": "Il sentiero scende da Apricale in una valle, poi sale a Perinaldo, in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Anche al ritorno c’è salita: tieni da parte un po’ di energie. Circa metà del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto."
@@ -305,20 +297,16 @@
  },
  "liguria-osm-arenzano-sentiero-inglesi-loop": {
   "en": {
-   "summary": "A loop from Arenzano through the woods and open slopes of the hills above Arenzano.",
-   "tips": "You can walk it all year. On hot summer days, start early. Shady woods and open slopes take turns along the way.",
-   "directions": "Start at Arenzano and follow the red and white signs for path 123 round the loop, back to the start. The last 360 m or so go back to the start along the same way you set out on.",
-   "start": "Start at Arenzano.",
+   "summary": "A loop on the hills above Arenzano, partly in the woods and partly in the open. You climb first, then come back down to the start.",
+   "tips": "Some of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "About 3.3 km is mountain path: rough, steep in places and slippery when wet. You and your dog need to be sure-footed.",
     "About 1.8 km of the loop is on quiet lanes: keep your dog close where cars may pass."
    ]
   },
   "it": {
-   "summary": "Un giro ad anello da Arenzano tra i boschi e i pendii aperti delle colline sopra Arenzano.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
-   "directions": "Parti da Arenzano e segui i segnavia bianco-rossi del sentiero 123 lungo tutto l’anello, fino a tornare alla partenza. Gli ultimi 360 m circa tornano alla partenza per la stessa via percorsa all’andata.",
-   "start": "Parti da Arenzano.",
+   "summary": "Un anello sulle colline sopra Arenzano, in parte nel bosco e in parte allo scoperto. Prima si sale, poi si torna giù al punto di partenza.",
+   "tips": "Parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "Circa 3,3 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 1,8 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
@@ -1335,20 +1323,16 @@
  },
  "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
   "en": {
-   "summary": "A climb through the woods and open slopes of the hills behind Moneglia to a sanctuary, Santuario di Velva. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Shady woods and open slopes take turns along the way.",
-   "directions": "Start at Castiglione Chiavarese and follow path 422 to Santuario di Velva. Its waymark is two red circles. Come back the same way.",
-   "start": "Start at Castiglione Chiavarese.",
+   "summary": "A steady climb from the village of Castiglione Chiavarese to the Santuario di Velva, partly in the woods and partly in the open. Come back the same way.",
+   "tips": "About half of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "About 0.7 km is mountain path: rough, steep in places and slippery when wet. You and your dog need to be sure-footed.",
     "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass."
    ]
   },
   "it": {
-   "summary": "Una salita tra i boschi e i pendii aperti delle colline dietro Moneglia fino al Santuario di Velva. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
-   "directions": "Parti da Castiglione Chiavarese e segui il sentiero 422 fino al Santuario di Velva. Il suo segnavia: due cerchi rossi. Torna per la stessa via.",
-   "start": "Parti da Castiglione Chiavarese.",
+   "summary": "Una salita regolare dal paese di Castiglione Chiavarese al Santuario di Velva, in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "Circa 0,7 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.",
     "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
@@ -2345,20 +2329,16 @@
  },
  "liguria-osm-le-grazie-sant-antonio": {
   "en": {
-   "summary": "A short walk through the woods and open slopes of the hills of the Gulf of La Spezia to Sant’Antonio. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. There is little shade.",
-   "directions": "Start at Le Grazie and follow the red and white signs for path 518C to Sant’Antonio. Come back the same way.",
-   "start": "Start at Le Grazie.",
+   "summary": "A short climb from Le Grazie to Sant’Antonio, on the hills of the Gulf of La Spezia, mostly in the open. Come back the same way.",
+   "tips": "There is little shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "Little shade and hot in summer: walk early or late, and carry water for your dog."
    ]
   },
   "it": {
-   "summary": "Una breve camminata tra i boschi e i pendii aperti delle colline del Golfo della Spezia fino a Sant’Antonio. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. C’è poca ombra.",
-   "directions": "Parti da Le Grazie e segui i segnavia bianco-rossi del sentiero 518C fino a Sant’Antonio. Torna per la stessa via.",
-   "start": "Parti da Le Grazie.",
+   "summary": "Una breve salita da Le Grazie a Sant’Antonio, sulle colline del Golfo della Spezia, per lo più allo scoperto. Si torna per la stessa via.",
+   "tips": "C’è poca ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
@@ -3129,20 +3109,16 @@
  },
  "liguria-osm-pietre-rosse-rovereto": {
   "en": {
-   "summary": "A short walk through the woods and open slopes of the coast and hills of the Riviera spezzina to Rovereto. Come back the same way.",
-   "tips": "You can walk it all year. On hot summer days, start early. Shady woods and open slopes take turns along the way.",
-   "directions": "Start at Pietre Rosse and follow the line on the map to Rovereto. Path 654 probably has no signs on the ground. Come back the same way.",
-   "start": "Start at Pietre Rosse.",
+   "summary": "A short climb from Pietre Rosse to Rovereto, on the hills of the Riviera spezzina, partly in the woods and partly in the open. Come back the same way.",
+   "tips": "Some of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
    "care": [
     "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "The path crosses or briefly follows a road (about 180 m): keep your dog on a short lead there."
    ]
   },
   "it": {
-   "summary": "Una breve camminata tra i boschi e i pendii aperti della costa e delle colline della Riviera spezzina fino a Rovereto. Ritorno per la stessa via.",
-   "tips": "Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto. Lungo il percorso boschi ombrosi e pendii aperti si alternano.",
-   "directions": "Parti da Pietre Rosse e segui la linea sulla mappa fino a Rovereto. Il sentiero 654 probabilmente non ha segnavia sul terreno. Torna per la stessa via.",
-   "start": "Parti da Pietre Rosse.",
+   "summary": "Una breve salita da Pietre Rosse a Rovereto, sulle colline della Riviera spezzina, in parte nel bosco e in parte allo scoperto. Si torna per la stessa via.",
+   "tips": "Parte del percorso è all’ombra. Si può percorrere tutto l’anno. Nelle giornate calde d’estate parti presto.",
    "care": [
     "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
     "Il sentiero attraversa o segue per poco una strada (circa 180 m): lì tieni il cane al guinzaglio corto."
