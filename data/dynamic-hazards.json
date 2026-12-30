@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-30T05:16:43.571Z",
+  "generatedAt": "2026-12-30T14:17:25.447Z",
   "hazards": [
     {
       "id": "avalanche-aineva:avalanche-3:it-25-bs-01",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-29T23:00:00Z",
       "expiresAt": "2026-12-30T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-bissina-passo-campo"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-29T16:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-laghi-di-san-giuliano-garzone-e-vacarsa",
@@ -93,7 +93,7 @@
       "effectiveAt": "2026-12-29T16:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "mavignola-valchestria"
@@ -121,11 +121,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "b1a14f2c-2abc-453a-8952-986b0f5d748b",
-      "effectiveAt": "2026-12-29T16:00:00Z",
+      "identifier": "24913f9a-0582-4896-b7c7-9e91ec03feb0",
+      "effectiveAt": "2026-12-30T07:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder"
@@ -155,11 +155,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "bfff5675-7a80-4c01-a2ea-1bc4e32ab80e",
-      "effectiveAt": "2026-12-29T16:00:00Z",
+      "identifier": "2a228f08-055e-4343-88d9-956ec7025edd",
+      "effectiveAt": "2026-12-30T07:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -197,7 +197,7 @@
       "effectiveAt": "2026-12-29T16:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-lago-ritorto-nel-blu-dipinto-di-blu",
@@ -237,11 +237,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "f44649b2-de99-4b44-8a24-ac51f78933a5",
-      "effectiveAt": "2026-12-29T16:00:00Z",
+      "identifier": "693c77f2-d398-4c55-acdf-bc7c7d02431c",
+      "effectiveAt": "2026-12-30T07:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-29T08:21:14.255Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "swiss-safierberg-from-turrahus"
@@ -273,7 +273,7 @@
       "effectiveAt": "2026-12-29T23:00:00Z",
       "expiresAt": "2026-12-30T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valtellina-passo-di-campagneda"
@@ -305,7 +305,7 @@
       "effectiveAt": "2026-12-29T23:00:00Z",
       "expiresAt": "2026-12-30T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valchiavenna-ai-laghi-del-baldiscio",
@@ -339,7 +339,7 @@
       "effectiveAt": "2026-12-29T23:00:00Z",
       "expiresAt": "2026-12-30T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valtellina-lach-da-la-forcola",
@@ -400,7 +400,7 @@
       "effectiveAt": "2026-12-29T23:00:00Z",
       "expiresAt": "2026-12-30T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "camonica-rifugio-bozzi",
@@ -444,7 +444,7 @@
       "effectiveAt": "2026-12-29T16:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valdisole-bivacco-malga-baselga",
@@ -504,11 +504,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "c028a1d7-def7-4c3b-9fc2-d0f37053f515",
-      "effectiveAt": "2026-12-29T16:00:00Z",
+      "identifier": "a7909f55-14e0-42da-86d6-844d3adb0499",
+      "effectiveAt": "2026-12-30T07:00:00Z",
       "expiresAt": "2026-12-30T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -535,7 +535,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -762,7 +762,8 @@
         "Belvédère Marie Sumian from Artignosc-sur-Verdon",
         "Col de Bernardez from the Maison forestière de Bellevue",
         "Col du Pré de Thorame from Ondres"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:alpes-maritimes",
@@ -779,7 +780,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -944,7 +945,8 @@
         "Baisse de Patronel from the Piste de Tardei",
         "Tête de Bassèra from Saint Antoine",
         "Pas de la Capelette from Moulinet"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:haute-savoie",
@@ -961,7 +963,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -1082,7 +1084,8 @@
         "Col de Cenise from Alpage de Cenise",
         "Chasselaz d'en Haut from Les Feuillerats",
         "Cabane du Bolchu from Les Coudrets"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:hautes-alpes",
@@ -1099,7 +1102,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -1444,7 +1447,8 @@
         "Naillaud from Le Lauzet",
         "Le Fusteit from Abriès",
         "Coullon du Château from Le Château d'Ancelle"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:is-re",
@@ -1461,7 +1465,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -1882,7 +1886,8 @@
         "Les Gelinottes from Le Chargeoir",
         "Pas de la Chèvre from Trou du Veau",
         "Collaron from La Bonnetière"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:savoie",
@@ -1899,7 +1904,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -2428,7 +2433,8 @@
         "Le Villard Sambuis from La Cochette",
         "Sous les Charmettes from Celliers Dessus",
         "La Conduite Forcée from Calypso"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:snow-ice:haute-savoie",
@@ -2445,7 +2451,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -2566,7 +2572,8 @@
         "Col de Cenise from Alpage de Cenise",
         "Chasselaz d'en Haut from Les Feuillerats",
         "Cabane du Bolchu from Les Coudrets"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:snow-ice:is-re",
@@ -2583,7 +2590,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -3004,7 +3011,8 @@
         "Les Gelinottes from Le Chargeoir",
         "Pas de la Chèvre from Trou du Veau",
         "Collaron from La Bonnetière"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:snow-ice:savoie",
@@ -3021,7 +3029,7 @@
       "effectiveAt": "2026-12-30T23:00:00+00:00",
       "expiresAt": "2026-12-31T23:00:00+00:00",
       "firstPublishedAt": "2026-12-30T05:16:43.571Z",
-      "lastSeenAt": "2026-12-30T05:16:43.571Z",
+      "lastSeenAt": "2026-12-30T14:17:25.447Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -3550,7 +3558,8 @@
         "Le Villard Sambuis from La Cochette",
         "Sous les Charmettes from Celliers Dessus",
         "La Conduite Forcée from Calypso"
-      ]
+      ],
+      "sourceStatus": "available"
     }
   ]
 }
