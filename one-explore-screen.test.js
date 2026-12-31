@@ -10,7 +10,7 @@ const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('browse-trails.html is a forwarding page', () => {
   const page = read('browse-trails.html');
-  const inline = (page.match(/<script>([\s\S]*?)<\/script>/) || [])[1] || '';
+  const inline = (page.match(/<script\b[^>]*>([\s\S]*?)<\/script[^>]*>/i) || [])[1] || '';
 
   // Runs the page's own forwarding script against a pretend address.
   function forwardFrom(pathname, search){

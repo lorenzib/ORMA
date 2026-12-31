@@ -5,7 +5,7 @@ const vm = require('vm');
 // The three intro slides are retired (owner, 14 Dec 2026). The page only
 // forwards an old link to the dog questions.
 const html = fs.readFileSync(path.join(__dirname, 'onboarding.html'), 'utf8');
-const inline = (html.match(/<script>([\s\S]*?)<\/script>/) || [])[1] || '';
+const inline = (html.match(/<script\b[^>]*>([\s\S]*?)<\/script[^>]*>/i) || [])[1] || '';
 
 function forwardFrom(search){
   let target = null;

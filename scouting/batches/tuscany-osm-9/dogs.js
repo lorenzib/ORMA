@@ -74,7 +74,6 @@ function rule(p) {
     const whole = share.length && Math.max(...share) >= 0.99;
     en = `Keep your dog on a lead ${whole ? 'for the whole walk' : 'where the walk is in the park'}: the ${k.name} requires a lead in the park, all year.`;
     it = `Tieni il cane al guinzaglio ${whole ? 'per tutto il percorso' : 'nel tratto dentro il parco'}: il ${k.nameIt} lo richiede nel parco, tutto l’anno.`;
-    if (/^Parco Nazionale/.test(k.name)) { en = en.replace('the Parco', 'the Parco'); }
     for (const x of parks) { sources.push(x.source); links.push(x.link); }
   }
   for (const [c, r] of withRule) {
