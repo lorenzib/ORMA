@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-3-fontaines-les-quatres-pierres",
   "name": "Les Quatres Pierres from Les 3 Fontaines",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:57:54.557Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.286Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 330522,
+  "packageBytes": 330521,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.01761,
@@ -217,7 +217,7 @@
       "label": "Les Quatres Pierres from Les 3 Fontaines routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 72330,
-      "sha256": "6d5a1de0133097e9223d8bfc82ea61c5ae62028ac79f647481d66b9937831f4a"
+      "sha256": "b8414563dce241f10ab17e5e1a55a465a83eddf92db2740a50ae12c3ac64b851"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Quatres Pierres from Les 3 Fontaines safety information",
       "url": "safety.json",
-      "bytes": 1756,
-      "sha256": "f316c9c2548c65424ba9f833c99b1ac1c3bf08d7757b6e2b360e42212e6b1f9d"
+      "bytes": 1755,
+      "sha256": "30f2a80595e2c256069428747e378bbd863fcbb23e9e3f6ed8e659236b84e8f7"
     }
   ]
 }

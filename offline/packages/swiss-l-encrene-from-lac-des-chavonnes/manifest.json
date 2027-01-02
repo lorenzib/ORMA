@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-l-encrene-from-lac-des-chavonnes",
   "name": "L’Encrène from Lac des Chavonnes",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:21:03.003Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:45:01.117Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 673034,
+  "packageBytes": 673037,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32246,
@@ -217,7 +217,7 @@
       "label": "L’Encrène from Lac des Chavonnes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101351,
-      "sha256": "f68791ebc85c3f954ecdb862468daf13ad7654645cf4df81bd35244de7ccccec"
+      "sha256": "58d834022dae87ff9c82c0197cd2327bb2b69867a05a30b5e57b7779e60c13da"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "L’Encrène from Lac des Chavonnes safety information",
       "url": "safety.json",
-      "bytes": 2537,
-      "sha256": "bc3f8d713f8e5bed790ca17d2b11caaeef5c5a54218d6e6635d754df032483f3"
+      "bytes": 2540,
+      "sha256": "a111d05664576b9c6ce254dc0b724b30dec812d53dccdb4cb0e0ee4b71354d09"
     }
   ]
 }

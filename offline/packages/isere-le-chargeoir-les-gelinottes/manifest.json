@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-chargeoir-les-gelinottes",
   "name": "Les Gelinottes from Le Chargeoir",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:11.844Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.595Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 229081,
+  "packageBytes": 229080,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08824,
@@ -217,7 +217,7 @@
       "label": "Les Gelinottes from Le Chargeoir routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 28058,
-      "sha256": "55ba1ac60713039b0264aee297f79dac7202551f865d416ef57aabcb355c2cae"
+      "sha256": "4df3a62318078a70254a4db4531d76b90b31f9031ce37fb07c1eecc1c814cb40"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Gelinottes from Le Chargeoir safety information",
       "url": "safety.json",
-      "bytes": 1726,
-      "sha256": "fb6c940b237b136b28ff3a1342151316ae68408271d77643406fb2614ea4b599"
+      "bytes": 1725,
+      "sha256": "57eb145d531d91bf7747b86901a2c1984543a2ce0dd0942e5f39961a234aff50"
     }
   ]
 }

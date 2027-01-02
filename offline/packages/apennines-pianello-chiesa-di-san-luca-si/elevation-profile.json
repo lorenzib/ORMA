@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-pianello-chiesa-di-san-luca-si",
+  "distanceKm": 10.7,
+  "ascentM": 721,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 415
+    },
+    {
+      "km": 0.8,
+      "elev": 435
+    },
+    {
+      "km": 1.6,
+      "elev": 503
+    },
+    {
+      "km": 2.4,
+      "elev": 637
+    },
+    {
+      "km": 3.2,
+      "elev": 666
+    },
+    {
+      "km": 4.1,
+      "elev": 705
+    },
+    {
+      "km": 4.6,
+      "elev": 776
+    },
+    {
+      "km": 4.8,
+      "elev": 757
+    },
+    {
+      "km": 5.6,
+      "elev": 689
+    },
+    {
+      "km": 6.4,
+      "elev": 730
+    },
+    {
+      "km": 7.2,
+      "elev": 740
+    },
+    {
+      "km": 8,
+      "elev": 665
+    },
+    {
+      "km": 8.8,
+      "elev": 566
+    },
+    {
+      "km": 9.6,
+      "elev": 451
+    },
+    {
+      "km": 10.4,
+      "elev": 417
+    },
+    {
+      "km": 10.7,
+      "elev": 415
+    }
+  ]
+}

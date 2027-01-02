@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-pissoire-les-rousses",
   "name": "Les Rousses from La Pissoire",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:57:42.848Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.037Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 254286,
+  "packageBytes": 254285,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.49041,
@@ -217,7 +217,7 @@
       "label": "Les Rousses from La Pissoire routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 28514,
-      "sha256": "f171a624f4aa9731d10342d3b5c6188eba34d551581ed46ad7918574397c6a45"
+      "sha256": "405498e5337224051405b4f16c5404bd0f5063fd6c7ca499ec2adbacd44a8b11"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Rousses from La Pissoire safety information",
       "url": "safety.json",
-      "bytes": 1606,
-      "sha256": "1fcf9842e649cafe32b4ac14218da91818db1b2daa3e398bf375075fb0c39d4e"
+      "bytes": 1605,
+      "sha256": "e120161f63709cbf7e5bbc51a0543111f25db1402dfd4a9add9f66e239faf3a5"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "swiss-plan-de-lau-from-champex-den-haut",
-  "generatedAt": "2026-12-28T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-28",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
@@ -45,7 +45,7 @@
     "Plan de l’Au from Champex d’en-Haut": "Da Champex d’en-Haut al Plan de l’Au",
     "Champex d’en-Haut, Orsières, on waymarked path 6": "Champex d’en-Haut, Orsières, sul sentiero 6",
     "About 1 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 1 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
-    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
     "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
   }
 }

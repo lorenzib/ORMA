@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-col-celone-candeleto-113",
+  "distanceKm": 11.4,
+  "ascentM": 535,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 633
+    },
+    {
+      "km": 0.9,
+      "elev": 569
+    },
+    {
+      "km": 1.7,
+      "elev": 478
+    },
+    {
+      "km": 2.5,
+      "elev": 412
+    },
+    {
+      "km": 2.6,
+      "elev": 414
+    },
+    {
+      "km": 3.5,
+      "elev": 562
+    },
+    {
+      "km": 4.3,
+      "elev": 631
+    },
+    {
+      "km": 5.2,
+      "elev": 694
+    },
+    {
+      "km": 5.9,
+      "elev": 669
+    },
+    {
+      "km": 6.8,
+      "elev": 643
+    },
+    {
+      "km": 7.7,
+      "elev": 584
+    },
+    {
+      "km": 8.5,
+      "elev": 459
+    },
+    {
+      "km": 9.4,
+      "elev": 428
+    },
+    {
+      "km": 10.3,
+      "elev": 555
+    },
+    {
+      "km": 11.2,
+      "elev": 621
+    },
+    {
+      "km": 11.4,
+      "elev": 633
+    }
+  ]
+}

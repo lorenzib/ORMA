@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-cochette-le-villard-sambuis",
   "name": "Le Villard Sambuis from La Cochette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:29.158Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.815Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 211863,
@@ -217,7 +217,7 @@
       "label": "Le Villard Sambuis from La Cochette routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 16240,
-      "sha256": "ffe9808b1a07575cc4ea9e5bb66ebc75581db59e6333fc976b203efbe5e3cf40"
+      "sha256": "d159065c4c6fffc522d8541a1e2b3370c03cdea0522867f1bcc974251e1ea9d0"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Le Villard Sambuis from La Cochette safety information",
       "url": "safety.json",
       "bytes": 1748,
-      "sha256": "2a31fadb124d8820aefed9bf30bf509b822b3b38577dd08b8d0568bc34d134bc"
+      "sha256": "2090d6d0f7f79f9e8874b4b7f9618a486f324e527c30b411dfbc4a7c137ac12d"
     }
   ]
 }

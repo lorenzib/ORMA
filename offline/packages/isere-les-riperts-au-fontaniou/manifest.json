@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-riperts-au-fontaniou",
   "name": "Au Fontaniou from Les Riperts",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:57:48.898Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.192Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 387844,
@@ -217,7 +217,7 @@
       "label": "Au Fontaniou from Les Riperts routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 37867,
-      "sha256": "194e5b79ee9488beba5152689e1676fd1227a563e12e6eb5f9c130c5a1c12766"
+      "sha256": "5c84942de6272dca015e9091a937d8dd609182f7fe98c5fb2c7b070b3892b2a9"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Au Fontaniou from Les Riperts safety information",
       "url": "safety.json",
       "bytes": 1725,
-      "sha256": "097be3bfea3674f2392a943ba5d5582bc71734065129682267d6fd9dba017860"
+      "sha256": "029001e11e79029360a985b6866bfe9f12dcf5195c13376c24fd19eb3b5b4c12"
     }
   ]
 }

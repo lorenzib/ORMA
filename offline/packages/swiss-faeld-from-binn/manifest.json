@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-faeld-from-binn",
   "name": "Fäld from Binn",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:32:00.945Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:45:01.480Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 400637,
+  "packageBytes": 400640,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.3599,
@@ -217,7 +217,7 @@
       "label": "Fäld from Binn routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 103152,
-      "sha256": "b04043b67b0515a71d3db9fc09d5dbb85f2e5317cdfe70905bb4eb3dcd9681fc"
+      "sha256": "044992b587fe0a2f2be95b48e547595fcdf9cc1e1dbfbcbf062bf24757dba832"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fäld from Binn safety information",
       "url": "safety.json",
-      "bytes": 1859,
-      "sha256": "dc203d43a3b335f0eaa5721a1b1ccf0b8953cb055108829dbb867853453a87cf"
+      "bytes": 1862,
+      "sha256": "f671c6d314dacf4b0a6baea1a9cff16a6091df62df56796f2e0b6ca2114f1e8c"
     }
   ]
 }

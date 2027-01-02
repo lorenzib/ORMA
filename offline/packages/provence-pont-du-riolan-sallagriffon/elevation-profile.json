@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pont-du-riolan-sallagriffon",
+  "distanceKm": 5.7,
+  "ascentM": 98,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.2,
+      "elev": 731
+    },
+    {
+      "km": 0.4,
+      "elev": 706
+    },
+    {
+      "km": 0.9,
+      "elev": 679
+    },
+    {
+      "km": 1.3,
+      "elev": 669
+    },
+    {
+      "km": 1.7,
+      "elev": 649
+    },
+    {
+      "km": 2.2,
+      "elev": 638
+    },
+    {
+      "km": 2.6,
+      "elev": 631
+    },
+    {
+      "km": 2.7,
+      "elev": 618
+    },
+    {
+      "km": 3,
+      "elev": 621
+    },
+    {
+      "km": 3.4,
+      "elev": 637
+    },
+    {
+      "km": 3.8,
+      "elev": 646
+    },
+    {
+      "km": 4.3,
+      "elev": 656
+    },
+    {
+      "km": 4.7,
+      "elev": 676
+    },
+    {
+      "km": 5.2,
+      "elev": 705
+    },
+    {
+      "km": 5.6,
+      "elev": 727
+    },
+    {
+      "km": 5.7,
+      "elev": 719
+    }
+  ]
+}

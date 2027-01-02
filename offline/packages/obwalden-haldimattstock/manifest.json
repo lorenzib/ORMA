@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "obwalden-haldimattstock",
   "name": "From Glaubenbielen through the moors and over the Haldimattstock ridge",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:37.552Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:46.283Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 790925,
+  "packageBytes": 791071,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.81478,
@@ -217,7 +217,7 @@
       "label": "From Glaubenbielen through the moors and over the Haldimattstock ridge routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 209282,
-      "sha256": "2e4341c2d8d5034b2871bb7e7475257c6300a89c7d32f41c44f1e181dd256331"
+      "sha256": "0f3954569a5a1bc76d8d212cf10000d559360adcb5a1dfdaa6b455c35f56fb8a"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "From Glaubenbielen through the moors and over the Haldimattstock ridge safety information",
       "url": "safety.json",
-      "bytes": 2469,
-      "sha256": "0be5d49f16d2b224ba7c1f123a5ddd106b5a70dab24fe8cf780880591b930b45"
+      "bytes": 2615,
+      "sha256": "f5281ce26d8cfa35a9fd8842577efff99a08056cfa0e94bfd0dc8c2ced70a64b"
     }
   ]
 }
