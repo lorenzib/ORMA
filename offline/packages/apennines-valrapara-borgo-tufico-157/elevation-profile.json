@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-valrapara-borgo-tufico-157",
+  "distanceKm": 12.4,
+  "ascentM": 333,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 289
+    },
+    {
+      "km": 1,
+      "elev": 227
+    },
+    {
+      "km": 1.9,
+      "elev": 274
+    },
+    {
+      "km": 2.9,
+      "elev": 310
+    },
+    {
+      "km": 3.5,
+      "elev": 395
+    },
+    {
+      "km": 3.8,
+      "elev": 373
+    },
+    {
+      "km": 4.7,
+      "elev": 254
+    },
+    {
+      "km": 5.6,
+      "elev": 208
+    },
+    {
+      "km": 5.7,
+      "elev": 223
+    },
+    {
+      "km": 6.5,
+      "elev": 229
+    },
+    {
+      "km": 7.4,
+      "elev": 242
+    },
+    {
+      "km": 8.3,
+      "elev": 301
+    },
+    {
+      "km": 9.3,
+      "elev": 333
+    },
+    {
+      "km": 10.2,
+      "elev": 280
+    },
+    {
+      "km": 11.1,
+      "elev": 224
+    },
+    {
+      "km": 12.1,
+      "elev": 269
+    },
+    {
+      "km": 12.4,
+      "elev": 289
+    }
+  ]
+}

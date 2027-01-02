@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-lac-du-goilly-from-la-boveresse",
   "name": "Lac Le Goilly from La Boveresse",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:14:54.416Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:58.338Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1182347,
+  "packageBytes": 1182350,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10619,
@@ -217,7 +217,7 @@
       "label": "Lac Le Goilly from La Boveresse routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 127611,
-      "sha256": "79b4335a405de679b51c68fd3c56222cc288ac6ee6bc4f8684256cd27383292e"
+      "sha256": "72a5a1b8a2951856a03d9e29bdde1390c2ab08908885ac84dfd01fe06ca6b7cc"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lac Le Goilly from La Boveresse safety information",
       "url": "safety.json",
-      "bytes": 2293,
-      "sha256": "3301b925bd2ef44dca0df17dc0de672be7f09c093ddf8cbe673cd5b5a8f3a1cc"
+      "bytes": 2296,
+      "sha256": "178487f3d98ce8c7c89512f60ecdc201a327cd21d3c317f521649ef40850f3f6"
     }
   ]
 }

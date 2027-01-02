@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-martin-saint-vallier-de-thiey",
+  "distanceKm": 9.5,
+  "ascentM": 482,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 714
+    },
+    {
+      "km": 0.8,
+      "elev": 644
+    },
+    {
+      "km": 1.5,
+      "elev": 595
+    },
+    {
+      "km": 2.2,
+      "elev": 624
+    },
+    {
+      "km": 2.9,
+      "elev": 685
+    },
+    {
+      "km": 3.6,
+      "elev": 772
+    },
+    {
+      "km": 4.4,
+      "elev": 875
+    },
+    {
+      "km": 4.7,
+      "elev": 913
+    },
+    {
+      "km": 5,
+      "elev": 886
+    },
+    {
+      "km": 5.8,
+      "elev": 805
+    },
+    {
+      "km": 6.4,
+      "elev": 722
+    },
+    {
+      "km": 7.1,
+      "elev": 657
+    },
+    {
+      "km": 7.9,
+      "elev": 595
+    },
+    {
+      "km": 8,
+      "elev": 592
+    },
+    {
+      "km": 8.6,
+      "elev": 609
+    },
+    {
+      "km": 9.3,
+      "elev": 697
+    },
+    {
+      "km": 9.5,
+      "elev": 714
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-jas-des-agneaux-le-contadour",
+  "distanceKm": 13.6,
+  "ascentM": 342,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1134
+    },
+    {
+      "km": 1.1,
+      "elev": 1193
+    },
+    {
+      "km": 2.1,
+      "elev": 1252
+    },
+    {
+      "km": 3.2,
+      "elev": 1285
+    },
+    {
+      "km": 4.2,
+      "elev": 1291
+    },
+    {
+      "km": 5.2,
+      "elev": 1260
+    },
+    {
+      "km": 6.2,
+      "elev": 1355
+    },
+    {
+      "km": 6.8,
+      "elev": 1365
+    },
+    {
+      "km": 7.3,
+      "elev": 1355
+    },
+    {
+      "km": 8.3,
+      "elev": 1271
+    },
+    {
+      "km": 9.3,
+      "elev": 1287
+    },
+    {
+      "km": 10.4,
+      "elev": 1283
+    },
+    {
+      "km": 11.4,
+      "elev": 1268
+    },
+    {
+      "km": 12.4,
+      "elev": 1205
+    },
+    {
+      "km": 13.5,
+      "elev": 1138
+    },
+    {
+      "km": 13.6,
+      "elev": 1134
+    }
+  ]
+}

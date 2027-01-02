@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-hannigalp-from-graechen",
   "name": "Hannigalp from Grächen",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:28:50.507Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:45:01.335Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607634,
+  "packageBytes": 607637,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19035,
@@ -217,7 +217,7 @@
       "label": "Hannigalp from Grächen routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 218173,
-      "sha256": "592df55410da91c220c968b734bb2ae5afc523da277c96c4cba30c6d8cba6b93"
+      "sha256": "e13c6fc57b9c60f0ebbaa59475a7db4128fc9e894d5fec2e0093a461e04aef0c"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Hannigalp from Grächen safety information",
       "url": "safety.json",
-      "bytes": 2283,
-      "sha256": "c00f82dbb394f77fa891c9e1cd0b63464216e0601b24ae5ce016cee0052cf301"
+      "bytes": 2286,
+      "sha256": "37cee3c1a4b8ae79f027eb73294e56f9ee48b30722dc115e659098b428b4ae26"
     }
   ]
 }

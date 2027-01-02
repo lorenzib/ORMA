@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "isere-trou-du-veau-pas-de-la-chevre",
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -10,7 +10,7 @@
     "highestPointM": 1536,
     "expectedDuration": "1 h 10 min",
     "difficulty": "Easy",
-    "shadePercent": 100
+    "shadePercent": 66
   },
   "trailhead": {
     "lat": 45.103602,
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-15",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],

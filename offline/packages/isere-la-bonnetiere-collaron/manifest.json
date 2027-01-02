@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-bonnetiere-collaron",
   "name": "Collaron from La Bonnetière",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:23.497Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.772Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 415401,
+  "packageBytes": 420727,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.07974,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2571,
-    "edgeCount": 2589,
+    "nodeCount": 2545,
+    "edgeCount": 2563,
     "trailNodeCount": 123,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Collaron from La Bonnetière OSM offline map",
       "url": "map.svg",
-      "bytes": 155264,
-      "sha256": "08251900db7f891dc5cb9082568e7e95f4b4fdabb24df9dc03a62871cabb36a0"
+      "bytes": 161813,
+      "sha256": "c12c26e02d3d7c50d30c74027b0ad6fae70def0923ee35298d5271233e468893"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Collaron from La Bonnetière routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 120668,
-      "sha256": "8d2244ad09940a7fa8549b583376d4edf54a961c90e9af701f39894ad043590a"
+      "bytes": 119445,
+      "sha256": "df5a299a54337e6b92dc4d95f242c642b6c1b0236476217bd1f3e73568dc726a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Collaron from La Bonnetière safety information",
       "url": "safety.json",
       "bytes": 1702,
-      "sha256": "65ac370dfa17e2e4b62d4cbc577875b929ee98139a80ee3f60ea474030b8fbc4"
+      "sha256": "17fec9fa345313939b4470a020a218ff9bc127e8372110d5fef5711c05fdd28e"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-plan-de-lau-from-champex-den-haut",
   "name": "Plan de l’Au from Champex d’en-Haut",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:19:01.811Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:45:00.692Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1136064,
+  "packageBytes": 1136067,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03033,
@@ -217,7 +217,7 @@
       "label": "Plan de l’Au from Champex d’en-Haut routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 93799,
-      "sha256": "dac396ced2c52fb5bb03e616d694d97cf8e80f52e26dee36b79813a40f770a76"
+      "sha256": "543db3e19f696f5891a58e5db0b7df9c7debd710aded243570dbb5df95b89f22"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Plan de l’Au from Champex d’en-Haut safety information",
       "url": "safety.json",
-      "bytes": 2344,
-      "sha256": "cc5d6cb0d4808101c0b05dae51f65fe8c3fa4e2f5395a4047eaba94e87031bf7"
+      "bytes": 2347,
+      "sha256": "cffe1eb9696f8d8fdfe4d699bc3c63ee07b35ba2b45df0974ee36f8bf0a9ada1"
     }
   ]
 }

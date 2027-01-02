@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-sugiton-from-col-de-sormiou-gr51",
+  "distanceKm": 10.4,
+  "ascentM": 223,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 186
+    },
+    {
+      "km": 0.8,
+      "elev": 174
+    },
+    {
+      "km": 1.6,
+      "elev": 190
+    },
+    {
+      "km": 2.4,
+      "elev": 208
+    },
+    {
+      "km": 3.2,
+      "elev": 191
+    },
+    {
+      "km": 4,
+      "elev": 206
+    },
+    {
+      "km": 4.1,
+      "elev": 224
+    },
+    {
+      "km": 4.7,
+      "elev": 185
+    },
+    {
+      "km": 5.4,
+      "elev": 204
+    },
+    {
+      "km": 6.2,
+      "elev": 218
+    },
+    {
+      "km": 7,
+      "elev": 201
+    },
+    {
+      "km": 7.8,
+      "elev": 194
+    },
+    {
+      "km": 8.5,
+      "elev": 212
+    },
+    {
+      "km": 9.3,
+      "elev": 187
+    },
+    {
+      "km": 10.1,
+      "elev": 194
+    },
+    {
+      "km": 10.4,
+      "elev": 186
+    }
+  ]
+}

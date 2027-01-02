@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-obere-euschels-from-jaun",
   "name": "Obere Euschels from Jaun",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:14:28.125Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:57.373Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 534956,
+  "packageBytes": 534959,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.60762,
@@ -217,7 +217,7 @@
       "label": "Obere Euschels from Jaun routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 122935,
-      "sha256": "736350d798acd150e90ac94f5ff4f8a2ecb7df62a60530ca0f41afb6aea3176e"
+      "sha256": "3e81c3f5cf810244ea3ff87436cc4bc4236af8e28ecb47136409472d47869f28"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Obere Euschels from Jaun safety information",
       "url": "safety.json",
-      "bytes": 1882,
-      "sha256": "2c023ffe9b680ff2db0f479c841d1bd2c108727070a54cc87747cbd8c99c338f"
+      "bytes": 1885,
+      "sha256": "87fc5e2502847c9f49a07e8eebbe9fe1966cd3e8ab82ad73f52681a9bd11a6a5"
     }
   ]
 }

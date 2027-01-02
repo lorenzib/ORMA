@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-plan-de-la-chaux-from-les-ars",
   "name": "Plan de la Chaux from Les Ars",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:36:27.581Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:45:01.562Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 278491,
+  "packageBytes": 278487,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89027,
@@ -217,7 +217,7 @@
       "label": "Plan de la Chaux from Les Ars routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42048,
-      "sha256": "7645f55505450fe571a0a4e793c29c0d874e45def3796d5df27dd7939c82d117"
+      "sha256": "b2a487dfc65f86de1333f71ccdab0e65c668daf0257768845f388a26fc5fb3d2"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Plan de la Chaux from Les Ars safety information",
       "url": "safety.json",
-      "bytes": 1978,
-      "sha256": "59070c9d92ce4eaddd112e8a1bb2a594e91ee54f29a74183b507768be29217be"
+      "bytes": 1974,
+      "sha256": "909fed19fa32fd85a29fedac7a566c0722bdbe69c40d7ca543ffd8828cde2828"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "obwalden-haldimattstock",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -21,7 +21,7 @@
   "cautions": [
     "About 3.1 km along the ridge from the Looegg over the Haldimattstock is a mountain path (graded T2): wear proper shoes and keep your dog close.",
     "The descent from the Rotspitz to the Glaubenbielen alp huts is steep: take it slowly with your dog.",
-    "The log path through the fens is slippery when wet, and the moors are protected: keep your dog on the path.",
+    "The log path through the protected fens is slippery when wet: keep your dog on the path, and on a lead all year in the signed nature protection zones.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -37,7 +37,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
@@ -46,6 +46,6 @@
     "The Glaubenbielen car park": "Il parcheggio di Glaubenbielen",
     "About 3.1 km along the ridge from the Looegg over the Haldimattstock is a mountain path (graded T2): wear proper shoes and keep your dog close.": "Circa 3,1 km lungo la cresta dalla Looegg oltre l’Haldimattstock sono un sentiero di montagna (grado T2): indossa scarpe adatte e tieni il cane vicino.",
     "The descent from the Rotspitz to the Glaubenbielen alp huts is steep: take it slowly with your dog.": "La discesa dal Rotspitz alle baite di Glaubenbielen è ripida: affrontala con calma insieme al cane.",
-    "The log path through the fens is slippery when wet, and the moors are protected: keep your dog on the path.": "Il sentiero di tronchi tra le paludi è scivoloso quando è bagnato, e le torbiere sono protette: tieni il cane sul sentiero."
+    "The log path through the protected fens is slippery when wet: keep your dog on the path, and on a lead all year in the signed nature protection zones.": "Il sentiero di tronchi tra le paludi protette è scivoloso quando è bagnato: tieni il cane sul sentiero, e al guinzaglio tutto l’anno nelle zone di protezione della natura segnalate."
   }
 }

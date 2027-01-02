@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cacciano-monte-maggio-125",
+  "distanceKm": 8.1,
+  "ascentM": 796,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 535
+    },
+    {
+      "km": 0.6,
+      "elev": 632
+    },
+    {
+      "km": 1.2,
+      "elev": 741
+    },
+    {
+      "km": 1.9,
+      "elev": 908
+    },
+    {
+      "km": 2.5,
+      "elev": 966
+    },
+    {
+      "km": 3.1,
+      "elev": 1123
+    },
+    {
+      "km": 3.7,
+      "elev": 1294
+    },
+    {
+      "km": 4.1,
+      "elev": 1330
+    },
+    {
+      "km": 4.3,
+      "elev": 1307
+    },
+    {
+      "km": 4.9,
+      "elev": 1182
+    },
+    {
+      "km": 5.5,
+      "elev": 992
+    },
+    {
+      "km": 6.1,
+      "elev": 918
+    },
+    {
+      "km": 6.8,
+      "elev": 779
+    },
+    {
+      "km": 7.3,
+      "elev": 671
+    },
+    {
+      "km": 7.9,
+      "elev": 566
+    },
+    {
+      "km": 8.1,
+      "elev": 535
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-chapelles-les-batteries",
   "name": "Les Batteries from Les Chapelles",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:06.075Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.544Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 411582,
+  "packageBytes": 411583,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68084,
@@ -217,7 +217,7 @@
       "label": "Les Batteries from Les Chapelles routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 55089,
-      "sha256": "4cf0c313b83ed052a35240b444b704205c388402885836f6b1d519198ce08385"
+      "sha256": "29a3c91293be3d091afc9bad76abbc856a1d27edb92b69f4b6b6d73c0321b45f"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Batteries from Les Chapelles safety information",
       "url": "safety.json",
-      "bytes": 1730,
-      "sha256": "a0fa29228abdbc82900270fddda91fbb9c32a4df77f9627b8e9ddb9d62e28604"
+      "bytes": 1731,
+      "sha256": "9ee004372579e1279d137eee1be32bf118fae738acf4e1d277c0e8cc7852687d"
     }
   ]
 }

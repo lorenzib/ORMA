@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-castagna-chiesa-di-santa-maria-assunta-273a",
+  "distanceKm": 4.2,
+  "ascentM": 158,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 541
+    },
+    {
+      "km": 0.4,
+      "elev": 543
+    },
+    {
+      "km": 0.7,
+      "elev": 568
+    },
+    {
+      "km": 1,
+      "elev": 609
+    },
+    {
+      "km": 1.1,
+      "elev": 611
+    },
+    {
+      "km": 1.3,
+      "elev": 588
+    },
+    {
+      "km": 1.7,
+      "elev": 545
+    },
+    {
+      "km": 1.9,
+      "elev": 515
+    },
+    {
+      "km": 2.1,
+      "elev": 492
+    },
+    {
+      "km": 2.2,
+      "elev": 498
+    },
+    {
+      "km": 2.6,
+      "elev": 545
+    },
+    {
+      "km": 2.9,
+      "elev": 588
+    },
+    {
+      "km": 3.2,
+      "elev": 611
+    },
+    {
+      "km": 3.5,
+      "elev": 588
+    },
+    {
+      "km": 3.8,
+      "elev": 541
+    },
+    {
+      "km": 4.1,
+      "elev": 538
+    },
+    {
+      "km": 4.2,
+      "elev": 541
+    }
+  ]
+}

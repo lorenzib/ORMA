@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-belvedere-la-verginetta",
+  "distanceKm": 9.2,
+  "ascentM": 357,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1380
+    },
+    {
+      "km": 0.7,
+      "elev": 1377
+    },
+    {
+      "km": 1.4,
+      "elev": 1338
+    },
+    {
+      "km": 2.1,
+      "elev": 1314
+    },
+    {
+      "km": 2.8,
+      "elev": 1311
+    },
+    {
+      "km": 3.5,
+      "elev": 1401
+    },
+    {
+      "km": 4.2,
+      "elev": 1442
+    },
+    {
+      "km": 4.6,
+      "elev": 1492
+    },
+    {
+      "km": 4.8,
+      "elev": 1470
+    },
+    {
+      "km": 5.5,
+      "elev": 1388
+    },
+    {
+      "km": 6.2,
+      "elev": 1340
+    },
+    {
+      "km": 6.4,
+      "elev": 1309
+    },
+    {
+      "km": 6.9,
+      "elev": 1327
+    },
+    {
+      "km": 7.6,
+      "elev": 1338
+    },
+    {
+      "km": 8.2,
+      "elev": 1359
+    },
+    {
+      "km": 9,
+      "elev": 1381
+    },
+    {
+      "km": 9.2,
+      "elev": 1380
+    }
+  ]
+}

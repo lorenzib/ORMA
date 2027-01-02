@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-lac-de-vernamiege-from-nax",
   "name": "Lac de Vernamiège from Nax",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:15:31.668Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:58.847Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 899151,
+  "packageBytes": 899154,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20856,
@@ -217,7 +217,7 @@
       "label": "Lac de Vernamiège from Nax routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 190261,
-      "sha256": "ba964576e97c1e9d2f6a94002389cfec3a25e41360a1d8ddfd60850e3dbb16e1"
+      "sha256": "11c89a9054be80607ff97b6f0f54e2444ce55cfd31d931dba11b720a4b044fad"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lac de Vernamiège from Nax safety information",
       "url": "safety.json",
-      "bytes": 1926,
-      "sha256": "494c6256b1b8c86a7232e72023e8efd99f719f09a31af6d04978af4d1ce68c90"
+      "bytes": 1929,
+      "sha256": "5564ba9e9f2272a16923879976cdd3ee23876aa71cd5ad8fbdde12c43cf00157"
     }
   ]
 }

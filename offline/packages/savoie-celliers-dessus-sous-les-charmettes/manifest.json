@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-celliers-dessus-sous-les-charmettes",
   "name": "Sous les Charmettes from Celliers Dessus",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:34.925Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.979Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 478328,
+  "packageBytes": 478327,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.46552,
@@ -217,7 +217,7 @@
       "label": "Sous les Charmettes from Celliers Dessus routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 158302,
-      "sha256": "4ca0400b9ba3976a0440a15241ded25050db057b26d5c79af9183d2b48fd428f"
+      "sha256": "0e4f5fcc893f8570a35041050523f8b4064e51fd6d80981a623697e41fe02e43"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sous les Charmettes from Celliers Dessus safety information",
       "url": "safety.json",
-      "bytes": 1770,
-      "sha256": "016a0877fb06fbca22d695421962727d1cfc774350817d681713368d9ebffdbb"
+      "bytes": 1769,
+      "sha256": "63836ba554158edcdeb11fcc261d96b2c67876febbed939a38408293ee6ca3d9"
     }
   ]
 }

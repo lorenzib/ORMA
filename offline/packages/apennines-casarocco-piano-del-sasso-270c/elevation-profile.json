@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casarocco-piano-del-sasso-270c",
+  "distanceKm": 9.4,
+  "ascentM": 415,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 667
+    },
+    {
+      "km": 0.7,
+      "elev": 657
+    },
+    {
+      "km": 0.9,
+      "elev": 641
+    },
+    {
+      "km": 1.5,
+      "elev": 720
+    },
+    {
+      "km": 2.2,
+      "elev": 744
+    },
+    {
+      "km": 2.9,
+      "elev": 748
+    },
+    {
+      "km": 3.6,
+      "elev": 841
+    },
+    {
+      "km": 4.2,
+      "elev": 883
+    },
+    {
+      "km": 4.3,
+      "elev": 875
+    },
+    {
+      "km": 4.9,
+      "elev": 881
+    },
+    {
+      "km": 5.6,
+      "elev": 834
+    },
+    {
+      "km": 6.3,
+      "elev": 772
+    },
+    {
+      "km": 7.1,
+      "elev": 672
+    },
+    {
+      "km": 7.8,
+      "elev": 720
+    },
+    {
+      "km": 8.5,
+      "elev": 674
+    },
+    {
+      "km": 9.2,
+      "elev": 679
+    },
+    {
+      "km": 9.4,
+      "elev": 667
+    }
+  ]
+}

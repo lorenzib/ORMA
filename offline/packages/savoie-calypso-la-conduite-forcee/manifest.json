@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-calypso-la-conduite-forcee",
   "name": "La Conduite Forcée from Calypso",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:41.145Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:57.052Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 276934,
+  "packageBytes": 276933,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.21533,
@@ -217,7 +217,7 @@
       "label": "La Conduite Forcée from Calypso routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 33265,
-      "sha256": "93e2dbee3aaf0cfbc04dbb1211ee1ffb2066d536f2d127ec1abc69a1e894dfeb"
+      "sha256": "bc14c7c2c30a0589516ee5bdf6193cab971c5a440e6563bd2a36b85285f54c8e"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Conduite Forcée from Calypso safety information",
       "url": "safety.json",
-      "bytes": 1587,
-      "sha256": "d7d6c87d87f3ce3f12f6501bfad15e4f19e5cb0bb0efaa29da823b94d310aff5"
+      "bytes": 1586,
+      "sha256": "e4b2881818fe1769e426ee250425f9fc330e924267ee0877a2b21dc0c2377d03"
     }
   ]
 }

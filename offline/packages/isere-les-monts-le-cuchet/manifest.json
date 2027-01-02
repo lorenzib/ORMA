@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-monts-le-cuchet",
   "name": "Le Cuchet from Les Monts",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:00.361Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.403Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 313154,
+  "packageBytes": 313309,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.20557,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Le Cuchet from Les Monts OSM offline map",
       "url": "map.svg",
-      "bytes": 92065,
-      "sha256": "1d0f91e11dd5b9f4d46eb7fdd5077c3a2832a7c754cd97931042d58733131a16"
+      "bytes": 92220,
+      "sha256": "f75932d6e948955711c22017f0a4434a70392b0513fa00ba366d5df40f48757f"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Le Cuchet from Les Monts routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81706,
-      "sha256": "e558a60c6fcf6f050600deef80b09f47a508a2f9797f8982adeebca2c99fb949"
+      "sha256": "b1aab742695f64c4258b6f8ac16403cee6079c81e48248560710eaaa4679b4e5"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Le Cuchet from Les Monts safety information",
       "url": "safety.json",
       "bytes": 1663,
-      "sha256": "b87380f2466ee1e5484db09426616a3715adca29d5b1bca1fa9a7e36f0d85cf5"
+      "sha256": "438b70805ba5fa3917b6f8e9531b95484d2a3e28ea5dc00dfb322e814f3b35e4"
     }
   ]
 }

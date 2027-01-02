@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-sautodoz-from-haut-de-caux",
   "name": "Sautodoz from Haut-de-Caux",
-  "version": "2026.12.28-beta.1",
-  "generatedAt": "2026-12-28T04:18:04.797Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:59.699Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1329561,
+  "packageBytes": 1329560,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41435,
@@ -217,7 +217,7 @@
       "label": "Sautodoz from Haut-de-Caux routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 245885,
-      "sha256": "7ba6a9d0910a817a29fc318fc6c0847d46f82b30492b82f61aac6bfb44893c54"
+      "sha256": "f5a64442d855ee455d12f612c571fb26538671933e7301c9c481d0da638dd4cc"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sautodoz from Haut-de-Caux safety information",
       "url": "safety.json",
-      "bytes": 2289,
-      "sha256": "a5498fabeddca79dd6127b353e07e1bc31d7f62e40fcb96aaae7a26bba9bc38a"
+      "bytes": 2288,
+      "sha256": "08b80ce9290fcdb36c535da1c0ad01cdc3b14b5b3fdd042df1adc32507b63436"
     }
   ]
 }

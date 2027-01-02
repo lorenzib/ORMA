@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-trou-du-veau-pas-de-la-chevre",
   "name": "Pas de la Chèvre from Trou du Veau",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:58:17.748Z",
+  "version": "2027.01.02-beta.2",
+  "generatedAt": "2027-01-02T04:44:56.636Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 237915,
+  "packageBytes": 238736,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.10001,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pas de la Chèvre from Trou du Veau OSM offline map",
       "url": "map.svg",
-      "bytes": 49771,
-      "sha256": "8d4c3f153d66012e8e7cbbbdca4cb198b2c18fa28afbb6ef192dd1be9f8a6166"
+      "bytes": 50593,
+      "sha256": "12f08275164ad3365dc8cafcb93721a5e955e19396862b5ecae4bc43fffdc9a7"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Pas de la Chèvre from Trou du Veau routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 52903,
-      "sha256": "b91601039f2be0e190982b7f0336b0cd86775a67dfb9ba7e2fee8e097e145207"
+      "sha256": "510282f0d4f541cfbe0a2798f8afedc470e04fcf42ed8e9b8ea584660acc43db"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pas de la Chèvre from Trou du Veau safety information",
       "url": "safety.json",
-      "bytes": 2131,
-      "sha256": "74ce5611fda986ff5348259a5b9e8a8e1e3fc1305ddae8bbcfa04b1d013340e8"
+      "bytes": 2130,
+      "sha256": "cda5b524d5783261869161c193554e633ebb37bb3c133c97ec8cb39b9893fef6"
     }
   ]
 }

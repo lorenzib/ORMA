@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a",
+  "distanceKm": 10.3,
+  "ascentM": 403,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 445
+    },
+    {
+      "km": 0.9,
+      "elev": 531
+    },
+    {
+      "km": 1.6,
+      "elev": 654
+    },
+    {
+      "km": 2.4,
+      "elev": 706
+    },
+    {
+      "km": 3.1,
+      "elev": 751
+    },
+    {
+      "km": 3.9,
+      "elev": 786
+    },
+    {
+      "km": 4.7,
+      "elev": 770
+    },
+    {
+      "km": 5.5,
+      "elev": 763
+    },
+    {
+      "km": 6.4,
+      "elev": 786
+    },
+    {
+      "km": 6.7,
+      "elev": 801
+    },
+    {
+      "km": 7,
+      "elev": 764
+    },
+    {
+      "km": 7.9,
+      "elev": 706
+    },
+    {
+      "km": 8.6,
+      "elev": 673
+    },
+    {
+      "km": 9.4,
+      "elev": 531
+    },
+    {
+      "km": 10.2,
+      "elev": 452
+    },
+    {
+      "km": 10.3,
+      "elev": 445
+    }
+  ]
+}
